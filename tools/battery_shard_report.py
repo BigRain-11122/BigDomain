@@ -403,7 +403,7 @@ def count_cell(row, field):
     return "%d" % row.get(field, 0)
 
 
-def measure():
+def measure(round_label=None):
     fams = []
     for prefix, key, guards in FAMILIES:
         rc, out = run_family(prefix)
@@ -424,7 +424,7 @@ def measure():
     red = [f["key"] for f in fams if f["rc"] != 0 or f["parse"] != "ok"]
     verdict = "PASS" if not red else "RED"
     payload = {
-        "round": live_round(),
+        "round": round_label or live_round(),
         "registry": {"suites": suites, "criteria": crit},
         "families": fams,
         "totals": {
@@ -664,6 +664,13 @@ def do_check():
           "bytes_html=%d bytes_json=%d verdict=%s read_only=True"
           % (stats[OUT_HTML][0], stats[OUT_JSON][0],
              stats[OUT_HTML][0], stats[OUT_JSON][0], payload["verdict"]))
+    # AC-RL4 (R3667): the snapshot age is printed, never hidden. A page whose
+    # pass died before the round's append names the round it MEASURED in, so
+    # this line reports how far the live tick has moved past it instead of
+    # pretending the label is current.
+    print("BSR-CHECK round=%s tick=%s snapshot_lag=%s"
+          % (payload.get("round"), live_round(),
+             "yes" if payload.get("round") != live_round() else "no"))
     print("BSR-CHECK VERDICT PASS")
     return 0
 
@@ -693,11 +700,77 @@ def do_control():
     return 0
 
 
+def split_flag_value(args, flag):
+    """AC-RL1/AC-RL2 (R3667): one flag, one value, and the value is a round.
+
+    Measured at R3666: the landed pair named R3665 under a tick of 3666,
+    because `live_round()` reads the tick at render time and the heavy pass had
+    started in the window before the append that closed its own round. The
+    label is a derived field, so it is repaired by the same writer that wrote
+    it - never by a hand edit of the landed json. Returns (value, rest, note);
+    a missing, malformed or doubled value is a named refusal.
+    """
+    rest = []
+    value = None
+    bad = "E_BSR_%s_ARG" % flag.strip("-").upper()
+    i = 0
+    while i < len(args):
+        if args[i] == flag:
+            if i + 1 >= len(args) or not re.match(r"^R\d+$", args[i + 1] or ""):
+                return None, None, bad
+            if value is not None:
+                return None, None, bad + "_DUP"
+            value = args[i + 1]
+            i += 2
+            continue
+        rest.append(args[i])
+        i += 1
+    return value, rest, ""
+
+
+def do_relabel(label):
+    """AC-RL2/AC-RL3 (R3667): re-render the landed pair under the round it
+    measured in, judged by the SAME gate that grades a fresh landing.
+
+    The pair is read, only its `round` field moves, and the result must pass
+    `check_payload` - the json fixed point, the html fixed point, the registry
+    drift, every family pair, every total and every link - BEFORE either file
+    is touched. A refusal writes nothing, so a mislabelled page is never
+    replaced by a page that fails its own gate.
+    """
+    try:
+        json_text = io.open(OUT_JSON, encoding="utf-8").read()
+        payload = json.loads(json_text)
+    except (OSError, ValueError) as exc:
+        print("E_BSR_RELABEL_READ %s: %s" % (type(exc).__name__, exc))
+        return 2
+    before = payload.get("round")
+    payload["round"] = label
+    text = dumps(payload)
+    page_html = render_html(payload)
+    reg_suites, reg_criteria, exp = expected_from_registry()
+    fails = check_payload(payload, page_html, text, reg_suites, reg_criteria,
+                          exp)
+    if fails:
+        print("E_BSR_RELABEL_CHECK %s" % ",".join(fails))
+        return 2
+    write_atomic(OUT_JSON, text)
+    write_atomic(OUT_HTML, page_html)
+    print("BSR relabel from=%s to=%s json=%dB html=%dB same=%s"
+          % (before, label, len(text.encode("utf-8")),
+             len(page_html.encode("utf-8")), before == label))
+    return 0
+
+
 USAGE = (
-    "usage: battery_shard_report.py [--check | --control | --help]\n"
+    "usage: battery_shard_report.py [--round R#### | --relabel R####]\n"
+    "       [--check | --control | --help]\n"
     "       (no flag)  re-derive the CEO face, measure the six shard\n"
     "                  families, write preview/battery-shard-report.json +\n"
     "                  .html, then re-derive the CEO face again\n"
+    "  --round R####   pin the page round instead of reading the state tick\n"
+    "  --relabel R#### re-render the landed pair under that round, judged by\n"
+    "                  the same gate, writing nothing if the gate refuses\n"
     "  --check    re-read the landed pair against the live registry, write nothing\n"
     "  --control  prove the checker still refuses a mutated pair, write nothing\n"
     "  --help     print this text and exit 0\n")
@@ -708,17 +781,42 @@ USAGE = (
 # once and one real window lost five minutes to it before being cancelled.
 # The flag set is therefore closed, and an unknown flag is refused here,
 # before any family runs.
-KNOWN_FLAGS = ("--check", "--control", "--help", "-h")
+KNOWN_FLAGS = ("--check", "--control", "--help", "-h", "--round",
+               "--relabel")
 
 
 def main(argv):
     args = list(argv[1:])
     try:
+        # AC-RL1/AC-RL2 (R3667): the two value flags are split off BEFORE the
+        # unknown-flag guard, so a `--round` with no value is a named refusal
+        # instead of falling through to the rollout.
+        round_label, args, note = split_flag_value(args, "--round")
+        if note:
+            print("BSR-REFUSED %s" % note)
+            print(USAGE.rstrip("\n"))
+            return 2
+        relabel, args, note = split_flag_value(args, "--relabel")
+        if note:
+            print("BSR-REFUSED %s" % note)
+            print(USAGE.rstrip("\n"))
+            return 2
         unknown = [a for a in args if a not in KNOWN_FLAGS]
         if unknown:
             print("BSR-REFUSED E_BSR_ARGS unknown=%s" % ",".join(unknown))
             print(USAGE.rstrip("\n"))
             return 2
+        if relabel and (round_label or args):
+            print("BSR-REFUSED E_BSR_RELABEL_COMBO")
+            print(USAGE.rstrip("\n"))
+            return 2
+        if round_label and any(a in args for a in
+                               ("--check", "--control", "--help", "-h")):
+            print("BSR-REFUSED E_BSR_ROUND_COMBO")
+            print(USAGE.rstrip("\n"))
+            return 2
+        if relabel:
+            return do_relabel(relabel)
         if "--help" in args or "-h" in args:
             print(USAGE.rstrip("\n"))
             return 0
@@ -751,7 +849,9 @@ def main(argv):
             return 2
         print("BSR entry pages pre=RENDERED %s"
               % ",".join(name for name, _s, _a in ENTRY_WRITERS))
-        payload = measure()
+        if round_label:
+            print("BSR round pinned=%s tick=%s" % (round_label, live_round()))
+        payload = measure(round_label)
         html_text = render_html(payload)
         write_atomic(OUT_JSON, dumps(payload))
         write_atomic(OUT_HTML, html_text)

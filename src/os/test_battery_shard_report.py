@@ -523,7 +523,7 @@ def main():
         only the pre-apply survives must read 'before', and a world with
         neither must read 'absent'.
         """
-        land = src.find("write_atomic(OUT_HTML")
+        land = src.find("write_atomic(OUT_HTML, html_text)")
         call = src.rfind("= refresh_export_face()")
         if land < 0 or call < 0:
             return "absent"
@@ -658,7 +658,10 @@ def main():
     # AC-BSRU2 - the refusal returns before any measurement, read off source
     # positions rather than promised by a comment.
     guard_at = src_tool.find("if unknown:")
-    measure_at = src_tool.find("payload = measure()")
+    # R3667: the call now carries the optional round label, so this arm is
+    # re-pointed BY NAME at the call site rather than relaxed - the law it
+    # pins (a refusal returns before any measurement) is unchanged.
+    measure_at = src_tool.find("payload = measure(")
     band = (src_tool[guard_at:measure_at]
             if 0 <= guard_at < measure_at else "ABSENT")
     source_ok = (0 <= guard_at < measure_at and band.count("measure(") == 0
@@ -682,7 +685,7 @@ def main():
         mark["control"] += 1
         return 0
 
-    def fake_measure():
+    def fake_measure(*_a, **_k):
         mark["measure"] += 1
         raise RuntimeError("MEASURE-CALLED")
 
@@ -929,17 +932,147 @@ def main():
     shutil.rmtree(entry_world, ignore_errors=True)
     shutil.rmtree(refuse_world, ignore_errors=True)
 
+    # ---- AC-RL1..AC-RL4 (R3667 pin): the page's round is a DERIVED field, and
+    # a pass whose window died before its append named a round it never
+    # measured in (landed pair read R3665 under a tick of 3666). AC-RL1 - the
+    # explicit round wins and the tick-derived path is byte-for-byte unmoved.
+    keep_rl = (bsr.FAMILIES, bsr.run_family, bsr.live_round)
+    bsr.FAMILIES = (("pa-", "fam-a", "a"),)
+    bsr.run_family = lambda prefix: (
+        0, stream(700, 5000, GREEN_ROWS, (0, 2, 2, 1.0)))
+    bsr.live_round = lambda: "R9999"
+    try:
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            p_pin = bsr.measure("R3667")
+            p_tick = bsr.measure()
+    finally:
+        bsr.FAMILIES, bsr.run_family, bsr.live_round = keep_rl
+
+    def no_label(payload):
+        q = copy.deepcopy(payload)
+        q.pop("round", None)
+        q.pop("generated_at", None)
+        return q
+
+    ok("AC-RL1",
+       p_pin["round"] == "R3667" and p_tick["round"] == "R9999"
+       and no_label(p_pin) == no_label(p_tick),
+       "pin=%s tick=%s rest_equal=%s"
+       % (p_pin["round"], p_tick["round"],
+          no_label(p_pin) == no_label(p_tick)))
+
+    # AC-RL2/AC-RL3 - a relabel is judged by the same gate that grades a fresh
+    # landing, and only the label moves. R3667: the fixture is a world the
+    # WRITER could write - built by the shipped measure() against a stub
+    # registry - because copying the LIVE pair made these arms redden their own
+    # page mid-pass: a widening pass grows the page's own row in the live
+    # registry before the pass that measures it can rewrite the pair, so the
+    # copy is registry-stale by construction and the gate rightly refuses it.
+    rl_world = tempfile.mkdtemp(prefix="bsr_relabel_")
+    rl_preview = os.path.join(rl_world, "preview")
+    os.makedirs(rl_preview)
+    for link in bsr.LINKS:
+        with io.open(os.path.join(rl_preview, link), "w",
+                     encoding="utf-8") as fh:
+            fh.write("x")
+    rl_json = os.path.join(rl_preview, "battery-shard-report.json")
+    rl_html = os.path.join(rl_preview, "battery-shard-report.html")
+    keep_rl2 = (bsr.FAMILIES, bsr.run_family, bsr.live_round,
+                bsr.expected_from_registry, bsr.PREVIEW, bsr.OUT_JSON,
+                bsr.OUT_HTML)
+    bsr.FAMILIES = (("pa-", "fam-a", "a"),)
+    bsr.run_family = lambda prefix: (
+        0, stream(700, 5000, GREEN_ROWS, (0, 2, 2, 1.0)))
+    bsr.live_round = lambda: "R9999"
+    bsr.expected_from_registry = lambda: (700, 5000, {"fam-a": (2, 5)})
+    bsr.PREVIEW = rl_preview
+    bsr.OUT_JSON = rl_json
+    bsr.OUT_HTML = rl_html
+    try:
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            landed = bsr.measure("R3667")
+        with io.open(rl_json, "w", encoding="utf-8", newline="") as fh:
+            fh.write(bsr.dumps(landed))
+        with io.open(rl_html, "w", encoding="utf-8", newline="") as fh:
+            fh.write(bsr.render_html(landed))
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            rc_rl = bsr.do_relabel("R7777")
+            chk_rl = bsr.do_check()
+        relabel_out = buf.getvalue()
+        after_l = json.loads(read_text(rl_json))
+        after_html_l = read_text(rl_html)
+        bad = copy.deepcopy(after_l)
+        bad["totals"]["selected"] = bad["totals"]["selected"] + 1
+        with io.open(rl_json, "w", encoding="utf-8", newline="") as fh:
+            fh.write(bsr.dumps(bad))
+        with io.open(rl_html, "w", encoding="utf-8", newline="") as fh:
+            fh.write(bsr.render_html(bad))
+        red_before = (stat_sig(rl_json), stat_sig(rl_html))
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            rc_ref = bsr.do_relabel("R7778")
+        ref_out = buf.getvalue()
+        red_after = (stat_sig(rl_json), stat_sig(rl_html))
+    finally:
+        (bsr.FAMILIES, bsr.run_family, bsr.live_round,
+         bsr.expected_from_registry, bsr.PREVIEW, bsr.OUT_JSON,
+         bsr.OUT_HTML) = keep_rl2
+    shutil.rmtree(rl_world, ignore_errors=True)
+
+    ok("AC-RL2",
+       rc_rl == 0 and after_l["round"] == "R7777"
+       and after_html_l == bsr.render_html(after_l) and chk_rl == 0
+       and rc_ref == 2 and "E_BSR_RELABEL_CHECK" in ref_out
+       and red_before == red_after,
+       "relabel_rc=%d round=%s fixed=%s check_rc=%d refuse_rc=%d "
+       "refuse_named=%s untouched=%s"
+       % (rc_rl, after_l["round"],
+          after_html_l == bsr.render_html(after_l), chk_rl, rc_ref,
+          "E_BSR_RELABEL_CHECK" in ref_out, red_before == red_after))
+
+    moved = [k for k in ("families", "totals", "generated_at", "registry",
+                         "verdict")
+             if bsr.dumps(after_l[k]) != bsr.dumps(landed[k])]
+    ok("AC-RL3", not moved and landed["round"] != after_l["round"],
+       "moved=%s from=%s to=%s" % (moved or "-", landed["round"],
+                                   after_l["round"]))
+
+    # AC-RL4 - the snapshot age is printed by the live gate and it says the
+    # truth: the page's own round and the live tick, read off a real --check.
+    # R3667: rc is NOT pinned to 0 here - a page whose pair is registry-stale
+    # (any window between a widening and its rewrite) is a legitimate snapshot
+    # and its verdict belongs to --check and the page family, not to this
+    # diagnostic arm; what this arm pins is the line's truth.
+    buf = io.StringIO()
+    with contextlib.redirect_stdout(buf):
+        rc_chk = bsr.do_check()
+    chk_out = buf.getvalue()
+    m_lag = re.search(r"BSR-CHECK round=(\S+) tick=(\S+) snapshot_lag=(\S+)",
+                      chk_out)
+    live_pair = json.loads(read_text(PAIR_JSON))
+    want_lag = "yes" if live_pair.get("round") != bsr.live_round() else "no"
+    ok("AC-RL4",
+       rc_chk in (0, 2) and bool(m_lag)
+       and m_lag.group(1) == live_pair.get("round")
+       and m_lag.group(2) == bsr.live_round()
+       and m_lag.group(3) == want_lag
+       and re.match(r"^R\d+$", live_pair.get("round") or "") is not None,
+       "rc=%d line=%s" % (rc_chk, m_lag.group(0) if m_lag else "ABSENT"))
+
     # AC-BSRU4 - zero regression, and the registry declares the arm count the
     # suite really runs (14 before this pin, 18 after it, 21 with R3651, 25
-    # with R3662).
-    prior_green = (len(CHECKS) == 24 and not FAILS)
+    # with R3662, 29 with R3667).
+    prior_green = (len(CHECKS) == 28 and not FAILS)
     row = re.search(
         r'"os-battery-shard-report",\s*'
         r'os\.path\.join\("\.\.", "os", "test_battery_shard_report\.py"\),'
         r'\s*(\d+)\)', read_text(REGISTRY))
     declared = int(row.group(1)) if row else -1
-    ok("AC-BSRU4", prior_green and declared == 25,
-       "prior_green=%s prior_arms=%d declared=%d want=25"
+    ok("AC-BSRU4", prior_green and declared == 29,
+       "prior_green=%s prior_arms=%d declared=%d want=29"
        % (prior_green, len(CHECKS), declared))
 
     total = len(CHECKS)
