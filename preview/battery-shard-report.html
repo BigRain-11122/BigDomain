@@ -1,11 +1,11 @@
 <!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
-<title>BigDomain 分片电池面 R3669</title>
+<title>BigDomain 分片电池面 R3670</title>
 <style>body{font-family:system-ui,'Microsoft YaHei',sans-serif;margin:28px;max-width:1000px;line-height:1.6;color:#222}h1{font-size:22px;margin:0 0 6px}h2{font-size:16px;margin:22px 0 8px;border-bottom:1px solid #ddd;padding-bottom:4px}table{border-collapse:collapse;width:100%;font-size:13px}th,td{border:1px solid #ddd;padding:5px 7px;text-align:left}th{background:#f4f4f4}td.n{text-align:right;font-variant-numeric:tabular-nums}.pass{color:#0a6b28;font-weight:600}.red{color:#a11;font-weight:600}.note{background:#fbf7e6;border-left:4px solid #d9b74a;padding:9px 12px;margin:12px 0;font-size:13px}code{background:#f2f2f2;padding:1px 4px}</style></head><body>
-<h1>BigDomain 分片电池面 · R3669</h1>
-<div>渲染自 <code>tools/battery_shard_report.py</code>（跑 <code>tools/battery_shard.py</code> 的真实 stdout）· 2026-11-29T03:37:56</div>
-<div class="note"><b>本页是分片，不是全量电池：它只跑下列族，未覆盖的 365 套件仍是欠账。</b><br>全表册 849 套件 / 7552 判据；本页覆盖 484 套件 / 4559 判据（57.0%），未覆盖 365 套件。<br>分片不构成电池覆盖——<code>battery_shard.py</code> 自己拒绝 <code>--claim full</code>。</div>
+<h1>BigDomain 分片电池面 · R3670</h1>
+<div>渲染自 <code>tools/battery_shard_report.py</code>（跑 <code>tools/battery_shard.py</code> 的真实 stdout）· 2026-11-29T03:55:35</div>
+<div class="note"><b>本页是分片，不是全量电池：它只跑下列族，未覆盖的 343 套件仍是欠账。</b><br>全表册 849 套件 / 7552 判据；本页覆盖 506 套件 / 4692 判据（59.6%），未覆盖 343 套件。<br>分片不构成电池覆盖——<code>battery_shard.py</code> 自己拒绝 <code>--claim full</code>。</div>
 <h2>结论</h2>
-<p>VERDICT <span class="pass">PASS</span> · 绿族 77 / 77 · 族内套件 484 / 484 执行绿 · 判据 4559 · 判据数不一致 4 · 未比较判据 0（77/77 族已申报）</p>
+<p>VERDICT <span class="pass">PASS</span> · 绿族 94 / 94 · 族内套件 506 / 506 执行绿 · 判据 4692 · 判据数不一致 4 · 未比较判据 0（94/94 族已申报）</p>
 <h2>族读数</h2><table><tr><th>族</th><th>标签前缀</th><th>守护面</th><th>rc</th><th>套件</th><th>判据</th><th>未比较</th><th>绿/执行</th><th>耗时</th><th>结论</th></tr>
 <tr><td>大厅实时层</td><td><code>lobby</code></td><td>会话、房间、限流、UGC 闸、持久化</td><td class="n">0</td><td class="n">7</td><td class="n">118</td><td class="n">0</td><td class="n">7 / 7</td><td class="n">191.1s</td><td class="pass">GREEN</td></tr>
 <tr><td>OS 导出面</td><td><code>os-export</code></td><td>导出新鲜度、发布路径、一致性</td><td class="n">0</td><td class="n">23</td><td class="n">195</td><td class="n">0</td><td class="n">23 / 23</td><td class="n">49.3s</td><td class="pass">GREEN</td></tr>
@@ -84,6 +84,23 @@
 <tr><td>OS 快照面</td><td><code>os-snapshot</code></td><td>快照读写与一致性</td><td class="n">0</td><td class="n">1</td><td class="n">7</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">13.7s</td><td class="pass">GREEN</td></tr>
 <tr><td>OS 预览面</td><td><code>os-preview</code></td><td>预览写手普查与页面口径</td><td class="n">0</td><td class="n">1</td><td class="n">335</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">41.7s</td><td class="pass">GREEN</td></tr>
 <tr><td>OS 日志面</td><td><code>os-logs</code></td><td>日志清单、工具包、追加与轮次孤儿面</td><td class="n">0</td><td class="n">6</td><td class="n">383</td><td class="n">0</td><td class="n">6 / 6</td><td class="n">28.5s</td><td class="pass">GREEN</td></tr>
+<tr><td>OS 内容面</td><td><code>os-content</code></td><td>content gate console</td><td class="n">0</td><td class="n">1</td><td class="n">6</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">0.5s</td><td class="pass">GREEN</td></tr>
+<tr><td>OS 归档面</td><td><code>os-archive</code></td><td>archive provenance</td><td class="n">0</td><td class="n">1</td><td class="n">6</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">0.2s</td><td class="pass">GREEN</td></tr>
+<tr><td>OS 认领面</td><td><code>os-backlog</code></td><td>backlog fold</td><td class="n">0</td><td class="n">1</td><td class="n">6</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">0.2s</td><td class="pass">GREEN</td></tr>
+<tr><td>OS 一次性面</td><td><code>os-one</code></td><td>one off round scripts</td><td class="n">0</td><td class="n">1</td><td class="n">6</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">0.2s</td><td class="pass">GREEN</td></tr>
+<tr><td>OS 源面</td><td><code>os-source</code></td><td>source bom scan</td><td class="n">0</td><td class="n">1</td><td class="n">6</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">4.3s</td><td class="pass">GREEN</td></tr>
+<tr><td>OS 机器面</td><td><code>os-machine</code></td><td>machine gate</td><td class="n">0</td><td class="n">1</td><td class="n">6</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">1.3s</td><td class="pass">GREEN</td></tr>
+<tr><td>OS 豁免面</td><td><code>os-exempt</code></td><td>exempt review</td><td class="n">0</td><td class="n">1</td><td class="n">6</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">1.1s</td><td class="pass">GREEN</td></tr>
+<tr><td>OS 追加面</td><td><code>os-append</code></td><td>append face</td><td class="n">0</td><td class="n">1</td><td class="n">6</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">1.4s</td><td class="pass">GREEN</td></tr>
+<tr><td>OS 拒绝面</td><td><code>os-refused</code></td><td>refusal face</td><td class="n">0</td><td class="n">1</td><td class="n">6</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">1.6s</td><td class="pass">GREEN</td></tr>
+<tr><td>OS 发布面</td><td><code>os-publish</code></td><td>publish face</td><td class="n">0</td><td class="n">1</td><td class="n">6</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">1.4s</td><td class="pass">GREEN</td></tr>
+<tr><td>OS 通用面</td><td><code>os-general</code></td><td>general face</td><td class="n">0</td><td class="n">1</td><td class="n">6</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">24.7s</td><td class="pass">GREEN</td></tr>
+<tr><td>OS 参数面</td><td><code>os-parameter</code></td><td>parameter face</td><td class="n">0</td><td class="n">1</td><td class="n">6</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">9.1s</td><td class="pass">GREEN</td></tr>
+<tr><td>OS 自有面</td><td><code>os-own</code></td><td>own face suite group</td><td class="n">0</td><td class="n">6</td><td class="n">37</td><td class="n">0</td><td class="n">6 / 6</td><td class="n">8.0s</td><td class="pass">GREEN</td></tr>
+<tr><td>OS 契约面</td><td><code>os-contract</code></td><td>contract face</td><td class="n">0</td><td class="n">1</td><td class="n">6</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">1.3s</td><td class="pass">GREEN</td></tr>
+<tr><td>OS 单件面</td><td><code>os-single</code></td><td>single face</td><td class="n">0</td><td class="n">1</td><td class="n">6</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">2.2s</td><td class="pass">GREEN</td></tr>
+<tr><td>OS 行面</td><td><code>os-row</code></td><td>row face</td><td class="n">0</td><td class="n">1</td><td class="n">6</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">0.1s</td><td class="pass">GREEN</td></tr>
+<tr><td>OS 钱面</td><td><code>os-money</code></td><td>money face</td><td class="n">0</td><td class="n">1</td><td class="n">6</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">0.4s</td><td class="pass">GREEN</td></tr>
 </table>
 <h2>逐套件行</h2>
 <h3 style="font-size:14px;margin:16px 0 6px">大厅实时层 （7 行）</h3>
@@ -801,8 +818,81 @@
 <tr><td><code>os-logs-append-round-main</code></td><td class="n">0</td><td class="n">18</td><td class="n">0</td><td>PASS 18/18</td><td class="n">18</td><td class="n">1.2</td></tr>
 <tr><td><code>os-logs-append-round-orphan</code></td><td class="n">0</td><td class="n">17</td><td class="n">0</td><td>PASS 17/17</td><td class="n">17</td><td class="n">1.2</td></tr>
 </table>
+<h3 style="font-size:14px;margin:16px 0 6px">OS 内容面 （1 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-content-gate-console</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.5</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">OS 归档面 （1 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-archive-provenance</code></td><td class="n">0</td><td class="n">未申报</td><td class="n">未申报</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.2</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">OS 认领面 （1 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-backlog-fold</code></td><td class="n">0</td><td class="n">未申报</td><td class="n">未申报</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.2</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">OS 一次性面 （1 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-one-off-round-scripts</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.2</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">OS 源面 （1 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-source-bom</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">4.3</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">OS 机器面 （1 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-machine-gate</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.3</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">OS 豁免面 （1 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-exempt-review</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.1</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">OS 追加面 （1 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-append-check-status-precedence</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.4</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">OS 拒绝面 （1 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-refused-check-declaration-face</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.6</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">OS 发布面 （1 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-publish-relative-package-identity</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.4</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">OS 通用面 （1 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-general-writer-dialect-audit</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">24.7</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">OS 参数面 （1 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-parameter-destination-resolution</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">9.1</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">OS 自有面 （6 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-owner-table-parity</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.2</td></tr>
+<tr><td><code>os-own-usage-block-renderer</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.3</td></tr>
+<tr><td><code>os-owner-table-usage-wire</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.4</td></tr>
+<tr><td><code>os-owner-table-reader-parity</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.9</td></tr>
+<tr><td><code>os-owner-table-split-triage</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.6</td></tr>
+<tr><td><code>os-owner-table-triage-expiry</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">1.6</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">OS 契约面 （1 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-contract-usage-renderer</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.3</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">OS 单件面 （1 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-single-append-status-face</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">2.2</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">OS 行面 （1 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-row-key-carrier-scope</code></td><td class="n">0</td><td class="n">20</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.1</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">OS 钱面 （1 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-money-path-demo</code></td><td class="n">0</td><td class="n">18</td><td class="n">0</td><td>PASS 18/18</td><td class="n">6</td><td class="n">0.4</td></tr>
+</table>
 <h2>诚实注</h2><ul>
-<li>封面上的每个数都解析自分片器本次 stdout，源码不带这些数字的字面量；注册表大小取自本页跑的 77 族各自打印的 <code>SHARD scope=</code> 行，互不一致即拒渲染。</li>
+<li>封面上的每个数都解析自分片器本次 stdout，源码不带这些数字的字面量；注册表大小取自本页跑的 94 族各自打印的 <code>SHARD scope=</code> 行，互不一致即拒渲染。</li>
 <li>耗时逐次不同，所以 <code>--check</code> 不重跑套件；它复算的是json 逐字节重序列化、html 逐字节重渲染、各族判据数与注册表重新选择相等、汇总算术自洽、verdict=各族 rc 最大值映射。</li>
 <li>「未比较」取自每族尾行自报的 <code>crit_unchecked=</code>；该族尾行早于这个字段（R3081 之前）时页面写「未申报」，而不是实测的 0。</li>
 <li>本页不证明未被选中族的状态，也不替代全量电池；未覆盖套件数见首屏。</li>

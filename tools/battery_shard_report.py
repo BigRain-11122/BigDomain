@@ -317,6 +317,23 @@ FAMILIES = (
     ("os-snapshot", "OS \u5feb\u7167\u9762", "\u5feb\u7167\u8bfb\u5199\u4e0e\u4e00\u81f4\u6027"),
     ("os-preview", "OS \u9884\u89c8\u9762", "\u9884\u89c8\u5199\u624b\u666e\u67e5\u4e0e\u9875\u9762\u53e3\u5f84"),
     ("os-logs", "OS \u65e5\u5fd7\u9762", "\u65e5\u5fd7\u6e05\u5355\u3001\u5de5\u5177\u5305\u3001\u8ffd\u52a0\u4e0e\u8f6e\u6b21\u5b64\u513f\u9762"),
+    ("os-content", "OS \u5185\u5bb9\u9762", "content gate console"),
+    ("os-archive", "OS \u5f52\u6863\u9762", "archive provenance"),
+    ("os-backlog", "OS \u8ba4\u9886\u9762", "backlog fold"),
+    ("os-one", "OS \u4e00\u6b21\u6027\u9762", "one off round scripts"),
+    ("os-source", "OS \u6e90\u9762", "source bom scan"),
+    ("os-machine", "OS \u673a\u5668\u9762", "machine gate"),
+    ("os-exempt", "OS \u8c41\u514d\u9762", "exempt review"),
+    ("os-append", "OS \u8ffd\u52a0\u9762", "append face"),
+    ("os-refused", "OS \u62d2\u7edd\u9762", "refusal face"),
+    ("os-publish", "OS \u53d1\u5e03\u9762", "publish face"),
+    ("os-general", "OS \u901a\u7528\u9762", "general face"),
+    ("os-parameter", "OS \u53c2\u6570\u9762", "parameter face"),
+    ("os-own", "OS \u81ea\u6709\u9762", "own face suite group"),
+    ("os-contract", "OS \u5951\u7ea6\u9762", "contract face"),
+    ("os-single", "OS \u5355\u4ef6\u9762", "single face"),
+    ("os-row", "OS \u884c\u9762", "row face"),
+    ("os-money", "OS \u94b1\u9762", "money face"),
 )
 
 LINKS = ("index.html", "lobby-session-trace.html", "ledger-reconcile-face.html")
