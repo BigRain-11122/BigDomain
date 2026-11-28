@@ -8829,26 +8829,666 @@
           "suite": "PASS 15/15"
         }
       ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 73.2,
+      "executed": 1,
+      "green": 1,
+      "guards": "全链启动、就绪、入口自证",
+      "key": "启动全检面",
+      "match": "start-all",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7561,
+      "registry_suites": 849,
+      "selected": 1,
+      "selected_criteria": 20,
+      "suites": [
+        {
+          "crit": 20,
+          "detail": "yes",
+          "elapsed_s": 73.2,
+          "fail": 0,
+          "label": "start-all",
+          "pass": 20,
+          "rc": 0,
+          "suite": "PASS 20/20"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 0.3,
+      "executed": 1,
+      "green": 1,
+      "guards": "标杆对照、闸判据、分数口径",
+      "key": "标杆闸面",
+      "match": "benchgate",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7561,
+      "registry_suites": 849,
+      "selected": 1,
+      "selected_criteria": 12,
+      "suites": [
+        {
+          "crit": 12,
+          "detail": "yes",
+          "elapsed_s": 0.3,
+          "fail": 0,
+          "label": "benchgate",
+          "pass": 12,
+          "rc": 0,
+          "suite": "PASS 12/12"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 0.2,
+      "executed": 1,
+      "green": 1,
+      "guards": "宣称计数、捕获面、破口点名",
+      "key": "宣称普查面",
+      "match": "claim-census",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7561,
+      "registry_suites": 849,
+      "selected": 1,
+      "selected_criteria": 10,
+      "suites": [
+        {
+          "crit": 10,
+          "detail": "yes",
+          "elapsed_s": 0.2,
+          "fail": 0,
+          "label": "claim-census",
+          "pass": 10,
+          "rc": 0,
+          "suite": "PASS 10/10"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 0.2,
+      "executed": 1,
+      "green": 1,
+      "guards": "城市状态、居民面、一致性",
+      "key": "城市模型面",
+      "match": "citymodel",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7561,
+      "registry_suites": 849,
+      "selected": 1,
+      "selected_criteria": 10,
+      "suites": [
+        {
+          "crit": 10,
+          "detail": "yes",
+          "elapsed_s": 0.2,
+          "fail": 0,
+          "label": "citymodel",
+          "pass": 10,
+          "rc": 0,
+          "suite": "PASS 10/10"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 0.1,
+      "executed": 1,
+      "green": 1,
+      "guards": "合规清单、红线项、留痕",
+      "key": "合规面",
+      "match": "compliance",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7561,
+      "registry_suites": 849,
+      "selected": 1,
+      "selected_criteria": 15,
+      "suites": [
+        {
+          "crit": 15,
+          "detail": "yes",
+          "elapsed_s": 0.1,
+          "fail": 0,
+          "label": "compliance",
+          "pass": 15,
+          "rc": 0,
+          "suite": "PASS 15/15"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 7.8,
+      "executed": 1,
+      "green": 1,
+      "guards": "出生地拦截、拒绝命名、只读",
+      "key": "出生闸面",
+      "match": "birth-gate",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7561,
+      "registry_suites": 849,
+      "selected": 1,
+      "selected_criteria": 11,
+      "suites": [
+        {
+          "crit": 11,
+          "detail": "yes",
+          "elapsed_s": 7.8,
+          "fail": 0,
+          "label": "birth-gate",
+          "pass": 11,
+          "rc": 0,
+          "suite": "PASS 11/11"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 1.1,
+      "executed": 1,
+      "green": 1,
+      "guards": "地板行、扫描面、只读",
+      "key": "日志地板面",
+      "match": "os-log-floor",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7561,
+      "registry_suites": 849,
+      "selected": 1,
+      "selected_criteria": 6,
+      "suites": [
+        {
+          "crit": 6,
+          "detail": "yes",
+          "elapsed_s": 1.1,
+          "fail": 0,
+          "label": "os-log-floor",
+          "pass": 6,
+          "rc": 0,
+          "suite": "PASS 6/6"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 3.1,
+      "executed": 1,
+      "green": 1,
+      "guards": "发现行、注册表同步、文档现行",
+      "key": "矩阵发现面",
+      "match": "suite-matrix-discovery",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7561,
+      "registry_suites": 849,
+      "selected": 1,
+      "selected_criteria": 20,
+      "suites": [
+        {
+          "crit": 20,
+          "detail": "yes",
+          "elapsed_s": 3.1,
+          "fail": 0,
+          "label": "suite-matrix-discovery",
+          "pass": 20,
+          "rc": 0,
+          "suite": "PASS 20/20"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 5.4,
+      "executed": 1,
+      "green": 1,
+      "guards": "迁移步骤、回滚面、版本口径",
+      "key": "模式迁移面",
+      "match": "schema-migrate",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7561,
+      "registry_suites": 849,
+      "selected": 1,
+      "selected_criteria": 21,
+      "suites": [
+        {
+          "crit": 21,
+          "detail": "yes",
+          "elapsed_s": 5.4,
+          "fail": 0,
+          "label": "schema-migrate",
+          "pass": 21,
+          "rc": 0,
+          "suite": "PASS 21/21"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 6.8,
+      "executed": 1,
+      "green": 1,
+      "guards": "互斥锁、陈旧锁、唯一执行体",
+      "key": "启动互斥面",
+      "match": "launcher-mutex",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7561,
+      "registry_suites": 849,
+      "selected": 1,
+      "selected_criteria": 5,
+      "suites": [
+        {
+          "crit": 5,
+          "detail": "yes",
+          "elapsed_s": 6.8,
+          "fail": 0,
+          "label": "launcher-mutex",
+          "pass": 5,
+          "rc": 0,
+          "suite": "PASS 5/5"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 23.3,
+      "executed": 1,
+      "green": 1,
+      "guards": "关窗清理、子进程树、零残留",
+      "key": "关窗击杀面",
+      "match": "kill-on-close",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7561,
+      "registry_suites": 849,
+      "selected": 1,
+      "selected_criteria": 12,
+      "suites": [
+        {
+          "crit": 12,
+          "detail": "yes",
+          "elapsed_s": 23.3,
+          "fail": 0,
+          "label": "kill-on-close",
+          "pass": 28,
+          "rc": 0,
+          "suite": "PASS 26/26"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 0.9,
+      "executed": 1,
+      "green": 1,
+      "guards": "评审项、巡检口径、留痕",
+      "key": "运维评审面",
+      "match": "opsreview",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7561,
+      "registry_suites": 849,
+      "selected": 1,
+      "selected_criteria": 7,
+      "suites": [
+        {
+          "crit": 7,
+          "detail": "yes",
+          "elapsed_s": 0.9,
+          "fail": 0,
+          "label": "opsreview",
+          "pass": 7,
+          "rc": 0,
+          "suite": "PASS 7/7"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 1.1,
+      "executed": 2,
+      "green": 2,
+      "guards": "状态持久、恢复面、双选一致",
+      "key": "巡游状态面",
+      "match": "tourstate",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7561,
+      "registry_suites": 849,
+      "selected": 2,
+      "selected_criteria": 14,
+      "suites": [
+        {
+          "crit": 7,
+          "detail": "yes",
+          "elapsed_s": 0.1,
+          "fail": 0,
+          "label": "tourstate",
+          "pass": 37,
+          "rc": 0,
+          "suite": "PASS 7/7"
+        },
+        {
+          "crit": 7,
+          "detail": "yes",
+          "elapsed_s": 1.0,
+          "fail": 0,
+          "label": "tourstate-persist",
+          "pass": 7,
+          "rc": 0,
+          "suite": "PASS 7/7"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 47.3,
+      "executed": 1,
+      "green": 1,
+      "guards": "暂存面、闸判据、拒绝命名",
+      "key": "提交前闸面",
+      "match": "os-pre-commit-gate",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7561,
+      "registry_suites": 849,
+      "selected": 1,
+      "selected_criteria": 22,
+      "suites": [
+        {
+          "crit": 22,
+          "detail": "yes",
+          "elapsed_s": 47.3,
+          "fail": 0,
+          "label": "os-pre-commit-gate",
+          "pass": 33,
+          "rc": 0,
+          "suite": "PASS 33/33"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 0.1,
+      "executed": 1,
+      "green": 1,
+      "guards": "画像派生、日面刷新、一致",
+      "key": "跑者画像日面",
+      "match": "runner-profile-daily",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7561,
+      "registry_suites": 849,
+      "selected": 1,
+      "selected_criteria": 12,
+      "suites": [
+        {
+          "crit": 12,
+          "detail": "yes",
+          "elapsed_s": 0.1,
+          "fail": 0,
+          "label": "runner-profile-daily",
+          "pass": 12,
+          "rc": 0,
+          "suite": "PASS 12/12"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 3.2,
+      "executed": 1,
+      "green": 1,
+      "guards": "指纹重算、稳定面、漂移点名",
+      "key": "指纹重生面",
+      "match": "fingerprint-regen",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7561,
+      "registry_suites": 849,
+      "selected": 1,
+      "selected_criteria": 16,
+      "suites": [
+        {
+          "crit": 16,
+          "detail": "yes",
+          "elapsed_s": 3.2,
+          "fail": 0,
+          "label": "fingerprint-regen",
+          "pass": 16,
+          "rc": 0,
+          "suite": "PASS 16/16"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 12.7,
+      "executed": 1,
+      "green": 1,
+      "guards": "注册表读、注册项、可读性",
+      "key": "启动注册面",
+      "match": "launcher-registry",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7561,
+      "registry_suites": 849,
+      "selected": 1,
+      "selected_criteria": 9,
+      "suites": [
+        {
+          "crit": 9,
+          "detail": "yes",
+          "elapsed_s": 12.7,
+          "fail": 0,
+          "label": "launcher-registry",
+          "pass": 9,
+          "rc": 0,
+          "suite": "PASS 9/9"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 0.9,
+      "executed": 1,
+      "green": 1,
+      "guards": "轮标、tick、同一轮宇宙",
+      "key": "轮次身份面",
+      "match": "os-run-identity",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7561,
+      "registry_suites": 849,
+      "selected": 1,
+      "selected_criteria": 8,
+      "suites": [
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 0.9,
+          "fail": 0,
+          "label": "os-run-identity",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 74.2,
+      "executed": 1,
+      "green": 1,
+      "guards": "绑定位点、扫描面、只读",
+      "key": "位点扫描面",
+      "match": "bind-site-scan",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7561,
+      "registry_suites": 849,
+      "selected": 1,
+      "selected_criteria": 27,
+      "suites": [
+        {
+          "crit": 27,
+          "detail": "yes",
+          "elapsed_s": 74.2,
+          "fail": 0,
+          "label": "bind-site-scan",
+          "pass": 27,
+          "rc": 0,
+          "suite": "PASS 27/27"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 1.0,
+      "executed": 1,
+      "green": 1,
+      "guards": "双轨件、对照面、一致",
+      "key": "双轨面",
+      "match": "dual-track",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7561,
+      "registry_suites": 849,
+      "selected": 1,
+      "selected_criteria": 7,
+      "suites": [
+        {
+          "crit": 7,
+          "detail": "yes",
+          "elapsed_s": 1.0,
+          "fail": 0,
+          "label": "dual-track",
+          "pass": 7,
+          "rc": 0,
+          "suite": "PASS 7/7"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 1.3,
+      "executed": 1,
+      "green": 1,
+      "guards": "宣称数、视图面、等值",
+      "key": "宣称视图一致面",
+      "match": "claims-view-parity",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7561,
+      "registry_suites": 849,
+      "selected": 1,
+      "selected_criteria": 3,
+      "suites": [
+        {
+          "crit": 3,
+          "detail": "yes",
+          "elapsed_s": 1.3,
+          "fail": 0,
+          "label": "claims-view-parity",
+          "pass": 3,
+          "rc": 0,
+          "suite": "PASS 3/3"
+        }
+      ]
     }
   ],
-  "generated_at": "2026-11-29T04:52:30",
-  "not_the_battery": "本页是分片，不是全量电池：它只跑下列族，未覆盖的 250 套件仍是欠账。",
+  "generated_at": "2026-11-29T05:22:29",
+  "not_the_battery": "本页是分片，不是全量电池：它只跑下列族，未覆盖的 228 套件仍是欠账。",
   "registry": {
     "criteria": 7561,
     "suites": 849
   },
-  "round": "R3673",
+  "round": "R3674",
   "totals": {
-    "cover_pct": 70.6,
+    "cover_pct": 73.1,
     "crit_mismatch": 4,
     "crit_unchecked": 0,
-    "crit_unchecked_seen": 142,
-    "families": 142,
-    "green_families": 142,
+    "crit_unchecked_seen": 163,
+    "families": 163,
+    "green_families": 163,
     "red_families": 0,
-    "selected": 599,
-    "selected_criteria": 5464,
-    "uncovered_suites": 250
+    "selected": 621,
+    "selected_criteria": 5731,
+    "uncovered_suites": 228
   },
   "verdict": "PASS"
 }
