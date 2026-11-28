@@ -1,11 +1,11 @@
 <!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
-<title>BigDomain 分片电池面 R3670</title>
+<title>BigDomain 分片电池面 R3671</title>
 <style>body{font-family:system-ui,'Microsoft YaHei',sans-serif;margin:28px;max-width:1000px;line-height:1.6;color:#222}h1{font-size:22px;margin:0 0 6px}h2{font-size:16px;margin:22px 0 8px;border-bottom:1px solid #ddd;padding-bottom:4px}table{border-collapse:collapse;width:100%;font-size:13px}th,td{border:1px solid #ddd;padding:5px 7px;text-align:left}th{background:#f4f4f4}td.n{text-align:right;font-variant-numeric:tabular-nums}.pass{color:#0a6b28;font-weight:600}.red{color:#a11;font-weight:600}.note{background:#fbf7e6;border-left:4px solid #d9b74a;padding:9px 12px;margin:12px 0;font-size:13px}code{background:#f2f2f2;padding:1px 4px}</style></head><body>
-<h1>BigDomain 分片电池面 · R3670</h1>
-<div>渲染自 <code>tools/battery_shard_report.py</code>（跑 <code>tools/battery_shard.py</code> 的真实 stdout）· 2026-11-29T03:55:35</div>
-<div class="note"><b>本页是分片，不是全量电池：它只跑下列族，未覆盖的 343 套件仍是欠账。</b><br>全表册 849 套件 / 7552 判据；本页覆盖 506 套件 / 4692 判据（59.6%），未覆盖 343 套件。<br>分片不构成电池覆盖——<code>battery_shard.py</code> 自己拒绝 <code>--claim full</code>。</div>
+<h1>BigDomain 分片电池面 · R3671</h1>
+<div>渲染自 <code>tools/battery_shard_report.py</code>（跑 <code>tools/battery_shard.py</code> 的真实 stdout）· 2026-11-29T04:15:41</div>
+<div class="note"><b>本页是分片，不是全量电池：它只跑下列族，未覆盖的 264 套件仍是欠账。</b><br>全表册 849 套件 / 7552 判据；本页覆盖 585 套件 / 5291 判据（68.9%），未覆盖 264 套件。<br>分片不构成电池覆盖——<code>battery_shard.py</code> 自己拒绝 <code>--claim full</code>。</div>
 <h2>结论</h2>
-<p>VERDICT <span class="pass">PASS</span> · 绿族 94 / 94 · 族内套件 506 / 506 执行绿 · 判据 4692 · 判据数不一致 4 · 未比较判据 0（94/94 族已申报）</p>
+<p>VERDICT <span class="pass">PASS</span> · 绿族 133 / 133 · 族内套件 585 / 585 执行绿 · 判据 5291 · 判据数不一致 4 · 未比较判据 0（133/133 族已申报）</p>
 <h2>族读数</h2><table><tr><th>族</th><th>标签前缀</th><th>守护面</th><th>rc</th><th>套件</th><th>判据</th><th>未比较</th><th>绿/执行</th><th>耗时</th><th>结论</th></tr>
 <tr><td>大厅实时层</td><td><code>lobby</code></td><td>会话、房间、限流、UGC 闸、持久化</td><td class="n">0</td><td class="n">7</td><td class="n">118</td><td class="n">0</td><td class="n">7 / 7</td><td class="n">191.1s</td><td class="pass">GREEN</td></tr>
 <tr><td>OS 导出面</td><td><code>os-export</code></td><td>导出新鲜度、发布路径、一致性</td><td class="n">0</td><td class="n">23</td><td class="n">195</td><td class="n">0</td><td class="n">23 / 23</td><td class="n">49.3s</td><td class="pass">GREEN</td></tr>
@@ -101,6 +101,45 @@
 <tr><td>OS 单件面</td><td><code>os-single</code></td><td>single face</td><td class="n">0</td><td class="n">1</td><td class="n">6</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">2.2s</td><td class="pass">GREEN</td></tr>
 <tr><td>OS 行面</td><td><code>os-row</code></td><td>row face</td><td class="n">0</td><td class="n">1</td><td class="n">6</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">0.1s</td><td class="pass">GREEN</td></tr>
 <tr><td>OS 钱面</td><td><code>os-money</code></td><td>money face</td><td class="n">0</td><td class="n">1</td><td class="n">6</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">0.4s</td><td class="pass">GREEN</td></tr>
+<tr><td>答复修订面</td><td><code>os-answer</code></td><td>答复修订板、版本保留、持久化</td><td class="n">0</td><td class="n">1</td><td class="n">6</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">0.5s</td><td class="pass">GREEN</td></tr>
+<tr><td>落板面</td><td><code>os-board</code></td><td>落板页、面派生、幂等</td><td class="n">0</td><td class="n">1</td><td class="n">7</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">0.1s</td><td class="pass">GREEN</td></tr>
+<tr><td>CEO 卡点面</td><td><code>os-ceo</code></td><td>CEO 卡点清单、五件物理件、只读</td><td class="n">0</td><td class="n">1</td><td class="n">12</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">0.2s</td><td class="pass">GREEN</td></tr>
+<tr><td>城市面</td><td><code>os-city</code></td><td>城市面报告、居民读数、派生</td><td class="n">0</td><td class="n">1</td><td class="n">7</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">3.9s</td><td class="pass">GREEN</td></tr>
+<tr><td>决策水位面</td><td><code>os-decwatermark</code></td><td>决策水位、内容寻址、增量</td><td class="n">0</td><td class="n">1</td><td class="n">8</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">10.2s</td><td class="pass">GREEN</td></tr>
+<tr><td>实证面</td><td><code>os-live</code></td><td>实况证明、时间戳、可复核</td><td class="n">0</td><td class="n">1</td><td class="n">13</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">0.4s</td><td class="pass">GREEN</td></tr>
+<tr><td>会员面报告</td><td><code>os-membership</code></td><td>会员面、到期、横幅</td><td class="n">0</td><td class="n">1</td><td class="n">10</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">0.4s</td><td class="pass">GREEN</td></tr>
+<tr><td>支付面报告</td><td><code>os-payment</code></td><td>支付闸报告、零能力、只读</td><td class="n">0</td><td class="n">1</td><td class="n">17</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">0.3s</td><td class="pass">GREEN</td></tr>
+<tr><td>价格反应面</td><td><code>os-price</code></td><td>价格反应板、区间、持久化</td><td class="n">0</td><td class="n">1</td><td class="n">6</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">0.4s</td><td class="pass">GREEN</td></tr>
+<tr><td>提供方面</td><td><code>os-provider</code></td><td>提供方身份板、编号、只读</td><td class="n">0</td><td class="n">1</td><td class="n">6</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">0.8s</td><td class="pass">GREEN</td></tr>
+<tr><td>公开挂牌面</td><td><code>os-public</code></td><td>公开挂牌板、条目、派生</td><td class="n">0</td><td class="n">1</td><td class="n">6</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">0.4s</td><td class="pass">GREEN</td></tr>
+<tr><td>购买档案面</td><td><code>os-purchase</code></td><td>购买档案板、条目、持久化</td><td class="n">0</td><td class="n">1</td><td class="n">6</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">0.4s</td><td class="pass">GREEN</td></tr>
+<tr><td>注册表普查面</td><td><code>os-registry</code></td><td>注册表普查、计数、钉</td><td class="n">0</td><td class="n">1</td><td class="n">13</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">38.4s</td><td class="pass">GREEN</td></tr>
+<tr><td>重复购买面</td><td><code>os-repeat</code></td><td>重复购买板、判据、只读</td><td class="n">0</td><td class="n">1</td><td class="n">6</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">0.4s</td><td class="pass">GREEN</td></tr>
+<tr><td>回复时延面</td><td><code>os-reply</code></td><td>回复时延板、分位、持久化</td><td class="n">0</td><td class="n">1</td><td class="n">6</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">0.5s</td><td class="pass">GREEN</td></tr>
+<tr><td>重试命名面</td><td><code>os-retry</code></td><td>重试命名、命名律、只读</td><td class="n">0</td><td class="n">1</td><td class="n">9</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">0.5s</td><td class="pass">GREEN</td></tr>
+<tr><td>五静扫描面</td><td><code>os-scan</code></td><td>五静扫描、检出、只读</td><td class="n">0</td><td class="n">1</td><td class="n">8</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">0.1s</td><td class="pass">GREEN</td></tr>
+<tr><td>搜索面</td><td><code>os-search</code></td><td>搜索板、口径、只读</td><td class="n">0</td><td class="n">1</td><td class="n">6</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">0.4s</td><td class="pass">GREEN</td></tr>
+<tr><td>切片覆盖面</td><td><code>os-shard</code></td><td>切片覆盖、族行、算术</td><td class="n">0</td><td class="n">1</td><td class="n">12</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">0.2s</td><td class="pass">GREEN</td></tr>
+<tr><td>发布清单面</td><td><code>os-ship</code></td><td>发布清单、条目、只读</td><td class="n">0</td><td class="n">1</td><td class="n">8</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">16.9s</td><td class="pass">GREEN</td></tr>
+<tr><td>相似挂牌面</td><td><code>os-similar</code></td><td>相似挂牌板、判据、只读</td><td class="n">0</td><td class="n">1</td><td class="n">6</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">0.4s</td><td class="pass">GREEN</td></tr>
+<tr><td>工单规模面</td><td><code>os-ticket</code></td><td>工单规模板、分档、持久化</td><td class="n">0</td><td class="n">1</td><td class="n">6</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">0.5s</td><td class="pass">GREEN</td></tr>
+<tr><td>树快照面</td><td><code>os-tree</code></td><td>树快照、行数、只读</td><td class="n">0</td><td class="n">1</td><td class="n">6</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">0.2s</td><td class="pass">GREEN</td></tr>
+<tr><td>腿面</td><td><code>os-leg</code></td><td>腿审计、腿守望、头行检查</td><td class="n">0</td><td class="n">3</td><td class="n">24</td><td class="n">0</td><td class="n">3 / 3</td><td class="n">0.4s</td><td class="pass">GREEN</td></tr>
+<tr><td>重钉面</td><td><code>os-repin</code></td><td>重钉空操作对位、行尾方言、方言保持</td><td class="n">0</td><td class="n">3</td><td class="n">18</td><td class="n">0</td><td class="n">3 / 3</td><td class="n">6.6s</td><td class="pass">GREEN</td></tr>
+<tr><td>退休面</td><td><code>os-retire</code></td><td>候选、接受、执行</td><td class="n">0</td><td class="n">3</td><td class="n">18</td><td class="n">0</td><td class="n">3 / 3</td><td class="n">3.6s</td><td class="pass">GREEN</td></tr>
+<tr><td>守望面</td><td><code>os-watch</code></td><td>类别混合板、转化板、告警板</td><td class="n">0</td><td class="n">3</td><td class="n">18</td><td class="n">0</td><td class="n">3 / 3</td><td class="n">1.7s</td><td class="pass">GREEN</td></tr>
+<tr><td>退款面</td><td><code>os-refund</code></td><td>理由板、敞口板、倾向板、时延板</td><td class="n">0</td><td class="n">4</td><td class="n">24</td><td class="n">0</td><td class="n">4 / 4</td><td class="n">1.7s</td><td class="pass">GREEN</td></tr>
+<tr><td>矩阵面</td><td><code>os-matrix</code></td><td>戳比对、证据堆一致、来源行、实时戳</td><td class="n">0</td><td class="n">4</td><td class="n">27</td><td class="n">0</td><td class="n">4 / 4</td><td class="n">9.4s</td><td class="pass">GREEN</td></tr>
+<tr><td>孤儿面</td><td><code>os-orphan</code></td><td>追踪、提升、提升台账、提升线</td><td class="n">0</td><td class="n">4</td><td class="n">24</td><td class="n">0</td><td class="n">4 / 4</td><td class="n">4.9s</td><td class="pass">GREEN</td></tr>
+<tr><td>首元面</td><td><code>os-first</code></td><td>首元路径、首元链、记录链</td><td class="n">0</td><td class="n">3</td><td class="n">25</td><td class="n">0</td><td class="n">3 / 3</td><td class="n">2.8s</td><td class="pass">GREEN</td></tr>
+<tr><td>沙箱面</td><td><code>os-sandbox</code></td><td>沙箱枢纽、沙箱开启</td><td class="n">0</td><td class="n">2</td><td class="n">23</td><td class="n">0</td><td class="n">2 / 2</td><td class="n">40.7s</td><td class="pass">GREEN</td></tr>
+<tr><td>QA 面</td><td><code>os-qa</code></td><td>QA 链、QA 日志</td><td class="n">0</td><td class="n">2</td><td class="n">46</td><td class="n">0</td><td class="n">2 / 2</td><td class="n">9.7s</td><td class="pass">GREEN</td></tr>
+<tr><td>逗号绑定面</td><td><code>os-comma</code></td><td>绑线、消费线、兄弟面、身份面比对、行漂移</td><td class="n">0</td><td class="n">5</td><td class="n">30</td><td class="n">0</td><td class="n">5 / 5</td><td class="n">29.8s</td><td class="pass">GREEN</td></tr>
+<tr><td>挂牌面</td><td><code>os-listing</code></td><td>位次板、速度板、浏览板、价史板、元数据史板</td><td class="n">0</td><td class="n">5</td><td class="n">30</td><td class="n">0</td><td class="n">5 / 5</td><td class="n">2.0s</td><td class="pass">GREEN</td></tr>
+<tr><td>市场面</td><td><code>os-market</code></td><td>小时热图、价格分位、日报板、重挂月板、提供方月板</td><td class="n">0</td><td class="n">5</td><td class="n">30</td><td class="n">0</td><td class="n">5 / 5</td><td class="n">2.7s</td><td class="pass">GREEN</td></tr>
+<tr><td>相对导入面</td><td><code>os-relative</code></td><td>发布绑定、别名闸、模块存在面、语料范围、包存在</td><td class="n">0</td><td class="n">5</td><td class="n">30</td><td class="n">0</td><td class="n">5 / 5</td><td class="n">5.4s</td><td class="pass">GREEN</td></tr>
+<tr><td>台账普查面</td><td><code>ledger-census</code></td><td>普查负例、基线追加</td><td class="n">0</td><td class="n">2</td><td class="n">19</td><td class="n">0</td><td class="n">2 / 2</td><td class="n">0.4s</td><td class="pass">GREEN</td></tr>
+<tr><td>每日对账面</td><td><code>reconcile-daily</code></td><td>哨兵、画像、普查</td><td class="n">0</td><td class="n">3</td><td class="n">23</td><td class="n">0</td><td class="n">3 / 3</td><td class="n">3.1s</td><td class="pass">GREEN</td></tr>
 </table>
 <h2>逐套件行</h2>
 <h3 style="font-size:14px;margin:16px 0 6px">大厅实时层 （7 行）</h3>
@@ -891,8 +930,204 @@
 <table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
 <tr><td><code>os-money-path-demo</code></td><td class="n">0</td><td class="n">18</td><td class="n">0</td><td>PASS 18/18</td><td class="n">6</td><td class="n">0.4</td></tr>
 </table>
+<h3 style="font-size:14px;margin:16px 0 6px">答复修订面 （1 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-answer-revision-board</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.5</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">落板面 （1 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-board-face-landing</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.1</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">CEO 卡点面 （1 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-ceo-blockers</code></td><td class="n">0</td><td class="n">12</td><td class="n">0</td><td>PASS 12/12</td><td class="n">12</td><td class="n">0.2</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">城市面 （1 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-city-face-report</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">3.9</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">决策水位面 （1 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-decwatermark</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">10.2</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">实证面 （1 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-live-proof</code></td><td class="n">0</td><td class="n">55</td><td class="n">0</td><td>PASS 55/55</td><td class="n">13</td><td class="n">0.4</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">会员面报告 （1 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-membership-face</code></td><td class="n">0</td><td class="n">28</td><td class="n">0</td><td>PASS 28/28</td><td class="n">10</td><td class="n">0.4</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">支付面报告 （1 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-payment-gate-report</code></td><td class="n">0</td><td class="n">19</td><td class="n">0</td><td>PASS 19/19</td><td class="n">17</td><td class="n">0.3</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">价格反应面 （1 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-price-reaction-board</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.4</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">提供方面 （1 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-provider-identity-board</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.8</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">公开挂牌面 （1 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-public-listings-board</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.4</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">购买档案面 （1 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-purchase-dossier-board</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.4</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">注册表普查面 （1 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-registry-counter-census</code></td><td class="n">0</td><td class="n">55</td><td class="n">0</td><td>PASS 55/55</td><td class="n">13</td><td class="n">38.4</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">重复购买面 （1 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-repeat-purchase-board</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.4</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">回复时延面 （1 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-reply-latency-board</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.5</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">重试命名面 （1 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-retry-naming</code></td><td class="n">0</td><td class="n">9</td><td class="n">0</td><td>PASS 9/9</td><td class="n">9</td><td class="n">0.5</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">五静扫描面 （1 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-scan-five-still</code></td><td class="n">0</td><td class="n">16</td><td class="n">0</td><td>PASS 16/16</td><td class="n">8</td><td class="n">0.1</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">搜索面 （1 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-search-board</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.4</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">切片覆盖面 （1 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-shard-coverage</code></td><td class="n">0</td><td class="n">12</td><td class="n">0</td><td>PASS 12/12</td><td class="n">12</td><td class="n">0.2</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">发布清单面 （1 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-ship-checklist</code></td><td class="n">0</td><td class="n">21</td><td class="n">0</td><td>PASS 21/21</td><td class="n">8</td><td class="n">16.9</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">相似挂牌面 （1 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-similar-listing-board</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.4</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">工单规模面 （1 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-ticket-size-board</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.5</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">树快照面 （1 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-tree-snapshot</code></td><td class="n">0</td><td class="n">9</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.2</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">腿面 （3 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-leg-audit</code></td><td class="n">0</td><td class="n">12</td><td class="n">0</td><td>PASS 12/12</td><td class="n">12</td><td class="n">0.1</td></tr>
+<tr><td><code>os-leg-watch</code></td><td class="n">0</td><td class="n">未申报</td><td class="n">未申报</td><td>PASS 14/14</td><td class="n">6</td><td class="n">0.2</td></tr>
+<tr><td><code>os-leg-header-check</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.1</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">重钉面 （3 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-repin-noop-parity</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">2.3</td></tr>
+<tr><td><code>os-repin-noop-eol-dialect</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.8</td></tr>
+<tr><td><code>os-repin-dialect-preservation</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">2.5</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">退休面 （3 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-retire-candidate</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.4</td></tr>
+<tr><td><code>os-retire-accept</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.3</td></tr>
+<tr><td><code>os-retire-apply</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.0</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">守望面 （3 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-watch-category-mix-board</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.6</td></tr>
+<tr><td><code>os-watch-conversion-board</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.5</td></tr>
+<tr><td><code>os-watch-alerts-board</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.7</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">退款面 （4 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-refund-reasons-board</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.4</td></tr>
+<tr><td><code>os-refund-exposure-board</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.4</td></tr>
+<tr><td><code>os-refund-propensity-board</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.4</td></tr>
+<tr><td><code>os-refund-latency-board</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.4</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">矩阵面 （4 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-matrix-stamp-compare</code></td><td class="n">0</td><td class="n">9</td><td class="n">0</td><td>PASS 9/9</td><td class="n">9</td><td class="n">5.6</td></tr>
+<tr><td><code>os-matrix-evidence-pile-consistency</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.8</td></tr>
+<tr><td><code>os-matrix-stamp-provenance-line</code></td><td class="n">0</td><td class="n">28</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.9</td></tr>
+<tr><td><code>os-matrix-stamp-from-liveness</code></td><td class="n">0</td><td class="n">32</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.1</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">孤儿面 （4 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-orphan-trace</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.7</td></tr>
+<tr><td><code>os-orphan-promote</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.1</td></tr>
+<tr><td><code>os-orphan-promotion-ledger</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.1</td></tr>
+<tr><td><code>os-orphan-promotion-wire</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.0</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">首元面 （3 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-first-yuan-path</code></td><td class="n">0</td><td class="n">14</td><td class="n">0</td><td>PASS 14/14</td><td class="n">7</td><td class="n">0.6</td></tr>
+<tr><td><code>os-first-yuan-chain</code></td><td class="n">0</td><td class="n">13</td><td class="n">0</td><td>PASS 13/13</td><td class="n">13</td><td class="n">1.6</td></tr>
+<tr><td><code>os-first-yuan-record-chain</code></td><td class="n">0</td><td class="n">5</td><td class="n">0</td><td>PASS 5/5</td><td class="n">5</td><td class="n">0.5</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">沙箱面 （2 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-sandbox-hub</code></td><td class="n">0</td><td class="n">13</td><td class="n">0</td><td>PASS 13/13</td><td class="n">13</td><td class="n">15.7</td></tr>
+<tr><td><code>os-sandbox-open</code></td><td class="n">0</td><td class="n">10</td><td class="n">0</td><td>PASS 10/10</td><td class="n">10</td><td class="n">25.0</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">QA 面 （2 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-qa-chain</code></td><td class="n">0</td><td class="n">11</td><td class="n">0</td><td>PASS 11/11</td><td class="n">11</td><td class="n">0.2</td></tr>
+<tr><td><code>os-qa-log</code></td><td class="n">0</td><td class="n">38</td><td class="n">0</td><td>PASS 38/38</td><td class="n">35</td><td class="n">9.6</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">逗号绑定面 （5 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-comma-binding-wire</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">6.8</td></tr>
+<tr><td><code>os-comma-binding-consumer-wire</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">15.8</td></tr>
+<tr><td><code>os-comma-binding-sibling-faces</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">6.7</td></tr>
+<tr><td><code>os-comma-binding-identity-face-compare</code></td><td class="n">0</td><td class="n">14</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.1</td></tr>
+<tr><td><code>os-comma-binding-face-row-drift</code></td><td class="n">0</td><td class="n">16</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.3</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">挂牌面 （5 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-listing-position-board</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.5</td></tr>
+<tr><td><code>os-listing-velocity-board</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.7</td></tr>
+<tr><td><code>os-listing-view-board</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.4</td></tr>
+<tr><td><code>os-listing-price-history-board</code></td><td class="n">0</td><td class="n">未申报</td><td class="n">未申报</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.2</td></tr>
+<tr><td><code>os-listing-metadata-history-board</code></td><td class="n">0</td><td class="n">未申报</td><td class="n">未申报</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.2</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">市场面 （5 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-market-hour-heatmap</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.3</td></tr>
+<tr><td><code>os-market-price-percentiles</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.6</td></tr>
+<tr><td><code>os-market-daily-board</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.4</td></tr>
+<tr><td><code>os-market-relist-months-board</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.7</td></tr>
+<tr><td><code>os-market-provider-months-board</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.8</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">相对导入面 （5 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-relative-import-publish-binding</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/6</td><td class="n">6</td><td class="n">1.1</td></tr>
+<tr><td><code>os-relative-import-alias-gate</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.3</td></tr>
+<tr><td><code>os-relative-module-existence-face</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.1</td></tr>
+<tr><td><code>os-relative-module-corpus-scope</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.9</td></tr>
+<tr><td><code>os-relative-package-presence-refusal</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.0</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">台账普查面 （2 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>ledger-census-negative</code></td><td class="n">0</td><td class="n">13</td><td class="n">0</td><td>PASS 13/13</td><td class="n">13</td><td class="n">0.3</td></tr>
+<tr><td><code>ledger-census-baseline-add</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.2</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">每日对账面 （3 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>reconcile-daily-sentinel</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.6</td></tr>
+<tr><td><code>reconcile-daily-profile</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.4</td></tr>
+<tr><td><code>reconcile-daily-census</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">2.1</td></tr>
+</table>
 <h2>诚实注</h2><ul>
-<li>封面上的每个数都解析自分片器本次 stdout，源码不带这些数字的字面量；注册表大小取自本页跑的 94 族各自打印的 <code>SHARD scope=</code> 行，互不一致即拒渲染。</li>
+<li>封面上的每个数都解析自分片器本次 stdout，源码不带这些数字的字面量；注册表大小取自本页跑的 133 族各自打印的 <code>SHARD scope=</code> 行，互不一致即拒渲染。</li>
 <li>耗时逐次不同，所以 <code>--check</code> 不重跑套件；它复算的是json 逐字节重序列化、html 逐字节重渲染、各族判据数与注册表重新选择相等、汇总算术自洽、verdict=各族 rc 最大值映射。</li>
 <li>「未比较」取自每族尾行自报的 <code>crit_unchecked=</code>；该族尾行早于这个字段（R3081 之前）时页面写「未申报」，而不是实测的 0。</li>
 <li>本页不证明未被选中族的状态，也不替代全量电池；未覆盖套件数见首屏。</li>
