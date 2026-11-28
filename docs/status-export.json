@@ -3,15 +3,15 @@
     "board_pages_skipped": ["preview/face-sweep.html (8877B)"],
     "current": "2026-11-29 R3677 ORDER: the payment-gate face replay drift is repaired at its birth site - tools/payment_gate_report.py collect() now takes ONE clock reading and uses it for the self-stamp and both stale negative timestamps, so a render crossing a second boundary can no longer write delta=401s against its own 400s offset. Measured before: landed generated_utc=2026-11-28T22:07:05Z, html carried delta=401s twice, a replay pinned to that second could only produce 400s, receipt row drift at byte 3213. After: pair re-rendered (7038B/7032B, verdict=PASS, --check PASS fails=0, delta=400s twice), shipped back-hop channel re-applied (7038->7729B, BACKHOP CHECK PASS faces=32), receipt row one-derivation channel-splice 691B at byte 7025, receipt pair rewritten (faces=12 one_derivation=8 drift=0 unreproducible=0), src/os/test_face_pair_receipt.py SUITE PASS 18/18 (AC-PPR14 and AC-PPR4 check_rc red->green), src/os/test_payment_gate_report.py SUITE PASS 19/19. Honest bounds: the PIN row landed after the source edit (discipline debt, stated); AC-PPR6 also moved green with the refreshed landed pair; the battery page family was not re-measured (a full writer run is 1380s, out of this window).",
     "do": "2026-11-25 R3456 PRODUCT: the answer-revision question now has a door - api_answer_history (live with AC-AMAW1..8 and its own suite on disk) had zero readers across tools/, preview/ and src/os, so 'which answer was rewritten, what did it say before, what does it say now and how often did it change' could only be read by calling the sandbox from a shell - while api_seller_answers and api_listing_qna publish only the CURRENT wording.",
-    "last_artifact": "preview/payment-gate-report.html (7729B) + preview/payment-gate-report.json (7032B) [2026-11-29 mtime]",
-    "latest_artifact": "preview/payment-gate-report.html (7729B) + preview/payment-gate-report.json (7032B) [2026-11-29 mtime]",
+    "last_artifact": "preview/payment-gate-report.html (7729B) + preview/payment-gate-report.json (7032B) [2026-11-29 commit]",
+    "latest_artifact": "preview/payment-gate-report.html (7729B) + preview/payment-gate-report.json (7032B) [2026-11-29 commit]",
     "latest_artifact_abs": "C:\\Users\\sjs20\\Desktop\\FluxGroup\\domain\\BigDomain\\preview\\payment-gate-report.html",
     "latest_artifact_note": "",
-    "latest_evidence": "qa/round-R3659.log (3242B, 2026-11-28, sha256 765d6b8300e5)",
+    "latest_evidence": "qa/round-R3677.log (2757B, 2026-11-29, sha256 7665aa61d2a1)",
     "newest_pair_on_disk_is_board": true,
-    "next_milestone": "[R3676] next window (<=48h): (0) **carrier**：本窗 append 前后先跑 `state_fold_run.py --check` 与 `logs_toolkit.py append --check`；同形两轮后触闸前做整轮 fold（摘要须带归档未占令牌）。(1) **benchmarks refresh due 2026-12-01**（`benchmarks_refreshed=2026-11-24`）：12-01 起的第一个窗以刷新轮开局（P-2026-09-24-56）。(2) **S4U 仍未落地**：BigDomain-OSLoop `Principal.LogonType=Interactive`；正法=提权会话跑 `src/os/register_loop_task.ps1`，读回必须是 S4U。(3) **payment-gate-report 的重放漂移已计价且「重发」不能治**：本窗用 `tools/payment_gate_report.py --out/--json` 重发过一次（`PAYMENT GATE REPORT .. (truncated)",
-    "next_milestone_due": "2026-12-01T06:46:00+08:00",
-    "updated_at": "2026-11-29T06:46:00+08:00",
+    "next_milestone": "[R3677] next window (<=48h): (0) **carrier**: 本窗收尾 bytes=65948 / margin 12552 / log_lines=68，下一窗首动作仍先跑 `state_fold_run.py --check` 与 `logs_toolkit.py append --check`；同形一轮可容纳，两轮触闸前做整轮 fold。(1) **benchmarks refresh due 2026-12-01**（`benchmarks_refreshed=2026-11-24`）：12-01 起的第一个窗以刷新轮开局（P-2026-09-24-56）。(2) **S4U 仍未落地**：BigDomain-OSLoop `Principal.LogonType=Interactive`；正法=提权会话跑 `src/os/register_loop_task.ps1`，读回必须是 S4U。(3) **AC-PPC4 `landed_pair=False` 仍挂账**（承 R3676 项 (4)）：census 面自身那一半的写手未定位，下一步=在 `tools/preview_pair_census.py` 里找第三个出口，确认后跑一次单腿。(4) **电池页 payment 族未重量**：本窗修好 payment-gate 面与 membership-face 面，但整跑 1380s 不在预算内，下窗若页面 `--check` 报该族红再按单族补量。(5) **三条成本墙照旧**：`os-probe` 53/318、`os-suite` 13/111 522.4s、`ledger-apimarket` 150/1194，任何一条须先 `--cap` 并分行入页。(6) **shipped `--widen` 开关仍欠 AC-WID1..3** 与一次整跑。(7) **沿用坑**：动生产者前先看它是否多处读时钟——两处读数跨秒就写出自相矛盾的报告（本窗实锤）；改面后按 `chain bare -> index --write -> sweep -> sweep --check -> index --check` 收敛序跑，否则 index 会引用尚未刷新的链行。(8) **本窗纪律欠账**：PIN 行落于源改动之后，如实记。",
+    "next_milestone_due": "2026-12-01T06:49:16+08:00",
+    "updated_at": "2026-11-29T06:49:16+08:00",
     "heartbeat": {
       "tick": 3677,
       "state_tick": 3677,
@@ -35,14 +35,14 @@
       "criteria_claims": 0
     },
     "corpus": {
-      "files": 5098,
-      "bytes": 512181512,
+      "files": 5099,
+      "bytes": 512184269,
       "mb": 512.2,
-      "readable": 5098
+      "readable": 5099
     }
   },
   "current": "2026-11-29 R3677 ORDER: the payment-gate face replay drift is repaired at its birth site - tools/payment_gate_report.py collect() now takes ONE clock reading and uses it for the self-stamp and both stale negative timestamps, so a render crossing a second boundary can no longer write delta=401s against its own 400s offset. Measured before: landed generated_utc=2026-11-28T22:07:05Z, html carried delta=401s twice, a replay pinned to that second could only produce 400s, receipt row drift at byte 3213. After: pair re-rendered (7038B/7032B, verdict=PASS, --check PASS fails=0, delta=400s twice), shipped back-hop channel re-applied (7038->7729B, BACKHOP CHECK PASS faces=32), receipt row one-derivation channel-splice 691B at byte 7025, receipt pair rewritten (faces=12 one_derivation=8 drift=0 unreproducible=0), src/os/test_face_pair_receipt.py SUITE PASS 18/18 (AC-PPR14 and AC-PPR4 check_rc red->green), src/os/test_payment_gate_report.py SUITE PASS 19/19. Honest bounds: the PIN row landed after the source edit (discipline debt, stated); AC-PPR6 also moved green with the refreshed landed pair; the battery page family was not re-measured (a full writer run is 1380s, out of this window).",
-  "claims": {"claimed": 24, "captured": 2, "contradicted": 0, "uncaptured": 22, "historic": 0, "rows": 106, "present": true, "census_ts": "2026-11-29T06:46:00+08:00"},
+  "claims": {"claimed": 24, "captured": 2, "contradicted": 0, "uncaptured": 22, "historic": 0, "rows": 106, "present": true, "census_ts": "2026-11-29T06:49:16+08:00"},
   "chain": {"present": true, "rows": 106, "broken": 5, "path": "state/qa_replacements.jsonl", "partial": 5, "declared": 1, "unexplained": 0, "adjudication": "OK", "landed_ok": 6, "landed_missing": 0, "rewritten": 0, "excused": 1},
   "depts": [
     {
@@ -72,12 +72,12 @@
     }
   ],
   "do": "2026-11-29 R3677 ORDER: the payment-gate face replay drift is repaired at its birth site - tools/payment_gate_report.py collect() now takes ONE clock reading and uses it for the self-stamp and both stale negative timestamps, so a render crossing a second boundary can no longer write delta=401s against its own 400s offset. Measured before: landed generated_utc=2026-11-28T22:07:05Z, html carried delta=401s twice, a replay pinned to that second could only produce 400s, receipt row drift at byte 3213. After: pair re-rendered (7038B/7032B, verdict=PASS, --check PASS fails=0, delta=400s twice), shipped back-hop channel re-applied (7038->7729B, BACKHOP CHECK PASS faces=32), receipt row one-derivation channel-splice 691B at byte 7025, receipt pair rewritten (faces=12 one_derivation=8 drift=0 unreproducible=0), src/os/test_face_pair_receipt.py SUITE PASS 18/18 (AC-PPR14 and AC-PPR4 check_rc red->green), src/os/test_payment_gate_report.py SUITE PASS 19/19. Honest bounds: the PIN row landed after the source edit (discipline debt, stated); AC-PPR6 also moved green with the refreshed landed pair; the battery page family was not re-measured (a full writer run is 1380s, out of this window).",
-  "export_ts": "2026-11-29T06:46:00+08:00",
-  "latest_artifact": "preview/payment-gate-report.html (7729B) + preview/payment-gate-report.json (7032B) [2026-11-29 mtime]",
-  "latest_evidence": "qa/round-R3659.log (3242B, 2026-11-28, sha256 765d6b8300e5)",
-  "next_milestone": "[R3676] next window (<=48h): (0) **carrier**：本窗 append 前后先跑 `state_fold_run.py --check` 与 `logs_toolkit.py append --check`；同形两轮后触闸前做整轮 fold（摘要须带归档未占令牌）。(1) **benchmarks refresh due 2026-12-01**（`benchmarks_refreshed=2026-11-24`）：12-01 起的第一个窗以刷新轮开局（P-2026-09-24-56）。(2) **S4U 仍未落地**：BigDomain-OSLoop `Principal.LogonType=Interactive`；正法=提权会话跑 `src/os/register_loop_task.ps1`，读回必须是 S4U。(3) **payment-gate-report 的重放漂移已计价且「重发」不能治**：本窗用 `tools/payment_gate_report.py --out/--json` 重发过一次（`PAYMENT GATE REPORT .. (truncated)",
+  "export_ts": "2026-11-29T06:49:16+08:00",
+  "latest_artifact": "preview/payment-gate-report.html (7729B) + preview/payment-gate-report.json (7032B) [2026-11-29 commit]",
+  "latest_evidence": "qa/round-R3677.log (2757B, 2026-11-29, sha256 7665aa61d2a1)",
+  "next_milestone": "[R3677] next window (<=48h): (0) **carrier**: 本窗收尾 bytes=65948 / margin 12552 / log_lines=68，下一窗首动作仍先跑 `state_fold_run.py --check` 与 `logs_toolkit.py append --check`；同形一轮可容纳，两轮触闸前做整轮 fold。(1) **benchmarks refresh due 2026-12-01**（`benchmarks_refreshed=2026-11-24`）：12-01 起的第一个窗以刷新轮开局（P-2026-09-24-56）。(2) **S4U 仍未落地**：BigDomain-OSLoop `Principal.LogonType=Interactive`；正法=提权会话跑 `src/os/register_loop_task.ps1`，读回必须是 S4U。(3) **AC-PPC4 `landed_pair=False` 仍挂账**（承 R3676 项 (4)）：census 面自身那一半的写手未定位，下一步=在 `tools/preview_pair_census.py` 里找第三个出口，确认后跑一次单腿。(4) **电池页 payment 族未重量**：本窗修好 payment-gate 面与 membership-face 面，但整跑 1380s 不在预算内，下窗若页面 `--check` 报该族红再按单族补量。(5) **三条成本墙照旧**：`os-probe` 53/318、`os-suite` 13/111 522.4s、`ledger-apimarket` 150/1194，任何一条须先 `--cap` 并分行入页。(6) **shipped `--widen` 开关仍欠 AC-WID1..3** 与一次整跑。(7) **沿用坑**：动生产者前先看它是否多处读时钟——两处读数跨秒就写出自相矛盾的报告（本窗实锤）；改面后按 `chain bare -> index --write -> sweep -> sweep --check -> index --check` 收敛序跑，否则 index 会引用尚未刷新的链行。(8) **本窗纪律欠账**：PIN 行落于源改动之后，如实记。",
   "outs": [
-    "preview/payment-gate-report.html (7729B) + preview/payment-gate-report.json (7032B) [2026-11-29 mtime]",
+    "preview/payment-gate-report.html (7729B) + preview/payment-gate-report.json (7032B) [2026-11-29 commit]",
     "preview/membership-face.html (10881B) + preview/membership-face.json (7051B) [2026-11-29 mtime]",
     "preview/face-pair-receipt.html (16044B) + preview/face-pair-receipt.json (29064B) [2026-11-29 mtime]",
     "preview/receipt-admissibility.html (4313B) + preview/receipt-admissibility.json (3053B) [2026-11-29 mtime]",
@@ -227,7 +227,7 @@
   },
   "self_drive": {"window": "2026-11-23..2026-11-29", "window_days": 7, "log_lines_in_window": 61, "idle_fast_mention_lines": 0, "no_pullable_mention_lines": 0, "substantive_non_idle_mention_lines": 51, "proposals_total": 11, "proposals_open": 9, "queue_main_open": 6, "queue_tech_open": 5, "queue_explore_open": 1},
   "state_bytes": 65948,
-  "next_milestone_due": "2026-12-01T06:46:00+08:00",
+  "next_milestone_due": "2026-12-01T06:49:16+08:00",
   "heartbeat": {
     "tick": 3677,
     "state_tick": 3677,
@@ -251,9 +251,9 @@
     "criteria_claims": 0
   },
   "corpus": {
-    "files": 5098,
-    "bytes": 512181512,
+    "files": 5099,
+    "bytes": 512184269,
     "mb": 512.2,
-    "readable": 5098
+    "readable": 5099
   }
 }
