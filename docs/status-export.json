@@ -10,8 +10,8 @@
     "latest_evidence": "qa/round-R3659.log (3242B, 2026-11-28, sha256 765d6b8300e5)",
     "newest_pair_on_disk_is_board": true,
     "next_milestone": "[R3666] next window (<=48h): (0) **carrier**: python src/os/state_fold_run.py --check and python src/os/logs_toolkit.py append --check first; the carrier reads 53617/78500 (margin 24883) so no fold is owed for one more round of this shape; one append per round with --round R#### and --line (tmp/append_R3666.py is the current ASCII driver). (1) **benchmarks refresh due 2026-12-01**: the next window on or after that date opens with the refresh round (P-2026-09-24-56). (2) **S4U still not landed**: BigDomain-OSLoop Principal.LogonType=Interactive; lawful fix = elevated session running src/os/register_loop_task.ps1, read back must be S4U. (3) **next pullable, all measured**: (a) the page now reads 484/849 (57.0%) and **365 suites stay uncovered**; the remaining cheap tail is thinning, and ledger-apimarket (150 suites, 1194 criteria) still needs its own two-part plan; os-suite 13/111 costs 522.4s and os-probe 53/318 stays the known refuser, so a further widening must cost its legs first (truncated)",
-    "next_milestone_due": "2026-12-01T02:02:24+08:00",
-    "updated_at": "2026-11-29T02:02:24+08:00",
+    "next_milestone_due": "2026-12-01T02:03:51+08:00",
+    "updated_at": "2026-11-29T02:03:51+08:00",
     "heartbeat": {
       "tick": 3666,
       "state_tick": 3666,
@@ -42,7 +42,7 @@
     }
   },
   "current": "2026-11-29 R3666 PRODUCT: the CEO battery page now grades 77 families, and the ten rows this window closes were measured green before any row existed (ledger-civicpersist 1/7, ledger-civicpoints 1/20, ledger-monthly 1/39, ledger-statsboard 1/7, ledger-tmp 1/18, os-stage 1/4, os-seed 1/5, os-snapshot 1/7, os-preview 1/335 and os-logs 6/383, i.e. 15 suites / 825 criteria). The shipped writer ran behind a 20s beat driver for 1440.0s and landed verdict=PASS with every one of the 77 families rc=0: selected=484, criteria=4552, uncovered=365, cover 57.0 percent, json 150595B and html 123430B, and the same pass re-derived the export face at 2026-11-29T01:49:35+08:00 carrying corpus files=5098 bytes=512181512 mb=512.2 at both levels. In-pass times: ledger-monthly 14.2s, os-stage 16.6s, os-seed 11.5s, os-snapshot 14.2s, os-preview 43.9s, os-logs 32.2s, the other five ledger rows 0.2-0.4s each, and the whole page 1376.6s of family time.",
-  "claims": {"claimed": 18, "captured": 2, "contradicted": 0, "uncaptured": 16, "historic": 0, "rows": 106, "present": true, "census_ts": "2026-11-29T02:02:24+08:00"},
+  "claims": {"claimed": 18, "captured": 2, "contradicted": 0, "uncaptured": 16, "historic": 0, "rows": 106, "present": true, "census_ts": "2026-11-29T02:03:51+08:00"},
   "chain": {"present": true, "rows": 106, "broken": 5, "path": "state/qa_replacements.jsonl", "partial": 5, "declared": 1, "unexplained": 0, "adjudication": "OK", "landed_ok": 6, "landed_missing": 0, "rewritten": 0, "excused": 1},
   "depts": [
     {
@@ -72,7 +72,7 @@
     }
   ],
   "do": "2026-11-29 R3666 PRODUCT: the CEO battery page now grades 77 families, and the ten rows this window closes were measured green before any row existed (ledger-civicpersist 1/7, ledger-civicpoints 1/20, ledger-monthly 1/39, ledger-statsboard 1/7, ledger-tmp 1/18, os-stage 1/4, os-seed 1/5, os-snapshot 1/7, os-preview 1/335 and os-logs 6/383, i.e. 15 suites / 825 criteria). The shipped writer ran behind a 20s beat driver for 1440.0s and landed verdict=PASS with every one of the 77 families rc=0: selected=484, criteria=4552, uncovered=365, cover 57.0 percent, json 150595B and html 123430B, and the same pass re-derived the export face at 2026-11-29T01:49:35+08:00 carrying corpus files=5098 bytes=512181512 mb=512.2 at both levels. In-pass times: ledger-monthly 14.2s, os-stage 16.6s, os-seed 11.5s, os-snapshot 14.2s, os-preview 43.9s, os-logs 32.2s, the other five ledger rows 0.2-0.4s each, and the whole page 1376.6s of family time.",
-  "export_ts": "2026-11-29T02:02:24+08:00",
+  "export_ts": "2026-11-29T02:03:51+08:00",
   "latest_artifact": "preview/ugc-gate-report.html (28799B) + preview/ugc-gate-report.json (20170B) [2026-11-28 commit] (halves differ: html [2026-11-28 commit] + json [2026-11-27 commit]; later=html)",
   "latest_evidence": "qa/round-R3659.log (3242B, 2026-11-28, sha256 765d6b8300e5)",
   "next_milestone": "[R3666] next window (<=48h): (0) **carrier**: python src/os/state_fold_run.py --check and python src/os/logs_toolkit.py append --check first; the carrier reads 53617/78500 (margin 24883) so no fold is owed for one more round of this shape; one append per round with --round R#### and --line (tmp/append_R3666.py is the current ASCII driver). (1) **benchmarks refresh due 2026-12-01**: the next window on or after that date opens with the refresh round (P-2026-09-24-56). (2) **S4U still not landed**: BigDomain-OSLoop Principal.LogonType=Interactive; lawful fix = elevated session running src/os/register_loop_task.ps1, read back must be S4U. (3) **next pullable, all measured**: (a) the page now reads 484/849 (57.0%) and **365 suites stay uncovered**; the remaining cheap tail is thinning, and ledger-apimarket (150 suites, 1194 criteria) still needs its own two-part plan; os-suite 13/111 costs 522.4s and os-probe 53/318 stays the known refuser, so a further widening must cost its legs first (truncated)",
@@ -226,7 +226,7 @@
   },
   "self_drive": {"window": "2026-11-23..2026-11-29", "window_days": 7, "log_lines_in_window": 44, "idle_fast_mention_lines": 0, "no_pullable_mention_lines": 0, "substantive_non_idle_mention_lines": 37, "proposals_total": 11, "proposals_open": 9, "queue_main_open": 6, "queue_tech_open": 5, "queue_explore_open": 1},
   "state_bytes": 53617,
-  "next_milestone_due": "2026-12-01T02:02:24+08:00",
+  "next_milestone_due": "2026-12-01T02:03:51+08:00",
   "heartbeat": {
     "tick": 3666,
     "state_tick": 3666,
