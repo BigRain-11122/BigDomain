@@ -1,7 +1,7 @@
 {
   "ceo_face": {
-    "board_pages_skipped": ["preview/face-sweep.html (8877B)", "preview/battery-shard-report.html (93353B)"],
-    "current": "2026-11-28 R3662 MEASURED, read-only first: the defect named by R3661 is real and its call site is one function call. tools/closeout_gate.py check_entry_pages() judges the two export-derived entry pages by each writer OWN --check (deliverable_index.py, first_yuan_chain.py), and battery_shard_report.main() re-derived the export face before the families but never re-rendered the pages derived from it, so the closeout family graded entry pages left at the previous render. Attempted reproduction in this window, and it is a MEASURED NEGATIVE worth naming: the converged tree read index PASS 23/23 fingerprint=5d30503c727d7f21 and chain PASS; a real export re-derivation with a new stamp (export_round.py 3662, rc=0 in 6s) left BOTH still PASS, so a stamp-only change is not enough to redden them - the reddening class is a content change in the skipped audit, which is why R3661 needed a second pass and why this arm is reported as owed rather than claimed. What the same pair did prove is that the pages DO quote the face: after the refresh sequence the index fingerprint moved 5d30503c727d7f21 -> 9acca2fb96ccd00d while staying 23/23, i.e. the fresh render carries face bytes the stale one did not.",
+    "board_pages_skipped": ["preview/face-sweep.html (8877B)", "preview/battery-shard-report.html (93352B)"],
+    "current": "2026-11-28 R3663 PRODUCT: one full CEO-page pass on the unchanged table, and it landed PASS in ONE pass with the closeout family green inside it. The board named this as the owed half of R3662: prove that a pass no longer grades entry pages stale. Run: tools/battery_shard_report.py behind a 20s beat driver, 1220.0s, rc=0. Landed json=116074B html=93352B verdict=PASS families=38 selected=413 criteria=3354 uncovered=436 cover 48.6 percent, every family rc=0, and the closeout family read rc=0 selected=8 green=8 criteria=126 in 164.8s - 8/8 in the SAME pass instead of the 4/8 R3661 paid. The run log carries the order that matters: BSR face pre=WRITTEN stamp=2026-11-28T23:33:49+08:00, then BSR entry pages pre=RENDERED entry-index,entry-first-yuan-chain, then the family lines, then BSR face export=WRITTEN stamp=2026-11-28T23:53:48+08:00.",
     "do": "2026-11-25 R3456 PRODUCT: the answer-revision question now has a door - api_answer_history (live with AC-AMAW1..8 and its own suite on disk) had zero readers across tools/, preview/ and src/os, so 'which answer was rewritten, what did it say before, what does it say now and how often did it change' could only be read by calling the sandbox from a shell - while api_seller_answers and api_listing_qna publish only the CURRENT wording.",
     "last_artifact": "preview/ugc-gate-report.html (28799B) + preview/ugc-gate-report.json (20170B) [2026-11-28 commit] (halves differ: html [2026-11-28 commit] + json [2026-11-27 commit]; later=html)",
     "latest_artifact": "preview/ugc-gate-report.html (28799B) + preview/ugc-gate-report.json (20170B) [2026-11-28 commit] (halves differ: html [2026-11-28 commit] + json [2026-11-27 commit]; later=html)",
@@ -9,12 +9,12 @@
     "latest_artifact_note": "newest artifact this window is EVIDENCE, not a product page: qa/round-R3659.log (3242B, 2026-11-28, sha256 765d6b8300e5)",
     "latest_evidence": "qa/round-R3659.log (3242B, 2026-11-28, sha256 765d6b8300e5)",
     "newest_pair_on_disk_is_board": true,
-    "next_milestone": "[R3663] next window (<=48h): (0) **carrier**: `python src/os/state_fold_run.py --check` and `python src/os/logs_toolkit.py append --check` first; the carrier reads 71229/78500 (margin 7271) after this row, so **a fold is owed before the next append of this size and a fold takes WHOLE rounds only**; window arguments are 1-BASED LINE NUMBERS, and `tmp/append_R3662.py` is this round's ASCII driver shape. (1) **benchmarks refresh due 2026-12-01** (benchmarks_refreshed=2026-11-24): the next window on or after that date opens with the refresh round (P-2026-09-24-56). (2) **S4U still not landed**: BigDomain-OSLoop Principal.LogonType=Interactive; lawful fix = elevated session running `src/os/loop_register_task.ps1`/`register_loop_task.ps1`, read back must be S4U. (3) **the one half R3662 left owed**: run ONE full page pass after a ring change and check that the closeout family no longer 4/8s (the call site is in place (truncated)",
-    "next_milestone_due": "2026-11-30T23:27:04+08:00",
-    "updated_at": "2026-11-28T23:27:04+08:00",
+    "next_milestone": "[R3664] next window (<=48h): (0) **carrier**: `python src/os/state_fold_run.py --check` and `python src/os/logs_toolkit.py append --check` first; the carrier reads 54884/78500 (margin 23616) after this row, so one round of this size fits and two cross it - take WHOLE rounds only and give the fold `--round` a round marker the archive does not already carry (E_SF_MARKER_COLLISION is cheap but costs a step). (1) **benchmarks refresh due 2026-12-01** (benchmarks_refreshed=2026-11-24): the next window on or after that date opens with the refresh round (P-2026-09-24-56). (2) **S4U still not landed**: BigDomain-OSLoop Principal.LogonType=Interactive; lawful fix = elevated session running `src/os/register_loop_task.ps1`, read back must be S4U. (3) **the reddening half of the entry-page repair is still UNPROVEN and now measured three ways**: a chain re-render, a preview mtime move and (R3662) a stamp-only export re-derivation all leave `deliverable_index.py --check` PASS with only the fingerprint moving, so a pass on a converged ring is a NO-RED OBSERVATION (truncated)",
+    "next_milestone_due": "2026-11-30T23:57:43+08:00",
+    "updated_at": "2026-11-28T23:57:43+08:00",
     "heartbeat": {
-      "tick": 3662,
-      "state_tick": 3662,
+      "tick": 3663,
+      "state_tick": 3663,
       "lag": 0,
       "verdict": "PASS",
       "reason": "fresh"
@@ -35,8 +35,8 @@
       "criteria_claims": 0
     }
   },
-  "current": "2026-11-28 R3662 MEASURED, read-only first: the defect named by R3661 is real and its call site is one function call. tools/closeout_gate.py check_entry_pages() judges the two export-derived entry pages by each writer OWN --check (deliverable_index.py, first_yuan_chain.py), and battery_shard_report.main() re-derived the export face before the families but never re-rendered the pages derived from it, so the closeout family graded entry pages left at the previous render. Attempted reproduction in this window, and it is a MEASURED NEGATIVE worth naming: the converged tree read index PASS 23/23 fingerprint=5d30503c727d7f21 and chain PASS; a real export re-derivation with a new stamp (export_round.py 3662, rc=0 in 6s) left BOTH still PASS, so a stamp-only change is not enough to redden them - the reddening class is a content change in the skipped audit, which is why R3661 needed a second pass and why this arm is reported as owed rather than claimed. What the same pair did prove is that the pages DO quote the face: after the refresh sequence the index fingerprint moved 5d30503c727d7f21 -> 9acca2fb96ccd00d while staying 23/23, i.e. the fresh render carries face bytes the stale one did not.",
-  "claims": {"claimed": 17, "captured": 2, "contradicted": 0, "uncaptured": 15, "historic": 0, "rows": 106, "present": true, "census_ts": "2026-11-28T23:27:04+08:00"},
+  "current": "2026-11-28 R3663 PRODUCT: one full CEO-page pass on the unchanged table, and it landed PASS in ONE pass with the closeout family green inside it. The board named this as the owed half of R3662: prove that a pass no longer grades entry pages stale. Run: tools/battery_shard_report.py behind a 20s beat driver, 1220.0s, rc=0. Landed json=116074B html=93352B verdict=PASS families=38 selected=413 criteria=3354 uncovered=436 cover 48.6 percent, every family rc=0, and the closeout family read rc=0 selected=8 green=8 criteria=126 in 164.8s - 8/8 in the SAME pass instead of the 4/8 R3661 paid. The run log carries the order that matters: BSR face pre=WRITTEN stamp=2026-11-28T23:33:49+08:00, then BSR entry pages pre=RENDERED entry-index,entry-first-yuan-chain, then the family lines, then BSR face export=WRITTEN stamp=2026-11-28T23:53:48+08:00.",
+  "claims": {"claimed": 17, "captured": 2, "contradicted": 0, "uncaptured": 15, "historic": 0, "rows": 106, "present": true, "census_ts": "2026-11-28T23:57:43+08:00"},
   "chain": {"present": true, "rows": 106, "broken": 5, "path": "state/qa_replacements.jsonl", "partial": 5, "declared": 1, "unexplained": 0, "adjudication": "OK", "landed_ok": 6, "landed_missing": 0, "rewritten": 0, "excused": 1},
   "depts": [
     {
@@ -65,11 +65,11 @@
       "t": "复用 docs/research/ 调研面正名扩权（X068·零新编制零新循环零新台账）；席位=宿主 OSLoop 常驻执行体兼任（一人多岗·L0 承载）；台账=docs/research/ R-件编目 12 件（README=编目面）；节律=周轮前沿扫描寄宿 OSLoop 认领步+scan_five_still 条件项；职能三件套=即 hot 即报 24h+统计面板复用 status-export/global-benchmarks（M5 直读）+P-65 应用表挂承接；首件接产=U231 块面件（R318·总规 v1.1 收口 ≤09-28 12:00）"
     }
   ],
-  "do": "2026-11-28 R3662 MEASURED, read-only first: the defect named by R3661 is real and its call site is one function call. tools/closeout_gate.py check_entry_pages() judges the two export-derived entry pages by each writer OWN --check (deliverable_index.py, first_yuan_chain.py), and battery_shard_report.main() re-derived the export face before the families but never re-rendered the pages derived from it, so the closeout family graded entry pages left at the previous render. Attempted reproduction in this window, and it is a MEASURED NEGATIVE worth naming: the converged tree read index PASS 23/23 fingerprint=5d30503c727d7f21 and chain PASS; a real export re-derivation with a new stamp (export_round.py 3662, rc=0 in 6s) left BOTH still PASS, so a stamp-only change is not enough to redden them - the reddening class is a content change in the skipped audit, which is why R3661 needed a second pass and why this arm is reported as owed rather than claimed. What the same pair did prove is that the pages DO quote the face: after the refresh sequence the index fingerprint moved 5d30503c727d7f21 -> 9acca2fb96ccd00d while staying 23/23, i.e. the fresh render carries face bytes the stale one did not.",
-  "export_ts": "2026-11-28T23:27:04+08:00",
+  "do": "2026-11-28 R3663 PRODUCT: one full CEO-page pass on the unchanged table, and it landed PASS in ONE pass with the closeout family green inside it. The board named this as the owed half of R3662: prove that a pass no longer grades entry pages stale. Run: tools/battery_shard_report.py behind a 20s beat driver, 1220.0s, rc=0. Landed json=116074B html=93352B verdict=PASS families=38 selected=413 criteria=3354 uncovered=436 cover 48.6 percent, every family rc=0, and the closeout family read rc=0 selected=8 green=8 criteria=126 in 164.8s - 8/8 in the SAME pass instead of the 4/8 R3661 paid. The run log carries the order that matters: BSR face pre=WRITTEN stamp=2026-11-28T23:33:49+08:00, then BSR entry pages pre=RENDERED entry-index,entry-first-yuan-chain, then the family lines, then BSR face export=WRITTEN stamp=2026-11-28T23:53:48+08:00.",
+  "export_ts": "2026-11-28T23:57:43+08:00",
   "latest_artifact": "preview/ugc-gate-report.html (28799B) + preview/ugc-gate-report.json (20170B) [2026-11-28 commit] (halves differ: html [2026-11-28 commit] + json [2026-11-27 commit]; later=html)",
   "latest_evidence": "qa/round-R3659.log (3242B, 2026-11-28, sha256 765d6b8300e5)",
-  "next_milestone": "[R3663] next window (<=48h): (0) **carrier**: `python src/os/state_fold_run.py --check` and `python src/os/logs_toolkit.py append --check` first; the carrier reads 71229/78500 (margin 7271) after this row, so **a fold is owed before the next append of this size and a fold takes WHOLE rounds only**; window arguments are 1-BASED LINE NUMBERS, and `tmp/append_R3662.py` is this round's ASCII driver shape. (1) **benchmarks refresh due 2026-12-01** (benchmarks_refreshed=2026-11-24): the next window on or after that date opens with the refresh round (P-2026-09-24-56). (2) **S4U still not landed**: BigDomain-OSLoop Principal.LogonType=Interactive; lawful fix = elevated session running `src/os/loop_register_task.ps1`/`register_loop_task.ps1`, read back must be S4U. (3) **the one half R3662 left owed**: run ONE full page pass after a ring change and check that the closeout family no longer 4/8s (the call site is in place (truncated)",
+  "next_milestone": "[R3664] next window (<=48h): (0) **carrier**: `python src/os/state_fold_run.py --check` and `python src/os/logs_toolkit.py append --check` first; the carrier reads 54884/78500 (margin 23616) after this row, so one round of this size fits and two cross it - take WHOLE rounds only and give the fold `--round` a round marker the archive does not already carry (E_SF_MARKER_COLLISION is cheap but costs a step). (1) **benchmarks refresh due 2026-12-01** (benchmarks_refreshed=2026-11-24): the next window on or after that date opens with the refresh round (P-2026-09-24-56). (2) **S4U still not landed**: BigDomain-OSLoop Principal.LogonType=Interactive; lawful fix = elevated session running `src/os/register_loop_task.ps1`, read back must be S4U. (3) **the reddening half of the entry-page repair is still UNPROVEN and now measured three ways**: a chain re-render, a preview mtime move and (R3662) a stamp-only export re-derivation all leave `deliverable_index.py --check` PASS with only the fingerprint moving, so a pass on a converged ring is a NO-RED OBSERVATION (truncated)",
   "outs": [
     "preview/ugc-gate-report.html (28799B) + preview/ugc-gate-report.json (20170B) [2026-11-28 commit] (halves differ: html [2026-11-28 commit] + json [2026-11-27 commit]; later=html)",
     "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-28 commit]",
@@ -211,19 +211,19 @@
     "shortfall_total": 15,
     "verdict": "FLOOR-DEBT"
   },
-  "results": [["3662", "OSLoop 执行 tick"]],
+  "results": [["3663", "OSLoop 执行 tick"]],
   "results_archive": {
     "bytes": 336680,
     "count": 179,
     "path": "logs/status-export-legacy-2026-11.json",
     "sha256": "f69438b333bfdcbfdfdb15a0416cd84cae18fb5f4b7d5b1f4048e7489b62f8e7"
   },
-  "self_drive": {"window": "2026-11-22..2026-11-28", "window_days": 7, "log_lines_in_window": 73, "idle_fast_mention_lines": 0, "no_pullable_mention_lines": 0, "substantive_non_idle_mention_lines": 62, "proposals_total": 11, "proposals_open": 9, "queue_main_open": 6, "queue_tech_open": 5, "queue_explore_open": 1},
-  "state_bytes": 71229,
-  "next_milestone_due": "2026-11-30T23:27:04+08:00",
+  "self_drive": {"window": "2026-11-22..2026-11-28", "window_days": 7, "log_lines_in_window": 53, "idle_fast_mention_lines": 0, "no_pullable_mention_lines": 0, "substantive_non_idle_mention_lines": 45, "proposals_total": 11, "proposals_open": 9, "queue_main_open": 6, "queue_tech_open": 5, "queue_explore_open": 1},
+  "state_bytes": 54884,
+  "next_milestone_due": "2026-11-30T23:57:43+08:00",
   "heartbeat": {
-    "tick": 3662,
-    "state_tick": 3662,
+    "tick": 3663,
+    "state_tick": 3663,
     "lag": 0,
     "verdict": "PASS",
     "reason": "fresh"
