@@ -1,0 +1,59 @@
+R3659 round evidence (2026-11-28)
+=================================
+
+Scope: ten cheap battery-page families, measured first; four reds repaired.
+
+READ-ONLY MEASUREMENT (before any product byte moved)
+- registry 849 suites / 7541 criteria
+- os-seller 16/96 7.6s | os-buyer 10/60 5.1s | os-followup 8/48 45.3s
+  os-review 8/48 7.2s | os-residue 9/54 11.3s | ledger-proposal 8/61 2.0s
+  ledger-datasub 7/50 2.1s  -> green at first reading
+- os-evidence 16/99 -> 2 red | os-stamp 8/48 -> 2 red | os-lobby 7/48 -> 1 red
+
+FOUR REDS AND THEIR ROOTS
+1. AC-EVNM2 (rc=3) / AC-EVNM3 (rc=5) - suite_matrix refuses to write the owned
+   doc (E_SMX_DOC_OWNED) and to --check it (E_SMX_CHECK_DOC_OWNED; the gate law
+   is src/os/suite_matrix_reconcile.py --check). The evidence-name guard was
+   never reached. Repair: doctored case asked at a private --out (still exit 4
+   and FAIL evidence-name); doc reading asked of the gate law (rc=0 DOC-CURRENT).
+2. AC-STPT3 (rc=5) - the same --check assertion; repaired the same way.
+3. AC-SER6 - LIVE STAMP EXEMPT REVIEW entries=384 violations=391
+   undeclared=7 verdict=DRIFT. All seven are rows TICKED IN PLACE: the closing
+   edit rewrote the line, so its identity hash moved past its window stamp.
+   Repair: seven declared entries in state/queue/stamp_exempt.json with that
+   reason (391 exemptions). Re-read: NO-DRIFT.
+4. AC-LST5 hrefs=1 external=0 missing=1 - relative hrefs were resolved against
+   the repo root, but the page lives in preview/ and merchant-onboard.html sits
+   beside it. Repair: the resolution root is the document's own directory.
+
+RE-READS AFTER THE REPAIRS
+- test_evidence_name_text_coverage.py SUITE PASS 6/6
+- test_stamp_text_coverage.py          SUITE PASS 6/6
+- test_stamp_exempt_review.py          SUITE PASS 6/6 (391/391 NO-DRIFT)
+- test_lobby_session_trace.py          SUITE PASS 9/9
+- legs: os-evidence 16/99 13.9s, os-stamp 8/48 4.6s, os-lobby 7/48 48.7s, rc=0
+
+PRODUCT
+- ten FAMILIES rows + one comment; pre-edit copy tmp/battery_shard_report.pre-R3659.py
+- writer behind a 20s beat driver, 1000s:
+  BSR landed json=103556B html=83336B verdict=PASS families=32
+  selected=372 criteria=2973 uncovered=477 cover=43.8 percent, every family rc=0
+
+GATES
+- tmp/probe_R3659_page.py PROBE PASS fails=0 checks=116 (registry 849/7541;
+  32 families re-selected; totals closing; zero prefix collisions)
+- --check BSR-CHECK VERDICT PASS 8 checks zero drift
+- --control CONFIRMED on a +7 tamper (E_REGISTRY_DRIFT, E_TOTALS_CRITERIA)
+- page suite SUITE PASS 21/21; tool source 0 bytes above 127 at 35891 bytes
+- closeout: chain --check PASS, index --check PASS 23/23, sweep PASS 13/13,
+  closeout_order VERDICT PASS edges=6 cycles=1, closeout_gate CLOSEOUT-GATE PASS
+
+HONEST BOUNDS
+- no production module byte changed; the seven exemptions are declarations
+  with a named cause, not stamps
+- page remains a SHARD: 372 of 849 (43.8%), 477 uncovered; os-probe 53/318 is
+  the known refuser; ledger-apimarket 150/1194 needs a two-part plan
+- not claimed: full battery, S4U still Interactive, Docker absent, matrix
+  evidence leg still qa/reconcile-all-R2739.log, qa_replacements broken=5
+- ZERO payment capability, no network beyond loopback; five physical pieces
+  still gate every buyer

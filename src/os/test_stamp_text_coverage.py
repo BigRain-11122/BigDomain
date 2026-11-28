@@ -26,6 +26,7 @@ import json
 import os
 import re
 import shutil
+import subprocess
 import sys
 import tempfile
 
@@ -44,6 +45,7 @@ EXPECTED_CRITERIA = 6
 MODULE = os.path.join(BASE, "stamp_text_coverage.py")
 PATTERNS_PATH = os.path.join(SANDBOX, "suite_matrix_patterns.json")
 DOC = os.path.join(REPO, "docs", "sandbox-suite-matrix.md")
+RECONCILE = os.path.join(BASE, "suite_matrix_reconcile.py")
 RUNNER = os.path.join(SANDBOX, "reconcile_all.py")
 PLR_MODULE = os.path.join(BASE, "patterns_label_readability.py")
 WIRED_LABEL = '"os-stamp-text-coverage",'
@@ -102,6 +104,13 @@ def call_main(argv):
     with contextlib.redirect_stdout(buffer):
         code = SM.main(["suite_matrix.py"] + argv)
     return code, buffer.getvalue()
+
+
+def gate_check():
+    """AC-STPT3R: the owned doc is judged by the gate law, not by --check."""
+    proc = subprocess.run([sys.executable, RECONCILE, "--check"], cwd=REPO,
+                          stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
+    return proc.returncode, proc.stdout.decode("utf-8", "replace")
 
 
 def ac_stpt1():
@@ -229,9 +238,9 @@ def ac_stpt3():
     ok = check(rendered == text,
                "AC-STPT3 a clean tree renders byte-identically to the "
                "committed doc (%d bytes)" % len(text.encode("utf-8")))
-    code, out = call_main(["--check"])
-    ok = check(code == 0,
-               "AC-STPT3 --check keeps its today reading (rc=%r)"
+    code, out = gate_check()
+    ok = check(code == 0 and "DOC-CURRENT" in out,
+               "AC-STPT3R the gate law keeps its today reading (rc=%r)"
                % (code,)) and ok
     return ok
 

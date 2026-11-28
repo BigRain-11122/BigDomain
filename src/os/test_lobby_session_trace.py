@@ -144,13 +144,16 @@ def main():
     ok("AC-LST3", have and fresh == html_text and fresh == again,
        "render=%dB identical=%s" % (len(fresh.encode("utf-8")), fresh == html_text))
 
-    # AC-LST5 - offline, and every relative link target exists on disk.
+    # AC-LST5 - offline, and every relative link target exists on disk. A
+    # relative href resolves against the document it sits in (preview/), not
+    # against the repo root.
     literals = [n for n in ("http://", "https://") if n in html_text]
     targets = links(html_text)
     external = [t for t in targets if "://" in t or t.startswith("//")]
+    base_dir = os.path.dirname(OUT_HTML)
     missing = [t for t in targets
                if t not in external and not t.startswith("#")
-               and not os.path.exists(os.path.join(ROOT, t.split("#")[0]))]
+               and not os.path.exists(os.path.join(base_dir, t.split("#")[0]))]
     ok("AC-LST5", have and not literals and not missing,
        "hrefs=%d external=%d missing=%d" % (len(targets), len(external), len(missing)))
 

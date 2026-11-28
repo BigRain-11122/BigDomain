@@ -24,6 +24,7 @@ import io
 import json
 import os
 import re
+import subprocess
 import sys
 import tempfile
 
@@ -42,6 +43,7 @@ EXPECTED_CRITERIA = 6
 MODULE = os.path.join(BASE, "evidence_name_text_coverage.py")
 PATTERNS_PATH = os.path.join(SANDBOX, "suite_matrix_patterns.json")
 DOC = os.path.join(REPO, "docs", "sandbox-suite-matrix.md")
+RECONCILE = os.path.join(BASE, "suite_matrix_reconcile.py")
 RUNNER = os.path.join(SANDBOX, "reconcile_all.py")
 PLR_MODULE = os.path.join(BASE, "patterns_label_readability.py")
 WIRED_LABEL = '"os-evidence-name-text-coverage",'
@@ -91,6 +93,13 @@ def call_main(argv):
     return code, buffer.getvalue()
 
 
+def gate_check():
+    """AC-EVNM3R: the owned doc is judged by the gate law, not by --check."""
+    proc = subprocess.run([sys.executable, RECONCILE, "--check"], cwd=REPO,
+                          stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
+    return proc.returncode, proc.stdout.decode("utf-8", "replace")
+
+
 def ac_evnm1():
     """The refusal IS the shipped law, asked at CALL time, code carried."""
     real = PLR.gate
@@ -137,10 +146,16 @@ def ac_evnm2():
     try:
         try:
             SM.render(patterns(), doctored, {}, None, "evnm-stamp")
-            code, out = call_main(["--evidence", doctored])
+            code, out = call_main(["--evidence", doctored,
+                                   "--out", os.path.join(
+                                       os.path.dirname(doctored), "out.html")])
         except EVNM.EvidenceNameRefused as exc:
             refused = exc
-            code, out = call_main(["--evidence", doctored])
+            # AC-EVNM2R: the owned doc refuses a write at rc=3 before any
+            # name is read, so the name guard is asked at a private --out.
+            code, out = call_main(["--evidence", doctored,
+                                   "--out", os.path.join(
+                                       os.path.dirname(doctored), "out.html")])
     finally:
         pass
     ok = check(refused is not None,
@@ -186,9 +201,10 @@ def ac_evnm3():
     ok = check(rendered == text,
                "AC-EVNM3 a clean tree renders byte-identically to the "
                "committed doc (%d bytes)" % len(text.encode("utf-8")))
-    code, out = call_main(["--check"])
-    ok = check(code == 0,
-               "AC-EVNM3 --check keeps its today reading (rc=%r)" % (code,)) \
+    code, out = gate_check()
+    ok = check(code == 0 and "DOC-CURRENT" in out,
+               "AC-EVNM3R the gate law keeps its today reading (rc=%r)"
+               % (code,)) \
         and ok
     return ok
 

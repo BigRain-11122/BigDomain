@@ -1,7 +1,7 @@
 {
   "ceo_face": {
-    "board_pages_skipped": ["preview/face-sweep.html (8877B)", "preview/battery-shard-report.html (61398B)"],
-    "current": "2026-11-28 R3658 PRODUCT: the CEO battery page grades six more lines in one pass. Each leg was measured green standalone BEFORE any row existed (watermark 8 suites / 50 criteria in 74.8s, frontdoor 7/45 in 94.0s, civic 5/34 in 1.1s, panel 3/46 in 44.4s, liveroom 3/25 in 0.7s, minors 3/96 in 10.9s, all rc=0 with zero red and zero unchecked), the criteria were pinned in src/os/backlog.md first, and six FAMILIES rows plus one comment were then added. The shipped writer ran behind a 20s beat driver for 840s and landed 22 families: selected=275, criteria=2361, uncovered=574, cover 32.4 percent, verdict PASS, every family rc=0, json 75746B and html 61398B, with the export face re-derived in the same pass (stamp 2026-11-28T20:20:06).",
+    "board_pages_skipped": ["preview/face-sweep.html (8877B)", "preview/battery-shard-report.html (83336B)"],
+    "current": "2026-11-28 R3659 MEASURED, read-only first: the ten candidate legs were costed and graded before any product source byte moved, and the criteria were pinned in src/os/backlog.md first. Seven came back green at first reading - os-seller 16 suites / 96 criteria in 7.6s, os-buyer 10/60 in 5.1s, os-followup 8/48 in 45.3s, os-review 8/48 in 7.2s, os-residue 9/54 in 11.3s, ledger-proposal 8/61 in 2.0s and ledger-datasub 7/50 in 2.1s - and three came back red: os-evidence 16/99 with two reds, os-stamp 8/48 with two reds and os-lobby 7/48 with one red. Together the ten are 97 suites / 612 criteria.",
     "do": "2026-11-25 R3456 PRODUCT: the answer-revision question now has a door - api_answer_history (live with AC-AMAW1..8 and its own suite on disk) had zero readers across tools/, preview/ and src/os, so 'which answer was rewritten, what did it say before, what does it say now and how often did it change' could only be read by calling the sandbox from a shell - while api_seller_answers and api_listing_qna publish only the CURRENT wording.",
     "last_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-28 commit]",
     "latest_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-28 commit]",
@@ -9,12 +9,12 @@
     "latest_artifact_note": "newest artifact this window is EVIDENCE, not a product page: qa/round-R3654.log (3036B, 2026-11-28, sha256 1afb21b5862a)",
     "latest_evidence": "qa/round-R3654.log (3036B, 2026-11-28, sha256 1afb21b5862a)",
     "newest_pair_on_disk_is_board": true,
-    "next_milestone": "[R3659] next window (<=48h): (0) **carrier**: `python src/os/state_fold_run.py --check` and `python src/os/logs_toolkit.py append --check` first; the carrier now reads 54286/78500 (margin 24214), so no fold is owed, and one append per round with `--round R#### --line ...` (tmp/append_R3658.py is the ASCII driver; the tool takes no stdin). **Never pipe the beat driver through Select-Object**: that buffers the beats, the 5-minute silence gate kills the writer, and the page lands zero bytes - R3658 paid that once, as R3653 and R3654 each did. (1) **benchmarks refresh due 2026-12-01** (benchmarks_refreshed=2026-11-24): the next window on or after that date opens with the refresh round (P-2026-09-24-56). (2) **S4U still not landed**: BigDomain-OSLoop Principal.LogonType=Interactive; lawful fix = elevated session running src/os/register_loop_task.ps1, read back must be S4U. (3) **next pullable, measured this window**: the page reads 275/849 (32.4%) with **574 suites / 5180 criteria uncovered**, and the uncovered population is `os` 333 (3164) + `ledger` 217 (1735) + a 24-suite tail (truncated)",
-    "next_milestone_due": "2026-11-30T20:28:15+08:00",
-    "updated_at": "2026-11-28T20:28:15+08:00",
+    "next_milestone": "[R3660] next window (<=48h): (0) **carrier**: `python src/os/state_fold_run.py --check` and `python src/os/logs_toolkit.py append --check` first; the carrier now reads 61524/78500 (margin 16976), so one round of this size fits and two cross it - take WHOLE rounds only. One append per round with `--round R####` and `--line` flags (tmp/append_R3659.py is the ASCII driver; the tool takes no stdin). **Never pipe the beat driver through Select-Object**: that buffers the beats, the 5-minute silence gate kills the writer, and the page lands zero bytes. (1) **benchmarks refresh due 2026-12-01** (benchmarks_refreshed=2026-11-24): the next window on or after that date opens with the refresh round (P-2026-09-24-56). (2) **S4U still not landed**: BigDomain-OSLoop Principal.LogonType=Interactive (truncated)",
+    "next_milestone_due": "2026-11-30T21:07:39+08:00",
+    "updated_at": "2026-11-28T21:07:39+08:00",
     "heartbeat": {
-      "tick": 3658,
-      "state_tick": 3658,
+      "tick": 3659,
+      "state_tick": 3659,
       "lag": 0,
       "verdict": "PASS",
       "reason": "fresh"
@@ -35,8 +35,8 @@
       "criteria_claims": 0
     }
   },
-  "current": "2026-11-28 R3658 PRODUCT: the CEO battery page grades six more lines in one pass. Each leg was measured green standalone BEFORE any row existed (watermark 8 suites / 50 criteria in 74.8s, frontdoor 7/45 in 94.0s, civic 5/34 in 1.1s, panel 3/46 in 44.4s, liveroom 3/25 in 0.7s, minors 3/96 in 10.9s, all rc=0 with zero red and zero unchecked), the criteria were pinned in src/os/backlog.md first, and six FAMILIES rows plus one comment were then added. The shipped writer ran behind a 20s beat driver for 840s and landed 22 families: selected=275, criteria=2361, uncovered=574, cover 32.4 percent, verdict PASS, every family rc=0, json 75746B and html 61398B, with the export face re-derived in the same pass (stamp 2026-11-28T20:20:06).",
-  "claims": {"claimed": 18, "captured": 2, "contradicted": 0, "uncaptured": 16, "historic": 0, "rows": 106, "present": true, "census_ts": "2026-11-28T20:28:15+08:00"},
+  "current": "2026-11-28 R3659 MEASURED, read-only first: the ten candidate legs were costed and graded before any product source byte moved, and the criteria were pinned in src/os/backlog.md first. Seven came back green at first reading - os-seller 16 suites / 96 criteria in 7.6s, os-buyer 10/60 in 5.1s, os-followup 8/48 in 45.3s, os-review 8/48 in 7.2s, os-residue 9/54 in 11.3s, ledger-proposal 8/61 in 2.0s and ledger-datasub 7/50 in 2.1s - and three came back red: os-evidence 16/99 with two reds, os-stamp 8/48 with two reds and os-lobby 7/48 with one red. Together the ten are 97 suites / 612 criteria.",
+  "claims": {"claimed": 18, "captured": 2, "contradicted": 0, "uncaptured": 16, "historic": 0, "rows": 106, "present": true, "census_ts": "2026-11-28T21:07:39+08:00"},
   "chain": {"present": true, "rows": 106, "broken": 5, "path": "state/qa_replacements.jsonl", "partial": 5, "declared": 1, "unexplained": 0, "adjudication": "OK", "landed_ok": 6, "landed_missing": 0, "rewritten": 0, "excused": 1},
   "depts": [
     {
@@ -65,11 +65,11 @@
       "t": "复用 docs/research/ 调研面正名扩权（X068·零新编制零新循环零新台账）；席位=宿主 OSLoop 常驻执行体兼任（一人多岗·L0 承载）；台账=docs/research/ R-件编目 12 件（README=编目面）；节律=周轮前沿扫描寄宿 OSLoop 认领步+scan_five_still 条件项；职能三件套=即 hot 即报 24h+统计面板复用 status-export/global-benchmarks（M5 直读）+P-65 应用表挂承接；首件接产=U231 块面件（R318·总规 v1.1 收口 ≤09-28 12:00）"
     }
   ],
-  "do": "2026-11-28 R3658 PRODUCT: the CEO battery page grades six more lines in one pass. Each leg was measured green standalone BEFORE any row existed (watermark 8 suites / 50 criteria in 74.8s, frontdoor 7/45 in 94.0s, civic 5/34 in 1.1s, panel 3/46 in 44.4s, liveroom 3/25 in 0.7s, minors 3/96 in 10.9s, all rc=0 with zero red and zero unchecked), the criteria were pinned in src/os/backlog.md first, and six FAMILIES rows plus one comment were then added. The shipped writer ran behind a 20s beat driver for 840s and landed 22 families: selected=275, criteria=2361, uncovered=574, cover 32.4 percent, verdict PASS, every family rc=0, json 75746B and html 61398B, with the export face re-derived in the same pass (stamp 2026-11-28T20:20:06).",
-  "export_ts": "2026-11-28T20:28:15+08:00",
+  "do": "2026-11-28 R3659 MEASURED, read-only first: the ten candidate legs were costed and graded before any product source byte moved, and the criteria were pinned in src/os/backlog.md first. Seven came back green at first reading - os-seller 16 suites / 96 criteria in 7.6s, os-buyer 10/60 in 5.1s, os-followup 8/48 in 45.3s, os-review 8/48 in 7.2s, os-residue 9/54 in 11.3s, ledger-proposal 8/61 in 2.0s and ledger-datasub 7/50 in 2.1s - and three came back red: os-evidence 16/99 with two reds, os-stamp 8/48 with two reds and os-lobby 7/48 with one red. Together the ten are 97 suites / 612 criteria.",
+  "export_ts": "2026-11-28T21:07:39+08:00",
   "latest_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-28 commit]",
   "latest_evidence": "qa/round-R3654.log (3036B, 2026-11-28, sha256 1afb21b5862a)",
-  "next_milestone": "[R3659] next window (<=48h): (0) **carrier**: `python src/os/state_fold_run.py --check` and `python src/os/logs_toolkit.py append --check` first; the carrier now reads 54286/78500 (margin 24214), so no fold is owed, and one append per round with `--round R#### --line ...` (tmp/append_R3658.py is the ASCII driver; the tool takes no stdin). **Never pipe the beat driver through Select-Object**: that buffers the beats, the 5-minute silence gate kills the writer, and the page lands zero bytes - R3658 paid that once, as R3653 and R3654 each did. (1) **benchmarks refresh due 2026-12-01** (benchmarks_refreshed=2026-11-24): the next window on or after that date opens with the refresh round (P-2026-09-24-56). (2) **S4U still not landed**: BigDomain-OSLoop Principal.LogonType=Interactive; lawful fix = elevated session running src/os/register_loop_task.ps1, read back must be S4U. (3) **next pullable, measured this window**: the page reads 275/849 (32.4%) with **574 suites / 5180 criteria uncovered**, and the uncovered population is `os` 333 (3164) + `ledger` 217 (1735) + a 24-suite tail (truncated)",
+  "next_milestone": "[R3660] next window (<=48h): (0) **carrier**: `python src/os/state_fold_run.py --check` and `python src/os/logs_toolkit.py append --check` first; the carrier now reads 61524/78500 (margin 16976), so one round of this size fits and two cross it - take WHOLE rounds only. One append per round with `--round R####` and `--line` flags (tmp/append_R3659.py is the ASCII driver; the tool takes no stdin). **Never pipe the beat driver through Select-Object**: that buffers the beats, the 5-minute silence gate kills the writer, and the page lands zero bytes. (1) **benchmarks refresh due 2026-12-01** (benchmarks_refreshed=2026-11-24): the next window on or after that date opens with the refresh round (P-2026-09-24-56). (2) **S4U still not landed**: BigDomain-OSLoop Principal.LogonType=Interactive (truncated)",
   "outs": [
     "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-28 commit]",
     "preview/ugc-gate-report.html (28799B) + preview/ugc-gate-report.json (20170B) [2026-11-28 commit] (halves differ: html [2026-11-28 commit] + json [2026-11-27 commit]; later=html)",
@@ -211,19 +211,19 @@
     "shortfall_total": 15,
     "verdict": "FLOOR-DEBT"
   },
-  "results": [["3658", "OSLoop 执行 tick"]],
+  "results": [["3659", "OSLoop 执行 tick"]],
   "results_archive": {
     "bytes": 336680,
     "count": 179,
     "path": "logs/status-export-legacy-2026-11.json",
     "sha256": "f69438b333bfdcbfdfdb15a0416cd84cae18fb5f4b7d5b1f4048e7489b62f8e7"
   },
-  "self_drive": {"window": "2026-11-22..2026-11-28", "window_days": 7, "log_lines_in_window": 59, "idle_fast_mention_lines": 0, "no_pullable_mention_lines": 0, "substantive_non_idle_mention_lines": 50, "proposals_total": 11, "proposals_open": 9, "queue_main_open": 6, "queue_tech_open": 5, "queue_explore_open": 1},
-  "state_bytes": 54286,
-  "next_milestone_due": "2026-11-30T20:28:15+08:00",
+  "self_drive": {"window": "2026-11-22..2026-11-28", "window_days": 7, "log_lines_in_window": 67, "idle_fast_mention_lines": 0, "no_pullable_mention_lines": 0, "substantive_non_idle_mention_lines": 57, "proposals_total": 11, "proposals_open": 9, "queue_main_open": 6, "queue_tech_open": 5, "queue_explore_open": 1},
+  "state_bytes": 61524,
+  "next_milestone_due": "2026-11-30T21:07:39+08:00",
   "heartbeat": {
-    "tick": 3658,
-    "state_tick": 3658,
+    "tick": 3659,
+    "state_tick": 3659,
     "lag": 0,
     "verdict": "PASS",
     "reason": "fresh"

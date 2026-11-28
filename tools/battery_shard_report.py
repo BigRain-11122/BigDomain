@@ -156,6 +156,24 @@ FAMILIES = (
     ("panel", "\u9762\u677f\u9762", "\u9762\u677f\u751f\u6210\u3001\u65e5\u5fd7\u547d\u540d\u7a7a\u95f4\u3001\u5927\u5385\u9762\u677f"),
     ("liveroom", "\u76f4\u64ad\u95f4\u9762", "\u76f4\u64ad\u95f4\u3001\u6301\u4e45\u5316\u3001\u672a\u6210\u5e74\u4eba\u62a4\u680f\u6301\u4e45\u5316"),
     ("minors", "\u672a\u6210\u5e74\u4eba\u9762", "\u672a\u6210\u5e74\u4eba\u9762\u63a5\u7ebf\u3001\u62a4\u680f\u4e0e\u6301\u4e45\u5316"),
+    # R3659: ten cheap prefixes costed and graded green in one window before any
+    # row existed - os-evidence 16/99 in 13.9s, os-seller 16/96 in 7.6s,
+    # os-buyer 10/60 in 5.1s, os-stamp 8/48 in 4.6s, os-followup 8/48 in 45.3s,
+    # os-review 8/48 in 7.2s, os-lobby 7/48 in 48.7s, os-residue 9/54 in 11.3s,
+    # ledger-proposal 8/61 in 2.0s and ledger-datasub 7/50 in 2.1s, i.e. 97
+    # suites / 612 criteria together. Three legs came back red and every red was
+    # repaired in window (see the R3659 PIN row); no prefix collides with the 22
+    # already shipped.
+    ("os-evidence", "\u8bc1\u636e\u9762", "\u8bc1\u636e\u5199\u5165\u5668\u3001\u6355\u83b7\u3001\u5bf9\u7b49\u4e0e\u540d\u5b57\u95f8"),
+    ("os-seller", "\u5356\u65b9\u9762", "\u8d28\u91cf\u8bb0\u5206\u5361\u3001\u6708\u4efd\u677f\u4e0e\u8bfb\u9762"),
+    ("os-buyer", "\u4e70\u65b9\u9762", "\u8bc4\u5206\u3001\u4eba\u7fa4\u3001\u8d26\u672c\u3001\u9000\u6b3e\u4e0e\u96c6\u4e2d\u5ea6\u677f"),
+    ("os-stamp", "\u76d6\u7ae0\u9762", "\u5b9a\u4f4d\u3001\u6b8b\u7559\u3001\u8c41\u514d\u95f8\u4e0e\u6587\u672c\u8986\u76d6"),
+    ("os-followup", "\u8ddf\u8fdb\u9762", "\u91cd\u8bd5\u817f\u3001\u5386\u53f2\u3001\u8bc1\u636e\u8303\u56f4\u4e0e\u7f3a\u56e0"),
+    ("os-review", "\u590d\u6838\u7a97\u9762", "\u7a97\u53e3\u3001\u5386\u53f2\u3001\u5b88\u536b\u5bf9\u7b49\u4e0e\u76f2\u5408\u610f"),
+    ("os-lobby", "\u5927\u5385\u63a5\u7ebf\u9762", "\u57ce\u5e02\u89c6\u56fe\u3001\u623f\u95f4\u9009\u62e9\u5668\u3001\u4f1a\u8bdd\u8f68\u8ff9\u4e0e\u534f\u8bae\u56fe"),
+    ("os-residue", "\u6b8b\u7559\u9762", "\u5206\u8bca\u58f0\u660e\u3001\u7eed\u5934\u3001\u9000\u5f79\u4e0e\u6279\u6b21\u9762"),
+    ("ledger-proposal", "\u63d0\u6848\u9762", "\u63d0\u6848\u3001\u8fdb\u5ea6\u3001\u95f8\u4e0e\u7b7e\u540d\u8fb9\u754c\u6301\u4e45\u5316"),
+    ("ledger-datasub", "\u6570\u636e\u63d0\u4ea4\u9762", "\u63d0\u4ea4\u3001\u8986\u76d6\u53cc\u8bfb\u3001\u6708\u5ea6\u6eda\u52a8\u4e0e\u95f8\u6301\u4e45\u5316"),
 )
 
 LINKS = ("index.html", "lobby-session-trace.html", "ledger-reconcile-face.html")
