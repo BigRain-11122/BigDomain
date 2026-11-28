@@ -727,7 +727,8 @@ def main():
         with open(os.path.join(order_preview, name), "wb") as fh:
             fh.write(b"x\n")
     keep_order = (bsr.FAMILIES, bsr.run_family, bsr.PREVIEW, bsr.OUT_JSON,
-                  bsr.OUT_HTML, bsr.refresh_export_face)
+                  bsr.OUT_HTML, bsr.refresh_export_face,
+                  bsr.refresh_entry_pages)
     bsr.PREVIEW = order_preview
     bsr.OUT_JSON = os.path.join(order_preview, "battery-shard-report.json")
     bsr.OUT_HTML = os.path.join(order_preview, "battery-shard-report.html")
@@ -747,8 +748,15 @@ def main():
         return (True, "", {"stamp": "S", "latest": "L", "bytes": 1,
                            "gate": "CURRENT"})
 
+    def rec_entry():
+        events.append(("entry", "-",
+                       os.path.exists(bsr.OUT_JSON)
+                       and os.path.exists(bsr.OUT_HTML)))
+        return (True, "", {})
+
     bsr.run_family = rec_family
     bsr.refresh_export_face = rec_face
+    bsr.refresh_entry_pages = rec_entry
     try:
         buf = io.StringIO()
         with contextlib.redirect_stdout(buf):
@@ -756,18 +764,24 @@ def main():
         kinds = [e[0] for e in events]
     finally:
         (bsr.FAMILIES, bsr.run_family, bsr.PREVIEW, bsr.OUT_JSON,
-         bsr.OUT_HTML, bsr.refresh_export_face) = keep_order
-    order_ok = (kinds == ["face", "family", "family", "face"]
+         bsr.OUT_HTML, bsr.refresh_export_face,
+         bsr.refresh_entry_pages) = keep_order
+    # AC-BSRW1 pins the face/family relation; the entry kind is graded by
+    # AC-BSEO1 below, so this arm reads the two kinds it pinned and neither
+    # relaxes its own order nor borrows the new one.
+    kinds_pinned = [k for k in kinds if k in ("face", "family")]
+    order_ok = (kinds_pinned == ["face", "family", "family", "face"]
                 and rc_order == 0)
-    no_early_family = bool(kinds) and kinds[0] == "face"
+    no_early_family = bool(kinds_pinned) and kinds_pinned[0] == "face"
     ok("AC-BSRW1", order_ok and no_early_family,
        "order=%s rc=%d first=%s"
-       % ("->".join(kinds), rc_order, kinds[0] if kinds else "NONE"))
+       % ("->".join(kinds), rc_order,
+          kinds_pinned[0] if kinds_pinned else "NONE"))
 
     # AC-BSRW3 - the second face call sees BOTH halves on disk while the first
     # one saw neither, so the post-apply kept its R3524 meaning.
-    halves_ok = (len(events) == 4 and events[0][2] is False
-                 and events[3][2] is True)
+    halves_ok = (len(events) == 5 and events[0][2] is False
+                 and events[4][2] is True)
     ordered_landed = (
         os.path.exists(os.path.join(order_preview,
                                     "battery-shard-report.json"))
@@ -776,7 +790,7 @@ def main():
     ok("AC-BSRW3", halves_ok and ordered_landed,
        "pre_halves=%s post_halves=%s landed=%s"
        % (events[0][2] if events else "NONE",
-          events[3][2] if len(events) == 4 else "NONE", ordered_landed))
+          events[4][2] if len(events) == 5 else "NONE", ordered_landed))
 
     # AC-BSRW2 - a refused pre-apply is named, spends ZERO families and leaves
     # zero page bytes: the refusal is bought before the 500s, not after it.
@@ -784,7 +798,8 @@ def main():
     refusal_preview = os.path.join(refusal_world, "preview")
     os.makedirs(refusal_preview)
     keep_ref = (bsr.FAMILIES, bsr.run_family, bsr.PREVIEW, bsr.OUT_JSON,
-                bsr.OUT_HTML, bsr.refresh_export_face)
+                bsr.OUT_HTML, bsr.refresh_export_face,
+                bsr.refresh_entry_pages)
     bsr.PREVIEW = refusal_preview
     bsr.OUT_JSON = os.path.join(refusal_preview, "battery-shard-report.json")
     bsr.OUT_HTML = os.path.join(refusal_preview, "battery-shard-report.html")
@@ -793,6 +808,7 @@ def main():
     bsr.run_family = lambda prefix: spent.append(prefix)
     bsr.refresh_export_face = lambda: (
         False, "E_BSR_FACE_UNPROVEN ok=False queue=STALE", {})
+    bsr.refresh_entry_pages = lambda: (True, "", {})
     try:
         buf = io.StringIO()
         with contextlib.redirect_stdout(buf):
@@ -801,7 +817,8 @@ def main():
         pre_files = sorted(os.listdir(refusal_preview))
     finally:
         (bsr.FAMILIES, bsr.run_family, bsr.PREVIEW, bsr.OUT_JSON,
-         bsr.OUT_HTML, bsr.refresh_export_face) = keep_ref
+         bsr.OUT_HTML, bsr.refresh_export_face,
+         bsr.refresh_entry_pages) = keep_ref
     ok("AC-BSRW2",
        rc_pre == 2 and not spent and pre_files == []
        and "E_BSR_FACE_PRE_REFUSED" in pre_out,
@@ -811,16 +828,118 @@ def main():
     shutil.rmtree(order_world, ignore_errors=True)
     shutil.rmtree(refusal_world, ignore_errors=True)
 
+    # AC-BSEO1..AC-BSEO4 (R3662): the export-derived entry pages are
+    # re-rendered BETWEEN the export pre-apply and the first family, in the
+    # shipped order, and a refusing writer is named before a family is spent.
+    entry_world = tempfile.mkdtemp(prefix="bsr_entry_")
+    entry_preview = os.path.join(entry_world, "preview")
+    os.makedirs(entry_preview)
+    keep_entry = (bsr.FAMILIES, bsr.run_family, bsr.PREVIEW, bsr.OUT_JSON,
+                  bsr.OUT_HTML, bsr.refresh_export_face,
+                  bsr.refresh_entry_pages)
+    bsr.PREVIEW = entry_preview
+    bsr.OUT_JSON = os.path.join(entry_preview, "battery-shard-report.json")
+    bsr.OUT_HTML = os.path.join(entry_preview, "battery-shard-report.html")
+    bsr.FAMILIES = (("pa-", "fam-a", "a"),)
+    seq = []
+    bsr.run_family = lambda prefix: (
+        seq.append("family")
+        or (0, stream(700, 5000, GREEN_ROWS, (0, 2, 2, 1.0))))
+    bsr.refresh_export_face = lambda: (
+        seq.append("face")
+        or (True, "", {"stamp": "S", "latest": "L", "bytes": 1,
+                       "gate": "CURRENT"}))
+    bsr.refresh_entry_pages = lambda: (seq.append("entry") or (True, "", {}))
+    try:
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            rc_entry = bsr.main(["battery_shard_report.py"])
+        entry_out = buf.getvalue()
+    finally:
+        (bsr.FAMILIES, bsr.run_family, bsr.PREVIEW, bsr.OUT_JSON,
+         bsr.OUT_HTML, bsr.refresh_export_face,
+         bsr.refresh_entry_pages) = keep_entry
+    ok("AC-BSEO1",
+       seq == ["face", "entry", "family", "face"] and rc_entry == 0
+       and "BSR entry pages pre=RENDERED" in entry_out,
+       "seq=%s rc=%d announced=%s"
+       % ("->".join(seq), rc_entry,
+          "BSR entry pages pre=RENDERED" in entry_out))
+
+    # AC-BSEO2 - the shipped order and the shipped flags, read off a fake
+    # runner's argv; a --check here would be a second judge and is refused.
+    calls = []
+
+    def entry_recorder(script, argv):
+        calls.append((os.path.basename(script), list(argv)))
+        return (0, "")
+
+    ok2, note2, _ = bsr.refresh_entry_pages(runner=entry_recorder)
+    want_calls = [("deliverable_index.py", ["--write"]),
+                  ("first_yuan_chain.py", [])]
+    ok("AC-BSEO2", ok2 and calls == want_calls,
+       "calls=%s note=%s" % (calls, note2 or "-"))
+
+    # AC-BSEO3 - a refusal is named, spends ZERO families and leaves zero page
+    # bytes: the bargain the pre-apply strikes is the bargain this keeps.
+    refuse_world = tempfile.mkdtemp(prefix="bsr_entry_ref_")
+    refuse_preview = os.path.join(refuse_world, "preview")
+    os.makedirs(refuse_preview)
+    keep_r2 = (bsr.FAMILIES, bsr.run_family, bsr.PREVIEW, bsr.OUT_JSON,
+               bsr.OUT_HTML, bsr.refresh_export_face,
+               bsr.refresh_entry_pages)
+    bsr.PREVIEW = refuse_preview
+    bsr.OUT_JSON = os.path.join(refuse_preview, "battery-shard-report.json")
+    bsr.OUT_HTML = os.path.join(refuse_preview, "battery-shard-report.html")
+    bsr.FAMILIES = (("pa-", "fam-a", "a"),)
+    spent2 = []
+    bsr.run_family = lambda prefix: spent2.append(prefix)
+    bsr.refresh_export_face = lambda: (
+        True, "", {"stamp": "S", "latest": "L", "bytes": 1, "gate": "CURRENT"})
+    bsr.refresh_entry_pages = lambda: (
+        False, "E_BSR_ENTRY_REFUSED entry-index rc=2: boom", {})
+    try:
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            rc_r2 = bsr.main(["battery_shard_report.py"])
+        r2_out = buf.getvalue()
+        r2_files = sorted(os.listdir(refuse_preview))
+    finally:
+        (bsr.FAMILIES, bsr.run_family, bsr.PREVIEW, bsr.OUT_JSON,
+         bsr.OUT_HTML, bsr.refresh_export_face,
+         bsr.refresh_entry_pages) = keep_r2
+    ok("AC-BSEO3",
+       rc_r2 == 2 and not spent2 and r2_files == []
+       and "E_BSR_ENTRY_PRE_REFUSED" in r2_out,
+       "rc=%d families=%d files=%d named=%s"
+       % (rc_r2, len(spent2), len(r2_files),
+          "E_BSR_ENTRY_PRE_REFUSED" in r2_out))
+
+    # AC-BSEO4 - the two pages refreshed here are the two the closeout gate
+    # actually grades, so a third entry page appearing upstream reddens HERE
+    # instead of landing a pass that never refreshed it.
+    gate_src = read_text(os.path.join(ROOT, "tools", "closeout_gate.py"))
+    gate_scripts = re.findall(
+        r'ENTRY_PAGES\s*=\s*\(\((.*?)\)\)', gate_src, re.S)
+    named = re.findall(r'"([a-z_]+\.py)"', gate_scripts[0]) if gate_scripts else []
+    ours = [s for _n, s, _a in bsr.ENTRY_WRITERS]
+    no_check = all("--check" not in a for _n, _s, a in bsr.ENTRY_WRITERS)
+    ok("AC-BSEO4", bool(named) and named == ours and no_check,
+       "gate=%s ours=%s no_check=%s" % (named, ours, no_check))
+    shutil.rmtree(entry_world, ignore_errors=True)
+    shutil.rmtree(refuse_world, ignore_errors=True)
+
     # AC-BSRU4 - zero regression, and the registry declares the arm count the
-    # suite really runs (14 before this pin, 18 after it, 21 with R3651).
-    prior_green = (len(CHECKS) == 20 and not FAILS)
+    # suite really runs (14 before this pin, 18 after it, 21 with R3651, 25
+    # with R3662).
+    prior_green = (len(CHECKS) == 24 and not FAILS)
     row = re.search(
         r'"os-battery-shard-report",\s*'
         r'os\.path\.join\("\.\.", "os", "test_battery_shard_report\.py"\),'
         r'\s*(\d+)\)', read_text(REGISTRY))
     declared = int(row.group(1)) if row else -1
-    ok("AC-BSRU4", prior_green and declared == 21,
-       "prior_green=%s prior_arms=%d declared=%d want=21"
+    ok("AC-BSRU4", prior_green and declared == 25,
+       "prior_green=%s prior_arms=%d declared=%d want=25"
        % (prior_green, len(CHECKS), declared))
 
     total = len(CHECKS)

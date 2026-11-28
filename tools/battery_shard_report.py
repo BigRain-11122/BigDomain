@@ -81,6 +81,49 @@ def refresh_export_face():
                       "latest": (derived or {}).get("latest")}
 
 
+# The two export-derived entry pages, in the shipped converging order and with
+# the shipped flags.  deliverable_index first (it re-applies the export face
+# itself), then the chain bare render, then each writer's own --check is still
+# the only judge - this module parses nothing about them.
+ENTRY_WRITERS = (("entry-index", "deliverable_index.py", ["--write"]),
+                 ("entry-first-yuan-chain", "first_yuan_chain.py", []))
+
+
+def run_entry_writer(script, argv):
+    cmd = [sys.executable, script] + list(argv)
+    proc = subprocess.run(cmd, cwd=ROOT, stdout=subprocess.PIPE,
+                          stderr=subprocess.STDOUT)
+    return (proc.returncode,
+            proc.stdout.decode("utf-8", "replace").replace("\r\n", "\n"))
+
+
+def refresh_entry_pages(runner=None):
+    """AC-BSEO1..AC-BSEO3 (R3662): the entry pages are re-rendered BETWEEN the
+    export pre-apply and the first family.
+
+    Measured at R3661: `refresh_export_face()` runs before `measure()` (R3651)
+    so the families grade a fresh export face - but the two pages DERIVED from
+    that face (`deliverable_index`, `first_yuan_chain`) were left at the
+    previous round's render, and the closeout family asks them through
+    `closeout_gate.check_entry_pages()`.  A pass that changed anything the
+    entry pages quote therefore landed RED on that family and needed a second
+    pass: the first pass of R3661 read 4/8 and with the ring converged the
+    same family read 8/8.
+
+    The repair is one call site, not a second law: the two shipped writers run
+    in their shipped order, and a refusal is named and cheap (it spends zero
+    families, which is the point of running it before them).
+    """
+    run = runner or run_entry_writer
+    for name, script, argv in ENTRY_WRITERS:
+        rc, out = run(os.path.join(HERE, script), argv)
+        if rc != 0:
+            tail = [l for l in (out or "").splitlines() if l.strip()][-1:]
+            return (False, "E_BSR_ENTRY_REFUSED %s rc=%s: %s"
+                    % (name, rc, (tail[0] if tail else "")[:300]), {})
+    return True, "", {}
+
+
 def live_round():
     """The round this page is rendered in, read from the state tick (R3355).
 
@@ -640,6 +683,16 @@ def main(argv):
             return 2
         print("BSR face pre=WRITTEN stamp=%s latest=%s bytes=%s"
               % (face.get("stamp"), face.get("latest"), face.get("bytes")))
+        # AC-BSEO1/AC-BSEO2 (R3662): the export pre-apply above makes the two
+        # pages derived from that face stale, so they are re-rendered HERE -
+        # after the face, before the first family. Their refusal is named and
+        # costs zero families, the same bargain the pre-apply itself strikes.
+        entry_ok, entry_note, _entry = refresh_entry_pages()
+        if not entry_ok:
+            print("E_BSR_ENTRY_PRE_REFUSED %s" % entry_note)
+            return 2
+        print("BSR entry pages pre=RENDERED %s"
+              % ",".join(name for name, _s, _a in ENTRY_WRITERS))
         payload = measure()
         html_text = render_html(payload)
         write_atomic(OUT_JSON, dumps(payload))
