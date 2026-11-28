@@ -213,10 +213,21 @@ def ac_pnlt3():
                % (SM.rel(DOC), len(fresh.encode("utf-8")))) and ok
     ok = check(PNLT.reading(base)["publishable"] is True,
                "AC-PNLT3 the shipped document reads publishable") and ok
-    clean = call_main(["--check", "--out", DOC, "--evidence", evidence()])
+    # R3675: the live document's judge face belongs to the gate law (R3148/
+    # R3149), so the check face is asked on an own copy of the same bytes; the
+    # doc-owned refusal is asserted too so that law keeps a witness here.
+    own = os.path.join(tempfile.mkdtemp(prefix="pnlt-check-"),
+                       "doc-check-own.md")
+    with open(own, "w", encoding="utf-8", newline="\n") as handle:
+        handle.write(current)
+    clean = call_main(["--check", "--out", own, "--evidence", evidence()])
     ok = check(clean[0] == 0 and "PASS check" in clean[1],
                "AC-PNLT3 --check keeps its today reading on the clean tree "
                "(exit %d)" % clean[0]) and ok
+    owned = call_main(["--check", "--out", DOC, "--evidence", evidence()])
+    ok = check(owned[0] == 5 and "E_SMX_CHECK_DOC_OWNED" in owned[1],
+               "AC-PNLT3 the doc-owned path is judged by the gate law "
+               "(exit %d)" % owned[0]) and ok
     return ok
 
 

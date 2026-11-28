@@ -35,6 +35,7 @@ sys.path.insert(0, SANDBOX)
 import artifact_disk_text_readability as ADTR  # noqa: E402
 import patterns_label_readability as PLR  # noqa: E402
 import suite_matrix as SM  # noqa: E402
+import suite_matrix_reconcile as SMR  # noqa: E402
 
 EXPECTED_CRITERIA = 6
 MODULE = os.path.join(BASE, "artifact_disk_text_readability.py")
@@ -105,6 +106,14 @@ def call_main(argv):
     return code, buffer.getvalue()
 
 
+def call_judge(argv):
+    """Ask the gate law that owns the live document, in-process."""
+    buffer = io.StringIO()
+    with contextlib.redirect_stdout(buffer):
+        code = SMR.main(["suite_matrix_reconcile.py"] + argv)
+    return code, buffer.getvalue()
+
+
 def ac_adtr1():
     """The refusal IS the shipped law, asked at CALL time, code carried."""
     real = PLR.gate
@@ -142,6 +151,10 @@ def ac_adtr1():
 def ac_adtr2():
     """A broken registry label refuses publication and writes no byte."""
     doc_before = read_bytes(DOC)
+    # R3675: the live document has one writer (the gate law), so the write
+    # face is asked on an own target.  The refusal must still land before any
+    # byte is opened there, and the artifact must keep every byte it had.
+    target = os.path.join(REPO, "tmp", "adtr-refusal-probe.md")
     real_suites = SM.RA.SUITES
     SM.RA.SUITES = doctored_registry()
     refused = None
@@ -151,7 +164,7 @@ def ac_adtr2():
             SM.render(patterns(), evidence(), {}, None, "adtr-stamp")
         except ADTR.DiskTextRefused as exc:
             refused = exc
-        code, out = call_main(["--evidence", evidence()])
+        code, out = call_main(["--evidence", evidence(), "--out", target])
     finally:
         SM.RA.SUITES = real_suites
     ok = check(refused is not None,
@@ -167,6 +180,9 @@ def ac_adtr2():
     ok = check(code == 4 and "FAIL disk-text" in out,
                "AC-ADTR2 the shipped tool refuses at exit 4 naming disk-text "
                "(rc=%r)" % (code,)) and ok
+    ok = check(not os.path.exists(target),
+               "AC-ADTR2 the refused target is never opened (%r)"
+               % (os.path.relpath(target, REPO),)) and ok
     ok = check(read_bytes(DOC) == doc_before,
                "AC-ADTR2 the artifact keeps every byte it had") and ok
     residue = [name for name in os.listdir(os.path.dirname(DOC))
@@ -193,10 +209,18 @@ def ac_adtr3():
     ok = check(rendered == text,
                "AC-ADTR3 a clean tree renders byte-identically to the "
                "committed doc (%d bytes)" % len(text.encode("utf-8")))
+    # R3675: the judge face of the live document moved to the gate law
+    # (R3148/R3149): this renderer refuses the doc-owned path by name at exit
+    # 5, and the owning judge answers for the committed document.  Both halves
+    # are asked, so a drifted document still reddens this arm.
     code, out = call_main(["--check"])
-    ok = check(code == 0,
-               "AC-ADTR3 --check keeps its today reading (rc=%r)" % (code,)) \
-        and ok
+    ok = check(code == 5 and "E_SMX_CHECK_DOC_OWNED" in out,
+               "AC-ADTR3 this face names the owning judge for the doc-owned "
+               "path (rc=%r)" % (code,)) and ok
+    judge_code, judge_out = call_judge(["--check"])
+    ok = check(judge_code == 0 and "DOC-CURRENT" in judge_out,
+               "AC-ADTR3 the owning judge reads the committed doc current "
+               "(rc=%r)" % (judge_code,)) and ok
     return ok
 
 

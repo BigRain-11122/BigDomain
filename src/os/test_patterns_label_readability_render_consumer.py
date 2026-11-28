@@ -185,15 +185,26 @@ def ac_plrc3():
 
 def ac_plrc4(world):
     """--check keeps today semantics on a clean tree, refuses distinctly on one."""
-    clean = call_main(["--check", "--out", DOC, "--evidence", evidence()])
+    # R3675: the live document's judge face belongs to the gate law (R3148/
+    # R3149), so the check face is asked on an own copy of the same bytes -
+    # a different FILE identity, which is what the ownership law reads.  The
+    # doc-owned refusal is asserted too, so that law keeps a witness here.
+    own = os.path.join(world, "doc-check-own.md")
+    with open(own, "w", encoding="utf-8", newline="\n") as handle:
+        handle.write(read_text(DOC))
+    clean = call_main(["--check", "--out", own, "--evidence", evidence()])
     ok = check(clean[0] == 0 and "PASS check" in clean[1],
                "--check on the clean tree keeps its today reading "
                "(exit %d)" % clean[0])
+    owned = call_main(["--check", "--out", DOC, "--evidence", evidence()])
+    ok = check(owned[0] == 5 and "E_SMX_CHECK_DOC_OWNED" in owned[1],
+               "AC-PLRC4 the doc-owned path is judged by the gate law "
+               "(exit %d)" % owned[0]) and ok
     copy = doctored(os.path.join(world, "patterns-check.json"))
     real = SM.PATTERNS
     SM.PATTERNS = copy
     try:
-        suspect = call_main(["--check", "--out", DOC, "--evidence", evidence()])
+        suspect = call_main(["--check", "--out", own, "--evidence", evidence()])
     finally:
         SM.PATTERNS = real
     ok = check(suspect[0] == 4,

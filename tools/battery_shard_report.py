@@ -421,6 +421,15 @@ FAMILIES = (
     ("bind-site-scan", "\u4f4d\u70b9\u626b\u63cf\u9762", "\u7ed1\u5b9a\u4f4d\u70b9\u3001\u626b\u63cf\u9762\u3001\u53ea\u8bfb"),
     ("dual-track", "\u53cc\u8f68\u9762", "\u53cc\u8f68\u4ef6\u3001\u5bf9\u7167\u9762\u3001\u4e00\u81f4"),
     ("claims-view-parity", "\u5ba3\u79f0\u89c6\u56fe\u4e00\u81f4\u9762", "\u5ba3\u79f0\u6570\u3001\u89c6\u56fe\u9762\u3001\u7b49\u503c"),
+    # R3675: the disk-text face was the one red family left from the R3671
+    # grading and is now green at its birth site - two arms asked a contract
+    # the ownership law (R3148/R3149) had already moved, so they now ask the
+    # write face on an own target and the judge face of its real owner. The
+    # whole patterns readability line was repaired the same way and its three
+    # suites were measured green in 1.8s before these rows existed. Prefix
+    # "os-artifact" and "os-patterns" each overlap no other family prefix.
+    ("os-artifact", "OS \u4ea7\u7269\u9762", "\u76d8\u9762\u6587\u672c\u53ef\u8bfb\u6027\u3001\u6e32\u67d3\u62d2\u7edd\u3001\u96f6\u5b57\u8282\u5199\u5165"),
+    ("os-patterns", "OS \u56fe\u6848\u9762", "\u6807\u7b7e\u4e0e\u975e\u6807\u7b7e\u6587\u672c\u3001\u6e32\u67d3\u6d88\u8d39\u8005\u3001\u53ef\u8bfb\u6027\u62d2\u7edd"),
 )
 LINKS = ("index.html", "lobby-session-trace.html", "ledger-reconcile-face.html")
 
