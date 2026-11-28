@@ -231,6 +231,27 @@ FAMILIES = (
     ("os-state", "\u72b6\u6001\u9762", "\u6298\u53e0\u3001\u6298\u53e0\u8dd1\u3001\u8bfb\u5199\u3001\u8ffd\u52a0\u3001\u5e8f\u53f7\u4e0e\u5f52\u6863"),
     ("os-category", "\u5206\u9875\u9762", "\u9000\u6b3e\u6708\u7a97\u3001\u4ef7\u683c/\u901f\u5ea6/\u5173\u6ce8/\u95ee\u7b54\u6708\u4efd\u677f\u3001\u5386\u53f2\u677f"),
     ("os-closeout", "\u6536\u53e3\u9762", "\u6536\u53e3\u8f66\u3001\u95e8\u9762\u7ec4\u5408\u3001\u8f7d\u4f53\u4e0e\u5bfc\u51fa\u5bf9\u7b49"),
+    # R3664: twelve cheap ledger sub-prefixes costed and graded green in one
+    # window before any row existed - settlement 2/14 in 0.4s, clawback 2/15
+    # in 1.6s, effects 2/14, reports 2/14, coverageboard 2/14, companion
+    # 2/14, devshare 2/14 in 1.0s, identity 2/14, incentive 2/14, metered
+    # 2/14, venue 2/14 and props 2/14, i.e. 24 suites / 169 criteria together.
+    # ledger-props is the near miss worth naming: it shares six characters
+    # with the shipped ledger-proposal but neither string contains the other,
+    # so the match sets stay disjoint. ledger-showcaseview is deliberately NOT
+    # taken: the shipped ledger-showcase prefix would swallow its suites.
+    ("ledger-settlement", "\u7ed3\u7b97\u9762", "\u7ed3\u7b97\u6279\u6b21\u3001\u51c0\u989d\u3001\u6279\u91cf\u843d\u8d26"),
+    ("ledger-clawback", "\u8ffd\u7d22\u9762", "\u8ffd\u7d22\u3001\u51b2\u9500\u3001\u6708\u5ea6\u8fb9\u754c"),
+    ("ledger-effects", "\u6548\u679c\u9762", "\u6548\u679c\u8d26\u3001\u5e42\u7b49\u4e0e\u6301\u4e45\u5316"),
+    ("ledger-reports", "\u62a5\u8868\u9762", "\u62a5\u8868\u3001\u5bfc\u51fa\u9762\u4e0e\u6301\u4e45\u5316"),
+    ("ledger-coverageboard", "\u8986\u76d6\u770b\u677f\u9762", "\u8986\u76d6\u770b\u677f\u3001\u805a\u5408\u4e0e\u6301\u4e45\u5316"),
+    ("ledger-companion", "\u966a\u4f34\u9762", "\u966a\u4f34\u79ef\u5206\u3001\u65e5\u7a97\u4e0e\u6301\u4e45\u5316"),
+    ("ledger-devshare", "\u5f00\u53d1\u8005\u5206\u6210\u9762", "\u5206\u6210\u3001\u6bd4\u4f8b\u4e0e\u6708\u5ea6\u6eda\u52a8"),
+    ("ledger-identity", "\u8eab\u4efd\u9762", "\u8eab\u4efd\u8d26\u3001\u7ed1\u5b9a\u4e0e\u6301\u4e45\u5316"),
+    ("ledger-incentive", "\u6fc0\u52b1\u9762", "\u6fc0\u52b1\u8d26\u3001\u4e0a\u9650\u4e0e\u6301\u4e45\u5316"),
+    ("ledger-metered", "\u8ba1\u91cf\u9762", "\u8ba1\u91cf\u8d26\u3001\u8bfb\u6570\u4e0e\u6301\u4e45\u5316"),
+    ("ledger-venue", "\u573a\u5730\u9762", "\u573a\u5730\u8d26\u3001\u9884\u7ea6\u4e0e\u6301\u4e45\u5316"),
+    ("ledger-props", "\u9053\u5177\u9762", "\u9053\u5177\u8d26\u3001\u5e93\u5b58\u4e0e\u6301\u4e45\u5316"),
 )
 
 LINKS = ("index.html", "lobby-session-trace.html", "ledger-reconcile-face.html")

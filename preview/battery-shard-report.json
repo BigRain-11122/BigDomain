@@ -4,7 +4,7 @@
       "crit_mismatch": 0,
       "crit_unchecked": 0,
       "crit_unchecked_seen": 1,
-      "elapsed_s": 190.2,
+      "elapsed_s": 193.4,
       "executed": 7,
       "green": 7,
       "guards": "会话、房间、限流、UGC 闸、持久化",
@@ -21,7 +21,7 @@
         {
           "crit": 79,
           "detail": "yes",
-          "elapsed_s": 42.4,
+          "elapsed_s": 42.8,
           "fail": 0,
           "label": "lobby",
           "pass": 79,
@@ -31,7 +31,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 21.2,
+          "elapsed_s": 21.5,
           "fail": 0,
           "label": "lobby-hub-ledger",
           "pass": 6,
@@ -41,7 +41,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 40.6,
+          "elapsed_s": 41.7,
           "fail": 0,
           "label": "lobby-hub-ugc",
           "pass": 6,
@@ -51,7 +51,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 80.9,
+          "elapsed_s": 81.9,
           "fail": 0,
           "label": "lobby-hub-panel",
           "pass": 6,
@@ -61,7 +61,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 4.8,
+          "elapsed_s": 4.9,
           "fail": 0,
           "label": "lobby-hub-member",
           "pass": 6,
@@ -71,7 +71,7 @@
         {
           "crit": 7,
           "detail": "yes",
-          "elapsed_s": 0.2,
+          "elapsed_s": 0.3,
           "fail": 0,
           "label": "lobby-persist",
           "pass": 7,
@@ -94,7 +94,7 @@
       "crit_mismatch": 0,
       "crit_unchecked": 0,
       "crit_unchecked_seen": 1,
-      "elapsed_s": 49.5,
+      "elapsed_s": 51.8,
       "executed": 23,
       "green": 23,
       "guards": "导出新鲜度、发布路径、一致性",
@@ -121,7 +121,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 0.1,
+          "elapsed_s": 0.2,
           "fail": 0,
           "label": "os-export-composed-landed-face",
           "pass": 6,
@@ -151,7 +151,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 0.1,
+          "elapsed_s": 0.2,
           "fail": 0,
           "label": "os-export-composed-landed-bom-precedence-second-wave",
           "pass": 6,
@@ -161,7 +161,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 0.1,
+          "elapsed_s": 0.2,
           "fail": 0,
           "label": "os-export-composed-landed-bom-precedence-third-wave",
           "pass": 6,
@@ -211,7 +211,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 1.1,
+          "elapsed_s": 1.3,
           "fail": 0,
           "label": "os-export-publish-wire-identity",
           "pass": 9,
@@ -221,7 +221,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 1.3,
+          "elapsed_s": 1.2,
           "fail": 0,
           "label": "os-export-publish-from-import-law",
           "pass": 8,
@@ -231,7 +231,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 0.4,
+          "elapsed_s": 0.5,
           "fail": 0,
           "label": "os-export-driver-queue-face",
           "pass": 6,
@@ -241,7 +241,7 @@
         {
           "crit": 7,
           "detail": "yes",
-          "elapsed_s": 0.8,
+          "elapsed_s": 0.9,
           "fail": 0,
           "label": "os-export-consistency-queue-face",
           "pass": 19,
@@ -251,7 +251,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 0.8,
+          "elapsed_s": 1.0,
           "fail": 0,
           "label": "os-export-closeout-gate-parity",
           "pass": 6,
@@ -271,7 +271,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 0.4,
+          "elapsed_s": 0.6,
           "fail": 0,
           "label": "os-export-driver-self-drive-health",
           "pass": 6,
@@ -301,7 +301,7 @@
         {
           "crit": 55,
           "detail": "yes",
-          "elapsed_s": 39.4,
+          "elapsed_s": 41.0,
           "fail": 0,
           "label": "os-export-round",
           "pass": 185,
@@ -321,7 +321,7 @@
         {
           "crit": 5,
           "detail": "yes",
-          "elapsed_s": 0.5,
+          "elapsed_s": 0.4,
           "fail": 0,
           "label": "os-export-chain-excused",
           "pass": 5,
@@ -331,7 +331,7 @@
         {
           "crit": 15,
           "detail": "yes",
-          "elapsed_s": 1.2,
+          "elapsed_s": 1.1,
           "fail": 0,
           "label": "os-export-pair-clock",
           "pass": 15,
@@ -344,7 +344,7 @@
       "crit_mismatch": 0,
       "crit_unchecked": 0,
       "crit_unchecked_seen": 1,
-      "elapsed_s": 14.8,
+      "elapsed_s": 12.9,
       "executed": 16,
       "green": 16,
       "guards": "队头/队尾/占位/盖章/交付",
@@ -371,7 +371,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 1.1,
+          "elapsed_s": 1.0,
           "fail": 0,
           "label": "os-queue-row",
           "pass": 6,
@@ -381,7 +381,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 1.4,
+          "elapsed_s": 1.0,
           "fail": 0,
           "label": "os-queue-only",
           "pass": 6,
@@ -391,7 +391,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 1.0,
+          "elapsed_s": 0.8,
           "fail": 0,
           "label": "os-queue-floor-decl",
           "pass": 6,
@@ -401,7 +401,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 1.3,
+          "elapsed_s": 1.2,
           "fail": 0,
           "label": "os-queue-only-floor-wire",
           "pass": 6,
@@ -411,7 +411,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 1.1,
+          "elapsed_s": 1.0,
           "fail": 0,
           "label": "os-queue-head",
           "pass": 6,
@@ -431,7 +431,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 0.6,
+          "elapsed_s": 0.5,
           "fail": 0,
           "label": "os-queue-done-stamp",
           "pass": 6,
@@ -441,7 +441,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 1.5,
+          "elapsed_s": 1.4,
           "fail": 0,
           "label": "os-queue-done-stamp-exempt",
           "pass": 6,
@@ -451,7 +451,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 0.8,
+          "elapsed_s": 0.7,
           "fail": 0,
           "label": "os-queue-occupancy",
           "pass": 6,
@@ -461,7 +461,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 0.8,
+          "elapsed_s": 0.6,
           "fail": 0,
           "label": "os-queue-head-delivered",
           "pass": 6,
@@ -471,7 +471,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 0.8,
+          "elapsed_s": 0.7,
           "fail": 0,
           "label": "os-queue-floor-delivered-wire",
           "pass": 6,
@@ -481,7 +481,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 0.8,
+          "elapsed_s": 0.7,
           "fail": 0,
           "label": "os-queue-floor-reading-wire",
           "pass": 6,
@@ -501,7 +501,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 1.1,
+          "elapsed_s": 0.8,
           "fail": 0,
           "label": "os-queue-export-freshness-gate",
           "pass": 6,
@@ -524,7 +524,7 @@
       "crit_mismatch": 0,
       "crit_unchecked": 0,
       "crit_unchecked_seen": 1,
-      "elapsed_s": 15.7,
+      "elapsed_s": 14.0,
       "executed": 16,
       "green": 16,
       "guards": "双式记账、对账闸、台账归档、判据前缀",
@@ -541,7 +541,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 1.5,
+          "elapsed_s": 1.6,
           "fail": 0,
           "label": "os-ledger-page",
           "pass": 12,
@@ -551,7 +551,7 @@
         {
           "crit": 8,
           "detail": "yes",
-          "elapsed_s": 1.2,
+          "elapsed_s": 1.0,
           "fail": 0,
           "label": "os-ledger-lines",
           "pass": 8,
@@ -561,7 +561,7 @@
         {
           "crit": 16,
           "detail": "yes",
-          "elapsed_s": 4.6,
+          "elapsed_s": 3.9,
           "fail": 0,
           "label": "os-ledger-archive",
           "pass": 16,
@@ -571,7 +571,7 @@
         {
           "crit": 8,
           "detail": "yes",
-          "elapsed_s": 1.6,
+          "elapsed_s": 1.2,
           "fail": 0,
           "label": "os-ledger-baseline",
           "pass": 8,
@@ -601,7 +601,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 0.5,
+          "elapsed_s": 0.4,
           "fail": 0,
           "label": "os-ledger-fold-kind-inflection",
           "pass": 6,
@@ -611,7 +611,7 @@
         {
           "crit": 8,
           "detail": "yes",
-          "elapsed_s": 0.8,
+          "elapsed_s": 0.6,
           "fail": 0,
           "label": "os-ledger-closeout",
           "pass": 8,
@@ -621,7 +621,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 0.8,
+          "elapsed_s": 0.6,
           "fail": 0,
           "label": "os-ledger-line-shape-guard",
           "pass": 6,
@@ -641,7 +641,7 @@
         {
           "crit": 8,
           "detail": "yes",
-          "elapsed_s": 0.2,
+          "elapsed_s": 0.1,
           "fail": 0,
           "label": "os-ledger-tokens-prefix-repair",
           "pass": 8,
@@ -651,7 +651,7 @@
         {
           "crit": 9,
           "detail": "yes",
-          "elapsed_s": 1.7,
+          "elapsed_s": 1.4,
           "fail": 0,
           "label": "os-ledger-reconcile-face",
           "pass": 9,
@@ -661,7 +661,7 @@
         {
           "crit": 8,
           "detail": "yes",
-          "elapsed_s": 1.5,
+          "elapsed_s": 1.9,
           "fail": 0,
           "label": "os-ledger-business-report",
           "pass": 8,
@@ -681,7 +681,7 @@
         {
           "crit": 19,
           "detail": "yes",
-          "elapsed_s": 0.2,
+          "elapsed_s": 0.1,
           "fail": 0,
           "label": "os-ledger-archive-round-main",
           "pass": 19,
@@ -704,7 +704,7 @@
       "crit_mismatch": 0,
       "crit_unchecked": 0,
       "crit_unchecked_seen": 1,
-      "elapsed_s": 124.3,
+      "elapsed_s": 131.1,
       "executed": 4,
       "green": 4,
       "guards": "分片器、全量电池口径、自测试",
@@ -721,7 +721,7 @@
         {
           "crit": 7,
           "detail": "yes",
-          "elapsed_s": 7.9,
+          "elapsed_s": 8.0,
           "fail": 0,
           "label": "os-battery-followup",
           "pass": 7,
@@ -741,7 +741,7 @@
         {
           "crit": 32,
           "detail": "yes",
-          "elapsed_s": 90.1,
+          "elapsed_s": 94.2,
           "fail": 0,
           "label": "os-battery-shard",
           "pass": 32,
@@ -751,7 +751,7 @@
         {
           "crit": 25,
           "detail": "yes",
-          "elapsed_s": 20.9,
+          "elapsed_s": 23.4,
           "fail": 0,
           "label": "os-battery-shard-report",
           "pass": 25,
@@ -764,7 +764,7 @@
       "crit_mismatch": 0,
       "crit_unchecked": 0,
       "crit_unchecked_seen": 1,
-      "elapsed_s": 93.8,
+      "elapsed_s": 107.0,
       "executed": 1,
       "green": 1,
       "guards": "入口页生成器、链接覆盖",
@@ -781,7 +781,7 @@
         {
           "crit": 28,
           "detail": "yes",
-          "elapsed_s": 93.8,
+          "elapsed_s": 107.0,
           "fail": 0,
           "label": "os-deliverable-index",
           "pass": 28,
@@ -794,7 +794,7 @@
       "crit_mismatch": 0,
       "crit_unchecked": 0,
       "crit_unchecked_seen": 1,
-      "elapsed_s": 20.3,
+      "elapsed_s": 17.2,
       "executed": 21,
       "green": 21,
       "guards": "支付管道、回调验签、重投幂等、订单开关",
@@ -861,7 +861,7 @@
         {
           "crit": 8,
           "detail": "yes",
-          "elapsed_s": 0.3,
+          "elapsed_s": 0.5,
           "fail": 0,
           "label": "pay-notify-bannerlimit",
           "pass": 8,
@@ -921,7 +921,7 @@
         {
           "crit": 7,
           "detail": "yes",
-          "elapsed_s": 1.1,
+          "elapsed_s": 0.9,
           "fail": 0,
           "label": "pay-notify-wiring",
           "pass": 7,
@@ -941,7 +941,7 @@
         {
           "crit": 7,
           "detail": "yes",
-          "elapsed_s": 7.5,
+          "elapsed_s": 5.3,
           "fail": 0,
           "label": "pay-notify-revoke",
           "pass": 7,
@@ -951,7 +951,7 @@
         {
           "crit": 7,
           "detail": "yes",
-          "elapsed_s": 1.0,
+          "elapsed_s": 0.9,
           "fail": 0,
           "label": "pay-revoke-reconcile",
           "pass": 7,
@@ -961,7 +961,7 @@
         {
           "crit": 7,
           "detail": "yes",
-          "elapsed_s": 0.8,
+          "elapsed_s": 0.5,
           "fail": 0,
           "label": "pay-channel-matrix",
           "pass": 7,
@@ -971,7 +971,7 @@
         {
           "crit": 7,
           "detail": "yes",
-          "elapsed_s": 0.9,
+          "elapsed_s": 0.7,
           "fail": 0,
           "label": "pay-channel-window",
           "pass": 7,
@@ -981,7 +981,7 @@
         {
           "crit": 7,
           "detail": "yes",
-          "elapsed_s": 0.5,
+          "elapsed_s": 0.3,
           "fail": 0,
           "label": "pay-channel-persist",
           "pass": 7,
@@ -1001,7 +1001,7 @@
         {
           "crit": 7,
           "detail": "yes",
-          "elapsed_s": 1.3,
+          "elapsed_s": 1.4,
           "fail": 0,
           "label": "pay-reconcile-persist",
           "pass": 7,
@@ -1011,7 +1011,7 @@
         {
           "crit": 7,
           "detail": "yes",
-          "elapsed_s": 0.3,
+          "elapsed_s": 0.2,
           "fail": 0,
           "label": "pay-sweep-persist",
           "pass": 7,
@@ -1024,7 +1024,7 @@
       "crit_mismatch": 0,
       "crit_unchecked": 0,
       "crit_unchecked_seen": 1,
-      "elapsed_s": 9.8,
+      "elapsed_s": 9.9,
       "executed": 22,
       "green": 22,
       "guards": "会员到期、横幅队列、持久化面",
@@ -1051,7 +1051,7 @@
         {
           "crit": 16,
           "detail": "yes",
-          "elapsed_s": 1.3,
+          "elapsed_s": 1.6,
           "fail": 0,
           "label": "member",
           "pass": 25,
@@ -1081,7 +1081,7 @@
         {
           "crit": 7,
           "detail": "yes",
-          "elapsed_s": 1.4,
+          "elapsed_s": 0.9,
           "fail": 0,
           "label": "member-refund-recovery",
           "pass": 7,
@@ -1101,7 +1101,7 @@
         {
           "crit": 7,
           "detail": "yes",
-          "elapsed_s": 0.3,
+          "elapsed_s": 0.4,
           "fail": 0,
           "label": "member-reminder-scanwire",
           "pass": 7,
@@ -1121,7 +1121,7 @@
         {
           "crit": 7,
           "detail": "yes",
-          "elapsed_s": 0.2,
+          "elapsed_s": 0.3,
           "fail": 0,
           "label": "member-banner-roll",
           "pass": 7,
@@ -1191,7 +1191,7 @@
         {
           "crit": 7,
           "detail": "yes",
-          "elapsed_s": 0.3,
+          "elapsed_s": 0.6,
           "fail": 0,
           "label": "member-expiring-soon-persist",
           "pass": 7,
@@ -1221,7 +1221,7 @@
         {
           "crit": 7,
           "detail": "yes",
-          "elapsed_s": 0.3,
+          "elapsed_s": 0.4,
           "fail": 0,
           "label": "member-birthcert-persist",
           "pass": 7,
@@ -1231,7 +1231,7 @@
         {
           "crit": 7,
           "detail": "yes",
-          "elapsed_s": 0.7,
+          "elapsed_s": 0.3,
           "fail": 0,
           "label": "member-expiring-dist-persist",
           "pass": 7,
@@ -1241,7 +1241,7 @@
         {
           "crit": 7,
           "detail": "yes",
-          "elapsed_s": 0.3,
+          "elapsed_s": 0.5,
           "fail": 0,
           "label": "member-refund-recovery-persist",
           "pass": 7,
@@ -1251,7 +1251,7 @@
         {
           "crit": 7,
           "detail": "yes",
-          "elapsed_s": 0.3,
+          "elapsed_s": 0.4,
           "fail": 0,
           "label": "member-reminder-persist",
           "pass": 7,
@@ -1264,7 +1264,7 @@
       "crit_mismatch": 0,
       "crit_unchecked": 0,
       "crit_unchecked_seen": 1,
-      "elapsed_s": 36.8,
+      "elapsed_s": 36.9,
       "executed": 30,
       "green": 30,
       "guards": "msgSecCheck 线路与面、审核席、水位日志、池/排空/批次持久化",
@@ -1291,7 +1291,7 @@
         {
           "crit": 37,
           "detail": "yes",
-          "elapsed_s": 6.3,
+          "elapsed_s": 6.4,
           "fail": 0,
           "label": "ugc",
           "pass": 37,
@@ -1311,7 +1311,7 @@
         {
           "crit": 5,
           "detail": "yes",
-          "elapsed_s": 8.8,
+          "elapsed_s": 8.9,
           "fail": 0,
           "label": "ugc-msgsec-wire",
           "pass": 5,
@@ -1321,7 +1321,7 @@
         {
           "crit": 5,
           "detail": "yes",
-          "elapsed_s": 11.0,
+          "elapsed_s": 10.3,
           "fail": 0,
           "label": "ugc-msgsec-gaps",
           "pass": 5,
@@ -1371,7 +1371,7 @@
         {
           "crit": 7,
           "detail": "yes",
-          "elapsed_s": 0.4,
+          "elapsed_s": 0.3,
           "fail": 0,
           "label": "ugc-pool-water",
           "pass": 7,
@@ -1381,7 +1381,7 @@
         {
           "crit": 7,
           "detail": "yes",
-          "elapsed_s": 0.8,
+          "elapsed_s": 0.5,
           "fail": 0,
           "label": "ugc-pool-delta",
           "pass": 7,
@@ -1391,7 +1391,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 0.3,
+          "elapsed_s": 0.4,
           "fail": 0,
           "label": "ugc-ingest-waterwire",
           "pass": 6,
@@ -1401,7 +1401,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 0.4,
+          "elapsed_s": 0.3,
           "fail": 0,
           "label": "ugc-batch-water",
           "pass": 6,
@@ -1421,7 +1421,7 @@
         {
           "crit": 7,
           "detail": "yes",
-          "elapsed_s": 0.5,
+          "elapsed_s": 1.1,
           "fail": 0,
           "label": "ugc-submit-water",
           "pass": 7,
@@ -1431,7 +1431,7 @@
         {
           "crit": 7,
           "detail": "yes",
-          "elapsed_s": 1.3,
+          "elapsed_s": 0.5,
           "fail": 0,
           "label": "ugc-verdict-water",
           "pass": 7,
@@ -1451,7 +1451,7 @@
         {
           "crit": 7,
           "detail": "yes",
-          "elapsed_s": 0.3,
+          "elapsed_s": 0.2,
           "fail": 0,
           "label": "ugc-water-kindtally",
           "pass": 7,
@@ -1531,7 +1531,7 @@
         {
           "crit": 12,
           "detail": "yes",
-          "elapsed_s": 0.2,
+          "elapsed_s": 0.3,
           "fail": 0,
           "label": "ugc-water-sisterpersist",
           "pass": 12,
@@ -1541,7 +1541,7 @@
         {
           "crit": 7,
           "detail": "yes",
-          "elapsed_s": 0.5,
+          "elapsed_s": 1.1,
           "fail": 0,
           "label": "ugc-drain-waterpersist",
           "pass": 7,
@@ -1551,7 +1551,7 @@
         {
           "crit": 7,
           "detail": "yes",
-          "elapsed_s": 0.3,
+          "elapsed_s": 0.9,
           "fail": 0,
           "label": "ugc-pool-waterpersist",
           "pass": 7,
@@ -1561,7 +1561,7 @@
         {
           "crit": 7,
           "detail": "yes",
-          "elapsed_s": 0.5,
+          "elapsed_s": 0.6,
           "fail": 0,
           "label": "ugc-reviewdesk-persist",
           "pass": 7,
@@ -1584,7 +1584,7 @@
       "crit_mismatch": 0,
       "crit_unchecked": 0,
       "crit_unchecked_seen": 1,
-      "elapsed_s": 19.5,
+      "elapsed_s": 19.3,
       "executed": 19,
       "green": 19,
       "guards": "首元链路、SKU 桶与排序、路由、守恒与水位日志",
@@ -1601,7 +1601,7 @@
         {
           "crit": 8,
           "detail": "yes",
-          "elapsed_s": 0.9,
+          "elapsed_s": 0.8,
           "fail": 0,
           "label": "funnel",
           "pass": 8,
@@ -1611,7 +1611,7 @@
         {
           "crit": 7,
           "detail": "yes",
-          "elapsed_s": 0.4,
+          "elapsed_s": 0.3,
           "fail": 0,
           "label": "funnel-cli-gates",
           "pass": 7,
@@ -1621,7 +1621,7 @@
         {
           "crit": 8,
           "detail": "yes",
-          "elapsed_s": 0.6,
+          "elapsed_s": 0.7,
           "fail": 0,
           "label": "funnel-persist",
           "pass": 8,
@@ -1631,7 +1631,7 @@
         {
           "crit": 8,
           "detail": "yes",
-          "elapsed_s": 1.0,
+          "elapsed_s": 1.4,
           "fail": 0,
           "label": "funnel-rescan",
           "pass": 8,
@@ -1641,7 +1641,7 @@
         {
           "crit": 8,
           "detail": "yes",
-          "elapsed_s": 1.0,
+          "elapsed_s": 1.3,
           "fail": 0,
           "label": "funnel-rerollup",
           "pass": 8,
@@ -1651,7 +1651,7 @@
         {
           "crit": 8,
           "detail": "yes",
-          "elapsed_s": 1.1,
+          "elapsed_s": 1.2,
           "fail": 0,
           "label": "funnel-conservation",
           "pass": 8,
@@ -1661,7 +1661,7 @@
         {
           "crit": 8,
           "detail": "yes",
-          "elapsed_s": 0.6,
+          "elapsed_s": 0.8,
           "fail": 0,
           "label": "funnel-account",
           "pass": 8,
@@ -1671,7 +1671,7 @@
         {
           "crit": 8,
           "detail": "yes",
-          "elapsed_s": 1.3,
+          "elapsed_s": 0.6,
           "fail": 0,
           "label": "funnel-sku",
           "pass": 8,
@@ -1681,7 +1681,7 @@
         {
           "crit": 8,
           "detail": "yes",
-          "elapsed_s": 0.7,
+          "elapsed_s": 0.8,
           "fail": 0,
           "label": "funnel-route",
           "pass": 8,
@@ -1691,7 +1691,7 @@
         {
           "crit": 8,
           "detail": "yes",
-          "elapsed_s": 5.0,
+          "elapsed_s": 5.1,
           "fail": 0,
           "label": "funnel-cli-chain",
           "pass": 8,
@@ -1701,7 +1701,7 @@
         {
           "crit": 8,
           "detail": "yes",
-          "elapsed_s": 0.5,
+          "elapsed_s": 0.4,
           "fail": 0,
           "label": "funnel-inbox",
           "pass": 8,
@@ -1711,7 +1711,7 @@
         {
           "crit": 8,
           "detail": "yes",
-          "elapsed_s": 0.8,
+          "elapsed_s": 1.0,
           "fail": 0,
           "label": "funnel-sku-persist",
           "pass": 8,
@@ -1721,7 +1721,7 @@
         {
           "crit": 8,
           "detail": "yes",
-          "elapsed_s": 0.7,
+          "elapsed_s": 0.5,
           "fail": 0,
           "label": "funnel-sku-top",
           "pass": 8,
@@ -1731,7 +1731,7 @@
         {
           "crit": 8,
           "detail": "yes",
-          "elapsed_s": 0.2,
+          "elapsed_s": 0.3,
           "fail": 0,
           "label": "funnel-route-persist",
           "pass": 8,
@@ -1751,7 +1751,7 @@
         {
           "crit": 8,
           "detail": "yes",
-          "elapsed_s": 0.7,
+          "elapsed_s": 0.6,
           "fail": 0,
           "label": "funnel-evidence-rotate",
           "pass": 8,
@@ -1761,7 +1761,7 @@
         {
           "crit": 8,
           "detail": "yes",
-          "elapsed_s": 2.5,
+          "elapsed_s": 1.9,
           "fail": 0,
           "label": "funnel-cli-env",
           "pass": 8,
@@ -1771,7 +1771,7 @@
         {
           "crit": 8,
           "detail": "yes",
-          "elapsed_s": 0.5,
+          "elapsed_s": 0.6,
           "fail": 0,
           "label": "funnel-sku-top-rank",
           "pass": 8,
@@ -1781,7 +1781,7 @@
         {
           "crit": 8,
           "detail": "yes",
-          "elapsed_s": 0.5,
+          "elapsed_s": 0.6,
           "fail": 0,
           "label": "funnel-firstwrite",
           "pass": 8,
@@ -1794,7 +1794,7 @@
       "crit_mismatch": 0,
       "crit_unchecked": 0,
       "crit_unchecked_seen": 1,
-      "elapsed_s": 6.0,
+      "elapsed_s": 7.0,
       "executed": 23,
       "green": 23,
       "guards": "密钥生命周期、限流、拒否窗口、用量日志",
@@ -1811,7 +1811,7 @@
         {
           "crit": 7,
           "detail": "yes",
-          "elapsed_s": 0.3,
+          "elapsed_s": 0.5,
           "fail": 0,
           "label": "ledger-apidev",
           "pass": 7,
@@ -1821,7 +1821,7 @@
         {
           "crit": 8,
           "detail": "yes",
-          "elapsed_s": 0.2,
+          "elapsed_s": 0.3,
           "fail": 0,
           "label": "ledger-apidev-lifecycle",
           "pass": 8,
@@ -1891,7 +1891,7 @@
         {
           "crit": 14,
           "detail": "yes",
-          "elapsed_s": 0.3,
+          "elapsed_s": 0.2,
           "fail": 0,
           "label": "ledger-apidev-lifecycletrace",
           "pass": 14,
@@ -1901,7 +1901,7 @@
         {
           "crit": 22,
           "detail": "yes",
-          "elapsed_s": 0.2,
+          "elapsed_s": 0.3,
           "fail": 0,
           "label": "ledger-apidev-lineage",
           "pass": 22,
@@ -1921,7 +1921,7 @@
         {
           "crit": 7,
           "detail": "yes",
-          "elapsed_s": 0.6,
+          "elapsed_s": 0.2,
           "fail": 0,
           "label": "ledger-apidev-devboard-roll",
           "pass": 7,
@@ -1931,7 +1931,7 @@
         {
           "crit": 14,
           "detail": "yes",
-          "elapsed_s": 0.2,
+          "elapsed_s": 0.3,
           "fail": 0,
           "label": "ledger-apidev-devboard-limit",
           "pass": 14,
@@ -1971,7 +1971,7 @@
         {
           "crit": 7,
           "detail": "yes",
-          "elapsed_s": 0.2,
+          "elapsed_s": 0.3,
           "fail": 0,
           "label": "ledger-apidev-chainusagepersist",
           "pass": 7,
@@ -1991,7 +1991,7 @@
         {
           "crit": 7,
           "detail": "yes",
-          "elapsed_s": 0.2,
+          "elapsed_s": 0.3,
           "fail": 0,
           "label": "ledger-apidev-usagelogpersist",
           "pass": 7,
@@ -2011,7 +2011,7 @@
         {
           "crit": 7,
           "detail": "yes",
-          "elapsed_s": 0.2,
+          "elapsed_s": 0.3,
           "fail": 0,
           "label": "ledger-apidev-rejecttallpersist",
           "pass": 7,
@@ -2021,7 +2021,7 @@
         {
           "crit": 7,
           "detail": "yes",
-          "elapsed_s": 0.2,
+          "elapsed_s": 1.0,
           "fail": 0,
           "label": "ledger-apidev-lifecycletracepersist",
           "pass": 7,
@@ -2031,7 +2031,7 @@
         {
           "crit": 7,
           "detail": "yes",
-          "elapsed_s": 0.2,
+          "elapsed_s": 0.4,
           "fail": 0,
           "label": "ledger-apidev-usagekindpersist",
           "pass": 7,
@@ -2061,7 +2061,7 @@
         {
           "crit": 7,
           "detail": "yes",
-          "elapsed_s": 0.3,
+          "elapsed_s": 0.2,
           "fail": 0,
           "label": "ledger-freetrial",
           "pass": 7,
@@ -2121,7 +2121,7 @@
         {
           "crit": 8,
           "detail": "yes",
-          "elapsed_s": 0.2,
+          "elapsed_s": 0.3,
           "fail": 0,
           "label": "ledger-freetrial-callengine",
           "pass": 8,
@@ -2131,7 +2131,7 @@
         {
           "crit": 8,
           "detail": "yes",
-          "elapsed_s": 0.2,
+          "elapsed_s": 0.3,
           "fail": 0,
           "label": "ledger-freetrial-callaccount",
           "pass": 8,
@@ -2161,7 +2161,7 @@
         {
           "crit": 7,
           "detail": "yes",
-          "elapsed_s": 0.7,
+          "elapsed_s": 0.2,
           "fail": 0,
           "label": "ledger-freetrial-caproll",
           "pass": 7,
@@ -2221,7 +2221,7 @@
         {
           "crit": 7,
           "detail": "yes",
-          "elapsed_s": 0.3,
+          "elapsed_s": 0.5,
           "fail": 0,
           "label": "ledger-freetrial-fivepersist",
           "pass": 7,
@@ -2234,7 +2234,7 @@
       "crit_mismatch": 0,
       "crit_unchecked": 0,
       "crit_unchecked_seen": 1,
-      "elapsed_s": 2.5,
+      "elapsed_s": 2.7,
       "executed": 11,
       "green": 11,
       "guards": "年书子集、授予宽度、零边界",
@@ -2261,7 +2261,7 @@
         {
           "crit": 7,
           "detail": "yes",
-          "elapsed_s": 0.3,
+          "elapsed_s": 0.2,
           "fail": 0,
           "label": "ledger-honorcert-yearbook",
           "pass": 7,
@@ -2281,7 +2281,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 0.2,
+          "elapsed_s": 0.3,
           "fail": 0,
           "label": "ledger-honorcert-yearbookpersist",
           "pass": 6,
@@ -2301,7 +2301,7 @@
         {
           "crit": 7,
           "detail": "yes",
-          "elapsed_s": 0.3,
+          "elapsed_s": 0.2,
           "fail": 0,
           "label": "ledger-honorcert-yearbookspersist",
           "pass": 7,
@@ -2341,7 +2341,7 @@
         {
           "crit": 8,
           "detail": "yes",
-          "elapsed_s": 0.2,
+          "elapsed_s": 0.3,
           "fail": 0,
           "label": "ledger-honorcert-grantwidthworld",
           "pass": 8,
@@ -2364,7 +2364,7 @@
       "crit_mismatch": 0,
       "crit_unchecked": 0,
       "crit_unchecked_seen": 1,
-      "elapsed_s": 5.0,
+      "elapsed_s": 4.9,
       "executed": 21,
       "green": 21,
       "guards": "月度统计、重放、跨月边界",
@@ -2391,7 +2391,7 @@
         {
           "crit": 7,
           "detail": "yes",
-          "elapsed_s": 0.3,
+          "elapsed_s": 0.2,
           "fail": 0,
           "label": "ledger-showcaseview-persist",
           "pass": 7,
@@ -2411,7 +2411,7 @@
         {
           "crit": 7,
           "detail": "yes",
-          "elapsed_s": 0.7,
+          "elapsed_s": 0.2,
           "fail": 0,
           "label": "ledger-showcase-statslimit",
           "pass": 7,
@@ -2431,7 +2431,7 @@
         {
           "crit": 7,
           "detail": "yes",
-          "elapsed_s": 0.2,
+          "elapsed_s": 0.3,
           "fail": 0,
           "label": "ledger-showcase-statsdual-persist",
           "pass": 7,
@@ -2481,7 +2481,7 @@
         {
           "crit": 7,
           "detail": "yes",
-          "elapsed_s": 0.2,
+          "elapsed_s": 0.5,
           "fail": 0,
           "label": "ledger-showcase-viewwindow-persist",
           "pass": 7,
@@ -2594,7 +2594,7 @@
       "crit_mismatch": 0,
       "crit_unchecked": 0,
       "crit_unchecked_seen": 1,
-      "elapsed_s": 2.1,
+      "elapsed_s": 1.5,
       "executed": 7,
       "green": 7,
       "guards": "票券板、上限、会话与板持久化",
@@ -2661,7 +2661,7 @@
         {
           "crit": 7,
           "detail": "yes",
-          "elapsed_s": 0.8,
+          "elapsed_s": 0.3,
           "fail": 0,
           "label": "ledger-eventtickets-boardpersist",
           "pass": 7,
@@ -2684,7 +2684,7 @@
       "crit_mismatch": 0,
       "crit_unchecked": 0,
       "crit_unchecked_seen": 1,
-      "elapsed_s": 1.9,
+      "elapsed_s": 2.4,
       "executed": 8,
       "green": 8,
       "guards": "策展合并、注册持久化、月度边界",
@@ -2711,7 +2711,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 0.2,
+          "elapsed_s": 0.3,
           "fail": 0,
           "label": "ledger-curation-hotpersist",
           "pass": 6,
@@ -2731,7 +2731,7 @@
         {
           "crit": 7,
           "detail": "yes",
-          "elapsed_s": 0.2,
+          "elapsed_s": 0.3,
           "fail": 0,
           "label": "ledger-curation-combined",
           "pass": 7,
@@ -2741,7 +2741,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 0.2,
+          "elapsed_s": 0.6,
           "fail": 0,
           "label": "ledger-curation-combinedpersist",
           "pass": 6,
@@ -2761,7 +2761,7 @@
         {
           "crit": 7,
           "detail": "yes",
-          "elapsed_s": 0.2,
+          "elapsed_s": 0.3,
           "fail": 0,
           "label": "ledger-curation-combinedmonth",
           "pass": 7,
@@ -2784,7 +2784,7 @@
       "crit_mismatch": 0,
       "crit_unchecked": 0,
       "crit_unchecked_seen": 1,
-      "elapsed_s": 77.4,
+      "elapsed_s": 80.3,
       "executed": 8,
       "green": 8,
       "guards": "水位写入、鲁棒扫描、规模恢复与绑定位/双比特",
@@ -2801,7 +2801,7 @@
         {
           "crit": 5,
           "detail": "yes",
-          "elapsed_s": 1.4,
+          "elapsed_s": 1.5,
           "fail": 0,
           "label": "watermark",
           "pass": 5,
@@ -2821,7 +2821,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 28.5,
+          "elapsed_s": 29.2,
           "fail": 0,
           "label": "watermark-sweep",
           "pass": 6,
@@ -2831,7 +2831,7 @@
         {
           "crit": 7,
           "detail": "yes",
-          "elapsed_s": 8.6,
+          "elapsed_s": 8.7,
           "fail": 0,
           "label": "watermark-scale-recover",
           "pass": 7,
@@ -2841,7 +2841,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 13.7,
+          "elapsed_s": 15.1,
           "fail": 0,
           "label": "watermark-scale-unknown",
           "pass": 6,
@@ -2871,7 +2871,7 @@
         {
           "crit": 7,
           "detail": "yes",
-          "elapsed_s": 2.4,
+          "elapsed_s": 2.8,
           "fail": 0,
           "label": "watermark-dualbit",
           "pass": 7,
@@ -2884,7 +2884,7 @@
       "crit_mismatch": 0,
       "crit_unchecked": 0,
       "crit_unchecked_seen": 1,
-      "elapsed_s": 94.4,
+      "elapsed_s": 95.9,
       "executed": 7,
       "green": 7,
       "guards": "心跳卡、预览页、面龄、语料/交付/链/申领卡",
@@ -2901,7 +2901,7 @@
         {
           "crit": 1,
           "detail": "yes",
-          "elapsed_s": 2.6,
+          "elapsed_s": 3.5,
           "fail": 0,
           "label": "frontdoor-heartbeat-card",
           "pass": 1,
@@ -2911,7 +2911,7 @@
         {
           "crit": 24,
           "detail": "yes",
-          "elapsed_s": 72.9,
+          "elapsed_s": 72.2,
           "fail": 0,
           "label": "frontdoor-preview-pages",
           "pass": 24,
@@ -2921,7 +2921,7 @@
         {
           "crit": 1,
           "detail": "yes",
-          "elapsed_s": 2.6,
+          "elapsed_s": 2.8,
           "fail": 0,
           "label": "frontdoor-face-age",
           "pass": 1,
@@ -2931,7 +2931,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 2.7,
+          "elapsed_s": 2.6,
           "fail": 0,
           "label": "frontdoor-corpus-card",
           "pass": 6,
@@ -2941,7 +2941,7 @@
         {
           "crit": 4,
           "detail": "yes",
-          "elapsed_s": 2.6,
+          "elapsed_s": 3.2,
           "fail": 0,
           "label": "frontdoor-outs-age-card",
           "pass": 4,
@@ -2961,7 +2961,7 @@
         {
           "crit": 5,
           "detail": "yes",
-          "elapsed_s": 7.0,
+          "elapsed_s": 7.6,
           "fail": 0,
           "label": "frontdoor-claims-card",
           "pass": 5,
@@ -2974,7 +2974,7 @@
       "crit_mismatch": 0,
       "crit_unchecked": 0,
       "crit_unchecked_seen": 1,
-      "elapsed_s": 0.9,
+      "elapsed_s": 1.0,
       "executed": 5,
       "green": 5,
       "guards": "行为分布、月窗、月度比赛与持久化",
@@ -3044,7 +3044,7 @@
       "crit_mismatch": 0,
       "crit_unchecked": 0,
       "crit_unchecked_seen": 1,
-      "elapsed_s": 42.8,
+      "elapsed_s": 44.4,
       "executed": 3,
       "green": 3,
       "guards": "面板生成、日志命名空间、大厅面板",
@@ -3061,7 +3061,7 @@
         {
           "crit": 33,
           "detail": "yes",
-          "elapsed_s": 27.8,
+          "elapsed_s": 28.8,
           "fail": 0,
           "label": "panel",
           "pass": 33,
@@ -3071,7 +3071,7 @@
         {
           "crit": 7,
           "detail": "yes",
-          "elapsed_s": 6.5,
+          "elapsed_s": 7.2,
           "fail": 0,
           "label": "panel-log-ns",
           "pass": 7,
@@ -3081,7 +3081,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 8.5,
+          "elapsed_s": 8.4,
           "fail": 0,
           "label": "panel-lobby",
           "pass": 6,
@@ -3144,7 +3144,7 @@
       "crit_mismatch": 0,
       "crit_unchecked": 0,
       "crit_unchecked_seen": 1,
-      "elapsed_s": 10.2,
+      "elapsed_s": 10.0,
       "executed": 3,
       "green": 3,
       "guards": "未成年人面接线、护栏与持久化",
@@ -3171,7 +3171,7 @@
         {
           "crit": 70,
           "detail": "yes",
-          "elapsed_s": 9.9,
+          "elapsed_s": 9.8,
           "fail": 0,
           "label": "minors-wiring",
           "pass": 70,
@@ -3194,7 +3194,7 @@
       "crit_mismatch": 0,
       "crit_unchecked": 0,
       "crit_unchecked_seen": 1,
-      "elapsed_s": 14.5,
+      "elapsed_s": 13.7,
       "executed": 16,
       "green": 16,
       "guards": "证据写入器、捕获、对等与名字闸",
@@ -3221,7 +3221,7 @@
         {
           "crit": 8,
           "detail": "yes",
-          "elapsed_s": 0.9,
+          "elapsed_s": 0.8,
           "fail": 0,
           "label": "os-evidence-writer-dir",
           "pass": 8,
@@ -3231,7 +3231,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 3.6,
+          "elapsed_s": 3.5,
           "fail": 0,
           "label": "os-evidence-capture",
           "pass": 6,
@@ -3261,7 +3261,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 1.8,
+          "elapsed_s": 1.7,
           "fail": 0,
           "label": "os-evidence-variants",
           "pass": 6,
@@ -3271,7 +3271,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 1.1,
+          "elapsed_s": 1.0,
           "fail": 0,
           "label": "os-evidence-output-audit",
           "pass": 6,
@@ -3281,7 +3281,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 0.6,
+          "elapsed_s": 0.7,
           "fail": 0,
           "label": "os-evidence-name-text-coverage",
           "pass": 31,
@@ -3291,7 +3291,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 0.1,
+          "elapsed_s": 0.3,
           "fail": 0,
           "label": "os-evidence-utf8-capture",
           "pass": 47,
@@ -3301,7 +3301,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 0.2,
+          "elapsed_s": 0.1,
           "fail": 0,
           "label": "os-evidence-utf8-capture-bom-guard",
           "pass": 51,
@@ -3321,7 +3321,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 0.2,
+          "elapsed_s": 0.1,
           "fail": 0,
           "label": "os-evidence-capture-compound-refusal",
           "pass": 54,
@@ -3331,7 +3331,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 0.9,
+          "elapsed_s": 0.7,
           "fail": 0,
           "label": "os-evidence-capture-precedence-derived",
           "pass": 100,
@@ -3341,7 +3341,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 0.9,
+          "elapsed_s": 0.8,
           "fail": 0,
           "label": "os-evidence-capture-precedence-unknown-shape",
           "pass": 89,
@@ -3351,7 +3351,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 1.5,
+          "elapsed_s": 1.2,
           "fail": 0,
           "label": "os-evidence-capture-precedence-shape-typing",
           "pass": 248,
@@ -3374,7 +3374,7 @@
       "crit_mismatch": 0,
       "crit_unchecked": 0,
       "crit_unchecked_seen": 1,
-      "elapsed_s": 7.9,
+      "elapsed_s": 7.2,
       "executed": 16,
       "green": 16,
       "guards": "质量记分卡、月份板与读面",
@@ -3391,7 +3391,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 0.5,
+          "elapsed_s": 0.4,
           "fail": 0,
           "label": "os-seller-quality-scorecard",
           "pass": 6,
@@ -3421,7 +3421,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 0.5,
+          "elapsed_s": 0.4,
           "fail": 0,
           "label": "os-seller-ledger-board",
           "pass": 6,
@@ -3441,7 +3441,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 0.5,
+          "elapsed_s": 0.4,
           "fail": 0,
           "label": "os-seller-refund-months-board",
           "pass": 6,
@@ -3451,7 +3451,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 0.5,
+          "elapsed_s": 0.4,
           "fail": 0,
           "label": "os-seller-rating-months-board",
           "pass": 6,
@@ -3461,7 +3461,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 0.5,
+          "elapsed_s": 0.4,
           "fail": 0,
           "label": "os-seller-repeat-months-board",
           "pass": 6,
@@ -3471,7 +3471,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 0.5,
+          "elapsed_s": 0.4,
           "fail": 0,
           "label": "os-seller-price-cadence-board",
           "pass": 6,
@@ -3481,7 +3481,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 0.5,
+          "elapsed_s": 0.4,
           "fail": 0,
           "label": "os-seller-price-demand-board",
           "pass": 6,
@@ -3501,7 +3501,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 0.7,
+          "elapsed_s": 0.4,
           "fail": 0,
           "label": "os-seller-answer-months-board",
           "pass": 6,
@@ -3531,7 +3531,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 0.4,
+          "elapsed_s": 0.5,
           "fail": 0,
           "label": "os-seller-todo-board",
           "pass": 6,
@@ -3541,7 +3541,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 0.6,
+          "elapsed_s": 1.0,
           "fail": 0,
           "label": "os-seller-refund-reasons-board",
           "pass": 6,
@@ -3554,7 +3554,7 @@
       "crit_mismatch": 0,
       "crit_unchecked": 0,
       "crit_unchecked_seen": 1,
-      "elapsed_s": 4.7,
+      "elapsed_s": 4.5,
       "executed": 10,
       "green": 10,
       "guards": "评分、人群、账本、退款与集中度板",
@@ -3571,7 +3571,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 0.4,
+          "elapsed_s": 0.5,
           "fail": 0,
           "label": "os-buyer-rating-pattern-board",
           "pass": 6,
@@ -3591,7 +3591,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 0.4,
+          "elapsed_s": 0.5,
           "fail": 0,
           "label": "os-buyer-ledger-board",
           "pass": 6,
@@ -3601,7 +3601,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 0.5,
+          "elapsed_s": 0.4,
           "fail": 0,
           "label": "os-buyer-months-board",
           "pass": 6,
@@ -3611,7 +3611,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 0.4,
+          "elapsed_s": 0.5,
           "fail": 0,
           "label": "os-buyer-refund-months-board",
           "pass": 6,
@@ -3621,7 +3621,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 0.5,
+          "elapsed_s": 0.4,
           "fail": 0,
           "label": "os-buyer-concentration-board",
           "pass": 6,
@@ -3631,7 +3631,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 0.7,
+          "elapsed_s": 0.4,
           "fail": 0,
           "label": "os-buyer-profile-board",
           "pass": 6,
@@ -3641,7 +3641,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 0.5,
+          "elapsed_s": 0.4,
           "fail": 0,
           "label": "os-buyer-gap-board",
           "pass": 6,
@@ -3651,7 +3651,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 0.5,
+          "elapsed_s": 0.4,
           "fail": 0,
           "label": "os-buyer-watch-months-board",
           "pass": 6,
@@ -3674,7 +3674,7 @@
       "crit_mismatch": 0,
       "crit_unchecked": 0,
       "crit_unchecked_seen": 1,
-      "elapsed_s": 5.3,
+      "elapsed_s": 4.8,
       "executed": 8,
       "green": 8,
       "guards": "定位、残留、豁免闸与文本覆盖",
@@ -3691,7 +3691,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 0.9,
+          "elapsed_s": 1.0,
           "fail": 0,
           "label": "os-stamp-locator",
           "pass": 6,
@@ -3701,7 +3701,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 1.0,
+          "elapsed_s": 0.9,
           "fail": 0,
           "label": "os-stamp-residue",
           "pass": 6,
@@ -3711,7 +3711,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 1.0,
+          "elapsed_s": 0.9,
           "fail": 0,
           "label": "os-stamp-exempt-review",
           "pass": 6,
@@ -3731,7 +3731,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 0.9,
+          "elapsed_s": 0.5,
           "fail": 0,
           "label": "os-stamp-exempt-prune",
           "pass": 6,
@@ -3774,7 +3774,7 @@
       "crit_mismatch": 0,
       "crit_unchecked": 0,
       "crit_unchecked_seen": 1,
-      "elapsed_s": 47.5,
+      "elapsed_s": 44.9,
       "executed": 8,
       "green": 8,
       "guards": "重试腿、历史、证据范围与缺因",
@@ -3791,7 +3791,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 15.8,
+          "elapsed_s": 13.7,
           "fail": 0,
           "label": "os-followup-retry-legs",
           "pass": 6,
@@ -3801,7 +3801,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 25.0,
+          "elapsed_s": 25.1,
           "fail": 0,
           "label": "os-followup-retry-history",
           "pass": 6,
@@ -3811,7 +3811,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 1.4,
+          "elapsed_s": 1.3,
           "fail": 0,
           "label": "os-followup-history",
           "pass": 6,
@@ -3821,7 +3821,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 1.0,
+          "elapsed_s": 0.9,
           "fail": 0,
           "label": "os-followup-section-foreign-wire",
           "pass": 6,
@@ -3831,7 +3831,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 1.0,
+          "elapsed_s": 0.8,
           "fail": 0,
           "label": "os-followup-guard-evidence-scope",
           "pass": 6,
@@ -3851,7 +3851,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 1.1,
+          "elapsed_s": 1.0,
           "fail": 0,
           "label": "os-followup-incomplete-cause",
           "pass": 6,
@@ -3861,7 +3861,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 0.8,
+          "elapsed_s": 0.7,
           "fail": 0,
           "label": "os-followup-bare-evidence-face",
           "pass": 6,
@@ -3874,7 +3874,7 @@
       "crit_mismatch": 0,
       "crit_unchecked": 0,
       "crit_unchecked_seen": 1,
-      "elapsed_s": 7.3,
+      "elapsed_s": 6.5,
       "executed": 8,
       "green": 8,
       "guards": "窗口、历史、守卫对等与盲合意",
@@ -3891,7 +3891,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 1.5,
+          "elapsed_s": 1.3,
           "fail": 0,
           "label": "os-review-window",
           "pass": 6,
@@ -3901,7 +3901,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 1.5,
+          "elapsed_s": 1.2,
           "fail": 0,
           "label": "os-review-window-wire",
           "pass": 6,
@@ -3911,7 +3911,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 1.1,
+          "elapsed_s": 0.9,
           "fail": 0,
           "label": "os-review-window-history-wire",
           "pass": 6,
@@ -3921,7 +3921,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 1.4,
+          "elapsed_s": 1.2,
           "fail": 0,
           "label": "os-review-window-wire-argument-guard",
           "pass": 6,
@@ -3931,7 +3931,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 0.1,
+          "elapsed_s": 0.2,
           "fail": 0,
           "label": "os-review-window-guard-parity",
           "pass": 6,
@@ -3951,7 +3951,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 0.1,
+          "elapsed_s": 0.2,
           "fail": 0,
           "label": "os-review-window-guard-parity-blind-agreement",
           "pass": 6,
@@ -3974,7 +3974,7 @@
       "crit_mismatch": 0,
       "crit_unchecked": 0,
       "crit_unchecked_seen": 1,
-      "elapsed_s": 48.8,
+      "elapsed_s": 49.1,
       "executed": 7,
       "green": 7,
       "guards": "城市视图、房间选择器、会话轨迹与协议图",
@@ -3991,7 +3991,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 1.3,
+          "elapsed_s": 1.5,
           "fail": 0,
           "label": "os-lobby-city-view",
           "pass": 6,
@@ -4011,7 +4011,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 0.6,
+          "elapsed_s": 0.5,
           "fail": 0,
           "label": "os-lobby-lobby-page",
           "pass": 6,
@@ -4021,7 +4021,7 @@
         {
           "crit": 8,
           "detail": "yes",
-          "elapsed_s": 43.6,
+          "elapsed_s": 43.7,
           "fail": 0,
           "label": "os-lobby-room-picker",
           "pass": 8,
@@ -4031,7 +4031,7 @@
         {
           "crit": 9,
           "detail": "yes",
-          "elapsed_s": 0.2,
+          "elapsed_s": 0.1,
           "fail": 0,
           "label": "os-lobby-session-trace",
           "pass": 9,
@@ -4041,7 +4041,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 0.7,
+          "elapsed_s": 0.9,
           "fail": 0,
           "label": "os-lobby-protocol-map",
           "pass": 17,
@@ -4064,7 +4064,7 @@
       "crit_mismatch": 0,
       "crit_unchecked": 0,
       "crit_unchecked_seen": 1,
-      "elapsed_s": 11.0,
+      "elapsed_s": 10.7,
       "executed": 9,
       "green": 9,
       "guards": "分诊声明、续头、退役与批次面",
@@ -4081,7 +4081,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 1.2,
+          "elapsed_s": 0.9,
           "fail": 0,
           "label": "os-residue-triage-decl-reason",
           "pass": 6,
@@ -4151,7 +4151,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 1.2,
+          "elapsed_s": 1.3,
           "fail": 0,
           "label": "os-residue-triage-repin-idempotent",
           "pass": 6,
@@ -4174,7 +4174,7 @@
       "crit_mismatch": 0,
       "crit_unchecked": 0,
       "crit_unchecked_seen": 1,
-      "elapsed_s": 2.0,
+      "elapsed_s": 2.3,
       "executed": 8,
       "green": 8,
       "guards": "提案、进度、闸与签名边界持久化",
@@ -4201,7 +4201,7 @@
         {
           "crit": 7,
           "detail": "yes",
-          "elapsed_s": 0.2,
+          "elapsed_s": 0.3,
           "fail": 0,
           "label": "ledger-proposal-persist",
           "pass": 7,
@@ -4274,7 +4274,7 @@
       "crit_mismatch": 0,
       "crit_unchecked": 0,
       "crit_unchecked_seen": 1,
-      "elapsed_s": 1.6,
+      "elapsed_s": 2.1,
       "executed": 7,
       "green": 7,
       "guards": "提交、覆盖双读、月度滚动与闸持久化",
@@ -4301,7 +4301,7 @@
         {
           "crit": 7,
           "detail": "yes",
-          "elapsed_s": 0.2,
+          "elapsed_s": 0.4,
           "fail": 0,
           "label": "ledger-datasub-persist",
           "pass": 7,
@@ -4311,7 +4311,7 @@
         {
           "crit": 7,
           "detail": "yes",
-          "elapsed_s": 0.2,
+          "elapsed_s": 0.3,
           "fail": 0,
           "label": "ledger-datasub-coverage",
           "pass": 7,
@@ -4321,7 +4321,7 @@
         {
           "crit": 7,
           "detail": "yes",
-          "elapsed_s": 0.2,
+          "elapsed_s": 0.3,
           "fail": 0,
           "label": "ledger-datasub-coveragedual",
           "pass": 7,
@@ -4331,7 +4331,7 @@
         {
           "crit": 7,
           "detail": "yes",
-          "elapsed_s": 0.3,
+          "elapsed_s": 0.4,
           "fail": 0,
           "label": "ledger-datasub-coveragedualpersist",
           "pass": 7,
@@ -4341,7 +4341,7 @@
         {
           "crit": 7,
           "detail": "yes",
-          "elapsed_s": 0.2,
+          "elapsed_s": 0.3,
           "fail": 0,
           "label": "ledger-datasub-coveragemonthroll",
           "pass": 7,
@@ -4364,7 +4364,7 @@
       "crit_mismatch": 0,
       "crit_unchecked": 0,
       "crit_unchecked_seen": 1,
-      "elapsed_s": 5.3,
+      "elapsed_s": 5.8,
       "executed": 7,
       "green": 7,
       "guards": "债务登记、关闭闸、陈旧开项、条目唯一",
@@ -4381,7 +4381,7 @@
         {
           "crit": 8,
           "detail": "yes",
-          "elapsed_s": 1.1,
+          "elapsed_s": 1.2,
           "fail": 0,
           "label": "os-debt-register",
           "pass": 8,
@@ -4391,7 +4391,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 0.1,
+          "elapsed_s": 0.4,
           "fail": 0,
           "label": "os-debt-append",
           "pass": 6,
@@ -4421,7 +4421,7 @@
         {
           "crit": 7,
           "detail": "yes",
-          "elapsed_s": 1.6,
+          "elapsed_s": 1.7,
           "fail": 0,
           "label": "os-debt-stale-open",
           "pass": 7,
@@ -4441,7 +4441,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 1.0,
+          "elapsed_s": 1.1,
           "fail": 0,
           "label": "os-debt-item-unique",
           "pass": 6,
@@ -4454,7 +4454,7 @@
       "crit_mismatch": 0,
       "crit_unchecked": 0,
       "crit_unchecked_seen": 1,
-      "elapsed_s": 6.6,
+      "elapsed_s": 7.0,
       "executed": 7,
       "green": 7,
       "guards": "闸门漂移、声明身份、退役闸、追加闸",
@@ -4471,7 +4471,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 1.2,
+          "elapsed_s": 1.3,
           "fail": 0,
           "label": "os-gate-drift",
           "pass": 6,
@@ -4521,7 +4521,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 0.8,
+          "elapsed_s": 1.1,
           "fail": 0,
           "label": "os-gate-decl-retire-scope",
           "pass": 6,
@@ -4544,7 +4544,7 @@
       "crit_mismatch": 0,
       "crit_unchecked": 0,
       "crit_unchecked_seen": 1,
-      "elapsed_s": 12.5,
+      "elapsed_s": 13.2,
       "executed": 7,
       "green": 7,
       "guards": "超时帽、余量、中止面、注册面、参数闸",
@@ -4561,7 +4561,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 4.0,
+          "elapsed_s": 4.1,
           "fail": 0,
           "label": "os-runner-suite-timeout-cap",
           "pass": 6,
@@ -4571,7 +4571,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 1.5,
+          "elapsed_s": 1.7,
           "fail": 0,
           "label": "os-runner-suite-timeout-headroom",
           "pass": 6,
@@ -4601,7 +4601,7 @@
         {
           "crit": 28,
           "detail": "yes",
-          "elapsed_s": 2.7,
+          "elapsed_s": 2.9,
           "fail": 0,
           "label": "os-runner-registry-face",
           "pass": 28,
@@ -4611,7 +4611,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 1.4,
+          "elapsed_s": 1.6,
           "fail": 0,
           "label": "os-runner-abort-history",
           "pass": 6,
@@ -4634,7 +4634,7 @@
       "crit_mismatch": 0,
       "crit_unchecked": 0,
       "crit_unchecked_seen": 1,
-      "elapsed_s": 7.3,
+      "elapsed_s": 8.0,
       "executed": 6,
       "green": 6,
       "guards": "折叠、折叠跑、读写、追加、序号与归档",
@@ -4651,7 +4651,7 @@
         {
           "crit": 8,
           "detail": "yes",
-          "elapsed_s": 0.7,
+          "elapsed_s": 0.8,
           "fail": 0,
           "label": "os-state-fold",
           "pass": 8,
@@ -4661,7 +4661,7 @@
         {
           "crit": 18,
           "detail": "yes",
-          "elapsed_s": 0.6,
+          "elapsed_s": 0.7,
           "fail": 0,
           "label": "os-state-fold-run",
           "pass": 18,
@@ -4671,7 +4671,7 @@
         {
           "crit": 12,
           "detail": "yes",
-          "elapsed_s": 0.9,
+          "elapsed_s": 1.0,
           "fail": 0,
           "label": "os-state-io",
           "pass": 12,
@@ -4691,7 +4691,7 @@
         {
           "crit": 8,
           "detail": "yes",
-          "elapsed_s": 4.4,
+          "elapsed_s": 4.9,
           "fail": 0,
           "label": "os-state-seq",
           "pass": 8,
@@ -4714,7 +4714,7 @@
       "crit_mismatch": 0,
       "crit_unchecked": 0,
       "crit_unchecked_seen": 1,
-      "elapsed_s": 2.8,
+      "elapsed_s": 3.3,
       "executed": 6,
       "green": 6,
       "guards": "退款月窗、价格/速度/关注/问答月份板、历史板",
@@ -4731,7 +4731,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 0.4,
+          "elapsed_s": 0.7,
           "fail": 0,
           "label": "os-category-refund-months",
           "pass": 6,
@@ -4741,7 +4741,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 0.4,
+          "elapsed_s": 0.5,
           "fail": 0,
           "label": "os-category-price-months-board",
           "pass": 6,
@@ -4761,7 +4761,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 0.4,
+          "elapsed_s": 0.5,
           "fail": 0,
           "label": "os-category-watch-months-board",
           "pass": 6,
@@ -4794,7 +4794,7 @@
       "crit_mismatch": 0,
       "crit_unchecked": 0,
       "crit_unchecked_seen": 1,
-      "elapsed_s": 164.8,
+      "elapsed_s": 165.6,
       "executed": 8,
       "green": 8,
       "guards": "收口车、门面组合、载体与导出对等",
@@ -4811,7 +4811,7 @@
         {
           "crit": 29,
           "detail": "yes",
-          "elapsed_s": 69.1,
+          "elapsed_s": 70.5,
           "fail": 0,
           "label": "os-closeout",
           "pass": 29,
@@ -4821,7 +4821,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 4.9,
+          "elapsed_s": 5.1,
           "fail": 0,
           "label": "os-closeout-carrier",
           "pass": 6,
@@ -4831,7 +4831,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 0.7,
+          "elapsed_s": 0.6,
           "fail": 0,
           "label": "os-closeout-export-parity-text-binding",
           "pass": 21,
@@ -4861,7 +4861,7 @@
         {
           "crit": 6,
           "detail": "yes",
-          "elapsed_s": 4.9,
+          "elapsed_s": 5.1,
           "fail": 0,
           "label": "os-closeout-export-parity-wire-binding-consumer",
           "pass": 37,
@@ -4871,7 +4871,7 @@
         {
           "crit": 24,
           "detail": "yes",
-          "elapsed_s": 41.5,
+          "elapsed_s": 41.1,
           "fail": 0,
           "label": "os-closeout-gate",
           "pass": 72,
@@ -4881,7 +4881,7 @@
         {
           "crit": 19,
           "detail": "yes",
-          "elapsed_s": 43.2,
+          "elapsed_s": 42.5,
           "fail": 0,
           "label": "os-closeout-carrier-append",
           "pass": 19,
@@ -4889,26 +4889,506 @@
           "suite": "PASS 19/19"
         }
       ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 0.3,
+      "executed": 2,
+      "green": 2,
+      "guards": "结算批次、净额、批量落账",
+      "key": "结算面",
+      "match": "ledger-settlement",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7545,
+      "registry_suites": 849,
+      "selected": 2,
+      "selected_criteria": 14,
+      "suites": [
+        {
+          "crit": 7,
+          "detail": "yes",
+          "elapsed_s": 0.1,
+          "fail": 0,
+          "label": "ledger-settlement",
+          "pass": 7,
+          "rc": 0,
+          "suite": "PASS 7/7"
+        },
+        {
+          "crit": 7,
+          "detail": "yes",
+          "elapsed_s": 0.2,
+          "fail": 0,
+          "label": "ledger-settlement-persist",
+          "pass": 7,
+          "rc": 0,
+          "suite": "PASS 7/7"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 1.9,
+      "executed": 2,
+      "green": 2,
+      "guards": "追索、冲销、月度边界",
+      "key": "追索面",
+      "match": "ledger-clawback",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7545,
+      "registry_suites": 849,
+      "selected": 2,
+      "selected_criteria": 15,
+      "suites": [
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 1.6,
+          "fail": 0,
+          "label": "ledger-clawback",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        },
+        {
+          "crit": 7,
+          "detail": "yes",
+          "elapsed_s": 0.3,
+          "fail": 0,
+          "label": "ledger-clawback-persist",
+          "pass": 7,
+          "rc": 0,
+          "suite": "PASS 7/7"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 0.4,
+      "executed": 2,
+      "green": 2,
+      "guards": "效果账、幂等与持久化",
+      "key": "效果面",
+      "match": "ledger-effects",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7545,
+      "registry_suites": 849,
+      "selected": 2,
+      "selected_criteria": 14,
+      "suites": [
+        {
+          "crit": 7,
+          "detail": "yes",
+          "elapsed_s": 0.2,
+          "fail": 0,
+          "label": "ledger-effects",
+          "pass": 7,
+          "rc": 0,
+          "suite": "PASS 7/7"
+        },
+        {
+          "crit": 7,
+          "detail": "yes",
+          "elapsed_s": 0.2,
+          "fail": 0,
+          "label": "ledger-effects-persist",
+          "pass": 7,
+          "rc": 0,
+          "suite": "PASS 7/7"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 0.4,
+      "executed": 2,
+      "green": 2,
+      "guards": "报表、导出面与持久化",
+      "key": "报表面",
+      "match": "ledger-reports",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7545,
+      "registry_suites": 849,
+      "selected": 2,
+      "selected_criteria": 14,
+      "suites": [
+        {
+          "crit": 7,
+          "detail": "yes",
+          "elapsed_s": 0.2,
+          "fail": 0,
+          "label": "ledger-reports",
+          "pass": 7,
+          "rc": 0,
+          "suite": "PASS 7/7"
+        },
+        {
+          "crit": 7,
+          "detail": "yes",
+          "elapsed_s": 0.2,
+          "fail": 0,
+          "label": "ledger-reports-persist",
+          "pass": 7,
+          "rc": 0,
+          "suite": "PASS 7/7"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 0.5,
+      "executed": 2,
+      "green": 2,
+      "guards": "覆盖看板、聚合与持久化",
+      "key": "覆盖看板面",
+      "match": "ledger-coverageboard",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7545,
+      "registry_suites": 849,
+      "selected": 2,
+      "selected_criteria": 14,
+      "suites": [
+        {
+          "crit": 7,
+          "detail": "yes",
+          "elapsed_s": 0.2,
+          "fail": 0,
+          "label": "ledger-coverageboard-persist",
+          "pass": 7,
+          "rc": 0,
+          "suite": "PASS 7/7"
+        },
+        {
+          "crit": 7,
+          "detail": "yes",
+          "elapsed_s": 0.2,
+          "fail": 0,
+          "label": "ledger-coverageboard-window",
+          "pass": 7,
+          "rc": 0,
+          "suite": "PASS 7/7"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 1.6,
+      "executed": 2,
+      "green": 2,
+      "guards": "陪伴积分、日窗与持久化",
+      "key": "陪伴面",
+      "match": "ledger-companion",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7545,
+      "registry_suites": 849,
+      "selected": 2,
+      "selected_criteria": 14,
+      "suites": [
+        {
+          "crit": 7,
+          "detail": "yes",
+          "elapsed_s": 0.2,
+          "fail": 0,
+          "label": "ledger-companion",
+          "pass": 7,
+          "rc": 0,
+          "suite": "PASS 7/7"
+        },
+        {
+          "crit": 7,
+          "detail": "yes",
+          "elapsed_s": 1.4,
+          "fail": 0,
+          "label": "ledger-companion-persist",
+          "pass": 7,
+          "rc": 0,
+          "suite": "PASS 7/7"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 0.7,
+      "executed": 2,
+      "green": 2,
+      "guards": "分成、比例与月度滚动",
+      "key": "开发者分成面",
+      "match": "ledger-devshare",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7545,
+      "registry_suites": 849,
+      "selected": 2,
+      "selected_criteria": 14,
+      "suites": [
+        {
+          "crit": 7,
+          "detail": "yes",
+          "elapsed_s": 0.4,
+          "fail": 0,
+          "label": "ledger-devshare",
+          "pass": 7,
+          "rc": 0,
+          "suite": "PASS 7/7"
+        },
+        {
+          "crit": 7,
+          "detail": "yes",
+          "elapsed_s": 0.4,
+          "fail": 0,
+          "label": "ledger-devshare-persist",
+          "pass": 7,
+          "rc": 0,
+          "suite": "PASS 7/7"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 0.4,
+      "executed": 2,
+      "green": 2,
+      "guards": "身份账、绑定与持久化",
+      "key": "身份面",
+      "match": "ledger-identity",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7545,
+      "registry_suites": 849,
+      "selected": 2,
+      "selected_criteria": 14,
+      "suites": [
+        {
+          "crit": 7,
+          "detail": "yes",
+          "elapsed_s": 0.2,
+          "fail": 0,
+          "label": "ledger-identity-persist",
+          "pass": 7,
+          "rc": 0,
+          "suite": "PASS 7/7"
+        },
+        {
+          "crit": 7,
+          "detail": "yes",
+          "elapsed_s": 0.2,
+          "fail": 0,
+          "label": "ledger-identity",
+          "pass": 7,
+          "rc": 0,
+          "suite": "PASS 7/7"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 0.4,
+      "executed": 2,
+      "green": 2,
+      "guards": "激励账、上限与持久化",
+      "key": "激励面",
+      "match": "ledger-incentive",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7545,
+      "registry_suites": 849,
+      "selected": 2,
+      "selected_criteria": 14,
+      "suites": [
+        {
+          "crit": 7,
+          "detail": "yes",
+          "elapsed_s": 0.2,
+          "fail": 0,
+          "label": "ledger-incentive",
+          "pass": 7,
+          "rc": 0,
+          "suite": "PASS 7/7"
+        },
+        {
+          "crit": 7,
+          "detail": "yes",
+          "elapsed_s": 0.2,
+          "fail": 0,
+          "label": "ledger-incentive-persist",
+          "pass": 7,
+          "rc": 0,
+          "suite": "PASS 7/7"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 0.4,
+      "executed": 2,
+      "green": 2,
+      "guards": "计量账、读数与持久化",
+      "key": "计量面",
+      "match": "ledger-metered",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7545,
+      "registry_suites": 849,
+      "selected": 2,
+      "selected_criteria": 14,
+      "suites": [
+        {
+          "crit": 7,
+          "detail": "yes",
+          "elapsed_s": 0.2,
+          "fail": 0,
+          "label": "ledger-metered",
+          "pass": 7,
+          "rc": 0,
+          "suite": "PASS 7/7"
+        },
+        {
+          "crit": 7,
+          "detail": "yes",
+          "elapsed_s": 0.2,
+          "fail": 0,
+          "label": "ledger-metered-persist",
+          "pass": 7,
+          "rc": 0,
+          "suite": "PASS 7/7"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 0.4,
+      "executed": 2,
+      "green": 2,
+      "guards": "场地账、预约与持久化",
+      "key": "场地面",
+      "match": "ledger-venue",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7545,
+      "registry_suites": 849,
+      "selected": 2,
+      "selected_criteria": 14,
+      "suites": [
+        {
+          "crit": 7,
+          "detail": "yes",
+          "elapsed_s": 0.2,
+          "fail": 0,
+          "label": "ledger-venue",
+          "pass": 7,
+          "rc": 0,
+          "suite": "PASS 7/7"
+        },
+        {
+          "crit": 7,
+          "detail": "yes",
+          "elapsed_s": 0.2,
+          "fail": 0,
+          "label": "ledger-venue-persist",
+          "pass": 7,
+          "rc": 0,
+          "suite": "PASS 7/7"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 0.3,
+      "executed": 2,
+      "green": 2,
+      "guards": "道具账、库存与持久化",
+      "key": "道具面",
+      "match": "ledger-props",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7545,
+      "registry_suites": 849,
+      "selected": 2,
+      "selected_criteria": 14,
+      "suites": [
+        {
+          "crit": 7,
+          "detail": "yes",
+          "elapsed_s": 0.2,
+          "fail": 0,
+          "label": "ledger-props",
+          "pass": 7,
+          "rc": 0,
+          "suite": "PASS 7/7"
+        },
+        {
+          "crit": 7,
+          "detail": "yes",
+          "elapsed_s": 0.2,
+          "fail": 0,
+          "label": "ledger-props-persist",
+          "pass": 7,
+          "rc": 0,
+          "suite": "PASS 7/7"
+        }
+      ]
     }
   ],
-  "generated_at": "2026-11-28T23:53:48",
-  "not_the_battery": "本页是分片，不是全量电池：它只跑下列族，未覆盖的 436 套件仍是欠账。",
+  "generated_at": "2026-11-29T00:28:44",
+  "not_the_battery": "本页是分片，不是全量电池：它只跑下列族，未覆盖的 412 套件仍是欠账。",
   "registry": {
     "criteria": 7545,
     "suites": 849
   },
-  "round": "R3662",
+  "round": "R3663",
   "totals": {
-    "cover_pct": 48.6,
+    "cover_pct": 51.5,
     "crit_mismatch": 0,
     "crit_unchecked": 0,
-    "crit_unchecked_seen": 38,
-    "families": 38,
-    "green_families": 38,
+    "crit_unchecked_seen": 50,
+    "families": 50,
+    "green_families": 50,
     "red_families": 0,
-    "selected": 413,
-    "selected_criteria": 3354,
-    "uncovered_suites": 436
+    "selected": 437,
+    "selected_criteria": 3523,
+    "uncovered_suites": 412
   },
   "verdict": "PASS"
 }
