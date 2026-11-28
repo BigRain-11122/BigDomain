@@ -81,7 +81,7 @@
       "text": "tool source ASCII, stdlib+shipped imports (incl. the shared value_domain module), zero network refs"
     }
   ],
-  "generated_utc": "2026-11-28T22:07:05Z",
+  "generated_utc": "2026-11-28T22:31:48Z",
   "legacy_negative": [
     {
       "case": "tampered signature",
@@ -99,7 +99,7 @@
     },
     {
       "case": "stale timestamp",
-      "detail": "E_CALLBACK_REJECTED: ts outside +-300s window (delta=401s)",
+      "detail": "E_CALLBACK_REJECTED: ts outside +-300s window (delta=400s)",
       "expect": "已拒",
       "got": "已拒",
       "ok": true
@@ -154,7 +154,7 @@
     }
   ],
   "sizes": {
-    "html": 7038,
+    "html": 7729,
     "json": 7032
   },
   "source": {
@@ -174,7 +174,7 @@
       "value_domain"
     ],
     "network_refs": 0,
-    "sha256": "18f0de4e095d6984c56cbcd6a6ba25c5d671314ac5feacf653c32cf717c4048a"
+    "sha256": "8d70f701965a5a05737c6c7b540cc45acf0198c7ca35872a17ebb17de4fbdcdd"
   },
   "v3_negative": [
     {
@@ -193,7 +193,7 @@
     },
     {
       "case": "stale timestamp",
-      "detail": "E_CALLBACK_REJECTED: ts outside +-300s window (delta=401s)",
+      "detail": "E_CALLBACK_REJECTED: ts outside +-300s window (delta=400s)",
       "expect": "已拒",
       "got": "已拒",
       "ok": true

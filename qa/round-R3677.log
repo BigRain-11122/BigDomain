@@ -1,0 +1,54 @@
+R3677 evidence (2026-11-29) - payment-gate replay drift repaired at birth site
+===============================================================================
+Root cause (read-only first):
+  landed preview/payment-gate-report.json generated_utc=2026-11-28T22:07:05Z
+  landed html carried "delta=401s" twice (byte offsets 2981 and 3678)
+  receipt row: verdict=drift, first_diff_offset=3213
+  producer tools/payment_gate_report.py collect() read _now() three times:
+    stale legacy ts (ts_window+100), stale v3 ts (ts_window+100), generated_utc
+  a render that crosses a second boundary therefore writes 401s while pinning
+  its own stamp to the later second; a replay pinned to that second can only
+  ever produce 400s.
+
+Fix (one clock reading per render):
+  collect(): now = _now() at entry; all three call sites use that reading.
+  No new gate, no threshold moved, no argument changed.
+
+Measured after:
+  python tools/payment_gate_report.py
+    PAYMENT GATE REPORT html=7038B json=7032B channels=standard,virtual
+      accepted=3 refused=7 verdict=PASS
+  python tools/payment_gate_report.py --check
+    PAYMENT GATE CHECK PASS fails=0
+  html deltas: ['delta=400s', 'delta=400s']
+  python tools/face_backhop.py --write
+    inserted payment-gate-report.html -> index.html (7038 -> 7729 bytes, sizes patched)
+  python tools/face_backhop.py --check
+    BACKHOP CHECK PASS fails=0 faces=32
+  single-face receipt: verdict=one-derivation,
+    channel-splice 691 bytes at byte 7025, replay=main-from-report-two-clock-pin
+  python tools/face_pair_receipt.py (rewrite landed pair)
+    FPR round=3676 faces=12 one_derivation=8 drift=0 unreproducible=0
+  python tools/face_pair_receipt.py --check
+    FPR-CHECK VERDICT PASS
+  python src/os/test_face_pair_receipt.py
+    SUITE PASS 18/18 (AC-PPR14 and AC-PPR4 check_rc red -> green; AC-PPR6 green)
+  python src/os/test_payment_gate_report.py
+    SUITE PASS 19/19
+
+Ring:
+  export_round 3677, heartbeat 3677, registry census rows=849 readable=849,
+  suite matrix DOC-CURRENT, sweep 13/13 PASS, sweep --check 21/21 PASS,
+  deliverable index 23/23 PASS, closeout_order PASS checks=4/4,
+  closeout_gate PASS files=5098 flags=0 census=PASS matrix=DOC-CURRENT,
+  entry pages fail=0.
+  Along the way the sweep named a second stale face (membership-face.html,
+  value-domain E_STALE); it was re-rendered from its own driver and the
+  converged order (chain bare -> index --write -> sweep -> checks) then read
+  13/13.
+
+Honest bounds:
+  - the PIN row landed after the source edit (discipline debt, recorded)
+  - AC-PPR6 moved green with the refreshed landed pair; not treated separately
+  - battery page payment family not re-measured (full writer run 1380s)
+  - qa/crawl-* modifications predate this window and are not touched

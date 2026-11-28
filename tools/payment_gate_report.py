@@ -220,6 +220,13 @@ def collect():
     with open(CONFIG, "r", encoding="utf-8") as fh:
         cfg = json.load(fh)
 
+    # R3677 (AC-PPR14): one render, one second. The self-stamp and both stale
+    # negative cases are read from ONE clock reading, so a render that crosses
+    # a second boundary can no longer write a delta its own stamp contradicts -
+    # the landed 2026-11-28 pair read delta=401s against a 400s offset, which
+    # no replay pinned to its generated_utc could ever reproduce.
+    now = _now()
+
     channels = adapters.from_config(cfg)
     channel_rows = []
     for name in ("virtual", "standard"):
@@ -246,7 +253,7 @@ def collect():
     bad_sig["sig"] = ("0" if bad_sig["sig"][0] != "0" else "1") + bad_sig["sig"][1:]
     bad_signer = ch.make_callback(ORDER_ID, AMOUNT_CENT, "nonce-sgn",
                                   signer="imposter")
-    past = _now() - datetime.timedelta(
+    past = now - datetime.timedelta(
         seconds=ch.ts_window + 100)
     stale = ch.make_callback(ORDER_ID, AMOUNT_CENT, "nonce-ts",
                              ts_utc=past.strftime("%Y-%m-%dT%H:%M:%SZ"))
@@ -283,7 +290,7 @@ def collect():
     tampered["v3"]["body"] = tampered["v3"]["body"] + " "
     stale_v3 = v3ch.make_v3_callback(
         ORDER_ID, AMOUNT_CENT, "nonce-v3-ts",
-        ts_unix=int((_now() -
+        ts_unix=int((now -
                      datetime.timedelta(seconds=v3ch.ts_window + 100))
                     .timestamp()))
     notpaid = v3ch.make_v3_callback(ORDER_ID, AMOUNT_CENT, "nonce-v3-np",
@@ -332,7 +339,7 @@ def collect():
     imports_ok = not unresolved
 
     meas = {
-        "generated_utc": _now().strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "generated_utc": now.strftime("%Y-%m-%dT%H:%M:%SZ"),
         "config": {"path": "src/sandbox/pay/config.json",
                    "sha256": _sha256(CONFIG)},
         "channels_built": sorted(channels.keys()),

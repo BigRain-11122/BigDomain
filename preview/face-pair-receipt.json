@@ -428,49 +428,48 @@
       "channel_block_bytes": 691,
       "channel_how": "inserted",
       "current_schema_version": null,
-      "detail": "landed html is not the producer html plus the channel block: first difference at byte 3213",
-      "first_diff_context": "CTED: ts outside +-300s window (delta=401s)</td></tr></tbody></table><h2>微信�",
-      "first_diff_offset": 3213,
+      "detail": "landed html = producer html with the shipped post-render block spliced at byte 7025 (691 bytes)",
       "json_same_as_render": false,
       "landed_carries_schema_badge": false,
       "landed_html": "preview/payment-gate-report.html",
-      "landed_html_bytes": 7038,
-      "landed_html_sha256": "96a8fff7d485e370f1b0c62eddb215cdf7e97862bc3be392075eff64c1c43ece",
+      "landed_html_bytes": 7729,
+      "landed_html_sha256": "2ee055a47c86bb2735b22394ef9fc4dda8e97584707669cd8c2f9a24386ed9d0",
       "landed_json": "preview/payment-gate-report.json",
       "landed_json_bytes": 7032,
-      "landed_json_sha256": "fade81425e55467c30efee067985c3f59b0b246d65f4d24e18e118f1ff50bee9",
+      "landed_json_sha256": "e57a2b397d743f2b75dbc7cd178b6448fe8ce650aff5a0c4c4bfd7e9da400944",
       "landed_schema_version": null,
       "producer": "tools/payment_gate_report.py",
-      "raw_first_diff_offset": 3213,
+      "raw_first_diff_offset": 7025,
+      "receipt": "channel-splice",
       "rendered_html_bytes": 7038,
-      "rendered_html_sha256": "5bc1e43284ed8f4b93c49d8868a9b6b7ebdea6f9886e00c615a44d70ff451af5",
+      "rendered_html_sha256": "7b77f427a0122f10f6bae7a84173bef672986547ea4bdb3a18ad3407e0f24b38",
       "rendered_json_bytes": 7032,
-      "rendered_json_sha256": "24dda565d5fa28e2147be0116326ad567f8a30008cac8983004350046b44a36b",
+      "rendered_json_sha256": "c03c60c364f23491fb73b12bd84fff38edcefdd7e72fa36d253e82a1ad264c50",
       "replay": "main-from-report-two-clock-pin",
       "replay_stamps": [
-        "generated_utc=2026-11-28T22:07:05Z (producer clock and payment sandbox clock)"
+        "generated_utc=2026-11-28T22:31:48Z (producer clock and payment sandbox clock)"
       ],
       "self_stamps": {
         "landed": {
           "sizes": {
-            "html": 7038,
+            "html": 7729,
             "json": 7032
           },
-          "source_sha256": "18f0de4e095d6984c56cbcd6a6ba25c5d671314ac5feacf653c32cf717c4048a"
+          "source_sha256": "8d70f701965a5a05737c6c7b540cc45acf0198c7ca35872a17ebb17de4fbdcdd"
         },
         "rendered": {
           "sizes": {
             "html": 7038,
             "json": 7032
           },
-          "source_sha256": "18f0de4e095d6984c56cbcd6a6ba25c5d671314ac5feacf653c32cf717c4048a"
+          "source_sha256": "8d70f701965a5a05737c6c7b540cc45acf0198c7ca35872a17ebb17de4fbdcdd"
         }
       },
       "slug": "payment-gate-report",
       "splice_offset": 7025,
       "spliced_html_bytes": 7729,
-      "spliced_html_sha256": "52eaccc8c0e032fb51378a75ad847138813bc9dc34b9808f04544dde9913e2c9",
-      "verdict": "drift",
+      "spliced_html_sha256": "2ee055a47c86bb2735b22394ef9fc4dda8e97584707669cd8c2f9a24386ed9d0",
+      "verdict": "one-derivation",
       "why": "eleventh of the twelve splits: html last committed at 897e0f99 (the R3461 front-door round), json at 700dd89a, which shipped the R3288 back-hop channel; this producer reads the wall clock in TWO packages - its own stamp plus the stale-timestamp refusals inside the shipped payment sandbox - so the pair is reproduced only when both sources are pinned to the second its landed report records (AC-PPR14)"
     },
     {
@@ -508,14 +507,14 @@
       "why": "twelfth of the twelve splits: html last committed at 897e0f99 (the R3461 front-door round), json at 7e3a6f9c (R3333), which shipped the sandbox one-click proof; this producer starts eight real servers, reads every door over a socket and tears them down, and it keeps its facts at the TOP level of its report with no evidence block - the graded rows are the evidence and the hub URL is read back off the landed page (AC-PPR15)"
     }
   ],
-  "generated_at": "2026-11-29T06:07:20+08:00",
+  "generated_at": "2026-11-29T06:36:06+08:00",
   "law": "a history split is excused for one face only when the producer's own html, plus the shipped post-render channel, reproduces the landed html byte for byte - and for a producer that applies the channel itself, when its own html equals the landed page with no block surgery at all",
-  "round": 3675,
+  "round": 3676,
   "source": "tools/face_pair_receipt.py",
   "totals": {
-    "drift": 1,
+    "drift": 0,
     "faces": 12,
-    "one_derivation": 7,
+    "one_derivation": 8,
     "unreproducible": 0,
     "version_drift": 4
   }
