@@ -86,8 +86,8 @@ def refresh_export_face():
 # the shipped flags.  deliverable_index first (it re-applies the export face
 # itself), then the chain bare render, then each writer's own --check is still
 # the only judge - this module parses nothing about them.
-ENTRY_WRITERS = (("entry-index", "deliverable_index.py", ["--write"]),
-                 ("entry-first-yuan-chain", "first_yuan_chain.py", []))
+ENTRY_WRITERS = (("entry-first-yuan-chain", "first_yuan_chain.py", []),
+                 ("entry-index", "deliverable_index.py", ["--write"]))
 
 
 def run_entry_writer(script, argv):

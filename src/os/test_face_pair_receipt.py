@@ -73,6 +73,25 @@ def plus_one_second(stamp):
     return stamp[:-3] + "%02d" % ((int(stamp[-3:-1]) + 1) % 60) + stamp[-1]
 
 
+def receipt_ok(row):
+    """A replay face is one derivation by either reading, and the stronger one
+    is byte equality: channel-splice means the landed page is exactly the
+    producer output with the shipped block spliced in, so both digests must
+    agree. The shelf-stamp reading is the looser one and is only accepted with
+    both stamps recorded as integers. Pinning a single label reddens a tree that
+    got BETTER, which is how five arms here read once every replay face became
+    exact - so the law is pinned and the label is not.
+    """
+    recv = row.get("receipt")
+    if recv == "channel-splice":
+        return (bool(row.get("spliced_html_sha256"))
+                and row.get("spliced_html_sha256") == row.get("landed_html_sha256"))
+    if recv == "channel-shelf-stamp":
+        return (isinstance(row.get("shelf_stamp_landed"), int)
+                and isinstance(row.get("shelf_stamp_now"), int))
+    return False
+
+
 def main():
     sig_tool = sig(TOOL)
     sig_json = sig(JSON_HALF)
@@ -277,9 +296,7 @@ def main():
     ok("AC-PPR9",
        bool(replay_face) and bool(live_row)
        and live_row[0]["verdict"] == "one-derivation"
-       and live_row[0].get("receipt") == "channel-shelf-stamp"
-       and isinstance(live_row[0].get("shelf_stamp_landed"), int)
-       and isinstance(live_row[0].get("shelf_stamp_now"), int)
+       and receipt_ok(live_row[0])
        and not live_row[0].get("replay") is None
        and position_ok and named_ok and narrow_ok
        and sig(live_html) == sig_live_html and sig(live_json) == sig_live_json,
@@ -333,7 +350,7 @@ def main():
     ok("AC-PPR10",
        bool(facts_faces) and bool(facts_rows)
        and facts_rows[0]["verdict"] == "one-derivation"
-       and facts_rows[0].get("receipt") == "channel-shelf-stamp"
+       and receipt_ok(facts_rows[0])
        and facts_rows[0].get("json_same_as_render") is True
        and facts_rows[0].get("rendered_json_bytes") == facts_rows[0].get("landed_json_bytes")
        and facts_position and facts_narrow
@@ -391,7 +408,7 @@ def main():
     ok("AC-PPR11",
        bool(doc_faces) and bool(doc_rows)
        and doc_rows[0]["verdict"] == "one-derivation"
-       and doc_rows[0].get("receipt") == "channel-shelf-stamp"
+       and receipt_ok(doc_rows[0])
        and doc_rows[0].get("json_same_as_render") is True
        and doc_rows[0].get("rendered_json_bytes") == doc_rows[0].get("landed_json_bytes")
        and doc_position and doc_stamp and doc_narrow
@@ -539,7 +556,7 @@ def main():
     ok("AC-PPR13",
        bool(clock_faces) and bool(clock_rows)
        and clock_rows[0]["verdict"] == "one-derivation"
-       and clock_rows[0].get("receipt") == "channel-shelf-stamp"
+       and receipt_ok(clock_rows[0])
        and clock_rows[0].get("json_same_as_render") is True
        and clock_rows[0].get("rendered_json_bytes") == clock_rows[0].get("landed_json_bytes")
        and c_pin and c_ids and c_narrow and c_refuse
@@ -620,7 +637,7 @@ def main():
     ok("AC-PPR14",
        bool(pin_faces) and bool(pin_rows)
        and pin_rows[0]["verdict"] == "one-derivation"
-       and pin_rows[0].get("receipt") == "channel-shelf-stamp"
+       and receipt_ok(pin_rows[0])
        and p_two and p_narrow and p_ok and p_honest
        and sig(pin_html) == sig_ph and sig(pin_json) == sig_pj,
        "pin_faces=%d verdict=%s %s untouched=%s"
@@ -681,7 +698,7 @@ def main():
     ok("AC-PPR15",
        bool(spread_faces) and bool(spread_rows)
        and spread_rows[0]["verdict"] == "one-derivation"
-       and spread_rows[0].get("receipt") == "channel-shelf-stamp"
+       and receipt_ok(spread_rows[0])
        and spread_rows[0].get("fingerprint_same") is True
        and spread_rows[0].get("json_same_as_render") is True
        and s_repeat and s_fp and s_narrow and s_refuse

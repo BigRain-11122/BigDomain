@@ -878,6 +878,11 @@ def main():
 
     # AC-BSEO2 - the shipped order and the shipped flags, read off a fake
     # runner's argv; a --check here would be a second judge and is refused.
+    # R3676: the ORDER is now a law with a reason, not a snapshot of one. The
+    # index quotes the chain pair's check row, so a pass that rendered the index
+    # first could quote a row the same pass had not yet refreshed - measured as
+    # E_CLG_ENTRY_PAGES entry-index=rc2 at the R3676 closeout gate while the
+    # chain itself read rc=0. The chain is therefore pinned to come first.
     calls = []
 
     def entry_recorder(script, argv):
@@ -885,8 +890,8 @@ def main():
         return (0, "")
 
     ok2, note2, _ = bsr.refresh_entry_pages(runner=entry_recorder)
-    want_calls = [("deliverable_index.py", ["--write"]),
-                  ("first_yuan_chain.py", [])]
+    want_calls = [("first_yuan_chain.py", []),
+                  ("deliverable_index.py", ["--write"])]
     ok("AC-BSEO2", ok2 and calls == want_calls,
        "calls=%s note=%s" % (calls, note2 or "-"))
 

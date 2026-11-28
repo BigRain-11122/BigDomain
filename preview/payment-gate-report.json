@@ -81,7 +81,7 @@
       "text": "tool source ASCII, stdlib+shipped imports (incl. the shared value_domain module), zero network refs"
     }
   ],
-  "generated_utc": "2026-11-27T22:16:15Z",
+  "generated_utc": "2026-11-28T22:07:05Z",
   "legacy_negative": [
     {
       "case": "tampered signature",
@@ -154,7 +154,7 @@
     }
   ],
   "sizes": {
-    "html": 7729,
+    "html": 7038,
     "json": 7032
   },
   "source": {

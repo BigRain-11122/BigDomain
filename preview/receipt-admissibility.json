@@ -1,10 +1,10 @@
 {
   "admitted": 4,
   "checks": 5,
-  "generated_at": "2026-11-27T01:39:34+08:00",
+  "generated_at": "2026-11-29T06:16:53+08:00",
   "if_admitted": {
-    "history_split_after": 0,
-    "history_split_before": 4,
+    "history_split_after": 3,
+    "history_split_before": 7,
     "shipped_totals_unchanged": true
   },
   "law_now": "a version-drift receipt explains a split and never excuses it",
@@ -35,7 +35,7 @@
       "ok": true
     }
   ],
-  "round": 3521,
+  "round": 3675,
   "rows": [
     {
       "blocked_by": [],
@@ -72,8 +72,41 @@
       "receipt_verdict": "version-drift",
       "recorded_sha256_12": "380d1ead0976",
       "would_be_admitted": true
+    },
+    {
+      "blocked_by": [
+        "no-receipt"
+      ],
+      "historical_commit": "",
+      "live_sha256_12": "ea697da2b7d5",
+      "name": "ceo-blockers",
+      "receipt_verdict": "",
+      "recorded_sha256_12": "",
+      "would_be_admitted": false
+    },
+    {
+      "blocked_by": [
+        "no-receipt"
+      ],
+      "historical_commit": "",
+      "live_sha256_12": "b413b384c983",
+      "name": "ledger-reconcile-face",
+      "receipt_verdict": "",
+      "recorded_sha256_12": "",
+      "would_be_admitted": false
+    },
+    {
+      "blocked_by": [
+        "no-receipt"
+      ],
+      "historical_commit": "",
+      "live_sha256_12": "98d2328a4f92",
+      "name": "ugc-gate-report",
+      "receipt_verdict": "",
+      "recorded_sha256_12": "",
+      "would_be_admitted": false
     }
   ],
   "source": "tools/preview_pair_census.py --admissibility",
-  "splits": 4
+  "splits": 7
 }

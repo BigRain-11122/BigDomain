@@ -174,8 +174,8 @@ E_CLG_LEDGER = "E_CLG_LEDGER"
 # sat one generation stale while every closeout read PASS, because no face
 # asked them - a gate that never opens the front door cannot see it rot.
 E_CLG_ENTRY_PAGES = "E_CLG_ENTRY_PAGES"
-ENTRY_PAGES = (("entry-index", "deliverable_index.py"),
-               ("first-yuan-chain", "first_yuan_chain.py"))
+ENTRY_PAGES = (("first-yuan-chain", "first_yuan_chain.py"),
+               ("entry-index", "deliverable_index.py"))
 INFORMATIONAL_FACES = ("reader_refused", "plain_unusable",
                        "reader_rescued", "flags", "claims")
 
