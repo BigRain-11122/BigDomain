@@ -1,0 +1,49 @@
+R3678 evidence log - census pair staleness, the named-row helper, the producer row, and the four-cycle
+.
+Read-only first
+  tools/preview_pair_census.py --check -> PPC-CHECK VERDICT FAIL read_only=True
+      landed half is not this derivation: preview-pair-census.json
+      landed half is not this derivation: preview-pair-census.html
+  python src/os/test_preview_pair_census.py -> SUITE FAIL 13/14
+      FAIL AC-PPC4 landed_pair=False
+.
+Row-by-row probe against a fresh derivation (tmp/probe_R3678_ppc.py)
+  movers named: face-pair-receipt (R3677 receipt rewrite), face-sweep, membership-face
+  => the board's "missing writer" hypothesis is disproved: the pair was stale, the tree had moved
+.
+Republish with the shipped writer, then re-measure
+  python tools/preview_pair_census.py -> PPC round=3677 html=108 paired=105 history_split=7
+  python tools/preview_pair_census.py --check -> PPC-CHECK VERDICT PASS read_only=True
+  python src/os/test_preview_pair_census.py -> SUITE PASS 14/14 (AC-PPC4 landed_pair=True)
+.
+Repair 1 - tools/preview_pair_census.py moved_pair()
+  probe tmp/probe_R3678_named.py -> PROBE PASS fails=0
+      identical -> empty | one moved row -> answer-revision-board
+      top-level drift -> (top-level totals) | unparsable html -> empty
+  source bytes=40256 above-127=0
+  --check after the edit -> PPC-CHECK VERDICT PASS read_only=True
+.
+Repair 2 - tools/deliverable_index.py PAIR_PRODUCERS
+  measured defect: with the census pair newest, index printed
+      FAIL AC-DIX21 no-command-reason='no producer is recorded for preview-pair-census.json'
+      FAIL AC-DIX23 pair=preview-pair-census.json producer=- mode=-
+  after the row: python src/os/test_deliverable_index.py -> SUITE PASS 28/28
+.
+The four-cycle, measured in four directions (no producer order resolves it)
+  ring write -> census write   : index red (index <- export bytes; the census writer re-derives the CEO export face)
+  census write -> index write  : chain, sweep red (index size feeds chain and sweep)
+  ring write -> census check   : census red (first moved row: face-sweep)
+  index write alone            : index.html 56320B -> 56459B, chain and sweep red
+  dependency: census -> index(size) -> chain -> sweep -> census(digest)
+.
+Ending state (declared, not hidden)
+  python tools/closeout_order.py --check  -> VERDICT PASS checks=4/4 read_only=True
+  python src/os/test_deliverable_index.py -> SUITE PASS 28/28
+  python src/os/test_preview_pair_census.py -> SUITE FAIL 13/14  (AC-PPC4 stale-pair red, declared)
+  python src/os/suite_matrix_reconcile.py --check -> DOC-CURRENT
+  python src/os/logs_toolkit.py append --check -> APPEND CHECK PASS tick=3678 log=74
+  python src/os/state_fold_run.py --check -> FOLD-CLEAR bytes=71652 margin=6848
+.
+Not claimed: full battery not run, S4U still Interactive, Docker absent, matrix evidence leg still
+qa/reconcile-all-R2739.log, state/qa_replacements.jsonl broken=5, qa/crawl-* files not this window's,
+zero payment capability and no network beyond loopback.

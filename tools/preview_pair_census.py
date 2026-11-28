@@ -712,14 +712,55 @@ def normalized(data):
     return json.dumps(obj, indent=2, sort_keys=True, ensure_ascii=False).replace("\r\n", "\n")
 
 
+def moved_pair(landed, fresh):
+    """Name the first pair whose row differs, or "" when the halves agree.
+
+    R3678: a stale landing used to refuse with one generic sentence per half, so
+    the next window had to write a throwaway probe to learn WHICH pair had moved
+    (this round paid exactly that). The rows are already the measurement, so the
+    refusal can point at one. Best effort by design: unparsable bytes answer ""
+    and the caller keeps its coarser sentence, so this can never turn a refusal
+    into a pass.
+    """
+    try:
+        a = json.loads(landed.decode("utf-8") if isinstance(landed, bytes) else landed)
+        b = json.loads(fresh.decode("utf-8") if isinstance(fresh, bytes) else fresh)
+    except Exception:
+        return ""
+    for key in VOLATILE:
+        a.pop(key, None)
+        b.pop(key, None)
+    for doc in (a, b):
+        for pair in doc.get("pairs") or ():
+            pair.pop("delta_seconds", None)
+            for half in ("html", "json"):
+                write = pair.get(half)
+                if isinstance(write, dict):
+                    for key in PAIR_CLOCKS:
+                        write.pop(key, None)
+    left = {r.get("name"): r for r in a.get("pairs") or ()}
+    right = {r.get("name"): r for r in b.get("pairs") or ()}
+    for name in sorted(set(left) | set(right)):
+        if json.dumps(left.get(name), sort_keys=True) != json.dumps(right.get(name), sort_keys=True):
+            return str(name)
+    for key in sorted(set(a) | set(b)):
+        if key != "pairs" and json.dumps(a.get(key), sort_keys=True) != json.dumps(b.get(key), sort_keys=True):
+            return "(top-level " + key + ")"
+    return ""
+
+
 def check(payload):
     problems = []
     for path, fresh in ((JSON_OUT, dumps(payload)), (HTML_OUT, html_of(payload))):
         if not os.path.exists(path):
             problems.append("missing half " + os.path.basename(path))
             continue
-        if normalized(rd_bytes(path)) != normalized(fresh):
+        landed = rd_bytes(path)
+        if normalized(landed) != normalized(fresh):
             problems.append("landed half is not this derivation: " + os.path.basename(path))
+            name = moved_pair(landed, fresh)
+            if name:
+                problems.append("first moved row: " + name)
     return problems
 
 

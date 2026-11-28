@@ -325,6 +325,12 @@ PAIR_PRODUCERS = {
     # pair, and without a row here the index could only print a named absence,
     # so AC-DIX21/23 went red every time the census was re-derived late.
     "preview-writer-census.json": "tools/preview_writer_census.py",
+    # R3678: the page-pair census is also a single-writer product (one render,
+    # one json, no back-hop block), and it is republished on every window that
+    # repairs a preview face - so it is newest often, and the missing row here
+    # reddened AC-DIX21/AC-DIX23 the moment this round re-derived it. Repaired
+    # at this table (the pair's birth site) rather than at the entry page.
+    "preview-pair-census.json": "tools/preview_pair_census.py",
     # R3558: the buyer answer-wait page is a single-writer product too (one
     # render, one json, no back-hop block), so it names its producer instead of
     # leaving AC-DIX21/23 a named absence when it is newest.
