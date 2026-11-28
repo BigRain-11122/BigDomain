@@ -277,9 +277,16 @@ def main():
         ok('AC-FSC6 no network import reached the tool', not banned, ','.join(banned) or 'none')
         with io.open(REGISTRY, encoding='utf-8') as fh:
             reg = fh.read()
-        ok('AC-FSC6 the suite is wired as os-face-sweep-carrier(6)',
+        # The declared number is the count this file PRINTS, derived from its
+        # own source instead of typed: the old pin froze 6 (the headline
+        # criteria) while eighteen arms ran, so the battery refused the whole
+        # family as an undeclared unit at R3671/R3672 (R3673 repaired both).
+        with io.open(os.path.abspath(__file__), encoding='utf-8') as fh:
+            own = fh.read()
+        printed = len(re.findall(r'(?m)^\s+ok\(', own))
+        ok('AC-FSC6 the suite is wired as os-face-sweep-carrier(%d)' % printed,
            '("os-face-sweep-carrier",' in reg
-           and 'test_face_sweep_carrier.py"), 6)' in reg)
+           and 'test_face_sweep_carrier.py"), %d)' % printed in reg)
         crit = sorted(set(re.findall(r'AC-FSC\d', ' '.join(CHECKS))))
         ok('AC-FSC6 every declared criterion is measured', crit == ['AC-FSC1', 'AC-FSC2',
            'AC-FSC3', 'AC-FSC4', 'AC-FSC5', 'AC-FSC6'], ','.join(crit))

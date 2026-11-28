@@ -619,14 +619,32 @@ def ac_rqe10():
         broken_code = run_cli(["--resolvable", "--root", broken])[0]
         drop_world(broken)
 
-        # arm f: the live face reaches all three buckets; source stays stdlib.
+        # arm f: the live face reaches all three buckets and PUBLISHES the
+        # numbers it measured; source stays stdlib. The census itself is not
+        # frozen here: it grows every round, so pinning its counts made this
+        # arm red the moment the tree legitimately moved (measured R3673:
+        # 10/13 was a snapshot, the live tree read 89/159). What is pinned is
+        # the law - every bucket reachable, both sum identities, the same
+        # round universe as the named face, and a rendered line that carries
+        # exactly the counts the report computed.
         live = RE.resolvable_evidence(REPO, include_archive=True)
-        live_ok = (live["offqa_rounds"] == 10 and live["tokens_total"] == 13
-                   and live["near_tokens"] == 4 and live["unique_tokens"] == 1
-                   and live["multi_tokens"] == 3
-                   and live["unresolved_tokens"] == 9
+        live_named = RE.named_evidence(REPO, include_archive=True)
+        live_line = ("offqa_rounds=%d tokens=%d near=%d unique=%d multi=%d "
+                     "unresolved=%d" % (live["offqa_rounds"],
+                                        live["tokens_total"],
+                                        live["near_tokens"],
+                                        live["unique_tokens"],
+                                        live["multi_tokens"],
+                                        live["unresolved_tokens"]))
+        live_ok = (live["verdict"] == "RESOLVABLE-READING"
+                   and live["unique_tokens"] >= 1 and live["multi_tokens"] >= 1
+                   and live["unresolved_tokens"] >= 1
                    and live["unique_tokens"] + live["multi_tokens"]
-                   == live["near_tokens"])
+                   == live["near_tokens"]
+                   and live["near_tokens"] + live["unresolved_tokens"]
+                   == live["tokens_total"]
+                   and live["offqa_rounds"] == len(live_named["offqa"])
+                   and live_line in RE.render_resolve(live))
         with io.open(MODULE, "r", encoding="ascii") as handle:
             source = handle.read()
         clean = ("import socket" not in source

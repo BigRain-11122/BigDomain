@@ -1,11 +1,11 @@
 <!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
-<title>BigDomain 分片电池面 R3672</title>
+<title>BigDomain 分片电池面 R3673</title>
 <style>body{font-family:system-ui,'Microsoft YaHei',sans-serif;margin:28px;max-width:1000px;line-height:1.6;color:#222}h1{font-size:22px;margin:0 0 6px}h2{font-size:16px;margin:22px 0 8px;border-bottom:1px solid #ddd;padding-bottom:4px}table{border-collapse:collapse;width:100%;font-size:13px}th,td{border:1px solid #ddd;padding:5px 7px;text-align:left}th{background:#f4f4f4}td.n{text-align:right;font-variant-numeric:tabular-nums}.pass{color:#0a6b28;font-weight:600}.red{color:#a11;font-weight:600}.note{background:#fbf7e6;border-left:4px solid #d9b74a;padding:9px 12px;margin:12px 0;font-size:13px}code{background:#f2f2f2;padding:1px 4px}</style></head><body>
-<h1>BigDomain 分片电池面 · R3672</h1>
-<div>渲染自 <code>tools/battery_shard_report.py</code>（跑 <code>tools/battery_shard.py</code> 的真实 stdout）· 2026-11-29T04:32:44</div>
-<div class="note"><b>本页是分片，不是全量电池：它只跑下列族，未覆盖的 261 套件仍是欠账。</b><br>全表册 849 套件 / 7552 判据；本页覆盖 588 套件 / 5319 判据（69.3%），未覆盖 261 套件。<br>分片不构成电池覆盖——<code>battery_shard.py</code> 自己拒绝 <code>--claim full</code>。</div>
+<h1>BigDomain 分片电池面 · R3673</h1>
+<div>渲染自 <code>tools/battery_shard_report.py</code>（跑 <code>tools/battery_shard.py</code> 的真实 stdout）· 2026-11-29T04:52:30</div>
+<div class="note"><b>本页是分片，不是全量电池：它只跑下列族，未覆盖的 250 套件仍是欠账。</b><br>全表册 849 套件 / 7561 判据；本页覆盖 599 套件 / 5464 判据（70.6%），未覆盖 250 套件。<br>分片不构成电池覆盖——<code>battery_shard.py</code> 自己拒绝 <code>--claim full</code>。</div>
 <h2>结论</h2>
-<p>VERDICT <span class="pass">PASS</span> · 绿族 136 / 136 · 族内套件 588 / 588 执行绿 · 判据 5319 · 判据数不一致 4 · 未比较判据 0（136/136 族已申报）</p>
+<p>VERDICT <span class="pass">PASS</span> · 绿族 142 / 142 · 族内套件 599 / 599 执行绿 · 判据 5464 · 判据数不一致 4 · 未比较判据 0（142/142 族已申报）</p>
 <h2>族读数</h2><table><tr><th>族</th><th>标签前缀</th><th>守护面</th><th>rc</th><th>套件</th><th>判据</th><th>未比较</th><th>绿/执行</th><th>耗时</th><th>结论</th></tr>
 <tr><td>大厅实时层</td><td><code>lobby</code></td><td>会话、房间、限流、UGC 闸、持久化</td><td class="n">0</td><td class="n">7</td><td class="n">118</td><td class="n">0</td><td class="n">7 / 7</td><td class="n">191.1s</td><td class="pass">GREEN</td></tr>
 <tr><td>OS 导出面</td><td><code>os-export</code></td><td>导出新鲜度、发布路径、一致性</td><td class="n">0</td><td class="n">23</td><td class="n">195</td><td class="n">0</td><td class="n">23 / 23</td><td class="n">49.3s</td><td class="pass">GREEN</td></tr>
@@ -143,6 +143,12 @@
 <tr><td>价值域面</td><td><code>os-value</code></td><td>价格比对、权益、档位、唯一格式器</td><td class="n">0</td><td class="n">1</td><td class="n">12</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">0.8s</td><td class="pass">GREEN</td></tr>
 <tr><td>备案清单面</td><td><code>os-filing</code></td><td>材料、预审、时限、离线条目</td><td class="n">0</td><td class="n">1</td><td class="n">8</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">14.6s</td><td class="pass">GREEN</td></tr>
 <tr><td>载体方言面</td><td><code>os-carrier</code></td><td>换行钉、硬读者表、方言漂移</td><td class="n">0</td><td class="n">1</td><td class="n">8</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">8.1s</td><td class="pass">GREEN</td></tr>
+<tr><td>平台实时面</td><td><code>os-platform</code></td><td>八扇门、实时端口、门页自证</td><td class="n">0</td><td class="n">1</td><td class="n">8</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">5.0s</td><td class="pass">GREEN</td></tr>
+<tr><td>轮证据面</td><td><code>os-round</code></td><td>证据桶、候选计数、判据不动</td><td class="n">0</td><td class="n">1</td><td class="n">10</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">5.4s</td><td class="pass">GREEN</td></tr>
+<tr><td>19.9 旅程面</td><td><code>os-journey</code></td><td>八步、载体一致、发布复检</td><td class="n">0</td><td class="n">1</td><td class="n">6</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">7.0s</td><td class="pass">GREEN</td></tr>
+<tr><td>UGC 闸报告面</td><td><code>os-ugc</code></td><td>机器检查、拒收命名、只读</td><td class="n">0</td><td class="n">1</td><td class="n">47</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">22.6s</td><td class="pass">GREEN</td></tr>
+<tr><td>折叠面</td><td><code>os-fold</code></td><td>搬块回执、放弃账目、单一走查</td><td class="n">0</td><td class="n">3</td><td class="n">16</td><td class="n">0</td><td class="n">3 / 3</td><td class="n">3.3s</td><td class="pass">GREEN</td></tr>
+<tr><td>面子扫描面</td><td><code>os-face</code></td><td>扫描面、走查静态、载体轮念</td><td class="n">0</td><td class="n">4</td><td class="n">58</td><td class="n">0</td><td class="n">4 / 4</td><td class="n">8.7s</td><td class="pass">GREEN</td></tr>
 </table>
 <h2>逐套件行</h2>
 <h3 style="font-size:14px;margin:16px 0 6px">大厅实时层 （7 行）</h3>
@@ -1141,8 +1147,37 @@
 <table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
 <tr><td><code>os-carrier-dialect-pin</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">8.1</td></tr>
 </table>
+<h3 style="font-size:14px;margin:16px 0 6px">平台实时面 （1 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-platform-live-report</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">5.0</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">轮证据面 （1 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-round-evidence</code></td><td class="n">0</td><td class="n">10</td><td class="n">0</td><td>PASS 10/10</td><td class="n">10</td><td class="n">5.4</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">19.9 旅程面 （1 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-journey-demo-face</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">7.0</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">UGC 闸报告面 （1 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-ugc-gate-report</code></td><td class="n">0</td><td class="n">47</td><td class="n">0</td><td>PASS 47/47</td><td class="n">47</td><td class="n">22.6</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">折叠面 （3 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-fold-round-block-boundary</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.1</td></tr>
+<tr><td><code>os-fold-carry-evidence-law</code></td><td class="n">0</td><td class="n">4</td><td class="n">0</td><td>PASS 4/4</td><td class="n">4</td><td class="n">1.2</td></tr>
+<tr><td><code>os-fold-carry-single-walk</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.9</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">面子扫描面 （4 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-face-sweep</code></td><td class="n">0</td><td class="n">56</td><td class="n">0</td><td>PASS 56/56</td><td class="n">20</td><td class="n">6.8</td></tr>
+<tr><td><code>os-face-walk-static</code></td><td class="n">0</td><td class="n">12</td><td class="n">0</td><td>PASS 12/12</td><td class="n">5</td><td class="n">0.1</td></tr>
+<tr><td><code>os-face-sweep-carrier</code></td><td class="n">0</td><td class="n">18</td><td class="n">0</td><td>PASS 18/18</td><td class="n">18</td><td class="n">0.9</td></tr>
+<tr><td><code>os-face-sweep-carrier-round</code></td><td class="n">0</td><td class="n">15</td><td class="n">0</td><td>PASS 15/15</td><td class="n">15</td><td class="n">0.9</td></tr>
+</table>
 <h2>诚实注</h2><ul>
-<li>封面上的每个数都解析自分片器本次 stdout，源码不带这些数字的字面量；注册表大小取自本页跑的 136 族各自打印的 <code>SHARD scope=</code> 行，互不一致即拒渲染。</li>
+<li>封面上的每个数都解析自分片器本次 stdout，源码不带这些数字的字面量；注册表大小取自本页跑的 142 族各自打印的 <code>SHARD scope=</code> 行，互不一致即拒渲染。</li>
 <li>耗时逐次不同，所以 <code>--check</code> 不重跑套件；它复算的是json 逐字节重序列化、html 逐字节重渲染、各族判据数与注册表重新选择相等、汇总算术自洽、verdict=各族 rc 最大值映射。</li>
 <li>「未比较」取自每族尾行自报的 <code>crit_unchecked=</code>；该族尾行早于这个字段（R3081 之前）时页面写「未申报」，而不是实测的 0。</li>
 <li>本页不证明未被选中族的状态，也不替代全量电池；未覆盖套件数见首屏。</li>

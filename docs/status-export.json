@@ -1,20 +1,20 @@
 {
   "ceo_face": {
-    "board_pages_skipped": ["preview/face-sweep.html (8877B)", "preview/battery-shard-report.html (168718B)"],
-    "current": "2026-11-29 R3672 PRODUCT: three of the nine families the page had refused are repaired at birth, and the CEO battery page now grades them - read-only first, one leg at a time, before any byte moved. os-value refused because its landed money-path face had drifted from the catalog (the face's own --check read rc=2; one shipped run of the face healed the pair and AC-VDB9 now reads PASS with no suite edit). os-filing refused at AC-FCL4 because the SUITE's duplicate link arm resolved hrefs against the world root while the page's own check resolves them page-relative - the arm now mirrors tools/filing_checklist.py, so a page-relative href is judged where a browser would look and a repo-relative one still reddens. os-carrier refused at AC-CDPIN8 because the PINNED blind name qa_log.py is no longer minted by any scanned prose: the pin now reads the two names the scan actually measures and still holds exact equality, so a reappearance or a new name reddens. Three FAMILIES rows landed; the page reads 136 families, selected=588, selected_criteria=5319, uncovered=261, cover 69.3 percent, verdict PASS, json=202272B and html=168718B.",
+    "board_pages_skipped": ["preview/face-sweep.html (8877B)", "preview/battery-shard-report.html (173445B)"],
+    "current": "2026-11-29 R3673 PRODUCT: the six families the page had refused are repaired at birth and the CEO battery page now grades 142 families. Each was measured green standalone BEFORE its row: os-platform 1 suite/8 criteria 5.1s after the replay helper stopped typing the two criterion ids and now reads them off the driver's own CRITERIA table (the family census allows those names only inside the driver); os-round 1/10 5.6s after the live-face arm stopped pinning a frozen census (it said 10 rounds/13 tokens; the live tree reads 89/159) and now pins the LAW - every bucket reachable, both sum identities, the same round universe as the named face, and a rendered line carrying exactly the counts the report computed; os-journey 1/6 7.1s after one shipped run of journey_demo re-published its 19.9 pair, whose JV-2/JV-3 carriers still said FAIL AC-PAYG8 while the healed payment report says PASS (the money-path hop matched at 13377B); os-ugc 1/47 22.8s after its registry declaration moved 50 -> 47; os-fold 3/16 3.4s after both fold-carry pages were re-written by their own shipped writer (census and evidence now read VERDICT PASS read_only=True); os-face 4/58 8.8s after face-sweep-carrier's declaration moved 6 -> 18 and its wiring arm now derives the printed count from its own source instead of typing 6. The page landed 142 families, selected=599, selected_criteria=5464, uncovered=250, cover 70.6 percent, verdict PASS, json=207674B and html=173445B, registry 849 suites / 7561 criteria.",
     "do": "2026-11-25 R3456 PRODUCT: the answer-revision question now has a door - api_answer_history (live with AC-AMAW1..8 and its own suite on disk) had zero readers across tools/, preview/ and src/os, so 'which answer was rewritten, what did it say before, what does it say now and how often did it change' could only be read by calling the sandbox from a shell - while api_seller_answers and api_listing_qna publish only the CURRENT wording.",
-    "last_artifact": "preview/money-path-demo.html (13377B) + preview/money-path-demo.json (6159B) [2026-11-29 mtime]",
-    "latest_artifact": "preview/money-path-demo.html (13377B) + preview/money-path-demo.json (6159B) [2026-11-29 mtime]",
-    "latest_artifact_abs": "C:\\Users\\sjs20\\Desktop\\FluxGroup\\domain\\BigDomain\\preview\\money-path-demo.html",
+    "last_artifact": "preview/journey-19.9.html (12907B) + preview/journey-19.9.json (8012B) [2026-11-29 mtime]",
+    "latest_artifact": "preview/journey-19.9.html (12907B) + preview/journey-19.9.json (8012B) [2026-11-29 mtime]",
+    "latest_artifact_abs": "C:\\Users\\sjs20\\Desktop\\FluxGroup\\domain\\BigDomain\\preview\\journey-19.9.html",
     "latest_artifact_note": "",
     "latest_evidence": "qa/round-R3659.log (3242B, 2026-11-28, sha256 765d6b8300e5)",
     "newest_pair_on_disk_is_board": true,
-    "next_milestone": "[R3671] next window (<=48h): (0) **carrier**: `python src/os/state_fold_run.py --check` 和 `python src/os/logs_toolkit.py append --check` 先行；本窗 append 后 bytes=57531 / margin 20969 / log_lines=55，同形状两轮后触闸，第三轮前先做整轮 fold。(1) **benchmarks refresh due 2026-12-01**（`benchmarks_refreshed=2026-11-24`）：12-01 起的第一个窗以刷新轮开局（P-2026-09-24-56）。(2) **S4U 仍未落地**：BigDomain-OSLoop `Principal.LogonType=Interactive`；正法=提权会话跑 `src/os/register_loop_task.ps1`，读回必须是 S4U。(3) **九个红族是本窗最大发现且零诊断**：os-carrier / os-filing / os-journey / os-platform / os-round / os-ugc / os-value / os-fold / os-face 全部 rc=2——逐家单腿取 FAIL 行点名根因，先取最便宜三家（os-value 1.2s、os-platform 5.2s、os-round 5.5s），要么修掉要么把根因写死；修好后它们才可入页。(4) **便宜尾仍在变薄**：264 未覆盖；`os-probe` 53/318 是已知拒跑、`os-suite` 13/111 522.4s、`ledger-apimarket` 150/1194 需两段式方案。(5) **shipped `--widen` 开关仍欠自己的臂**（AC-WID1..3），且它会移动注册表、因此仍欠一次整跑。(6) **本窗踩的坑**：路由驱动里自写的中文范围说明必须逐字节照抄出厂字面（E_SCOPE_NOTE 就是这么抓的）；正法=直接复用 payload 或调 measure 的同一常量，别复制第二份字符串。",
-    "next_milestone_due": "2026-12-01T04:36:44+08:00",
-    "updated_at": "2026-11-29T04:36:44+08:00",
+    "next_milestone": "[R3673] next window (<=48h): (0) **carrier 必须先折**：本窗 append 后 bytes=71008 / margin 7492 / log_lines=67——下一窗第一动作=整轮 fold（`state_fold_run.py --fold` 省略 `--dry-run` 即执行，摘要须带归档未占的每个令牌，否则 `token-missing` 拒绝），随后 `logs_toolkit.py append --check`。(1) **benchmarks refresh due 2026-12-01**（`benchmarks_refreshed=2026-11-24`）：12-01 起的第一个窗以刷新轮开局（P-2026-09-24-56）。(2) **S4U 仍未落地**：BigDomain-OSLoop `Principal.LogonType=Interactive`；正法=提权会话跑 `src/os/register_loop_task.ps1`，读回必须是 S4U。(3) **九族已全清**，页面 142 族；下一批加宽须先计价：250 未覆盖里 `os-probe` 53/318 是已知拒跑（先用 `tmp/` 诊断一次点名根因，别再跳过）、`os-suite` 13/111 522.4s、`ledger-apimarket` 150/1194 需两段式方案。(4) **复用行的注册表戳重打是新机制**：本窗靠「无复用前缀含被修套件」成立；下次若被修套件落在复用前缀内，必须重测该前缀而不是只重打戳。(5) **shipped `--widen` 开关仍欠自己的臂**（AC-WID1..3）且会移动注册表、因此仍欠一次整跑。(6) **坑已根治但须沿用**：任何增量驱动一律调 `build_payload()`；套件钉子禁写死「别人打印的数」（本轮两处都是这么红的：申报 50 vs 印 47、申报 6 vs 印 18）。",
+    "next_milestone_due": "2026-12-01T04:57:02+08:00",
+    "updated_at": "2026-11-29T04:57:02+08:00",
     "heartbeat": {
-      "tick": 3672,
-      "state_tick": 3672,
+      "tick": 3673,
+      "state_tick": 3673,
       "lag": 0,
       "verdict": "PASS",
       "reason": "fresh"
@@ -41,8 +41,8 @@
       "readable": 5098
     }
   },
-  "current": "2026-11-29 R3672 PRODUCT: three of the nine families the page had refused are repaired at birth, and the CEO battery page now grades them - read-only first, one leg at a time, before any byte moved. os-value refused because its landed money-path face had drifted from the catalog (the face's own --check read rc=2; one shipped run of the face healed the pair and AC-VDB9 now reads PASS with no suite edit). os-filing refused at AC-FCL4 because the SUITE's duplicate link arm resolved hrefs against the world root while the page's own check resolves them page-relative - the arm now mirrors tools/filing_checklist.py, so a page-relative href is judged where a browser would look and a repo-relative one still reddens. os-carrier refused at AC-CDPIN8 because the PINNED blind name qa_log.py is no longer minted by any scanned prose: the pin now reads the two names the scan actually measures and still holds exact equality, so a reappearance or a new name reddens. Three FAMILIES rows landed; the page reads 136 families, selected=588, selected_criteria=5319, uncovered=261, cover 69.3 percent, verdict PASS, json=202272B and html=168718B.",
-  "claims": {"claimed": 25, "captured": 2, "contradicted": 0, "uncaptured": 23, "historic": 0, "rows": 106, "present": true, "census_ts": "2026-11-29T04:36:44+08:00"},
+  "current": "2026-11-29 R3673 PRODUCT: the six families the page had refused are repaired at birth and the CEO battery page now grades 142 families. Each was measured green standalone BEFORE its row: os-platform 1 suite/8 criteria 5.1s after the replay helper stopped typing the two criterion ids and now reads them off the driver's own CRITERIA table (the family census allows those names only inside the driver); os-round 1/10 5.6s after the live-face arm stopped pinning a frozen census (it said 10 rounds/13 tokens; the live tree reads 89/159) and now pins the LAW - every bucket reachable, both sum identities, the same round universe as the named face, and a rendered line carrying exactly the counts the report computed; os-journey 1/6 7.1s after one shipped run of journey_demo re-published its 19.9 pair, whose JV-2/JV-3 carriers still said FAIL AC-PAYG8 while the healed payment report says PASS (the money-path hop matched at 13377B); os-ugc 1/47 22.8s after its registry declaration moved 50 -> 47; os-fold 3/16 3.4s after both fold-carry pages were re-written by their own shipped writer (census and evidence now read VERDICT PASS read_only=True); os-face 4/58 8.8s after face-sweep-carrier's declaration moved 6 -> 18 and its wiring arm now derives the printed count from its own source instead of typing 6. The page landed 142 families, selected=599, selected_criteria=5464, uncovered=250, cover 70.6 percent, verdict PASS, json=207674B and html=173445B, registry 849 suites / 7561 criteria.",
+  "claims": {"claimed": 25, "captured": 2, "contradicted": 0, "uncaptured": 23, "historic": 0, "rows": 106, "present": true, "census_ts": "2026-11-29T04:57:02+08:00"},
   "chain": {"present": true, "rows": 106, "broken": 5, "path": "state/qa_replacements.jsonl", "partial": 5, "declared": 1, "unexplained": 0, "adjudication": "OK", "landed_ok": 6, "landed_missing": 0, "rewritten": 0, "excused": 1},
   "depts": [
     {
@@ -71,14 +71,15 @@
       "t": "复用 docs/research/ 调研面正名扩权（X068·零新编制零新循环零新台账）；席位=宿主 OSLoop 常驻执行体兼任（一人多岗·L0 承载）；台账=docs/research/ R-件编目 12 件（README=编目面）；节律=周轮前沿扫描寄宿 OSLoop 认领步+scan_five_still 条件项；职能三件套=即 hot 即报 24h+统计面板复用 status-export/global-benchmarks（M5 直读）+P-65 应用表挂承接；首件接产=U231 块面件（R318·总规 v1.1 收口 ≤09-28 12:00）"
     }
   ],
-  "do": "2026-11-29 R3672 PRODUCT: three of the nine families the page had refused are repaired at birth, and the CEO battery page now grades them - read-only first, one leg at a time, before any byte moved. os-value refused because its landed money-path face had drifted from the catalog (the face's own --check read rc=2; one shipped run of the face healed the pair and AC-VDB9 now reads PASS with no suite edit). os-filing refused at AC-FCL4 because the SUITE's duplicate link arm resolved hrefs against the world root while the page's own check resolves them page-relative - the arm now mirrors tools/filing_checklist.py, so a page-relative href is judged where a browser would look and a repo-relative one still reddens. os-carrier refused at AC-CDPIN8 because the PINNED blind name qa_log.py is no longer minted by any scanned prose: the pin now reads the two names the scan actually measures and still holds exact equality, so a reappearance or a new name reddens. Three FAMILIES rows landed; the page reads 136 families, selected=588, selected_criteria=5319, uncovered=261, cover 69.3 percent, verdict PASS, json=202272B and html=168718B.",
-  "export_ts": "2026-11-29T04:36:44+08:00",
-  "latest_artifact": "preview/money-path-demo.html (13377B) + preview/money-path-demo.json (6159B) [2026-11-29 mtime]",
+  "do": "2026-11-29 R3673 PRODUCT: the six families the page had refused are repaired at birth and the CEO battery page now grades 142 families. Each was measured green standalone BEFORE its row: os-platform 1 suite/8 criteria 5.1s after the replay helper stopped typing the two criterion ids and now reads them off the driver's own CRITERIA table (the family census allows those names only inside the driver); os-round 1/10 5.6s after the live-face arm stopped pinning a frozen census (it said 10 rounds/13 tokens; the live tree reads 89/159) and now pins the LAW - every bucket reachable, both sum identities, the same round universe as the named face, and a rendered line carrying exactly the counts the report computed; os-journey 1/6 7.1s after one shipped run of journey_demo re-published its 19.9 pair, whose JV-2/JV-3 carriers still said FAIL AC-PAYG8 while the healed payment report says PASS (the money-path hop matched at 13377B); os-ugc 1/47 22.8s after its registry declaration moved 50 -> 47; os-fold 3/16 3.4s after both fold-carry pages were re-written by their own shipped writer (census and evidence now read VERDICT PASS read_only=True); os-face 4/58 8.8s after face-sweep-carrier's declaration moved 6 -> 18 and its wiring arm now derives the printed count from its own source instead of typing 6. The page landed 142 families, selected=599, selected_criteria=5464, uncovered=250, cover 70.6 percent, verdict PASS, json=207674B and html=173445B, registry 849 suites / 7561 criteria.",
+  "export_ts": "2026-11-29T04:57:02+08:00",
+  "latest_artifact": "preview/journey-19.9.html (12907B) + preview/journey-19.9.json (8012B) [2026-11-29 mtime]",
   "latest_evidence": "qa/round-R3659.log (3242B, 2026-11-28, sha256 765d6b8300e5)",
-  "next_milestone": "[R3671] next window (<=48h): (0) **carrier**: `python src/os/state_fold_run.py --check` 和 `python src/os/logs_toolkit.py append --check` 先行；本窗 append 后 bytes=57531 / margin 20969 / log_lines=55，同形状两轮后触闸，第三轮前先做整轮 fold。(1) **benchmarks refresh due 2026-12-01**（`benchmarks_refreshed=2026-11-24`）：12-01 起的第一个窗以刷新轮开局（P-2026-09-24-56）。(2) **S4U 仍未落地**：BigDomain-OSLoop `Principal.LogonType=Interactive`；正法=提权会话跑 `src/os/register_loop_task.ps1`，读回必须是 S4U。(3) **九个红族是本窗最大发现且零诊断**：os-carrier / os-filing / os-journey / os-platform / os-round / os-ugc / os-value / os-fold / os-face 全部 rc=2——逐家单腿取 FAIL 行点名根因，先取最便宜三家（os-value 1.2s、os-platform 5.2s、os-round 5.5s），要么修掉要么把根因写死；修好后它们才可入页。(4) **便宜尾仍在变薄**：264 未覆盖；`os-probe` 53/318 是已知拒跑、`os-suite` 13/111 522.4s、`ledger-apimarket` 150/1194 需两段式方案。(5) **shipped `--widen` 开关仍欠自己的臂**（AC-WID1..3），且它会移动注册表、因此仍欠一次整跑。(6) **本窗踩的坑**：路由驱动里自写的中文范围说明必须逐字节照抄出厂字面（E_SCOPE_NOTE 就是这么抓的）；正法=直接复用 payload 或调 measure 的同一常量，别复制第二份字符串。",
+  "next_milestone": "[R3673] next window (<=48h): (0) **carrier 必须先折**：本窗 append 后 bytes=71008 / margin 7492 / log_lines=67——下一窗第一动作=整轮 fold（`state_fold_run.py --fold` 省略 `--dry-run` 即执行，摘要须带归档未占的每个令牌，否则 `token-missing` 拒绝），随后 `logs_toolkit.py append --check`。(1) **benchmarks refresh due 2026-12-01**（`benchmarks_refreshed=2026-11-24`）：12-01 起的第一个窗以刷新轮开局（P-2026-09-24-56）。(2) **S4U 仍未落地**：BigDomain-OSLoop `Principal.LogonType=Interactive`；正法=提权会话跑 `src/os/register_loop_task.ps1`，读回必须是 S4U。(3) **九族已全清**，页面 142 族；下一批加宽须先计价：250 未覆盖里 `os-probe` 53/318 是已知拒跑（先用 `tmp/` 诊断一次点名根因，别再跳过）、`os-suite` 13/111 522.4s、`ledger-apimarket` 150/1194 需两段式方案。(4) **复用行的注册表戳重打是新机制**：本窗靠「无复用前缀含被修套件」成立；下次若被修套件落在复用前缀内，必须重测该前缀而不是只重打戳。(5) **shipped `--widen` 开关仍欠自己的臂**（AC-WID1..3）且会移动注册表、因此仍欠一次整跑。(6) **坑已根治但须沿用**：任何增量驱动一律调 `build_payload()`；套件钉子禁写死「别人打印的数」（本轮两处都是这么红的：申报 50 vs 印 47、申报 6 vs 印 18）。",
   "outs": [
-    "preview/money-path-demo.html (13377B) + preview/money-path-demo.json (6159B) [2026-11-29 mtime]",
+    "preview/journey-19.9.html (12907B) + preview/journey-19.9.json (8012B) [2026-11-29 mtime]",
     "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 mtime] (halves differ: html [2026-11-29 mtime] + json [2026-11-28 commit]; later=html)",
+    "preview/money-path-demo.html (13377B) + preview/money-path-demo.json (6159B) [2026-11-29 commit]",
     "preview/ugc-gate-report.html (28799B) + preview/ugc-gate-report.json (20170B) [2026-11-29 commit] (halves differ: html [2026-11-29 commit] + json [2026-11-27 commit]; later=html)",
     "preview/preview-writer-census.html (17697B) + preview/preview-writer-census.json (25235B) [2026-11-28 commit]",
     "preview/payment-gate-report.html (7729B) + preview/payment-gate-report.json (7032B) [2026-11-28 commit]",
@@ -151,7 +152,6 @@
     "preview/ledger-business-report.html (5970B) + preview/ledger-business-report.json (1174B) [2026-11-27 mtime]",
     "preview/lobby-protocol-map.html (29069B) + preview/lobby-protocol-map.json (27924B) [2026-11-27 mtime]",
     "preview/lobby-ws-report.html (6693B) + preview/lobby-ws-report.json (3070B) [2026-11-27 mtime]",
-    "preview/journey-19.9.html (12935B) + preview/journey-19.9.json (8040B) [2026-11-27 mtime]",
     "preview/buyer-trial.html (22382B) + preview/buyer-trial.json (6574B) [2026-11-27 mtime]",
     "preview/merchant-onboard.html (23088B) + preview/merchant-onboard.json (8124B) [2026-11-27 mtime]",
     "preview/start-here.html (41370B) + preview/start-here.json (3299B) [2026-11-27 mtime]",
@@ -217,19 +217,19 @@
     "shortfall_total": 15,
     "verdict": "FLOOR-DEBT"
   },
-  "results": [["3672", "OSLoop 执行 tick"]],
+  "results": [["3673", "OSLoop 执行 tick"]],
   "results_archive": {
     "bytes": 336680,
     "count": 179,
     "path": "logs/status-export-legacy-2026-11.json",
     "sha256": "f69438b333bfdcbfdfdb15a0416cd84cae18fb5f4b7d5b1f4048e7489b62f8e7"
   },
-  "self_drive": {"window": "2026-11-23..2026-11-29", "window_days": 7, "log_lines_in_window": 55, "idle_fast_mention_lines": 0, "no_pullable_mention_lines": 0, "substantive_non_idle_mention_lines": 46, "proposals_total": 11, "proposals_open": 9, "queue_main_open": 6, "queue_tech_open": 5, "queue_explore_open": 1},
-  "state_bytes": 63821,
-  "next_milestone_due": "2026-12-01T04:36:44+08:00",
+  "self_drive": {"window": "2026-11-23..2026-11-29", "window_days": 7, "log_lines_in_window": 61, "idle_fast_mention_lines": 0, "no_pullable_mention_lines": 0, "substantive_non_idle_mention_lines": 51, "proposals_total": 11, "proposals_open": 9, "queue_main_open": 6, "queue_tech_open": 5, "queue_explore_open": 1},
+  "state_bytes": 71008,
+  "next_milestone_due": "2026-12-01T04:57:02+08:00",
   "heartbeat": {
-    "tick": 3672,
-    "state_tick": 3672,
+    "tick": 3673,
+    "state_tick": 3673,
     "lag": 0,
     "verdict": "PASS",
     "reason": "fresh"

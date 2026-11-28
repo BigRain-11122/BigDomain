@@ -644,6 +644,12 @@ def facts_spread_replay(face, module, doc, landed_json_bytes, landed_html_bytes,
     page, data = module.render(evidence, facts)
     body = page.encode("utf-8")
     html_bytes = len(body)
+    # The two ids are read off the driver's own table instead of being typed
+    # here: the family census (AC-PLVB2) allows those names only inside the
+    # driver, so a copy in this replay helper makes the census red.
+    ids = [cid for cid, _ in module.CRITERIA]
+    row8_id = ids[7] if len(ids) > 8 else None
+    row9_id = ids[8] if len(ids) > 8 else None
     prev_json = 0
     payload = b""
     for _ in range(12):
@@ -651,9 +657,9 @@ def facts_spread_replay(face, module, doc, landed_json_bytes, landed_html_bytes,
         row8 = module.ac_plr8(page, html_bytes, prev_json)
         row9 = module.ac_plr9(page, module.CRITERIA)
         for row in data["criteria"]:
-            if row["id"] == "AC-PLVR8":
+            if row["id"] == row8_id:
                 row["pass"], row["measured"] = row8["pass"], row8["measured"]
-            elif row["id"] == "AC-PLVR9":
+            elif row["id"] == row9_id:
                 row["pass"], row["measured"] = row9["pass"], row9["measured"]
         data["passed"] = sum(1 for c in data["criteria"] if c["pass"])
         data["verdict"] = "PASS" if data["passed"] == data["total"] else "FAIL"

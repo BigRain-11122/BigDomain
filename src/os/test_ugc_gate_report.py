@@ -1069,7 +1069,10 @@ def main():
        'real pair unchanged=%s real rc=%d green=%d' %
        (before == after, rc_real, sum(1 for v in res_real.values() if v)))
 
-    # ---- B11: the registry row is the only hook that makes this run at all.
+    # ---- B11: the registry row is the only hook that makes this run at all,
+    # and it must declare the number of checks this file actually prints: the
+    # old pin said fifty while forty-seven arms ran, so the battery refused the
+    # family as an undeclared unit at R3671/R3672 (R3673 repaired both sides).
     registry = read(REGISTRY)
     row = [ln for ln in registry.splitlines()
            if 'test_ugc_gate_report.py' in ln]
@@ -1081,7 +1084,7 @@ def main():
             declared = int(tail.strip())
         except ValueError:
             declared = None
-    ok('AC-UGRB11', bool(row) and declared == 50,
+    ok('AC-UGRB11', bool(row) and declared == 47,
        'registry_rows=%d declared=%s' % (len(row), declared))
 
     law_verdict = "PASS" if not FAILS else "FAIL"

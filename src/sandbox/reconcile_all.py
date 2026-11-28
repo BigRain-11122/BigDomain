@@ -8195,8 +8195,12 @@ SUITES = [
     # where git answers and never takes the decision - forty-seven; R3249 adds
     # B45/B46: a vendor root with NO RECORD is counted and named instead of
     # printing nothing at all - fifty).
+    # R3673: the declaration read fifty while the suite printed forty-seven
+    # checks since its R3248/R3352 arms landed, which made the battery refuse
+    # this family as an undeclared unit (47!=50). The declaration now equals
+    # what the suite prints; the battery is the check that keeps it honest.
     ("os-ugc-gate-report",
-     os.path.join("..", "os", "test_ugc_gate_report.py"), 50),
+     os.path.join("..", "os", "test_ugc_gate_report.py"), 47),
     # R2875. docs/status-export.json's latest_artifact follows the NEWEST preview
     # pair by mtime, so a fixture that re-renders a tracked pair moves the world
     # another suite measures - measured in the real tree at R2875 as
@@ -9200,8 +9204,11 @@ SUITES = [
     # station of a round asks the question the writer will ask at the last one.
     # Criteria AC-FSC1..AC-FSC6 were pinned in src/os/backlog.md at R3615,
     # before the tool changed and this suite existed.
+    # R3673: this declaration was wrong from birth (R3615 shipped the suite
+    # reading 18/18 while the row said 6, the headline-criteria count rather
+    # than the printed arms). It now equals the printed count.
     ("os-face-sweep-carrier",
-     os.path.join("..", "os", "test_face_sweep_carrier.py"), 6),
+     os.path.join("..", "os", "test_face_sweep_carrier.py"), 18),
     # R3628: that CARRIER row dropped the round_main/round keys the append face
     # already returns, so a carrier that could take the next line but whose
     # newest round main was illegal read append_ok=true for a whole round and

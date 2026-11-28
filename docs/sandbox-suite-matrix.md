@@ -10,7 +10,7 @@
 
 | 套件数 | 判据总数 | 证据全绿 | 证据轮 |
 |---|---|---|---|
-| 849 | 7552 | 675/675 | R2739 |
+| 849 | 7561 | 675/675 | R2739 |
 
 ## 五域可计费/配置面（config.json 单一事实源）
 
@@ -781,7 +781,7 @@
 | 742 | os-battery-shard-report | ../os/test_battery_shard_report.py | 32 | no-evidence | - |
 | 743 | os-board-face-landing | ../os/test_board_face_landing.py | 7 | no-evidence | - |
 | 744 | os-preview-writer-census | ../os/test_preview_writer_census.py | 335 | no-evidence | - |
-| 745 | os-ugc-gate-report | ../os/test_ugc_gate_report.py | 50 | no-evidence | - |
+| 745 | os-ugc-gate-report | ../os/test_ugc_gate_report.py | 47 | no-evidence | - |
 | 746 | os-tree-snapshot | ../os/test_tree_snapshot.py | 6 | no-evidence | - |
 | 747 | os-lobby-ws-report-face | ../os/test_lobby_ws_report.py | 7 | no-evidence | - |
 | 748 | os-journey-demo-face | ../os/test_journey_demo.py | 6 | no-evidence | - |
@@ -874,7 +874,7 @@
 | 835 | os-logs-append-check | ../os/test_logs_append_check.py | 23 | no-evidence | - |
 | 836 | os-ledger-adjudication | ../os/test_ledger_adjudication.py | 3 | no-evidence | - |
 | 837 | os-closeout-carrier-append | ../os/test_closeout_carrier_append.py | 19 | no-evidence | - |
-| 838 | os-face-sweep-carrier | ../os/test_face_sweep_carrier.py | 6 | no-evidence | - |
+| 838 | os-face-sweep-carrier | ../os/test_face_sweep_carrier.py | 18 | no-evidence | - |
 | 839 | os-face-sweep-carrier-round | ../os/test_face_sweep_carrier_round.py | 15 | no-evidence | - |
 | 840 | os-export-chain-adjudication | ../os/test_export_chain_adjudication.py | 5 | no-evidence | - |
 | 841 | os-first-yuan-record-chain | ../os/test_first_yuan_chain_record_chain.py | 5 | no-evidence | - |
@@ -886,7 +886,7 @@
 | 847 | os-fold-carry-evidence-law | ../os/test_fold_carry_evidence_law.py | 4 | no-evidence | - |
 | 848 | os-fold-carry-single-walk | ../os/test_fold_carry_census_single_walk.py | 6 | no-evidence | - |
 | 849 | os-export-pair-clock | ../os/test_export_pair_clock.py | 15 | no-evidence | - |
-|  | 合计 |  | 7552 | green 675 / FAIL 0 / no-evidence 174 |  |
+|  | 合计 |  | 7561 | green 675 / FAIL 0 / no-evidence 174 |  |
 
 ## 证据出处
 
