@@ -382,6 +382,11 @@ FAMILIES = (
     ("os-relative", "\u76f8\u5bf9\u5bfc\u5165\u9762", "\u53d1\u5e03\u7ed1\u5b9a\u3001\u522b\u540d\u95f8\u3001\u6a21\u5757\u5b58\u5728\u9762\u3001\u8bed\u6599\u8303\u56f4\u3001\u5305\u5b58\u5728"),
     ("ledger-census", "\u53f0\u8d26\u666e\u67e5\u9762", "\u666e\u67e5\u8d1f\u4f8b\u3001\u57fa\u7ebf\u8ffd\u52a0"),
     ("reconcile-daily", "\u6bcf\u65e5\u5bf9\u8d26\u9762", "\u54e8\u5175\u3001\u753b\u50cf\u3001\u666e\u67e5"),
+    # R3672: three families REFUSED at R3671 are repaired at birth (two suite
+    # arms and one landed face), each graded green standalone before its row.
+    ("os-value", "\u4ef7\u503c\u57df\u9762", "\u4ef7\u683c\u6bd4\u5bf9\u3001\u6743\u76ca\u3001\u6863\u4f4d\u3001\u552f\u4e00\u683c\u5f0f\u5668"),
+    ("os-filing", "\u5907\u6848\u6e05\u5355\u9762", "\u6750\u6599\u3001\u9884\u5ba1\u3001\u65f6\u9650\u3001\u79bb\u7ebf\u6761\u76ee"),
+    ("os-carrier", "\u8f7d\u4f53\u65b9\u8a00\u9762", "\u6362\u884c\u9489\u3001\u786c\u8bfb\u8005\u8868\u3001\u65b9\u8a00\u6f02\u79fb"),
 )
 
 LINKS = ("index.html", "lobby-session-trace.html", "ledger-reconcile-face.html")
@@ -496,15 +501,16 @@ def count_cell(row, field):
     return "%d" % row.get(field, 0)
 
 
-def measure(round_label=None):
-    fams = []
-    for prefix, key, guards in FAMILIES:
-        rc, out = run_family(prefix)
-        fam = parse_family(key, prefix, guards, rc, out)
-        fams.append(fam)
-        print("BSR family %s rc=%d selected=%d green=%d criteria=%d %.1fs"
-              % (key, fam["rc"], fam["selected"], fam["green"],
-                 fam["selected_criteria"], fam["elapsed_s"]))
+def build_payload(fams, round_label=None):
+    """ONE derivation of the page from its family rows.
+
+    A full run measures every family and calls this; an incremental widen
+    reuses landed rows, measures only the new prefixes and calls the SAME
+    function. Nothing outside this function carries a copy of the scope note
+    or of the totals arithmetic - R3672: a tmp driver that did carry its own
+    copy wrote one wrong character and the shipped check reddened with
+    E_SCOPE_NOTE, so the duplicate string is removed at its birth site.
+    """
     reg = {(f["registry_suites"], f["registry_criteria"]) for f in fams
            if f["parse"] == "ok"}
     # AC-BSR2: three families answer from ONE registry; disagreement is fatal.
@@ -540,6 +546,18 @@ def measure(round_label=None):
         "generated_at": time.strftime("%Y-%m-%dT%H:%M:%S"),
     }
     return payload
+
+
+def measure(round_label=None):
+    fams = []
+    for prefix, key, guards in FAMILIES:
+        rc, out = run_family(prefix)
+        fam = parse_family(key, prefix, guards, rc, out)
+        fams.append(fam)
+        print("BSR family %s rc=%d selected=%d green=%d criteria=%d %.1fs"
+              % (key, fam["rc"], fam["selected"], fam["green"],
+                 fam["selected_criteria"], fam["elapsed_s"]))
+    return build_payload(fams, round_label)
 
 
 def render_html(p):

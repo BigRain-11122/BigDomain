@@ -122,9 +122,19 @@ def main():
         # AC-FCL4 offline, every link target exists
         ok('AC-FCL4 the page opens offline',
            not any(b in html for b in mod.FORBIDDEN))
+        # resolve the way a BROWSER resolves it - against the page's own dir
+        # (preview/), which is the rule tools/filing_checklist.py itself holds.
+        # this arm used to resolve against the world root, so a page-relative
+        # href that is correct shipped red while a repo-relative one would pass.
         hrefs = re.findall(r'href="([^"]+)"', html)
+        page_base = os.path.dirname(mod.HTML)
+        targets = [h.split('#', 1)[0].split('?', 1)[0] for h in hrefs]
+        targets = [t for t in targets
+                   if '://' not in t
+                   and not t.startswith(('mailto:', 'javascript:', 'data:'))]
         ok('AC-FCL4 every relative link target exists on disk',
-           all(os.path.isfile(h) for h in hrefs), 'hrefs=%s' % hrefs[:3])
+           all(os.path.isfile(os.path.normpath(os.path.join(page_base, t)))
+               for t in targets), 'hrefs=%s' % hrefs[:3])
 
         # AC-FCL5 tick ids, one namespace, one inline script
         ok('AC-FCL5 every row carries a stable data-ck id',

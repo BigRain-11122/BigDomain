@@ -8509,26 +8509,116 @@
           "suite": "PASS 8/8"
         }
       ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 0.8,
+      "executed": 1,
+      "green": 1,
+      "guards": "价格比对、权益、档位、唯一格式器",
+      "key": "价值域面",
+      "match": "os-value",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7552,
+      "registry_suites": 849,
+      "selected": 1,
+      "selected_criteria": 12,
+      "suites": [
+        {
+          "crit": 12,
+          "detail": "yes",
+          "elapsed_s": 0.8,
+          "fail": 0,
+          "label": "os-value-domain",
+          "pass": 12,
+          "rc": 0,
+          "suite": "PASS 12/12"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 14.6,
+      "executed": 1,
+      "green": 1,
+      "guards": "材料、预审、时限、离线条目",
+      "key": "备案清单面",
+      "match": "os-filing",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7552,
+      "registry_suites": 849,
+      "selected": 1,
+      "selected_criteria": 8,
+      "suites": [
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 14.6,
+          "fail": 0,
+          "label": "os-filing-checklist",
+          "pass": 20,
+          "rc": 0,
+          "suite": "PASS 20/20"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 8.1,
+      "executed": 1,
+      "green": 1,
+      "guards": "换行钉、硬读者表、方言漂移",
+      "key": "载体方言面",
+      "match": "os-carrier",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7552,
+      "registry_suites": 849,
+      "selected": 1,
+      "selected_criteria": 8,
+      "suites": [
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 8.1,
+          "fail": 0,
+          "label": "os-carrier-dialect-pin",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        }
+      ]
     }
   ],
-  "generated_at": "2026-11-29T04:15:41",
-  "not_the_battery": "本页是分片，不是全量电池：它只跑下列族，未覆盖的 264 套件仍是欠账。",
+  "generated_at": "2026-11-29T04:32:44",
+  "not_the_battery": "本页是分片，不是全量电池：它只跑下列族，未覆盖的 261 套件仍是欠账。",
   "registry": {
     "criteria": 7552,
     "suites": 849
   },
-  "round": "R3671",
+  "round": "R3672",
   "totals": {
-    "cover_pct": 68.9,
+    "cover_pct": 69.3,
     "crit_mismatch": 4,
     "crit_unchecked": 0,
-    "crit_unchecked_seen": 133,
-    "families": 133,
-    "green_families": 133,
+    "crit_unchecked_seen": 136,
+    "families": 136,
+    "green_families": 136,
     "red_families": 0,
-    "selected": 585,
-    "selected_criteria": 5291,
-    "uncovered_suites": 264
+    "selected": 588,
+    "selected_criteria": 5319,
+    "uncovered_suites": 261
   },
   "verdict": "PASS"
 }

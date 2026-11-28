@@ -244,7 +244,10 @@ CODE_TOKENS = ['E_STATE_LAYOUT', 'E_SF_EOL', 'E_CLG_CARRIER_LAYOUT',
 # (src/os/state.json) and tech.md (state/queue/tech.md) - prose shorthand that
 # a law glob cannot resolve and that is not a carrier. Named here rather than
 # repaired in the prose it comes from.
-BLIND_NAMES = ['qa_log.py', 'state.json', 'tech.md']
+# R3672: the same scan now reads two names, so the prose that minted qa_log.py
+# has been rewritten. The pin follows the measurement, not the reverse - the
+# equality in AC-CDPIN8 still reddens if either name reappears or a new one does.
+BLIND_NAMES = ['state.json', 'tech.md']
 
 
 def main():
