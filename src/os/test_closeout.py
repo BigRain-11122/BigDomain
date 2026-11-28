@@ -81,8 +81,16 @@ def tick_label():
     return cec._load_patterns().get("tick_row_label")
 
 
-def world(tick=ROUND, drop_tick_row=False):
-    """A private world carrying just the inputs the two vehicles read."""
+def world(tick=ROUND, drop_tick_row=False, carrier_ok=False):
+    """A private world carrying just the inputs the two vehicles read.
+
+    R3661: `carrier_ok=True` writes the carrier the append face itself accepts
+    - `log` first, then `],` and a bare `"tick":N` at the item indent, with a
+    tokens row in the log and no newline after the closing brace. A world
+    built to measure a REFUSAL on another face (the census, the flags) must be
+    otherwise writable, or the carrier face answers first and the refusal the
+    arm pins is never reached.
+    """
     folder = tempfile.mkdtemp(prefix="cout-")
     label = tick_label()
     write(os.path.join(folder, "src", "os", "backlog.md"),
@@ -91,12 +99,21 @@ def world(tick=ROUND, drop_tick_row=False):
     # 16-space log item). json.dumps(indent=2) gives a 4-space nested item,
     # which logs_toolkit honestly calls a drifted indent - so the fixture is
     # spelled out instead of being dumped.
-    write(os.path.join(folder, "src", "os", "state.json"),
-          '{\r\n  "tick": %d,\r\n  "benchmarks_refreshed": "2026-11-16",'
-          '\r\n  "log": [\r\n%s"%s"\r\n  ]\r\n}\r\n'
-          % (tick, " " * 16,
-             "2026-11-15 R%d SOMETHING MEASURED IN A PAST WINDOW"
-             % (tick - 1)))
+    items = [' ' * 16 + '"2026-11-15 R%d SOMETHING MEASURED IN A PAST WINDOW"'
+             % (tick - 1)]
+    if carrier_ok:
+        items.append(' ' * 16 + '"R%d tokens: local=0 api=0 '
+                     'api_reason=private fixture world"' % (tick - 1))
+        write(os.path.join(folder, "src", "os", "state.json"),
+              '{\r\n  "benchmarks_refreshed": "2026-11-16",\r\n'
+              '  "log": [\r\n%s\r\n  ],\r\n'
+              '%s"tick":%d\r\n}'
+              % (",\r\n".join(items), " " * 16, tick))
+    else:
+        write(os.path.join(folder, "src", "os", "state.json"),
+              '{\r\n  "tick": %d,\r\n  "benchmarks_refreshed": "2026-11-16",'
+              '\r\n  "log": [\r\n%s\r\n  ]\r\n}\r\n'
+              % (tick, ",\r\n".join(items)))
     for name in ("main.md", "tech.md", "explore.md"):
         src = os.path.join(ROOT, "state", "queue", name)
         if os.path.isfile(src):
@@ -801,7 +818,10 @@ def ac_cout9():
     import qa_writer_census as cwc
 
     def tree_world(flags=0):
-        folder = world()
+        # R3661: a world built to measure the CENSUS refusal must carry a
+        # writable carrier, or the carrier face refuses first (measured: every
+        # arm below read reason=E_CLG_CARRIER with the fixture's own tail).
+        folder = world(carrier_ok=True)
         qa_dir = os.path.join(folder, "qa")
         if not os.path.isdir(qa_dir):
             os.makedirs(qa_dir)

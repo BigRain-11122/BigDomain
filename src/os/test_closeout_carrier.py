@@ -60,11 +60,19 @@ def write_bytes(path, raw):
 
 
 def canonical_state(items, eol="\r\n"):
-    """A state.json in the R2246 canonical layout (CRLF, 16-space items)."""
+    """A state.json in the R2246 canonical layout (CRLF, 16-space items).
+
+    R3661: the tail is the shipped append face's own anchor - `log` first,
+    then `],`, then a bare `"tick":N` at the item indent, with no newline
+    after the closing brace - because the hand-spelled tail this fixture used
+    to write (`"tick": 1` ahead of `log`) is a carrier no writer accepts, and
+    the append face refused it at E_LAC_ANCHOR before the arm could reach the
+    question it pins.
+    """
     body = ["{", '  "log": [']
     rows = [' ' * 16 + json.dumps(text, ensure_ascii=False) for text in items]
     body.append(("," + eol).join(rows) if rows else "")
-    body.extend(["  ],", '  "tick": 1', "}"])
+    body.extend(["  ],", ' ' * 16 + '"tick":1', "}"])
     return eol.join(body).encode("utf-8")
 
 
@@ -149,7 +157,10 @@ def ac_wlg3():
 
 def ac_wlg4():
     """Over the line but canonical and foldable: green, debt visible."""
-    root = make_root([big_item(LT.GATE + 2000), "beta", "gamma"])
+    # R3661: the carrier must carry the tokens row the append face asks for,
+    # or the arm would measure the ledger refusal instead of the fold debt.
+    root = make_root([big_item(LT.GATE + 2000), "beta",
+                      "R3614 tokens: local=0 api=0 api_reason=fixture world"])
     try:
         width = os.path.getsize(os.path.join(root, "src", "os", "state.json"))
         ok, line = CG.check_carrier(root)

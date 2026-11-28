@@ -156,6 +156,17 @@ def dump_canon(data):
     if not isinstance(log, list):
         raise StateIOError("E_SIO_LAYOUT", "state.json has no log array")
     keys = list(data.keys())
+    # R3661: the append face accepts one tail and this builder wrote another.
+    # Its anchor is `],` then the tick at the item indent, with NO newline
+    # after the closing brace - the shape the live carrier carries and the
+    # fold door re-emits. Measured: a carrier this module rebuilt (2-space
+    # tick plus one trailing CRLF) answered E_LAC_ANCHOR to the very next
+    # append, so the closeout vehicle published a state the following round
+    # could not extend. The tail is derived from the payload's own key order:
+    # only a document that ends log-then-tick can carry the anchor, and any
+    # other order keeps the old shape rather than inventing one.
+    anchor_tail = (len(keys) >= 2 and keys[-1] == "tick"
+                   and keys[-2] == "log")
     lines = ["{"]
     for index, key in enumerate(keys):
         tail = "" if index == len(keys) - 1 else ","
@@ -168,10 +179,13 @@ def dump_canon(data):
                              + item_tail)
             lines.append("  ]" + tail)
         else:
-            lines.append("  " + json.dumps(key, ensure_ascii=False) + ":"
+            indent = (" " * ITEM_INDENT
+                      if anchor_tail and index == len(keys) - 1 else "  ")
+            lines.append(indent + json.dumps(key, ensure_ascii=False) + ":"
                          + json.dumps(data[key], ensure_ascii=False) + tail)
     lines.append("}")
-    return EOL.join(lines) + EOL
+    text = EOL.join(lines)
+    return text if anchor_tail else text + EOL
 
 
 def canon(text):

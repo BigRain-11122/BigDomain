@@ -259,7 +259,12 @@ def check_carrier(root):
       * OVER the line with no window to fold (`log_items < 2`).
     R3614 adds a third: the carrier is also asked through the append face's
     own read-only check, so a tail anchor or a missing tokens row that would
-    refuse the NEXT append now refuses this closeout instead.
+    refuse the NEXT append now refuses this closeout instead. R3661 composes
+    that question with the debt law below: an over-line but canonical and
+    foldable carrier is refused by the append face for the PAYMENT alone
+    (E_LAC_GATE), and that one refusal is published on the row as
+    `append_ok=structural gate_face=fold_due` instead of reddening the debt
+    the fold door is there to pay.
     An over-line carrier that is canonical and foldable is NOT refused: it is
     published as `fold_needed=true` on the CARRIER row so the debt is visible
     at every closeout without turning an honest mid-round state into a red.
@@ -309,6 +314,21 @@ def check_carrier(root):
     try:
         going = LT.append_check(state)
     except LT.AppendCheckError as exc:
+        # R3661: the append face refuses an over-line carrier by name
+        # (E_LAC_GATE) because the NEXT append must pay the fold first. That
+        # refusal is reached only after the parse, layout, anchor and ledger
+        # questions answered, so receiving it PROVES the shape is writable
+        # once the fold is paid - and this face already publishes that debt as
+        # fold_needed=true. Inheriting the gate question would redden an
+        # honest mid-round carrier and contradict the pinned law above
+        # (AC-WLG4), so the two questions are composed instead: the anchor and
+        # ledger readings stay the append face's own, the payment is the fold
+        # door's. A carrier that fails any structural question is still
+        # refused through the branch below.
+        if str(exc) == "E_LAC_GATE" and fold_needed:
+            return True, ("%s append_ok=structural caliber=%d "
+                          "gate_face=fold_due"
+                          % (row, prof["indent_caliber"]))
         return False, "CARRIER FAIL %s %s %s" % (
             E_CLG_CARRIER_APPEND, row, exc)
     row = ("%s append_ok=true caliber=%d ledger=%s"
