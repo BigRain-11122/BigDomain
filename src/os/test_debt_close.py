@@ -223,13 +223,22 @@ with io.open(RUNNER, "r", encoding="utf-8") as handle:
     runner = handle.read()
 live_before = digest(os.path.join(REPO, "state", "debt.md"))
 live_register = DR.register(REPO, "R2274")
-open_items = [row["item"] for row in live_register["rows"]
-              if row["state"] == "open"]
+open_rows = [row for row in live_register["rows"]
+             if row["state"] == "open"]
+open_items = [row["item"] for row in open_rows]
 probe = open_items[0] if open_items else None
+# The close round is derived from the row being closed: a literal here rots
+# the moment a new row is opened after it, because debt_close refuses a close
+# that predates the open.  The law is right; the fixture was stale.
+live_round = "R2274"
 if probe is not None:
-    live = DC.close_row(REPO, probe, "R2274")
+    digits = [ch for ch in open_rows[0]["opened"] if ch.isdigit()]
+    if digits:
+        live_round = "R%d" % (int("".join(digits)) + 1)
+if probe is not None:
+    live = DC.close_row(REPO, probe, live_round)
     code_cli_zero, out_cli_zero = run_cli(["--item", probe,
-                                           "--round", "R2274"])
+                                           "--round", live_round])
 else:
     live = None
     code_cli_zero, out_cli_zero = run_cli(["--item", "no-such-item",

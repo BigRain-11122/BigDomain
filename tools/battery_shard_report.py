@@ -174,6 +174,19 @@ FAMILIES = (
     ("os-residue", "\u6b8b\u7559\u9762", "\u5206\u8bca\u58f0\u660e\u3001\u7eed\u5934\u3001\u9000\u5f79\u4e0e\u6279\u6b21\u9762"),
     ("ledger-proposal", "\u63d0\u6848\u9762", "\u63d0\u6848\u3001\u8fdb\u5ea6\u3001\u95f8\u4e0e\u7b7e\u540d\u8fb9\u754c\u6301\u4e45\u5316"),
     ("ledger-datasub", "\u6570\u636e\u63d0\u4ea4\u9762", "\u63d0\u4ea4\u3001\u8986\u76d6\u53cc\u8bfb\u3001\u6708\u5ea6\u6eda\u52a8\u4e0e\u95f8\u6301\u4e45\u5316"),
+    # R3660: five cheap os prefixes costed and graded in one window before any
+    # row existed - os-gate 7/42 in 7.5s, os-runner 7/64 in 14.3s, os-state
+    # 6/65 in 8.3s, os-category 6/36 in 3.1s and os-debt 7/44 in 5.7s once one
+    # suite was repaired (it closed the live register at a literal round that
+    # had aged past the row's own open round; the round is now derived from the
+    # row being closed). os-suite is green 13/111 but costed 522.4s, so it was
+    # deferred rather than squeezed in, and os-closeout stays out until its two
+    # law-trailing asserts are repaired. No prefix collides with the 32 shipped.
+    ("os-debt", "\u503a\u52a1\u9762", "\u503a\u52a1\u767b\u8bb0\u3001\u5173\u95ed\u95f8\u3001\u9648\u65e7\u5f00\u9879\u3001\u6761\u76ee\u552f\u4e00"),
+    ("os-gate", "\u95f8\u95e8\u9762", "\u95f8\u95e8\u6f02\u79fb\u3001\u58f0\u660e\u8eab\u4efd\u3001\u9000\u5f79\u95f8\u3001\u8ffd\u52a0\u95f8"),
+    ("os-runner", "\u8dd1\u8f6e\u9762", "\u8d85\u65f6\u5e3d\u3001\u4f59\u91cf\u3001\u4e2d\u6b62\u9762\u3001\u6ce8\u518c\u9762\u3001\u53c2\u6570\u95f8"),
+    ("os-state", "\u72b6\u6001\u9762", "\u6298\u53e0\u3001\u6298\u53e0\u8dd1\u3001\u8bfb\u5199\u3001\u8ffd\u52a0\u3001\u5e8f\u53f7\u4e0e\u5f52\u6863"),
+    ("os-category", "\u5206\u9875\u9762", "\u9000\u6b3e\u6708\u7a97\u3001\u4ef7\u683c/\u901f\u5ea6/\u5173\u6ce8/\u95ee\u7b54\u6708\u4efd\u677f\u3001\u5386\u53f2\u677f"),
 )
 
 LINKS = ("index.html", "lobby-session-trace.html", "ledger-reconcile-face.html")
