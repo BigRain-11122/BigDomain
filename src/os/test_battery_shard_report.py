@@ -731,7 +731,7 @@ def main():
             fh.write(b"x\n")
     keep_order = (bsr.FAMILIES, bsr.run_family, bsr.PREVIEW, bsr.OUT_JSON,
                   bsr.OUT_HTML, bsr.refresh_export_face,
-                  bsr.refresh_entry_pages)
+                  bsr.refresh_entry_pages, bsr.refresh_matrix_doc)
     bsr.PREVIEW = order_preview
     bsr.OUT_JSON = os.path.join(order_preview, "battery-shard-report.json")
     bsr.OUT_HTML = os.path.join(order_preview, "battery-shard-report.html")
@@ -760,6 +760,9 @@ def main():
     bsr.run_family = rec_family
     bsr.refresh_export_face = rec_face
     bsr.refresh_entry_pages = rec_entry
+    # The matrix step is graded by AC-BSM1 below, so this world stubs it out
+    # without recording and keeps the five events AC-BSRW1/AC-BSRW3 pinned.
+    bsr.refresh_matrix_doc = lambda: (True, "", {})
     try:
         buf = io.StringIO()
         with contextlib.redirect_stdout(buf):
@@ -768,7 +771,7 @@ def main():
     finally:
         (bsr.FAMILIES, bsr.run_family, bsr.PREVIEW, bsr.OUT_JSON,
          bsr.OUT_HTML, bsr.refresh_export_face,
-         bsr.refresh_entry_pages) = keep_order
+         bsr.refresh_entry_pages, bsr.refresh_matrix_doc) = keep_order
     # AC-BSRW1 pins the face/family relation; the entry kind is graded by
     # AC-BSEO1 below, so this arm reads the two kinds it pinned and neither
     # relaxes its own order nor borrows the new one.
@@ -839,7 +842,7 @@ def main():
     os.makedirs(entry_preview)
     keep_entry = (bsr.FAMILIES, bsr.run_family, bsr.PREVIEW, bsr.OUT_JSON,
                   bsr.OUT_HTML, bsr.refresh_export_face,
-                  bsr.refresh_entry_pages)
+                  bsr.refresh_entry_pages, bsr.refresh_matrix_doc)
     bsr.PREVIEW = entry_preview
     bsr.OUT_JSON = os.path.join(entry_preview, "battery-shard-report.json")
     bsr.OUT_HTML = os.path.join(entry_preview, "battery-shard-report.html")
@@ -853,6 +856,7 @@ def main():
         or (True, "", {"stamp": "S", "latest": "L", "bytes": 1,
                        "gate": "CURRENT"}))
     bsr.refresh_entry_pages = lambda: (seq.append("entry") or (True, "", {}))
+    bsr.refresh_matrix_doc = lambda: (True, "", {})
     try:
         buf = io.StringIO()
         with contextlib.redirect_stdout(buf):
@@ -861,9 +865,12 @@ def main():
     finally:
         (bsr.FAMILIES, bsr.run_family, bsr.PREVIEW, bsr.OUT_JSON,
          bsr.OUT_HTML, bsr.refresh_export_face,
-         bsr.refresh_entry_pages) = keep_entry
+         bsr.refresh_entry_pages, bsr.refresh_matrix_doc) = keep_entry
+    # R3668: the matrix step now sits in this same ring and is graded by
+    # AC-BSM1, so this arm reads only the three kinds it pinned.
+    seq_pinned = [k for k in seq if k in ("face", "entry", "family")]
     ok("AC-BSEO1",
-       seq == ["face", "entry", "family", "face"] and rc_entry == 0
+       seq_pinned == ["face", "entry", "family", "face"] and rc_entry == 0
        and "BSR entry pages pre=RENDERED" in entry_out,
        "seq=%s rc=%d announced=%s"
        % ("->".join(seq), rc_entry,
@@ -931,6 +938,96 @@ def main():
        "gate=%s ours=%s no_check=%s" % (named, ours, no_check))
     shutil.rmtree(entry_world, ignore_errors=True)
     shutil.rmtree(refuse_world, ignore_errors=True)
+
+    # AC-BSM1..AC-BSM3 (R3668): the matrix document quotes the registry, so a
+    # tree that moved a suite makes it stale before the family that asks it can
+    # be graded - and the shipped writer is the place that must remember, not
+    # the operator.
+    matrix_world = tempfile.mkdtemp(prefix="bsr_matrix_")
+    matrix_preview = os.path.join(matrix_world, "preview")
+    os.makedirs(matrix_preview)
+    keep_mx = (bsr.FAMILIES, bsr.run_family, bsr.PREVIEW, bsr.OUT_JSON,
+               bsr.OUT_HTML, bsr.refresh_export_face,
+               bsr.refresh_entry_pages, bsr.refresh_matrix_doc)
+    bsr.PREVIEW = matrix_preview
+    bsr.OUT_JSON = os.path.join(matrix_preview, "battery-shard-report.json")
+    bsr.OUT_HTML = os.path.join(matrix_preview, "battery-shard-report.html")
+    bsr.FAMILIES = (("pa-", "fam-a", "a"),)
+    mx_seq = []
+    bsr.run_family = lambda prefix: (
+        mx_seq.append("family")
+        or (0, stream(700, 5000, GREEN_ROWS, (0, 2, 2, 1.0))))
+    bsr.refresh_export_face = lambda: (
+        mx_seq.append("face")
+        or (True, "", {"stamp": "S", "latest": "L", "bytes": 1,
+                       "gate": "CURRENT"}))
+    bsr.refresh_entry_pages = lambda: (mx_seq.append("entry") or (True, "", {}))
+    bsr.refresh_matrix_doc = lambda: (mx_seq.append("matrix") or (True, "", {}))
+    try:
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            rc_mx = bsr.main(["battery_shard_report.py"])
+        mx_out = buf.getvalue()
+    finally:
+        (bsr.FAMILIES, bsr.run_family, bsr.PREVIEW, bsr.OUT_JSON,
+         bsr.OUT_HTML, bsr.refresh_export_face,
+         bsr.refresh_entry_pages, bsr.refresh_matrix_doc) = keep_mx
+    ok("AC-BSM1",
+       mx_seq == ["face", "entry", "matrix", "family", "face"] and rc_mx == 0
+       and "BSR matrix pre=WRITTEN" in mx_out,
+       "seq=%s rc=%d announced=%s"
+       % ("->".join(mx_seq), rc_mx, "BSR matrix pre=WRITTEN" in mx_out))
+
+    # AC-BSM2 - the shipped call, read off a fake runner's argv: one --write,
+    # never a --check (the reconciler's own check stays the only verdict).
+    mx_calls = []
+
+    def matrix_recorder(script, argv):
+        mx_calls.append((os.path.basename(script), list(argv)))
+        return (0, "")
+
+    ok2m, note2m, _ = bsr.refresh_matrix_doc(runner=matrix_recorder)
+    want_matrix = [("suite_matrix_reconcile.py", ["--write"])]
+    ok("AC-BSM2", ok2m and mx_calls == want_matrix,
+       "calls=%s note=%s" % (mx_calls, note2m or "-"))
+
+    # AC-BSM3 - a refusal is named, spends ZERO families and lands zero page
+    # bytes, the same bargain the face and entry steps strike.
+    mx_ref_world = tempfile.mkdtemp(prefix="bsr_matrix_ref_")
+    mx_ref_preview = os.path.join(mx_ref_world, "preview")
+    os.makedirs(mx_ref_preview)
+    keep_mxr = (bsr.FAMILIES, bsr.run_family, bsr.PREVIEW, bsr.OUT_JSON,
+                bsr.OUT_HTML, bsr.refresh_export_face,
+                bsr.refresh_entry_pages, bsr.refresh_matrix_doc)
+    bsr.PREVIEW = mx_ref_preview
+    bsr.OUT_JSON = os.path.join(mx_ref_preview, "battery-shard-report.json")
+    bsr.OUT_HTML = os.path.join(mx_ref_preview, "battery-shard-report.html")
+    bsr.FAMILIES = (("pa-", "fam-a", "a"),)
+    spent_mx = []
+    bsr.run_family = lambda prefix: spent_mx.append(prefix)
+    bsr.refresh_export_face = lambda: (
+        True, "", {"stamp": "S", "latest": "L", "bytes": 1, "gate": "CURRENT"})
+    bsr.refresh_entry_pages = lambda: (True, "", {})
+    bsr.refresh_matrix_doc = lambda: (
+        False, "E_BSR_MATRIX_REFUSED rc=2: E_EDM_BAD_FLAGS", {})
+    try:
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            rc_mxr = bsr.main(["battery_shard_report.py"])
+        mxr_out = buf.getvalue()
+        mxr_files = sorted(os.listdir(mx_ref_preview))
+    finally:
+        (bsr.FAMILIES, bsr.run_family, bsr.PREVIEW, bsr.OUT_JSON,
+         bsr.OUT_HTML, bsr.refresh_export_face,
+         bsr.refresh_entry_pages, bsr.refresh_matrix_doc) = keep_mxr
+    ok("AC-BSM3",
+       rc_mxr == 2 and not spent_mx and mxr_files == []
+       and "E_BSR_MATRIX_PRE_REFUSED" in mxr_out,
+       "rc=%d families=%d files=%d named=%s"
+       % (rc_mxr, len(spent_mx), len(mxr_files),
+          "E_BSR_MATRIX_PRE_REFUSED" in mxr_out))
+    shutil.rmtree(matrix_world, ignore_errors=True)
+    shutil.rmtree(mx_ref_world, ignore_errors=True)
 
     # ---- AC-RL1..AC-RL4 (R3667 pin): the page's round is a DERIVED field, and
     # a pass whose window died before its append named a round it never
@@ -1064,15 +1161,15 @@ def main():
 
     # AC-BSRU4 - zero regression, and the registry declares the arm count the
     # suite really runs (14 before this pin, 18 after it, 21 with R3651, 25
-    # with R3662, 29 with R3667).
-    prior_green = (len(CHECKS) == 28 and not FAILS)
+    # with R3662, 29 with R3667, 32 with R3668).
+    prior_green = (len(CHECKS) == 31 and not FAILS)
     row = re.search(
         r'"os-battery-shard-report",\s*'
         r'os\.path\.join\("\.\.", "os", "test_battery_shard_report\.py"\),'
         r'\s*(\d+)\)', read_text(REGISTRY))
     declared = int(row.group(1)) if row else -1
-    ok("AC-BSRU4", prior_green and declared == 29,
-       "prior_green=%s prior_arms=%d declared=%d want=29"
+    ok("AC-BSRU4", prior_green and declared == 32,
+       "prior_green=%s prior_arms=%d declared=%d want=32"
        % (prior_green, len(CHECKS), declared))
 
     total = len(CHECKS)

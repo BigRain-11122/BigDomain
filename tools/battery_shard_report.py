@@ -125,6 +125,34 @@ def refresh_entry_pages(runner=None):
     return True, "", {}
 
 
+# The matrix document quotes the registry, so a tree that adds or removes a
+# suite makes it stale before this pass can grade the family that asks
+# (AC-BFU7).  R3667 paid that by hand after four new arms.  The call site
+# belongs in this ring for the same reason the entry pages do: a landing must
+# not depend on the operator remembering a second command.
+MATRIX_WRITER = os.path.join(ROOT, "src", "os", "suite_matrix_reconcile.py")
+
+
+def refresh_matrix_doc(runner=None):
+    """AC-BSM1..AC-BSM3 (R3668): the matrix document is regenerated BEFORE the
+    first family.
+
+    Measured at R3667: four new suite arms moved the registry and
+    `suite_matrix_reconcile.py --check` read STALE-CONTENT on every row, which
+    reddened `os-battery-followup` AC-BFU7 at family time until the reconciler
+    was run by hand.  One call site, one judge: the reconciler's own `--check`
+    stays the only verdict on the document and this module parses nothing
+    about it.
+    """
+    run = runner or run_entry_writer
+    rc, out = run(MATRIX_WRITER, ["--write"])
+    if rc != 0:
+        tail = [l for l in (out or "").splitlines() if l.strip()][-1:]
+        return (False, "E_BSR_MATRIX_REFUSED rc=%s: %s"
+                % (rc, (tail[0] if tail else "")[:300]), {})
+    return True, "", {}
+
+
 def live_round():
     """The round this page is rendered in, read from the state tick (R3355).
 
@@ -646,6 +674,13 @@ def do_check():
     except ValueError as exc:
         print("BSR-CHECK RED E_JSON_UNDECODABLE reason=%s" % exc)
         return 2
+    # AC-RL4 (R3667, moved to the birth site at R3668): the snapshot age is
+    # printed, never hidden - and it describes the PAIR, not the verdict, so it
+    # is emitted before the judgement: a check that refuses on registry drift
+    # still names the round it measured in and how far the tick has moved.
+    print("BSR-CHECK round=%s tick=%s snapshot_lag=%s"
+          % (payload.get("round"), live_round(),
+             "yes" if payload.get("round") != live_round() else "no"))
     reg_suites, reg_criteria, exp = expected_from_registry()
     fails = check_payload(payload, html_text, json_text, reg_suites,
                           reg_criteria, exp)
@@ -664,13 +699,8 @@ def do_check():
           "bytes_html=%d bytes_json=%d verdict=%s read_only=True"
           % (stats[OUT_HTML][0], stats[OUT_JSON][0],
              stats[OUT_HTML][0], stats[OUT_JSON][0], payload["verdict"]))
-    # AC-RL4 (R3667): the snapshot age is printed, never hidden. A page whose
-    # pass died before the round's append names the round it MEASURED in, so
-    # this line reports how far the live tick has moved past it instead of
-    # pretending the label is current.
-    print("BSR-CHECK round=%s tick=%s snapshot_lag=%s"
-          % (payload.get("round"), live_round(),
-             "yes" if payload.get("round") != live_round() else "no"))
+    # AC-RL4 (R3667): the snapshot line above already reported round, tick and
+    # lag before the verdict, so a refusing check names the same truth.
     print("BSR-CHECK VERDICT PASS")
     return 0
 
@@ -849,6 +879,15 @@ def main(argv):
             return 2
         print("BSR entry pages pre=RENDERED %s"
               % ",".join(name for name, _s, _a in ENTRY_WRITERS))
+        # AC-BSM1/AC-BSM2 (R3668): the registry can move in the very tree this
+        # pass grades, and the matrix document quotes it - so it is regenerated
+        # here, after the entry pages and before the first family, with the
+        # reconciler's own --check left as the only judge.
+        matrix_ok, matrix_note, _matrix = refresh_matrix_doc()
+        if not matrix_ok:
+            print("E_BSR_MATRIX_PRE_REFUSED %s" % matrix_note)
+            return 2
+        print("BSR matrix pre=WRITTEN src/os/suite_matrix_reconcile.py")
         if round_label:
             print("BSR round pinned=%s tick=%s" % (round_label, live_round()))
         payload = measure(round_label)
