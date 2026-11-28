@@ -1,111 +1,128 @@
 <!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
-<title>BigDomain 分片电池面 R3663</title>
+<title>BigDomain 分片电池面 R3664</title>
 <style>body{font-family:system-ui,'Microsoft YaHei',sans-serif;margin:28px;max-width:1000px;line-height:1.6;color:#222}h1{font-size:22px;margin:0 0 6px}h2{font-size:16px;margin:22px 0 8px;border-bottom:1px solid #ddd;padding-bottom:4px}table{border-collapse:collapse;width:100%;font-size:13px}th,td{border:1px solid #ddd;padding:5px 7px;text-align:left}th{background:#f4f4f4}td.n{text-align:right;font-variant-numeric:tabular-nums}.pass{color:#0a6b28;font-weight:600}.red{color:#a11;font-weight:600}.note{background:#fbf7e6;border-left:4px solid #d9b74a;padding:9px 12px;margin:12px 0;font-size:13px}code{background:#f2f2f2;padding:1px 4px}</style></head><body>
-<h1>BigDomain 分片电池面 · R3663</h1>
-<div>渲染自 <code>tools/battery_shard_report.py</code>（跑 <code>tools/battery_shard.py</code> 的真实 stdout）· 2026-11-29T00:28:44</div>
-<div class="note"><b>本页是分片，不是全量电池：它只跑下列族，未覆盖的 412 套件仍是欠账。</b><br>全表册 849 套件 / 7545 判据；本页覆盖 437 套件 / 3523 判据（51.5%），未覆盖 412 套件。<br>分片不构成电池覆盖——<code>battery_shard.py</code> 自己拒绝 <code>--claim full</code>。</div>
+<h1>BigDomain 分片电池面 · R3664</h1>
+<div>渲染自 <code>tools/battery_shard_report.py</code>（跑 <code>tools/battery_shard.py</code> 的真实 stdout）· 2026-11-29T01:09:12</div>
+<div class="note"><b>本页是分片，不是全量电池：它只跑下列族，未覆盖的 380 套件仍是欠账。</b><br>全表册 849 套件 / 7545 判据；本页覆盖 469 套件 / 3727 判据（55.2%），未覆盖 380 套件。<br>分片不构成电池覆盖——<code>battery_shard.py</code> 自己拒绝 <code>--claim full</code>。</div>
 <h2>结论</h2>
-<p>VERDICT <span class="pass">PASS</span> · 绿族 50 / 50 · 族内套件 437 / 437 执行绿 · 判据 3523 · 判据数不一致 0 · 未比较判据 0（50/50 族已申报）</p>
+<p>VERDICT <span class="pass">PASS</span> · 绿族 67 / 67 · 族内套件 469 / 469 执行绿 · 判据 3727 · 判据数不一致 0 · 未比较判据 0（67/67 族已申报）</p>
 <h2>族读数</h2><table><tr><th>族</th><th>标签前缀</th><th>守护面</th><th>rc</th><th>套件</th><th>判据</th><th>未比较</th><th>绿/执行</th><th>耗时</th><th>结论</th></tr>
-<tr><td>大厅实时层</td><td><code>lobby</code></td><td>会话、房间、限流、UGC 闸、持久化</td><td class="n">0</td><td class="n">7</td><td class="n">118</td><td class="n">0</td><td class="n">7 / 7</td><td class="n">193.4s</td><td class="pass">GREEN</td></tr>
-<tr><td>OS 导出面</td><td><code>os-export</code></td><td>导出新鲜度、发布路径、一致性</td><td class="n">0</td><td class="n">23</td><td class="n">195</td><td class="n">0</td><td class="n">23 / 23</td><td class="n">51.8s</td><td class="pass">GREEN</td></tr>
-<tr><td>OS 队列面</td><td><code>os-queue</code></td><td>队头/队尾/占位/盖章/交付</td><td class="n">0</td><td class="n">16</td><td class="n">98</td><td class="n">0</td><td class="n">16 / 16</td><td class="n">12.9s</td><td class="pass">GREEN</td></tr>
-<tr><td>OS 台账面</td><td><code>os-ledger</code></td><td>双式记账、对账闸、台账归档、判据前缀</td><td class="n">0</td><td class="n">16</td><td class="n">149</td><td class="n">0</td><td class="n">16 / 16</td><td class="n">14.0s</td><td class="pass">GREEN</td></tr>
-<tr><td>OS 电池面</td><td><code>os-battery</code></td><td>分片器、全量电池口径、自测试</td><td class="n">0</td><td class="n">4</td><td class="n">70</td><td class="n">0</td><td class="n">4 / 4</td><td class="n">131.1s</td><td class="pass">GREEN</td></tr>
-<tr><td>OS 交付面</td><td><code>os-deliverable</code></td><td>入口页生成器、链接覆盖</td><td class="n">0</td><td class="n">1</td><td class="n">28</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">107.0s</td><td class="pass">GREEN</td></tr>
-<tr><td>支付面</td><td><code>pay</code></td><td>支付管道、回调验签、重投幂等、订单开关</td><td class="n">0</td><td class="n">21</td><td class="n">163</td><td class="n">0</td><td class="n">21 / 21</td><td class="n">17.2s</td><td class="pass">GREEN</td></tr>
-<tr><td>会员面</td><td><code>member</code></td><td>会员到期、横幅队列、持久化面</td><td class="n">0</td><td class="n">22</td><td class="n">173</td><td class="n">0</td><td class="n">22 / 22</td><td class="n">9.9s</td><td class="pass">GREEN</td></tr>
-<tr><td>UGC 面</td><td><code>ugc</code></td><td>msgSecCheck 线路与面、审核席、水位日志、池/排空/批次持久化</td><td class="n">0</td><td class="n">30</td><td class="n">251</td><td class="n">0</td><td class="n">30 / 30</td><td class="n">36.9s</td><td class="pass">GREEN</td></tr>
-<tr><td>funnel 面</td><td><code>funnel</code></td><td>首元链路、SKU 桶与排序、路由、守恒与水位日志</td><td class="n">0</td><td class="n">19</td><td class="n">151</td><td class="n">0</td><td class="n">19 / 19</td><td class="n">19.3s</td><td class="pass">GREEN</td></tr>
-<tr><td>API 开发者面</td><td><code>ledger-apidev</code></td><td>密钥生命周期、限流、拒否窗口、用量日志</td><td class="n">0</td><td class="n">23</td><td class="n">200</td><td class="n">0</td><td class="n">23 / 23</td><td class="n">7.0s</td><td class="pass">GREEN</td></tr>
-<tr><td>免费试用面</td><td><code>ledger-freetrial</code></td><td>试用漏斗、上限与持久化</td><td class="n">0</td><td class="n">17</td><td class="n">125</td><td class="n">0</td><td class="n">17 / 17</td><td class="n">4.5s</td><td class="pass">GREEN</td></tr>
-<tr><td>荣誉证书面</td><td><code>ledger-honorcert</code></td><td>年书子集、授予宽度、零边界</td><td class="n">0</td><td class="n">11</td><td class="n">77</td><td class="n">0</td><td class="n">11 / 11</td><td class="n">2.7s</td><td class="pass">GREEN</td></tr>
-<tr><td>展示统计面</td><td><code>ledger-showcase</code></td><td>月度统计、重放、跨月边界</td><td class="n">0</td><td class="n">21</td><td class="n">147</td><td class="n">0</td><td class="n">21 / 21</td><td class="n">4.9s</td><td class="pass">GREEN</td></tr>
-<tr><td>活动票券面</td><td><code>ledger-eventtickets</code></td><td>票券板、上限、会话与板持久化</td><td class="n">0</td><td class="n">7</td><td class="n">55</td><td class="n">0</td><td class="n">7 / 7</td><td class="n">1.5s</td><td class="pass">GREEN</td></tr>
-<tr><td>策展面</td><td><code>ledger-curation</code></td><td>策展合并、注册持久化、月度边界</td><td class="n">0</td><td class="n">8</td><td class="n">69</td><td class="n">0</td><td class="n">8 / 8</td><td class="n">2.4s</td><td class="pass">GREEN</td></tr>
-<tr><td>水位面</td><td><code>watermark</code></td><td>水位写入、鲁棒扫描、规模恢复与绑定位/双比特</td><td class="n">0</td><td class="n">8</td><td class="n">50</td><td class="n">0</td><td class="n">8 / 8</td><td class="n">80.3s</td><td class="pass">GREEN</td></tr>
-<tr><td>前门卡面</td><td><code>frontdoor</code></td><td>心跳卡、预览页、面龄、语料/交付/链/申领卡</td><td class="n">0</td><td class="n">7</td><td class="n">45</td><td class="n">0</td><td class="n">7 / 7</td><td class="n">95.9s</td><td class="pass">GREEN</td></tr>
-<tr><td>公民面</td><td><code>civic</code></td><td>行为分布、月窗、月度比赛与持久化</td><td class="n">0</td><td class="n">5</td><td class="n">34</td><td class="n">0</td><td class="n">5 / 5</td><td class="n">1.0s</td><td class="pass">GREEN</td></tr>
-<tr><td>面板面</td><td><code>panel</code></td><td>面板生成、日志命名空间、大厅面板</td><td class="n">0</td><td class="n">3</td><td class="n">46</td><td class="n">0</td><td class="n">3 / 3</td><td class="n">44.4s</td><td class="pass">GREEN</td></tr>
-<tr><td>直播间面</td><td><code>liveroom</code></td><td>直播间、持久化、未成年人护栏持久化</td><td class="n">0</td><td class="n">3</td><td class="n">25</td><td class="n">0</td><td class="n">3 / 3</td><td class="n">0.6s</td><td class="pass">GREEN</td></tr>
-<tr><td>未成年人面</td><td><code>minors</code></td><td>未成年人面接线、护栏与持久化</td><td class="n">0</td><td class="n">3</td><td class="n">96</td><td class="n">0</td><td class="n">3 / 3</td><td class="n">10.0s</td><td class="pass">GREEN</td></tr>
-<tr><td>证据面</td><td><code>os-evidence</code></td><td>证据写入器、捕获、对等与名字闸</td><td class="n">0</td><td class="n">16</td><td class="n">99</td><td class="n">0</td><td class="n">16 / 16</td><td class="n">13.7s</td><td class="pass">GREEN</td></tr>
-<tr><td>卖方面</td><td><code>os-seller</code></td><td>质量记分卡、月份板与读面</td><td class="n">0</td><td class="n">16</td><td class="n">96</td><td class="n">0</td><td class="n">16 / 16</td><td class="n">7.2s</td><td class="pass">GREEN</td></tr>
-<tr><td>买方面</td><td><code>os-buyer</code></td><td>评分、人群、账本、退款与集中度板</td><td class="n">0</td><td class="n">10</td><td class="n">60</td><td class="n">0</td><td class="n">10 / 10</td><td class="n">4.5s</td><td class="pass">GREEN</td></tr>
-<tr><td>盖章面</td><td><code>os-stamp</code></td><td>定位、残留、豁免闸与文本覆盖</td><td class="n">0</td><td class="n">8</td><td class="n">48</td><td class="n">0</td><td class="n">8 / 8</td><td class="n">4.8s</td><td class="pass">GREEN</td></tr>
-<tr><td>跟进面</td><td><code>os-followup</code></td><td>重试腿、历史、证据范围与缺因</td><td class="n">0</td><td class="n">8</td><td class="n">48</td><td class="n">0</td><td class="n">8 / 8</td><td class="n">44.9s</td><td class="pass">GREEN</td></tr>
-<tr><td>复核窗面</td><td><code>os-review</code></td><td>窗口、历史、守卫对等与盲合意</td><td class="n">0</td><td class="n">8</td><td class="n">48</td><td class="n">0</td><td class="n">8 / 8</td><td class="n">6.5s</td><td class="pass">GREEN</td></tr>
-<tr><td>大厅接线面</td><td><code>os-lobby</code></td><td>城市视图、房间选择器、会话轨迹与协议图</td><td class="n">0</td><td class="n">7</td><td class="n">48</td><td class="n">0</td><td class="n">7 / 7</td><td class="n">49.1s</td><td class="pass">GREEN</td></tr>
+<tr><td>大厅实时层</td><td><code>lobby</code></td><td>会话、房间、限流、UGC 闸、持久化</td><td class="n">0</td><td class="n">7</td><td class="n">118</td><td class="n">0</td><td class="n">7 / 7</td><td class="n">190.9s</td><td class="pass">GREEN</td></tr>
+<tr><td>OS 导出面</td><td><code>os-export</code></td><td>导出新鲜度、发布路径、一致性</td><td class="n">0</td><td class="n">23</td><td class="n">195</td><td class="n">0</td><td class="n">23 / 23</td><td class="n">46.4s</td><td class="pass">GREEN</td></tr>
+<tr><td>OS 队列面</td><td><code>os-queue</code></td><td>队头/队尾/占位/盖章/交付</td><td class="n">0</td><td class="n">16</td><td class="n">98</td><td class="n">0</td><td class="n">16 / 16</td><td class="n">13.3s</td><td class="pass">GREEN</td></tr>
+<tr><td>OS 台账面</td><td><code>os-ledger</code></td><td>双式记账、对账闸、台账归档、判据前缀</td><td class="n">0</td><td class="n">16</td><td class="n">149</td><td class="n">0</td><td class="n">16 / 16</td><td class="n">12.8s</td><td class="pass">GREEN</td></tr>
+<tr><td>OS 电池面</td><td><code>os-battery</code></td><td>分片器、全量电池口径、自测试</td><td class="n">0</td><td class="n">4</td><td class="n">70</td><td class="n">0</td><td class="n">4 / 4</td><td class="n">127.3s</td><td class="pass">GREEN</td></tr>
+<tr><td>OS 交付面</td><td><code>os-deliverable</code></td><td>入口页生成器、链接覆盖</td><td class="n">0</td><td class="n">1</td><td class="n">28</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">128.9s</td><td class="pass">GREEN</td></tr>
+<tr><td>支付面</td><td><code>pay</code></td><td>支付管道、回调验签、重投幂等、订单开关</td><td class="n">0</td><td class="n">21</td><td class="n">163</td><td class="n">0</td><td class="n">21 / 21</td><td class="n">17.3s</td><td class="pass">GREEN</td></tr>
+<tr><td>会员面</td><td><code>member</code></td><td>会员到期、横幅队列、持久化面</td><td class="n">0</td><td class="n">22</td><td class="n">173</td><td class="n">0</td><td class="n">22 / 22</td><td class="n">8.9s</td><td class="pass">GREEN</td></tr>
+<tr><td>UGC 面</td><td><code>ugc</code></td><td>msgSecCheck 线路与面、审核席、水位日志、池/排空/批次持久化</td><td class="n">0</td><td class="n">30</td><td class="n">251</td><td class="n">0</td><td class="n">30 / 30</td><td class="n">33.7s</td><td class="pass">GREEN</td></tr>
+<tr><td>funnel 面</td><td><code>funnel</code></td><td>首元链路、SKU 桶与排序、路由、守恒与水位日志</td><td class="n">0</td><td class="n">19</td><td class="n">151</td><td class="n">0</td><td class="n">19 / 19</td><td class="n">16.9s</td><td class="pass">GREEN</td></tr>
+<tr><td>API 开发者面</td><td><code>ledger-apidev</code></td><td>密钥生命周期、限流、拒否窗口、用量日志</td><td class="n">0</td><td class="n">23</td><td class="n">200</td><td class="n">0</td><td class="n">23 / 23</td><td class="n">6.2s</td><td class="pass">GREEN</td></tr>
+<tr><td>免费试用面</td><td><code>ledger-freetrial</code></td><td>试用漏斗、上限与持久化</td><td class="n">0</td><td class="n">17</td><td class="n">125</td><td class="n">0</td><td class="n">17 / 17</td><td class="n">5.4s</td><td class="pass">GREEN</td></tr>
+<tr><td>荣誉证书面</td><td><code>ledger-honorcert</code></td><td>年书子集、授予宽度、零边界</td><td class="n">0</td><td class="n">11</td><td class="n">77</td><td class="n">0</td><td class="n">11 / 11</td><td class="n">2.8s</td><td class="pass">GREEN</td></tr>
+<tr><td>展示统计面</td><td><code>ledger-showcase</code></td><td>月度统计、重放、跨月边界</td><td class="n">0</td><td class="n">21</td><td class="n">147</td><td class="n">0</td><td class="n">21 / 21</td><td class="n">5.4s</td><td class="pass">GREEN</td></tr>
+<tr><td>活动票券面</td><td><code>ledger-eventtickets</code></td><td>票券板、上限、会话与板持久化</td><td class="n">0</td><td class="n">7</td><td class="n">55</td><td class="n">0</td><td class="n">7 / 7</td><td class="n">1.7s</td><td class="pass">GREEN</td></tr>
+<tr><td>策展面</td><td><code>ledger-curation</code></td><td>策展合并、注册持久化、月度边界</td><td class="n">0</td><td class="n">8</td><td class="n">69</td><td class="n">0</td><td class="n">8 / 8</td><td class="n">1.9s</td><td class="pass">GREEN</td></tr>
+<tr><td>水位面</td><td><code>watermark</code></td><td>水位写入、鲁棒扫描、规模恢复与绑定位/双比特</td><td class="n">0</td><td class="n">8</td><td class="n">50</td><td class="n">0</td><td class="n">8 / 8</td><td class="n">76.0s</td><td class="pass">GREEN</td></tr>
+<tr><td>前门卡面</td><td><code>frontdoor</code></td><td>心跳卡、预览页、面龄、语料/交付/链/申领卡</td><td class="n">0</td><td class="n">7</td><td class="n">45</td><td class="n">0</td><td class="n">7 / 7</td><td class="n">89.5s</td><td class="pass">GREEN</td></tr>
+<tr><td>公民面</td><td><code>civic</code></td><td>行为分布、月窗、月度比赛与持久化</td><td class="n">0</td><td class="n">5</td><td class="n">34</td><td class="n">0</td><td class="n">5 / 5</td><td class="n">0.9s</td><td class="pass">GREEN</td></tr>
+<tr><td>面板面</td><td><code>panel</code></td><td>面板生成、日志命名空间、大厅面板</td><td class="n">0</td><td class="n">3</td><td class="n">46</td><td class="n">0</td><td class="n">3 / 3</td><td class="n">42.4s</td><td class="pass">GREEN</td></tr>
+<tr><td>直播间面</td><td><code>liveroom</code></td><td>直播间、持久化、未成年人护栏持久化</td><td class="n">0</td><td class="n">3</td><td class="n">25</td><td class="n">0</td><td class="n">3 / 3</td><td class="n">0.7s</td><td class="pass">GREEN</td></tr>
+<tr><td>未成年人面</td><td><code>minors</code></td><td>未成年人面接线、护栏与持久化</td><td class="n">0</td><td class="n">3</td><td class="n">96</td><td class="n">0</td><td class="n">3 / 3</td><td class="n">9.8s</td><td class="pass">GREEN</td></tr>
+<tr><td>证据面</td><td><code>os-evidence</code></td><td>证据写入器、捕获、对等与名字闸</td><td class="n">0</td><td class="n">16</td><td class="n">99</td><td class="n">0</td><td class="n">16 / 16</td><td class="n">12.3s</td><td class="pass">GREEN</td></tr>
+<tr><td>卖方面</td><td><code>os-seller</code></td><td>质量记分卡、月份板与读面</td><td class="n">0</td><td class="n">16</td><td class="n">96</td><td class="n">0</td><td class="n">16 / 16</td><td class="n">6.8s</td><td class="pass">GREEN</td></tr>
+<tr><td>买方面</td><td><code>os-buyer</code></td><td>评分、人群、账本、退款与集中度板</td><td class="n">0</td><td class="n">10</td><td class="n">60</td><td class="n">0</td><td class="n">10 / 10</td><td class="n">4.1s</td><td class="pass">GREEN</td></tr>
+<tr><td>盖章面</td><td><code>os-stamp</code></td><td>定位、残留、豁免闸与文本覆盖</td><td class="n">0</td><td class="n">8</td><td class="n">48</td><td class="n">0</td><td class="n">8 / 8</td><td class="n">4.4s</td><td class="pass">GREEN</td></tr>
+<tr><td>跟进面</td><td><code>os-followup</code></td><td>重试腿、历史、证据范围与缺因</td><td class="n">0</td><td class="n">8</td><td class="n">48</td><td class="n">0</td><td class="n">8 / 8</td><td class="n">47.0s</td><td class="pass">GREEN</td></tr>
+<tr><td>复核窗面</td><td><code>os-review</code></td><td>窗口、历史、守卫对等与盲合意</td><td class="n">0</td><td class="n">8</td><td class="n">48</td><td class="n">0</td><td class="n">8 / 8</td><td class="n">6.8s</td><td class="pass">GREEN</td></tr>
+<tr><td>大厅接线面</td><td><code>os-lobby</code></td><td>城市视图、房间选择器、会话轨迹与协议图</td><td class="n">0</td><td class="n">7</td><td class="n">48</td><td class="n">0</td><td class="n">7 / 7</td><td class="n">48.7s</td><td class="pass">GREEN</td></tr>
 <tr><td>残留面</td><td><code>os-residue</code></td><td>分诊声明、续头、退役与批次面</td><td class="n">0</td><td class="n">9</td><td class="n">54</td><td class="n">0</td><td class="n">9 / 9</td><td class="n">10.7s</td><td class="pass">GREEN</td></tr>
 <tr><td>提案面</td><td><code>ledger-proposal</code></td><td>提案、进度、闸与签名边界持久化</td><td class="n">0</td><td class="n">8</td><td class="n">61</td><td class="n">0</td><td class="n">8 / 8</td><td class="n">2.3s</td><td class="pass">GREEN</td></tr>
-<tr><td>数据提交面</td><td><code>ledger-datasub</code></td><td>提交、覆盖双读、月度滚动与闸持久化</td><td class="n">0</td><td class="n">7</td><td class="n">50</td><td class="n">0</td><td class="n">7 / 7</td><td class="n">2.1s</td><td class="pass">GREEN</td></tr>
-<tr><td>债务面</td><td><code>os-debt</code></td><td>债务登记、关闭闸、陈旧开项、条目唯一</td><td class="n">0</td><td class="n">7</td><td class="n">44</td><td class="n">0</td><td class="n">7 / 7</td><td class="n">5.8s</td><td class="pass">GREEN</td></tr>
+<tr><td>数据提交面</td><td><code>ledger-datasub</code></td><td>提交、覆盖双读、月度滚动与闸持久化</td><td class="n">0</td><td class="n">7</td><td class="n">50</td><td class="n">0</td><td class="n">7 / 7</td><td class="n">1.7s</td><td class="pass">GREEN</td></tr>
+<tr><td>债务面</td><td><code>os-debt</code></td><td>债务登记、关闭闸、陈旧开项、条目唯一</td><td class="n">0</td><td class="n">7</td><td class="n">44</td><td class="n">0</td><td class="n">7 / 7</td><td class="n">5.7s</td><td class="pass">GREEN</td></tr>
 <tr><td>闸门面</td><td><code>os-gate</code></td><td>闸门漂移、声明身份、退役闸、追加闸</td><td class="n">0</td><td class="n">7</td><td class="n">42</td><td class="n">0</td><td class="n">7 / 7</td><td class="n">7.0s</td><td class="pass">GREEN</td></tr>
-<tr><td>跑轮面</td><td><code>os-runner</code></td><td>超时帽、余量、中止面、注册面、参数闸</td><td class="n">0</td><td class="n">7</td><td class="n">64</td><td class="n">0</td><td class="n">7 / 7</td><td class="n">13.2s</td><td class="pass">GREEN</td></tr>
-<tr><td>状态面</td><td><code>os-state</code></td><td>折叠、折叠跑、读写、追加、序号与归档</td><td class="n">0</td><td class="n">6</td><td class="n">65</td><td class="n">0</td><td class="n">6 / 6</td><td class="n">8.0s</td><td class="pass">GREEN</td></tr>
-<tr><td>分页面</td><td><code>os-category</code></td><td>退款月窗、价格/速度/关注/问答月份板、历史板</td><td class="n">0</td><td class="n">6</td><td class="n">36</td><td class="n">0</td><td class="n">6 / 6</td><td class="n">3.3s</td><td class="pass">GREEN</td></tr>
-<tr><td>收口面</td><td><code>os-closeout</code></td><td>收口车、门面组合、载体与导出对等</td><td class="n">0</td><td class="n">8</td><td class="n">126</td><td class="n">0</td><td class="n">8 / 8</td><td class="n">165.6s</td><td class="pass">GREEN</td></tr>
+<tr><td>跑轮面</td><td><code>os-runner</code></td><td>超时帽、余量、中止面、注册面、参数闸</td><td class="n">0</td><td class="n">7</td><td class="n">64</td><td class="n">0</td><td class="n">7 / 7</td><td class="n">13.8s</td><td class="pass">GREEN</td></tr>
+<tr><td>状态面</td><td><code>os-state</code></td><td>折叠、折叠跑、读写、追加、序号与归档</td><td class="n">0</td><td class="n">6</td><td class="n">65</td><td class="n">0</td><td class="n">6 / 6</td><td class="n">8.1s</td><td class="pass">GREEN</td></tr>
+<tr><td>分页面</td><td><code>os-category</code></td><td>退款月窗、价格/速度/关注/问答月份板、历史板</td><td class="n">0</td><td class="n">6</td><td class="n">36</td><td class="n">0</td><td class="n">6 / 6</td><td class="n">3.7s</td><td class="pass">GREEN</td></tr>
+<tr><td>收口面</td><td><code>os-closeout</code></td><td>收口车、门面组合、载体与导出对等</td><td class="n">0</td><td class="n">8</td><td class="n">126</td><td class="n">0</td><td class="n">8 / 8</td><td class="n">165.1s</td><td class="pass">GREEN</td></tr>
 <tr><td>结算面</td><td><code>ledger-settlement</code></td><td>结算批次、净额、批量落账</td><td class="n">0</td><td class="n">2</td><td class="n">14</td><td class="n">0</td><td class="n">2 / 2</td><td class="n">0.3s</td><td class="pass">GREEN</td></tr>
 <tr><td>追索面</td><td><code>ledger-clawback</code></td><td>追索、冲销、月度边界</td><td class="n">0</td><td class="n">2</td><td class="n">15</td><td class="n">0</td><td class="n">2 / 2</td><td class="n">1.9s</td><td class="pass">GREEN</td></tr>
-<tr><td>效果面</td><td><code>ledger-effects</code></td><td>效果账、幂等与持久化</td><td class="n">0</td><td class="n">2</td><td class="n">14</td><td class="n">0</td><td class="n">2 / 2</td><td class="n">0.4s</td><td class="pass">GREEN</td></tr>
+<tr><td>效果面</td><td><code>ledger-effects</code></td><td>效果账、幂等与持久化</td><td class="n">0</td><td class="n">2</td><td class="n">14</td><td class="n">0</td><td class="n">2 / 2</td><td class="n">0.3s</td><td class="pass">GREEN</td></tr>
 <tr><td>报表面</td><td><code>ledger-reports</code></td><td>报表、导出面与持久化</td><td class="n">0</td><td class="n">2</td><td class="n">14</td><td class="n">0</td><td class="n">2 / 2</td><td class="n">0.4s</td><td class="pass">GREEN</td></tr>
 <tr><td>覆盖看板面</td><td><code>ledger-coverageboard</code></td><td>覆盖看板、聚合与持久化</td><td class="n">0</td><td class="n">2</td><td class="n">14</td><td class="n">0</td><td class="n">2 / 2</td><td class="n">0.5s</td><td class="pass">GREEN</td></tr>
-<tr><td>陪伴面</td><td><code>ledger-companion</code></td><td>陪伴积分、日窗与持久化</td><td class="n">0</td><td class="n">2</td><td class="n">14</td><td class="n">0</td><td class="n">2 / 2</td><td class="n">1.6s</td><td class="pass">GREEN</td></tr>
-<tr><td>开发者分成面</td><td><code>ledger-devshare</code></td><td>分成、比例与月度滚动</td><td class="n">0</td><td class="n">2</td><td class="n">14</td><td class="n">0</td><td class="n">2 / 2</td><td class="n">0.7s</td><td class="pass">GREEN</td></tr>
+<tr><td>陪伴面</td><td><code>ledger-companion</code></td><td>陪伴积分、日窗与持久化</td><td class="n">0</td><td class="n">2</td><td class="n">14</td><td class="n">0</td><td class="n">2 / 2</td><td class="n">0.5s</td><td class="pass">GREEN</td></tr>
+<tr><td>开发者分成面</td><td><code>ledger-devshare</code></td><td>分成、比例与月度滚动</td><td class="n">0</td><td class="n">2</td><td class="n">14</td><td class="n">0</td><td class="n">2 / 2</td><td class="n">0.6s</td><td class="pass">GREEN</td></tr>
 <tr><td>身份面</td><td><code>ledger-identity</code></td><td>身份账、绑定与持久化</td><td class="n">0</td><td class="n">2</td><td class="n">14</td><td class="n">0</td><td class="n">2 / 2</td><td class="n">0.4s</td><td class="pass">GREEN</td></tr>
 <tr><td>激励面</td><td><code>ledger-incentive</code></td><td>激励账、上限与持久化</td><td class="n">0</td><td class="n">2</td><td class="n">14</td><td class="n">0</td><td class="n">2 / 2</td><td class="n">0.4s</td><td class="pass">GREEN</td></tr>
-<tr><td>计量面</td><td><code>ledger-metered</code></td><td>计量账、读数与持久化</td><td class="n">0</td><td class="n">2</td><td class="n">14</td><td class="n">0</td><td class="n">2 / 2</td><td class="n">0.4s</td><td class="pass">GREEN</td></tr>
+<tr><td>计量面</td><td><code>ledger-metered</code></td><td>计量账、读数与持久化</td><td class="n">0</td><td class="n">2</td><td class="n">14</td><td class="n">0</td><td class="n">2 / 2</td><td class="n">0.5s</td><td class="pass">GREEN</td></tr>
 <tr><td>场地面</td><td><code>ledger-venue</code></td><td>场地账、预约与持久化</td><td class="n">0</td><td class="n">2</td><td class="n">14</td><td class="n">0</td><td class="n">2 / 2</td><td class="n">0.4s</td><td class="pass">GREEN</td></tr>
-<tr><td>道具面</td><td><code>ledger-props</code></td><td>道具账、库存与持久化</td><td class="n">0</td><td class="n">2</td><td class="n">14</td><td class="n">0</td><td class="n">2 / 2</td><td class="n">0.3s</td><td class="pass">GREEN</td></tr>
+<tr><td>道具面</td><td><code>ledger-props</code></td><td>道具账、库存与持久化</td><td class="n">0</td><td class="n">2</td><td class="n">14</td><td class="n">0</td><td class="n">2 / 2</td><td class="n">0.4s</td><td class="pass">GREEN</td></tr>
+<tr><td>语料供给面</td><td><code>os-corpus</code></td><td>语料普查、可读计数与发布块边界</td><td class="n">0</td><td class="n">2</td><td class="n">8</td><td class="n">0</td><td class="n">2 / 2</td><td class="n">24.7s</td><td class="pass">GREEN</td></tr>
+<tr><td>申报面</td><td><code>os-declaration</code></td><td>申报写器空转对齐与方言保全</td><td class="n">0</td><td class="n">2</td><td class="n">12</td><td class="n">0</td><td class="n">2 / 2</td><td class="n">2.1s</td><td class="pass">GREEN</td></tr>
+<tr><td>平文面</td><td><code>os-plain</code></td><td>明文导入别名与逗号绑定闸</td><td class="n">0</td><td class="n">2</td><td class="n">12</td><td class="n">0</td><td class="n">2 / 2</td><td class="n">2.1s</td><td class="pass">GREEN</td></tr>
+<tr><td>裸块面</td><td><code>os-bare</code></td><td>裸证据堆与拒绝面</td><td class="n">0</td><td class="n">2</td><td class="n">12</td><td class="n">0</td><td class="n">2 / 2</td><td class="n">2.6s</td><td class="pass">GREEN</td></tr>
+<tr><td>库面</td><td><code>os-library</code></td><td>申报方言遍历与库看板</td><td class="n">0</td><td class="n">2</td><td class="n">12</td><td class="n">0</td><td class="n">2 / 2</td><td class="n">4.1s</td><td class="pass">GREEN</td></tr>
+<tr><td>心跳面</td><td><code>os-heartbeat</code></td><td>心跳行</td><td class="n">0</td><td class="n">1</td><td class="n">1</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">0.4s</td><td class="pass">GREEN</td></tr>
+<tr><td>普查面</td><td><code>os-census</code></td><td>NUL 类与普查分类</td><td class="n">0</td><td class="n">1</td><td class="n">7</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">0.2s</td><td class="pass">GREEN</td></tr>
+<tr><td>收藏品面</td><td><code>ledger-collectibles</code></td><td>收藏品账与持久化</td><td class="n">0</td><td class="n">2</td><td class="n">14</td><td class="n">0</td><td class="n">2 / 2</td><td class="n">0.4s</td><td class="pass">GREEN</td></tr>
+<tr><td>加急面</td><td><code>ledger-expedite</code></td><td>加急账与持久化</td><td class="n">0</td><td class="n">2</td><td class="n">14</td><td class="n">0</td><td class="n">2 / 2</td><td class="n">0.3s</td><td class="pass">GREEN</td></tr>
+<tr><td>广告面</td><td><code>ledger-ads</code></td><td>广告账与持久化</td><td class="n">0</td><td class="n">2</td><td class="n">14</td><td class="n">0</td><td class="n">2 / 2</td><td class="n">0.4s</td><td class="pass">GREEN</td></tr>
+<tr><td>观测面</td><td><code>ledger-observation</code></td><td>观测账与持久化</td><td class="n">0</td><td class="n">2</td><td class="n">14</td><td class="n">0</td><td class="n">2 / 2</td><td class="n">0.3s</td><td class="pass">GREEN</td></tr>
+<tr><td>工作室面</td><td><code>ledger-studio</code></td><td>工作室账与持久化</td><td class="n">0</td><td class="n">2</td><td class="n">14</td><td class="n">0</td><td class="n">2 / 2</td><td class="n">0.4s</td><td class="pass">GREEN</td></tr>
+<tr><td>增长面</td><td><code>ledger-growth</code></td><td>增长归档账与持久化</td><td class="n">0</td><td class="n">2</td><td class="n">14</td><td class="n">0</td><td class="n">2 / 2</td><td class="n">0.4s</td><td class="pass">GREEN</td></tr>
+<tr><td>票市场面</td><td><code>ledger-tmarket</code></td><td>票市场账与持久化</td><td class="n">0</td><td class="n">2</td><td class="n">14</td><td class="n">0</td><td class="n">2 / 2</td><td class="n">0.9s</td><td class="pass">GREEN</td></tr>
+<tr><td>节庆面</td><td><code>ledger-festival</code></td><td>节庆账与持久化</td><td class="n">0</td><td class="n">2</td><td class="n">14</td><td class="n">0</td><td class="n">2 / 2</td><td class="n">0.4s</td><td class="pass">GREEN</td></tr>
+<tr><td>展销面</td><td><code>ledger-showroom</code></td><td>展销账与持久化</td><td class="n">0</td><td class="n">2</td><td class="n">14</td><td class="n">0</td><td class="n">2 / 2</td><td class="n">0.6s</td><td class="pass">GREEN</td></tr>
+<tr><td>友城面</td><td><code>ledger-sistercity</code></td><td>友城账与持久化</td><td class="n">0</td><td class="n">2</td><td class="n">14</td><td class="n">0</td><td class="n">2 / 2</td><td class="n">0.4s</td><td class="pass">GREEN</td></tr>
 </table>
 <h2>逐套件行</h2>
 <h3 style="font-size:14px;margin:16px 0 6px">大厅实时层 （7 行）</h3>
 <table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
-<tr><td><code>lobby</code></td><td class="n">0</td><td class="n">79</td><td class="n">0</td><td>PASS 79/79</td><td class="n">79</td><td class="n">42.8</td></tr>
-<tr><td><code>lobby-hub-ledger</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">21.5</td></tr>
-<tr><td><code>lobby-hub-ugc</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">41.7</td></tr>
-<tr><td><code>lobby-hub-panel</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">81.9</td></tr>
-<tr><td><code>lobby-hub-member</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">4.9</td></tr>
-<tr><td><code>lobby-persist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.3</td></tr>
+<tr><td><code>lobby</code></td><td class="n">0</td><td class="n">79</td><td class="n">0</td><td>PASS 79/79</td><td class="n">79</td><td class="n">42.7</td></tr>
+<tr><td><code>lobby-hub-ledger</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">21.1</td></tr>
+<tr><td><code>lobby-hub-ugc</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">40.6</td></tr>
+<tr><td><code>lobby-hub-panel</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">81.3</td></tr>
+<tr><td><code>lobby-hub-member</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">4.8</td></tr>
+<tr><td><code>lobby-persist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
 <tr><td><code>lobby-chat-mute-idem</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.3</td></tr>
 </table>
 <h3 style="font-size:14px;margin:16px 0 6px">OS 导出面 （23 行）</h3>
 <table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
-<tr><td><code>os-export-freshness</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.7</td></tr>
-<tr><td><code>os-export-composed-landed-face</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.2</td></tr>
+<tr><td><code>os-export-freshness</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.8</td></tr>
+<tr><td><code>os-export-composed-landed-face</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.1</td></tr>
 <tr><td><code>os-export-composed-landed-wordspace</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.1</td></tr>
 <tr><td><code>os-export-composed-landed-bom-precedence</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.1</td></tr>
-<tr><td><code>os-export-composed-landed-bom-precedence-second-wave</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.2</td></tr>
-<tr><td><code>os-export-composed-landed-bom-precedence-third-wave</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.2</td></tr>
-<tr><td><code>os-export-composed-landed-bom-precedence-fourth-wave</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.2</td></tr>
+<tr><td><code>os-export-composed-landed-bom-precedence-second-wave</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.1</td></tr>
+<tr><td><code>os-export-composed-landed-bom-precedence-third-wave</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.1</td></tr>
+<tr><td><code>os-export-composed-landed-bom-precedence-fourth-wave</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.1</td></tr>
 <tr><td><code>os-export-composed-landed-bom-precedence-fifth-wave</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.2</td></tr>
-<tr><td><code>os-export-composed-landed-bom-precedence-sixth-wave</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.2</td></tr>
-<tr><td><code>os-export-composed-landed-bom-precedence-seventh-wave</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.2</td></tr>
-<tr><td><code>os-export-publish-wire-identity</code></td><td class="n">0</td><td class="n">9</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.3</td></tr>
-<tr><td><code>os-export-publish-from-import-law</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/6</td><td class="n">6</td><td class="n">1.2</td></tr>
-<tr><td><code>os-export-driver-queue-face</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.5</td></tr>
+<tr><td><code>os-export-composed-landed-bom-precedence-sixth-wave</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.1</td></tr>
+<tr><td><code>os-export-composed-landed-bom-precedence-seventh-wave</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.1</td></tr>
+<tr><td><code>os-export-publish-wire-identity</code></td><td class="n">0</td><td class="n">9</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.0</td></tr>
+<tr><td><code>os-export-publish-from-import-law</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/6</td><td class="n">6</td><td class="n">1.0</td></tr>
+<tr><td><code>os-export-driver-queue-face</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.4</td></tr>
 <tr><td><code>os-export-consistency-queue-face</code></td><td class="n">0</td><td class="n">19</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.9</td></tr>
-<tr><td><code>os-export-closeout-gate-parity</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.0</td></tr>
+<tr><td><code>os-export-closeout-gate-parity</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.9</td></tr>
 <tr><td><code>os-export-publish-path-guard</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.9</td></tr>
-<tr><td><code>os-export-driver-self-drive-health</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.6</td></tr>
+<tr><td><code>os-export-driver-self-drive-health</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.3</td></tr>
 <tr><td><code>os-export-driver-health-verdict</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.1</td></tr>
 <tr><td><code>os-export-parity-difference-order-field</code></td><td class="n">0</td><td class="n">55</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.4</td></tr>
-<tr><td><code>os-export-round</code></td><td class="n">0</td><td class="n">185</td><td class="n">0</td><td>PASS 185/185</td><td class="n">55</td><td class="n">41.0</td></tr>
+<tr><td><code>os-export-round</code></td><td class="n">0</td><td class="n">185</td><td class="n">0</td><td>PASS 185/185</td><td class="n">55</td><td class="n">36.8</td></tr>
 <tr><td><code>os-export-chain-adjudication</code></td><td class="n">0</td><td class="n">5</td><td class="n">0</td><td>PASS 5/5</td><td class="n">5</td><td class="n">0.2</td></tr>
 <tr><td><code>os-export-chain-excused</code></td><td class="n">0</td><td class="n">5</td><td class="n">0</td><td>PASS 5/5</td><td class="n">5</td><td class="n">0.4</td></tr>
-<tr><td><code>os-export-pair-clock</code></td><td class="n">0</td><td class="n">15</td><td class="n">0</td><td>PASS 15/15</td><td class="n">15</td><td class="n">1.1</td></tr>
+<tr><td><code>os-export-pair-clock</code></td><td class="n">0</td><td class="n">15</td><td class="n">0</td><td>PASS 15/15</td><td class="n">15</td><td class="n">1.0</td></tr>
 </table>
 <h3 style="font-size:14px;margin:16px 0 6px">OS 队列面 （16 行）</h3>
 <table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
-<tr><td><code>os-queue-floor</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">1.0</td></tr>
-<tr><td><code>os-queue-row</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.0</td></tr>
+<tr><td><code>os-queue-floor</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.9</td></tr>
+<tr><td><code>os-queue-row</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.9</td></tr>
 <tr><td><code>os-queue-only</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.0</td></tr>
-<tr><td><code>os-queue-floor-decl</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.8</td></tr>
+<tr><td><code>os-queue-floor-decl</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.8</td></tr>
 <tr><td><code>os-queue-only-floor-wire</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.2</td></tr>
 <tr><td><code>os-queue-head</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.0</td></tr>
-<tr><td><code>os-queue-row-exempt</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.6</td></tr>
+<tr><td><code>os-queue-row-exempt</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.5</td></tr>
 <tr><td><code>os-queue-done-stamp</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.5</td></tr>
-<tr><td><code>os-queue-done-stamp-exempt</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.4</td></tr>
+<tr><td><code>os-queue-done-stamp-exempt</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.3</td></tr>
 <tr><td><code>os-queue-occupancy</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.7</td></tr>
 <tr><td><code>os-queue-head-delivered</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.6</td></tr>
 <tr><td><code>os-queue-floor-delivered-wire</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.7</td></tr>
@@ -117,101 +134,101 @@
 <h3 style="font-size:14px;margin:16px 0 6px">OS 台账面 （16 行）</h3>
 <table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
 <tr><td><code>os-ledger-page</code></td><td class="n">0</td><td class="n">12</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.6</td></tr>
-<tr><td><code>os-ledger-lines</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">1.0</td></tr>
-<tr><td><code>os-ledger-archive</code></td><td class="n">0</td><td class="n">16</td><td class="n">0</td><td>PASS 16/16</td><td class="n">16</td><td class="n">3.9</td></tr>
-<tr><td><code>os-ledger-baseline</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">1.2</td></tr>
+<tr><td><code>os-ledger-lines</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.9</td></tr>
+<tr><td><code>os-ledger-archive</code></td><td class="n">0</td><td class="n">16</td><td class="n">0</td><td>PASS 16/16</td><td class="n">16</td><td class="n">3.7</td></tr>
+<tr><td><code>os-ledger-baseline</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">1.1</td></tr>
 <tr><td><code>os-ledger-fold-kind</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.1</td></tr>
 <tr><td><code>os-ledger-fold-kind-dateprefix</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.2</td></tr>
 <tr><td><code>os-ledger-fold-kind-inflection</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.4</td></tr>
-<tr><td><code>os-ledger-closeout</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.6</td></tr>
+<tr><td><code>os-ledger-closeout</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.5</td></tr>
 <tr><td><code>os-ledger-line-shape-guard</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.6</td></tr>
 <tr><td><code>os-ledger-round-main-shape</code></td><td class="n">0</td><td class="n">9</td><td class="n">0</td><td>PASS 9/9</td><td class="n">9</td><td class="n">0.4</td></tr>
 <tr><td><code>os-ledger-tokens-prefix-repair</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.1</td></tr>
 <tr><td><code>os-ledger-reconcile-face</code></td><td class="n">0</td><td class="n">9</td><td class="n">0</td><td>PASS 9/9</td><td class="n">9</td><td class="n">1.4</td></tr>
-<tr><td><code>os-ledger-business-report</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">1.9</td></tr>
+<tr><td><code>os-ledger-business-report</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">1.4</td></tr>
 <tr><td><code>os-ledger-adjudication</code></td><td class="n">0</td><td class="n">3</td><td class="n">0</td><td>PASS 3/3</td><td class="n">3</td><td class="n">0.2</td></tr>
-<tr><td><code>os-ledger-archive-round-main</code></td><td class="n">0</td><td class="n">19</td><td class="n">0</td><td>PASS 19/19</td><td class="n">19</td><td class="n">0.1</td></tr>
+<tr><td><code>os-ledger-archive-round-main</code></td><td class="n">0</td><td class="n">19</td><td class="n">0</td><td>PASS 19/19</td><td class="n">19</td><td class="n">0.2</td></tr>
 <tr><td><code>os-ledger-scope-ids</code></td><td class="n">0</td><td class="n">23</td><td class="n">0</td><td>PASS 23/23</td><td class="n">23</td><td class="n">0.3</td></tr>
 </table>
 <h3 style="font-size:14px;margin:16px 0 6px">OS 电池面 （4 行）</h3>
 <table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
-<tr><td><code>os-battery-followup</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">8.0</td></tr>
-<tr><td><code>os-battery-followup-help-wire</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">5.4</td></tr>
-<tr><td><code>os-battery-shard</code></td><td class="n">0</td><td class="n">32</td><td class="n">0</td><td>PASS 32/32</td><td class="n">32</td><td class="n">94.2</td></tr>
-<tr><td><code>os-battery-shard-report</code></td><td class="n">0</td><td class="n">25</td><td class="n">0</td><td>PASS 25/25</td><td class="n">25</td><td class="n">23.4</td></tr>
+<tr><td><code>os-battery-followup</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">6.7</td></tr>
+<tr><td><code>os-battery-followup-help-wire</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">5.1</td></tr>
+<tr><td><code>os-battery-shard</code></td><td class="n">0</td><td class="n">32</td><td class="n">0</td><td>PASS 32/32</td><td class="n">32</td><td class="n">88.5</td></tr>
+<tr><td><code>os-battery-shard-report</code></td><td class="n">0</td><td class="n">25</td><td class="n">0</td><td>PASS 25/25</td><td class="n">25</td><td class="n">27.1</td></tr>
 </table>
 <h3 style="font-size:14px;margin:16px 0 6px">OS 交付面 （1 行）</h3>
 <table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
-<tr><td><code>os-deliverable-index</code></td><td class="n">0</td><td class="n">28</td><td class="n">0</td><td>PASS 28/28</td><td class="n">28</td><td class="n">107.0</td></tr>
+<tr><td><code>os-deliverable-index</code></td><td class="n">0</td><td class="n">28</td><td class="n">0</td><td>PASS 28/28</td><td class="n">28</td><td class="n">128.9</td></tr>
 </table>
 <h3 style="font-size:14px;margin:16px 0 6px">支付面 （21 行）</h3>
 <table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
-<tr><td><code>pay</code></td><td class="n">0</td><td class="n">16</td><td class="n">0</td><td>PASS 16/16</td><td class="n">16</td><td class="n">1.6</td></tr>
+<tr><td><code>pay</code></td><td class="n">0</td><td class="n">16</td><td class="n">0</td><td>PASS 16/16</td><td class="n">16</td><td class="n">1.8</td></tr>
 <tr><td><code>pay-v3</code></td><td class="n">0</td><td class="n">14</td><td class="n">0</td><td>PASS 14/14</td><td class="n">14</td><td class="n">0.4</td></tr>
 <tr><td><code>pay-v3-real</code></td><td class="n">0</td><td class="n">9</td><td class="n">0</td><td>PASS 9/9</td><td class="n">9</td><td class="n">0.5</td></tr>
-<tr><td><code>pay-v3-window</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.4</td></tr>
-<tr><td><code>pay-notify</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.4</td></tr>
-<tr><td><code>pay-notify-bannerlimit</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.5</td></tr>
+<tr><td><code>pay-v3-window</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.5</td></tr>
+<tr><td><code>pay-notify</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.3</td></tr>
+<tr><td><code>pay-notify-bannerlimit</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.3</td></tr>
 <tr><td><code>pay-notify-bannerwin</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.3</td></tr>
-<tr><td><code>pay-notify-bannerroll</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.3</td></tr>
+<tr><td><code>pay-notify-bannerroll</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
 <tr><td><code>pay-notify-bannerpersist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.3</td></tr>
 <tr><td><code>pay-authorize-persist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.3</td></tr>
 <tr><td><code>pay-authorize-idem</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">1.5</td></tr>
-<tr><td><code>pay-notify-wiring</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.9</td></tr>
+<tr><td><code>pay-notify-wiring</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">1.1</td></tr>
 <tr><td><code>pay-authorize</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.4</td></tr>
 <tr><td><code>pay-notify-revoke</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">5.3</td></tr>
 <tr><td><code>pay-revoke-reconcile</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.9</td></tr>
 <tr><td><code>pay-channel-matrix</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.5</td></tr>
 <tr><td><code>pay-channel-window</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.7</td></tr>
-<tr><td><code>pay-channel-persist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.3</td></tr>
-<tr><td><code>pay-channel-migrate-persist</code></td><td class="n">0</td><td class="n">5</td><td class="n">0</td><td>PASS 5/5</td><td class="n">5</td><td class="n">0.3</td></tr>
-<tr><td><code>pay-reconcile-persist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">1.4</td></tr>
-<tr><td><code>pay-sweep-persist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
+<tr><td><code>pay-channel-persist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
+<tr><td><code>pay-channel-migrate-persist</code></td><td class="n">0</td><td class="n">5</td><td class="n">0</td><td>PASS 5/5</td><td class="n">5</td><td class="n">0.2</td></tr>
+<tr><td><code>pay-reconcile-persist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">1.2</td></tr>
+<tr><td><code>pay-sweep-persist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.4</td></tr>
 </table>
 <h3 style="font-size:14px;margin:16px 0 6px">会员面 （22 行）</h3>
 <table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
 <tr><td><code>member-face</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.9</td></tr>
-<tr><td><code>member</code></td><td class="n">0</td><td class="n">25</td><td class="n">0</td><td>PASS 16/16</td><td class="n">16</td><td class="n">1.6</td></tr>
+<tr><td><code>member</code></td><td class="n">0</td><td class="n">25</td><td class="n">0</td><td>PASS 16/16</td><td class="n">16</td><td class="n">1.3</td></tr>
 <tr><td><code>member-entry</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.1</td></tr>
-<tr><td><code>member-entrytier-persist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.3</td></tr>
-<tr><td><code>member-refund-recovery</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.9</td></tr>
-<tr><td><code>member-expiring</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.8</td></tr>
-<tr><td><code>member-reminder-scanwire</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.4</td></tr>
-<tr><td><code>member-banner-board</code></td><td class="n">0</td><td class="n">17</td><td class="n">0</td><td>PASS 17/17</td><td class="n">17</td><td class="n">0.5</td></tr>
-<tr><td><code>member-banner-roll</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.3</td></tr>
+<tr><td><code>member-entrytier-persist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
+<tr><td><code>member-refund-recovery</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.8</td></tr>
+<tr><td><code>member-expiring</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.7</td></tr>
+<tr><td><code>member-reminder-scanwire</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.3</td></tr>
+<tr><td><code>member-banner-board</code></td><td class="n">0</td><td class="n">17</td><td class="n">0</td><td>PASS 17/17</td><td class="n">17</td><td class="n">0.4</td></tr>
+<tr><td><code>member-banner-roll</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
 <tr><td><code>member-banner-queue-window</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
 <tr><td><code>member-banner-queue-limit</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.2</td></tr>
-<tr><td><code>member-banner-queue-caproll</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
+<tr><td><code>member-banner-queue-caproll</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.4</td></tr>
 <tr><td><code>member-banner-queue-persist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
 <tr><td><code>member-banner-board-persist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
 <tr><td><code>member-expiring-dist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.4</td></tr>
-<tr><td><code>member-expiring-soon-persist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.6</td></tr>
+<tr><td><code>member-expiring-soon-persist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.3</td></tr>
 <tr><td><code>member-balanceface-persist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.3</td></tr>
-<tr><td><code>member-privileges-persist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.3</td></tr>
+<tr><td><code>member-privileges-persist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.4</td></tr>
 <tr><td><code>member-birthcert-persist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.4</td></tr>
 <tr><td><code>member-expiring-dist-persist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.3</td></tr>
-<tr><td><code>member-refund-recovery-persist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.5</td></tr>
+<tr><td><code>member-refund-recovery-persist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.3</td></tr>
 <tr><td><code>member-reminder-persist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.4</td></tr>
 </table>
 <h3 style="font-size:14px;margin:16px 0 6px">UGC 面 （30 行）</h3>
 <table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
 <tr><td><code>ugc-console</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.0</td></tr>
-<tr><td><code>ugc</code></td><td class="n">0</td><td class="n">37</td><td class="n">0</td><td>PASS 37/37</td><td class="n">37</td><td class="n">6.4</td></tr>
+<tr><td><code>ugc</code></td><td class="n">0</td><td class="n">37</td><td class="n">0</td><td>PASS 37/37</td><td class="n">37</td><td class="n">6.1</td></tr>
 <tr><td><code>ugc-msgsec-face</code></td><td class="n">0</td><td class="n">未申报</td><td class="n">未申报</td><td>PASS 55/55</td><td class="n">6</td><td class="n">0.3</td></tr>
-<tr><td><code>ugc-msgsec-wire</code></td><td class="n">0</td><td class="n">5</td><td class="n">0</td><td>PASS 5/5</td><td class="n">5</td><td class="n">8.9</td></tr>
-<tr><td><code>ugc-msgsec-gaps</code></td><td class="n">0</td><td class="n">5</td><td class="n">0</td><td>PASS 5/5</td><td class="n">5</td><td class="n">10.3</td></tr>
-<tr><td><code>ugc-sec-batch</code></td><td class="n">0</td><td class="n">22</td><td class="n">0</td><td>PASS 22/22</td><td class="n">22</td><td class="n">0.3</td></tr>
+<tr><td><code>ugc-msgsec-wire</code></td><td class="n">0</td><td class="n">5</td><td class="n">0</td><td>PASS 5/5</td><td class="n">5</td><td class="n">8.3</td></tr>
+<tr><td><code>ugc-msgsec-gaps</code></td><td class="n">0</td><td class="n">5</td><td class="n">0</td><td>PASS 5/5</td><td class="n">5</td><td class="n">10.0</td></tr>
+<tr><td><code>ugc-sec-batch</code></td><td class="n">0</td><td class="n">22</td><td class="n">0</td><td>PASS 22/22</td><td class="n">22</td><td class="n">0.4</td></tr>
 <tr><td><code>ugc-sec-batch-roll</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
 <tr><td><code>ugc-sec-batch-bannerpersist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
 <tr><td><code>ugc-sec-batch-rowpersist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
-<tr><td><code>ugc-pool-water</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.3</td></tr>
-<tr><td><code>ugc-pool-delta</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.5</td></tr>
-<tr><td><code>ugc-ingest-waterwire</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.4</td></tr>
+<tr><td><code>ugc-pool-water</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.5</td></tr>
+<tr><td><code>ugc-pool-delta</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.4</td></tr>
+<tr><td><code>ugc-ingest-waterwire</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.3</td></tr>
 <tr><td><code>ugc-batch-water</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.3</td></tr>
-<tr><td><code>ugc-drain-water</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.3</td></tr>
-<tr><td><code>ugc-submit-water</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">1.1</td></tr>
+<tr><td><code>ugc-drain-water</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.5</td></tr>
+<tr><td><code>ugc-submit-water</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.5</td></tr>
 <tr><td><code>ugc-verdict-water</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.5</td></tr>
-<tr><td><code>ugc-water-journal</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.6</td></tr>
+<tr><td><code>ugc-water-journal</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.5</td></tr>
 <tr><td><code>ugc-water-kindtally</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
 <tr><td><code>ugc-water-monthlyflow</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
 <tr><td><code>ugc-water-journalwin</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
@@ -220,113 +237,113 @@
 <tr><td><code>ugc-water-journalroll</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
 <tr><td><code>ugc-sec-batch-rowsroll</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
 <tr><td><code>ugc-water-journalboardpersist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
-<tr><td><code>ugc-water-sisterpersist</code></td><td class="n">0</td><td class="n">12</td><td class="n">0</td><td>PASS 12/12</td><td class="n">12</td><td class="n">0.3</td></tr>
-<tr><td><code>ugc-drain-waterpersist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">1.1</td></tr>
-<tr><td><code>ugc-pool-waterpersist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.9</td></tr>
-<tr><td><code>ugc-reviewdesk-persist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.6</td></tr>
-<tr><td><code>ugc-export-persist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.6</td></tr>
+<tr><td><code>ugc-water-sisterpersist</code></td><td class="n">0</td><td class="n">12</td><td class="n">0</td><td>PASS 12/12</td><td class="n">12</td><td class="n">0.2</td></tr>
+<tr><td><code>ugc-drain-waterpersist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.5</td></tr>
+<tr><td><code>ugc-pool-waterpersist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.3</td></tr>
+<tr><td><code>ugc-reviewdesk-persist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.5</td></tr>
+<tr><td><code>ugc-export-persist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.5</td></tr>
 </table>
 <h3 style="font-size:14px;margin:16px 0 6px">funnel 面 （19 行）</h3>
 <table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
 <tr><td><code>funnel</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.8</td></tr>
 <tr><td><code>funnel-cli-gates</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.3</td></tr>
-<tr><td><code>funnel-persist</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.7</td></tr>
-<tr><td><code>funnel-rescan</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">1.4</td></tr>
+<tr><td><code>funnel-persist</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.6</td></tr>
+<tr><td><code>funnel-rescan</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.8</td></tr>
 <tr><td><code>funnel-rerollup</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">1.3</td></tr>
-<tr><td><code>funnel-conservation</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">1.2</td></tr>
-<tr><td><code>funnel-account</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.8</td></tr>
-<tr><td><code>funnel-sku</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.6</td></tr>
-<tr><td><code>funnel-route</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.8</td></tr>
-<tr><td><code>funnel-cli-chain</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">5.1</td></tr>
+<tr><td><code>funnel-conservation</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">1.0</td></tr>
+<tr><td><code>funnel-account</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.6</td></tr>
+<tr><td><code>funnel-sku</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.7</td></tr>
+<tr><td><code>funnel-route</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.6</td></tr>
+<tr><td><code>funnel-cli-chain</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">3.7</td></tr>
 <tr><td><code>funnel-inbox</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.4</td></tr>
-<tr><td><code>funnel-sku-persist</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">1.0</td></tr>
-<tr><td><code>funnel-sku-top</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.5</td></tr>
-<tr><td><code>funnel-route-persist</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.3</td></tr>
+<tr><td><code>funnel-sku-persist</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.9</td></tr>
+<tr><td><code>funnel-sku-top</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.6</td></tr>
+<tr><td><code>funnel-route-persist</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.2</td></tr>
 <tr><td><code>funnel-sku-gate</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.4</td></tr>
 <tr><td><code>funnel-evidence-rotate</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.6</td></tr>
 <tr><td><code>funnel-cli-env</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">1.9</td></tr>
-<tr><td><code>funnel-sku-top-rank</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.6</td></tr>
-<tr><td><code>funnel-firstwrite</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.6</td></tr>
+<tr><td><code>funnel-sku-top-rank</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.5</td></tr>
+<tr><td><code>funnel-firstwrite</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.9</td></tr>
 </table>
 <h3 style="font-size:14px;margin:16px 0 6px">API 开发者面 （23 行）</h3>
 <table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
-<tr><td><code>ledger-apidev</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.5</td></tr>
+<tr><td><code>ledger-apidev</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
 <tr><td><code>ledger-apidev-lifecycle</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.3</td></tr>
-<tr><td><code>ledger-apidev-rate</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.3</td></tr>
+<tr><td><code>ledger-apidev-rate</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
 <tr><td><code>ledger-apidev-reject</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
 <tr><td><code>ledger-apidev-usagelog</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
-<tr><td><code>ledger-apidev-rejectwin</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
-<tr><td><code>ledger-apidev-usagewin</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.3</td></tr>
+<tr><td><code>ledger-apidev-rejectwin</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.3</td></tr>
+<tr><td><code>ledger-apidev-usagewin</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.2</td></tr>
 <tr><td><code>ledger-apidev-usagekind</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.3</td></tr>
-<tr><td><code>ledger-apidev-lifecycletrace</code></td><td class="n">0</td><td class="n">14</td><td class="n">0</td><td>PASS 14/14</td><td class="n">14</td><td class="n">0.2</td></tr>
-<tr><td><code>ledger-apidev-lineage</code></td><td class="n">0</td><td class="n">22</td><td class="n">0</td><td>PASS 22/22</td><td class="n">22</td><td class="n">0.3</td></tr>
+<tr><td><code>ledger-apidev-lifecycletrace</code></td><td class="n">0</td><td class="n">14</td><td class="n">0</td><td>PASS 14/14</td><td class="n">14</td><td class="n">0.3</td></tr>
+<tr><td><code>ledger-apidev-lineage</code></td><td class="n">0</td><td class="n">22</td><td class="n">0</td><td>PASS 22/22</td><td class="n">22</td><td class="n">0.2</td></tr>
 <tr><td><code>ledger-apidev-chainusage</code></td><td class="n">0</td><td class="n">14</td><td class="n">0</td><td>PASS 14/14</td><td class="n">14</td><td class="n">0.3</td></tr>
 <tr><td><code>ledger-apidev-devboard-roll</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
-<tr><td><code>ledger-apidev-devboard-limit</code></td><td class="n">0</td><td class="n">14</td><td class="n">0</td><td>PASS 14/14</td><td class="n">14</td><td class="n">0.3</td></tr>
+<tr><td><code>ledger-apidev-devboard-limit</code></td><td class="n">0</td><td class="n">14</td><td class="n">0</td><td>PASS 14/14</td><td class="n">14</td><td class="n">0.2</td></tr>
 <tr><td><code>ledger-apidev-devboard-ancestry</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
 <tr><td><code>ledger-apidev-keyviewwin</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
-<tr><td><code>ledger-apidev-lineagepersist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
-<tr><td><code>ledger-apidev-chainusagepersist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.3</td></tr>
+<tr><td><code>ledger-apidev-lineagepersist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.3</td></tr>
+<tr><td><code>ledger-apidev-chainusagepersist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
 <tr><td><code>ledger-apidev-devboardpersist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.3</td></tr>
-<tr><td><code>ledger-apidev-usagelogpersist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.3</td></tr>
-<tr><td><code>ledger-apidev-keyviewpersist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
-<tr><td><code>ledger-apidev-rejecttallpersist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.3</td></tr>
-<tr><td><code>ledger-apidev-lifecycletracepersist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">1.0</td></tr>
-<tr><td><code>ledger-apidev-usagekindpersist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.4</td></tr>
+<tr><td><code>ledger-apidev-usagelogpersist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
+<tr><td><code>ledger-apidev-keyviewpersist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.5</td></tr>
+<tr><td><code>ledger-apidev-rejecttallpersist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.5</td></tr>
+<tr><td><code>ledger-apidev-lifecycletracepersist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
+<tr><td><code>ledger-apidev-usagekindpersist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
 </table>
 <h3 style="font-size:14px;margin:16px 0 6px">免费试用面 （17 行）</h3>
 <table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
 <tr><td><code>ledger-freetrial</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
-<tr><td><code>ledger-freetrial-funnel</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
-<tr><td><code>ledger-freetrial-funnelwin</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.3</td></tr>
-<tr><td><code>ledger-freetrial-callmonth</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
-<tr><td><code>ledger-freetrial-callkind</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.2</td></tr>
-<tr><td><code>ledger-freetrial-callplan</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.2</td></tr>
-<tr><td><code>ledger-freetrial-callengine</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.3</td></tr>
-<tr><td><code>ledger-freetrial-callaccount</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.3</td></tr>
-<tr><td><code>ledger-freetrial-capusage</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.2</td></tr>
-<tr><td><code>ledger-freetrial-caplimit</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
-<tr><td><code>ledger-freetrial-caproll</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
-<tr><td><code>ledger-freetrial-callroll</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
+<tr><td><code>ledger-freetrial-funnel</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.4</td></tr>
+<tr><td><code>ledger-freetrial-funnelwin</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
+<tr><td><code>ledger-freetrial-callmonth</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.4</td></tr>
+<tr><td><code>ledger-freetrial-callkind</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.3</td></tr>
+<tr><td><code>ledger-freetrial-callplan</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.3</td></tr>
+<tr><td><code>ledger-freetrial-callengine</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.5</td></tr>
+<tr><td><code>ledger-freetrial-callaccount</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.2</td></tr>
+<tr><td><code>ledger-freetrial-capusage</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.3</td></tr>
+<tr><td><code>ledger-freetrial-caplimit</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.3</td></tr>
+<tr><td><code>ledger-freetrial-caproll</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.3</td></tr>
+<tr><td><code>ledger-freetrial-callroll</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.3</td></tr>
 <tr><td><code>ledger-freetrial-funnelroll</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
-<tr><td><code>ledger-freetrial-funnelcap</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.3</td></tr>
+<tr><td><code>ledger-freetrial-funnelcap</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.7</td></tr>
 <tr><td><code>ledger-freetrial-funnelpersist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
-<tr><td><code>ledger-freetrial-cappersist</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.2</td></tr>
-<tr><td><code>ledger-freetrial-fivepersist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.5</td></tr>
+<tr><td><code>ledger-freetrial-cappersist</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.3</td></tr>
+<tr><td><code>ledger-freetrial-fivepersist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.3</td></tr>
 </table>
 <h3 style="font-size:14px;margin:16px 0 6px">荣誉证书面 （11 行）</h3>
 <table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
 <tr><td><code>ledger-honorcert</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
 <tr><td><code>ledger-honorcert-yearbook</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
 <tr><td><code>ledger-honorcert-persist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
-<tr><td><code>ledger-honorcert-yearbookpersist</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.3</td></tr>
+<tr><td><code>ledger-honorcert-yearbookpersist</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.2</td></tr>
 <tr><td><code>ledger-honorcert-multiyear</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
-<tr><td><code>ledger-honorcert-yearbookspersist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
-<tr><td><code>ledger-honorcert-yearbooksubsetaxis</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
+<tr><td><code>ledger-honorcert-yearbookspersist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.3</td></tr>
+<tr><td><code>ledger-honorcert-yearbooksubsetaxis</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.3</td></tr>
 <tr><td><code>ledger-honorcert-yearbook-zeroboundary</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
 <tr><td><code>ledger-honorcert-yearbook-zeroboundarygate</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
-<tr><td><code>ledger-honorcert-grantwidthworld</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.3</td></tr>
-<tr><td><code>ledger-honorcert-grantgate-persist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
+<tr><td><code>ledger-honorcert-grantwidthworld</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.2</td></tr>
+<tr><td><code>ledger-honorcert-grantgate-persist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.3</td></tr>
 </table>
 <h3 style="font-size:14px;margin:16px 0 6px">展示统计面 （21 行）</h3>
 <table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
 <tr><td><code>ledger-showcase</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
 <tr><td><code>ledger-showcaseview-persist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
 <tr><td><code>ledger-showcase-stats</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
-<tr><td><code>ledger-showcase-statslimit</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
-<tr><td><code>ledger-showcase-statsdual</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
-<tr><td><code>ledger-showcase-statsdual-persist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.3</td></tr>
-<tr><td><code>ledger-showcase-statscap-persist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
+<tr><td><code>ledger-showcase-statslimit</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.3</td></tr>
+<tr><td><code>ledger-showcase-statsdual</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.3</td></tr>
+<tr><td><code>ledger-showcase-statsdual-persist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.9</td></tr>
+<tr><td><code>ledger-showcase-statscap-persist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.3</td></tr>
 <tr><td><code>ledger-showcase-statsboundary-persist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
 <tr><td><code>ledger-showcase-statsgatepersist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
 <tr><td><code>ledger-showcase-viewwindow-gatepersist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
-<tr><td><code>ledger-showcase-viewwindow-persist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.5</td></tr>
+<tr><td><code>ledger-showcase-viewwindow-persist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
 <tr><td><code>ledger-showcase-viewwindow-replacepersist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
 <tr><td><code>ledger-showcase-statsmonth</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
 <tr><td><code>ledger-showcase-statsmonth-persist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
 <tr><td><code>ledger-showcase-statsmonthboundary-persist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
 <tr><td><code>ledger-showcase-statsmonthretract-persist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
-<tr><td><code>ledger-showcase-statsmonthreplace-persist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
+<tr><td><code>ledger-showcase-statsmonthreplace-persist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.3</td></tr>
 <tr><td><code>ledger-showcase-statsmonth-rere-persist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
 <tr><td><code>ledger-showcase-statsmonth-straddle-persist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
 <tr><td><code>ledger-showcase-statsmonth-straddle2-persist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
@@ -334,45 +351,45 @@
 </table>
 <h3 style="font-size:14px;margin:16px 0 6px">活动票券面 （7 行）</h3>
 <table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
-<tr><td><code>ledger-eventtickets</code></td><td class="n">0</td><td class="n">14</td><td class="n">0</td><td>PASS 14/14</td><td class="n">14</td><td class="n">0.3</td></tr>
+<tr><td><code>ledger-eventtickets</code></td><td class="n">0</td><td class="n">14</td><td class="n">0</td><td>PASS 14/14</td><td class="n">14</td><td class="n">0.4</td></tr>
 <tr><td><code>ledger-eventtickets-boardwin</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
 <tr><td><code>ledger-eventtickets-boardlimit</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
 <tr><td><code>ledger-eventtickets-roll</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
 <tr><td><code>ledger-eventtickets-telescope</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.2</td></tr>
-<tr><td><code>ledger-eventtickets-boardpersist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.3</td></tr>
-<tr><td><code>ledger-eventtickets-sessionpersist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
+<tr><td><code>ledger-eventtickets-boardpersist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
+<tr><td><code>ledger-eventtickets-sessionpersist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.4</td></tr>
 </table>
 <h3 style="font-size:14px;margin:16px 0 6px">策展面 （8 行）</h3>
 <table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
 <tr><td><code>ledger-curation</code></td><td class="n">0</td><td class="n">24</td><td class="n">0</td><td>PASS 24/24</td><td class="n">24</td><td class="n">0.3</td></tr>
-<tr><td><code>ledger-curation-hotpersist</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.3</td></tr>
+<tr><td><code>ledger-curation-hotpersist</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.2</td></tr>
 <tr><td><code>ledger-curation-coldpersist</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.2</td></tr>
 <tr><td><code>ledger-curation-combined</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.3</td></tr>
-<tr><td><code>ledger-curation-combinedpersist</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.6</td></tr>
+<tr><td><code>ledger-curation-combinedpersist</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.2</td></tr>
 <tr><td><code>ledger-curation-combinedboundary</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.3</td></tr>
-<tr><td><code>ledger-curation-combinedmonth</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.3</td></tr>
+<tr><td><code>ledger-curation-combinedmonth</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
 <tr><td><code>ledger-curation-regpersist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
 </table>
 <h3 style="font-size:14px;margin:16px 0 6px">水位面 （8 行）</h3>
 <table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
-<tr><td><code>watermark</code></td><td class="n">0</td><td class="n">5</td><td class="n">0</td><td>PASS 5/5</td><td class="n">5</td><td class="n">1.5</td></tr>
+<tr><td><code>watermark</code></td><td class="n">0</td><td class="n">5</td><td class="n">0</td><td>PASS 5/5</td><td class="n">5</td><td class="n">1.2</td></tr>
 <tr><td><code>watermark-robust</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.9</td></tr>
-<tr><td><code>watermark-sweep</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">29.2</td></tr>
-<tr><td><code>watermark-scale-recover</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">8.7</td></tr>
-<tr><td><code>watermark-scale-unknown</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">15.1</td></tr>
-<tr><td><code>watermark-scale-refine</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">17.9</td></tr>
+<tr><td><code>watermark-sweep</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">28.3</td></tr>
+<tr><td><code>watermark-scale-recover</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">8.2</td></tr>
+<tr><td><code>watermark-scale-unknown</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">13.8</td></tr>
+<tr><td><code>watermark-scale-refine</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">17.3</td></tr>
 <tr><td><code>watermark-bindbit</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">3.1</td></tr>
-<tr><td><code>watermark-dualbit</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">2.8</td></tr>
+<tr><td><code>watermark-dualbit</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">2.4</td></tr>
 </table>
 <h3 style="font-size:14px;margin:16px 0 6px">前门卡面 （7 行）</h3>
 <table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
-<tr><td><code>frontdoor-heartbeat-card</code></td><td class="n">0</td><td class="n">1</td><td class="n">0</td><td>PASS 1/1</td><td class="n">1</td><td class="n">3.5</td></tr>
-<tr><td><code>frontdoor-preview-pages</code></td><td class="n">0</td><td class="n">24</td><td class="n">0</td><td>PASS 24/24</td><td class="n">24</td><td class="n">72.2</td></tr>
-<tr><td><code>frontdoor-face-age</code></td><td class="n">0</td><td class="n">1</td><td class="n">0</td><td>PASS 1/1</td><td class="n">1</td><td class="n">2.8</td></tr>
-<tr><td><code>frontdoor-corpus-card</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">2.6</td></tr>
-<tr><td><code>frontdoor-outs-age-card</code></td><td class="n">0</td><td class="n">4</td><td class="n">0</td><td>PASS 4/4</td><td class="n">4</td><td class="n">3.2</td></tr>
-<tr><td><code>frontdoor-chain-card</code></td><td class="n">0</td><td class="n">4</td><td class="n">0</td><td>PASS 4/4</td><td class="n">4</td><td class="n">4.0</td></tr>
-<tr><td><code>frontdoor-claims-card</code></td><td class="n">0</td><td class="n">5</td><td class="n">0</td><td>PASS 5/5</td><td class="n">5</td><td class="n">7.6</td></tr>
+<tr><td><code>frontdoor-heartbeat-card</code></td><td class="n">0</td><td class="n">1</td><td class="n">0</td><td>PASS 1/1</td><td class="n">1</td><td class="n">3.3</td></tr>
+<tr><td><code>frontdoor-preview-pages</code></td><td class="n">0</td><td class="n">24</td><td class="n">0</td><td>PASS 24/24</td><td class="n">24</td><td class="n">68.6</td></tr>
+<tr><td><code>frontdoor-face-age</code></td><td class="n">0</td><td class="n">1</td><td class="n">0</td><td>PASS 1/1</td><td class="n">1</td><td class="n">2.5</td></tr>
+<tr><td><code>frontdoor-corpus-card</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">2.4</td></tr>
+<tr><td><code>frontdoor-outs-age-card</code></td><td class="n">0</td><td class="n">4</td><td class="n">0</td><td>PASS 4/4</td><td class="n">4</td><td class="n">2.7</td></tr>
+<tr><td><code>frontdoor-chain-card</code></td><td class="n">0</td><td class="n">4</td><td class="n">0</td><td>PASS 4/4</td><td class="n">4</td><td class="n">3.6</td></tr>
+<tr><td><code>frontdoor-claims-card</code></td><td class="n">0</td><td class="n">5</td><td class="n">0</td><td>PASS 5/5</td><td class="n">5</td><td class="n">6.4</td></tr>
 </table>
 <h3 style="font-size:14px;margin:16px 0 6px">公民面 （5 行）</h3>
 <table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
@@ -384,9 +401,9 @@
 </table>
 <h3 style="font-size:14px;margin:16px 0 6px">面板面 （3 行）</h3>
 <table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
-<tr><td><code>panel</code></td><td class="n">0</td><td class="n">33</td><td class="n">0</td><td>PASS 33/33</td><td class="n">33</td><td class="n">28.8</td></tr>
-<tr><td><code>panel-log-ns</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">7.2</td></tr>
-<tr><td><code>panel-lobby</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">8.4</td></tr>
+<tr><td><code>panel</code></td><td class="n">0</td><td class="n">33</td><td class="n">0</td><td>PASS 33/33</td><td class="n">33</td><td class="n">28.2</td></tr>
+<tr><td><code>panel-log-ns</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">5.8</td></tr>
+<tr><td><code>panel-lobby</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">8.5</td></tr>
 </table>
 <h3 style="font-size:14px;margin:16px 0 6px">直播间面 （3 行）</h3>
 <table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
@@ -397,27 +414,27 @@
 <h3 style="font-size:14px;margin:16px 0 6px">未成年人面 （3 行）</h3>
 <table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
 <tr><td><code>minors</code></td><td class="n">0</td><td class="n">19</td><td class="n">0</td><td>PASS 19/19</td><td class="n">19</td><td class="n">0.1</td></tr>
-<tr><td><code>minors-wiring</code></td><td class="n">0</td><td class="n">70</td><td class="n">0</td><td>PASS 70/70</td><td class="n">70</td><td class="n">9.8</td></tr>
+<tr><td><code>minors-wiring</code></td><td class="n">0</td><td class="n">70</td><td class="n">0</td><td>PASS 70/70</td><td class="n">70</td><td class="n">9.5</td></tr>
 <tr><td><code>minors-persist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
 </table>
 <h3 style="font-size:14px;margin:16px 0 6px">证据面 （16 行）</h3>
 <table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
 <tr><td><code>os-evidence-writer</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.7</td></tr>
 <tr><td><code>os-evidence-writer-dir</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.8</td></tr>
-<tr><td><code>os-evidence-capture</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">3.5</td></tr>
+<tr><td><code>os-evidence-capture</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">3.3</td></tr>
 <tr><td><code>os-evidence-parity</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.5</td></tr>
 <tr><td><code>os-evidence-output-map</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.7</td></tr>
-<tr><td><code>os-evidence-variants</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.7</td></tr>
-<tr><td><code>os-evidence-output-audit</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.0</td></tr>
-<tr><td><code>os-evidence-name-text-coverage</code></td><td class="n">0</td><td class="n">31</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.7</td></tr>
-<tr><td><code>os-evidence-utf8-capture</code></td><td class="n">0</td><td class="n">47</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.3</td></tr>
-<tr><td><code>os-evidence-utf8-capture-bom-guard</code></td><td class="n">0</td><td class="n">51</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.1</td></tr>
-<tr><td><code>os-evidence-capture-tail-guard</code></td><td class="n">0</td><td class="n">50</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.2</td></tr>
+<tr><td><code>os-evidence-variants</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.3</td></tr>
+<tr><td><code>os-evidence-output-audit</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.9</td></tr>
+<tr><td><code>os-evidence-name-text-coverage</code></td><td class="n">0</td><td class="n">31</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.6</td></tr>
+<tr><td><code>os-evidence-utf8-capture</code></td><td class="n">0</td><td class="n">47</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.1</td></tr>
+<tr><td><code>os-evidence-utf8-capture-bom-guard</code></td><td class="n">0</td><td class="n">51</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.2</td></tr>
+<tr><td><code>os-evidence-capture-tail-guard</code></td><td class="n">0</td><td class="n">50</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.1</td></tr>
 <tr><td><code>os-evidence-capture-compound-refusal</code></td><td class="n">0</td><td class="n">54</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.1</td></tr>
 <tr><td><code>os-evidence-capture-precedence-derived</code></td><td class="n">0</td><td class="n">100</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.7</td></tr>
 <tr><td><code>os-evidence-capture-precedence-unknown-shape</code></td><td class="n">0</td><td class="n">89</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.8</td></tr>
 <tr><td><code>os-evidence-capture-precedence-shape-typing</code></td><td class="n">0</td><td class="n">248</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.2</td></tr>
-<tr><td><code>os-evidence-read</code></td><td class="n">0</td><td class="n">17</td><td class="n">0</td><td>PASS 17/17</td><td class="n">5</td><td class="n">0.5</td></tr>
+<tr><td><code>os-evidence-read</code></td><td class="n">0</td><td class="n">17</td><td class="n">0</td><td>PASS 17/17</td><td class="n">5</td><td class="n">0.3</td></tr>
 </table>
 <h3 style="font-size:14px;margin:16px 0 6px">卖方面 （16 行）</h3>
 <table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
@@ -425,93 +442,93 @@
 <tr><td><code>os-seller-concentration-board</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.4</td></tr>
 <tr><td><code>os-seller-revenue-board</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.4</td></tr>
 <tr><td><code>os-seller-ledger-board</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.4</td></tr>
-<tr><td><code>os-seller-cohort-board</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.4</td></tr>
+<tr><td><code>os-seller-cohort-board</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.5</td></tr>
 <tr><td><code>os-seller-refund-months-board</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.4</td></tr>
-<tr><td><code>os-seller-rating-months-board</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.4</td></tr>
+<tr><td><code>os-seller-rating-months-board</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.5</td></tr>
 <tr><td><code>os-seller-repeat-months-board</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.4</td></tr>
 <tr><td><code>os-seller-price-cadence-board</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.4</td></tr>
 <tr><td><code>os-seller-price-demand-board</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.4</td></tr>
 <tr><td><code>os-seller-reply-months-board</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.4</td></tr>
-<tr><td><code>os-seller-answer-months-board</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.4</td></tr>
+<tr><td><code>os-seller-answer-months-board</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.6</td></tr>
 <tr><td><code>os-seller-reviews-board</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.4</td></tr>
 <tr><td><code>os-seller-supply-board</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.5</td></tr>
-<tr><td><code>os-seller-todo-board</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.5</td></tr>
-<tr><td><code>os-seller-refund-reasons-board</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.0</td></tr>
+<tr><td><code>os-seller-todo-board</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.4</td></tr>
+<tr><td><code>os-seller-refund-reasons-board</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.4</td></tr>
 </table>
 <h3 style="font-size:14px;margin:16px 0 6px">买方面 （10 行）</h3>
 <table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
-<tr><td><code>os-buyer-rating-pattern-board</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.5</td></tr>
+<tr><td><code>os-buyer-rating-pattern-board</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.4</td></tr>
 <tr><td><code>os-buyer-cohort-board</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.4</td></tr>
-<tr><td><code>os-buyer-ledger-board</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.5</td></tr>
+<tr><td><code>os-buyer-ledger-board</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.4</td></tr>
 <tr><td><code>os-buyer-months-board</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.4</td></tr>
-<tr><td><code>os-buyer-refund-months-board</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.5</td></tr>
+<tr><td><code>os-buyer-refund-months-board</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.4</td></tr>
 <tr><td><code>os-buyer-concentration-board</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.4</td></tr>
 <tr><td><code>os-buyer-profile-board</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.4</td></tr>
 <tr><td><code>os-buyer-gap-board</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.4</td></tr>
 <tr><td><code>os-buyer-watch-months-board</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.4</td></tr>
-<tr><td><code>os-buyer-answer-wait-board</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.4</td></tr>
+<tr><td><code>os-buyer-answer-wait-board</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.6</td></tr>
 </table>
 <h3 style="font-size:14px;margin:16px 0 6px">盖章面 （8 行）</h3>
 <table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
-<tr><td><code>os-stamp-locator</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.0</td></tr>
-<tr><td><code>os-stamp-residue</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.9</td></tr>
+<tr><td><code>os-stamp-locator</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.8</td></tr>
+<tr><td><code>os-stamp-residue</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.8</td></tr>
 <tr><td><code>os-stamp-exempt-review</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.9</td></tr>
 <tr><td><code>os-stamp-exempt-append</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.4</td></tr>
 <tr><td><code>os-stamp-exempt-prune</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.5</td></tr>
 <tr><td><code>os-stamp-exempt-guard</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.2</td></tr>
-<tr><td><code>os-stamp-exempt-seed-guard-wire</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.1</td></tr>
-<tr><td><code>os-stamp-text-coverage</code></td><td class="n">0</td><td class="n">32</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.7</td></tr>
+<tr><td><code>os-stamp-exempt-seed-guard-wire</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.2</td></tr>
+<tr><td><code>os-stamp-text-coverage</code></td><td class="n">0</td><td class="n">32</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.6</td></tr>
 </table>
 <h3 style="font-size:14px;margin:16px 0 6px">跟进面 （8 行）</h3>
 <table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
-<tr><td><code>os-followup-retry-legs</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">13.7</td></tr>
-<tr><td><code>os-followup-retry-history</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">25.1</td></tr>
-<tr><td><code>os-followup-history</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.3</td></tr>
-<tr><td><code>os-followup-section-foreign-wire</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.9</td></tr>
+<tr><td><code>os-followup-retry-legs</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">12.7</td></tr>
+<tr><td><code>os-followup-retry-history</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">27.7</td></tr>
+<tr><td><code>os-followup-history</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.4</td></tr>
+<tr><td><code>os-followup-section-foreign-wire</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.1</td></tr>
 <tr><td><code>os-followup-guard-evidence-scope</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.8</td></tr>
-<tr><td><code>os-followup-section-foreign</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.3</td></tr>
+<tr><td><code>os-followup-section-foreign</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.4</td></tr>
 <tr><td><code>os-followup-incomplete-cause</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.0</td></tr>
-<tr><td><code>os-followup-bare-evidence-face</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.7</td></tr>
+<tr><td><code>os-followup-bare-evidence-face</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.8</td></tr>
 </table>
 <h3 style="font-size:14px;margin:16px 0 6px">复核窗面 （8 行）</h3>
 <table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
 <tr><td><code>os-review-window</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.3</td></tr>
-<tr><td><code>os-review-window-wire</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.2</td></tr>
-<tr><td><code>os-review-window-history-wire</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.9</td></tr>
-<tr><td><code>os-review-window-wire-argument-guard</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.2</td></tr>
+<tr><td><code>os-review-window-wire</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.3</td></tr>
+<tr><td><code>os-review-window-history-wire</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.0</td></tr>
+<tr><td><code>os-review-window-wire-argument-guard</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.3</td></tr>
 <tr><td><code>os-review-window-guard-parity</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.2</td></tr>
 <tr><td><code>os-review-window-history</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.4</td></tr>
-<tr><td><code>os-review-window-guard-parity-blind-agreement</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.2</td></tr>
+<tr><td><code>os-review-window-guard-parity-blind-agreement</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.1</td></tr>
 <tr><td><code>os-review-window-guard-parity-consumer-wire</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.2</td></tr>
 </table>
 <h3 style="font-size:14px;margin:16px 0 6px">大厅接线面 （7 行）</h3>
 <table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
-<tr><td><code>os-lobby-city-view</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.5</td></tr>
+<tr><td><code>os-lobby-city-view</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.3</td></tr>
 <tr><td><code>os-lobby-checkout-demo</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.7</td></tr>
-<tr><td><code>os-lobby-lobby-page</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.5</td></tr>
+<tr><td><code>os-lobby-lobby-page</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.6</td></tr>
 <tr><td><code>os-lobby-room-picker</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">43.7</td></tr>
 <tr><td><code>os-lobby-session-trace</code></td><td class="n">0</td><td class="n">9</td><td class="n">0</td><td>PASS 9/9</td><td class="n">9</td><td class="n">0.1</td></tr>
-<tr><td><code>os-lobby-protocol-map</code></td><td class="n">0</td><td class="n">17</td><td class="n">0</td><td>PASS 17/17</td><td class="n">6</td><td class="n">0.9</td></tr>
-<tr><td><code>os-lobby-ws-report-face</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">1.5</td></tr>
+<tr><td><code>os-lobby-protocol-map</code></td><td class="n">0</td><td class="n">17</td><td class="n">0</td><td>PASS 17/17</td><td class="n">6</td><td class="n">0.7</td></tr>
+<tr><td><code>os-lobby-ws-report-face</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">1.6</td></tr>
 </table>
 <h3 style="font-size:14px;margin:16px 0 6px">残留面 （9 行）</h3>
 <table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
-<tr><td><code>os-residue-triage-decl-reason</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.9</td></tr>
-<tr><td><code>os-residue-triage-head-renew</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.2</td></tr>
-<tr><td><code>os-residue-triage-entry-retire</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.3</td></tr>
-<tr><td><code>os-residue-triage</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.4</td></tr>
-<tr><td><code>os-residue-triage-append</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.1</td></tr>
+<tr><td><code>os-residue-triage-decl-reason</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.1</td></tr>
+<tr><td><code>os-residue-triage-head-renew</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.3</td></tr>
+<tr><td><code>os-residue-triage-entry-retire</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.2</td></tr>
+<tr><td><code>os-residue-triage</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.3</td></tr>
+<tr><td><code>os-residue-triage-append</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.0</td></tr>
 <tr><td><code>os-residue-triage-append-batch</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.6</td></tr>
 <tr><td><code>os-residue-triage-repin</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.4</td></tr>
-<tr><td><code>os-residue-triage-repin-idempotent</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.3</td></tr>
-<tr><td><code>os-residue-batch-status-face</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.4</td></tr>
+<tr><td><code>os-residue-triage-repin-idempotent</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.2</td></tr>
+<tr><td><code>os-residue-batch-status-face</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.5</td></tr>
 </table>
 <h3 style="font-size:14px;margin:16px 0 6px">提案面 （8 行）</h3>
 <table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
-<tr><td><code>ledger-proposal</code></td><td class="n">0</td><td class="n">12</td><td class="n">0</td><td>PASS 12/12</td><td class="n">12</td><td class="n">0.7</td></tr>
-<tr><td><code>ledger-proposal-persist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.3</td></tr>
+<tr><td><code>ledger-proposal</code></td><td class="n">0</td><td class="n">12</td><td class="n">0</td><td>PASS 12/12</td><td class="n">12</td><td class="n">0.2</td></tr>
+<tr><td><code>ledger-proposal-persist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.5</td></tr>
 <tr><td><code>ledger-proposal-progresspersist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
-<tr><td><code>ledger-proposal-progressboundary-persist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
+<tr><td><code>ledger-proposal-progressboundary-persist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.6</td></tr>
 <tr><td><code>ledger-proposal-gatepersist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
 <tr><td><code>ledger-proposal-gateboundary-persist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
 <tr><td><code>ledger-proposal-signbadargs-persist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
@@ -520,71 +537,71 @@
 <h3 style="font-size:14px;margin:16px 0 6px">数据提交面 （7 行）</h3>
 <table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
 <tr><td><code>ledger-datasub</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
-<tr><td><code>ledger-datasub-persist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.4</td></tr>
-<tr><td><code>ledger-datasub-coverage</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.3</td></tr>
+<tr><td><code>ledger-datasub-persist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
+<tr><td><code>ledger-datasub-coverage</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
 <tr><td><code>ledger-datasub-coveragedual</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.3</td></tr>
-<tr><td><code>ledger-datasub-coveragedualpersist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.4</td></tr>
+<tr><td><code>ledger-datasub-coveragedualpersist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
 <tr><td><code>ledger-datasub-coveragemonthroll</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.3</td></tr>
 <tr><td><code>ledger-datasub-coveragegatepersist</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.2</td></tr>
 </table>
 <h3 style="font-size:14px;margin:16px 0 6px">债务面 （7 行）</h3>
 <table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
 <tr><td><code>os-debt-register</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">1.2</td></tr>
-<tr><td><code>os-debt-append</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.4</td></tr>
-<tr><td><code>os-debt-note-append</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.1</td></tr>
-<tr><td><code>os-debt-gate</code></td><td class="n">0</td><td class="n">5</td><td class="n">0</td><td>PASS 5/5</td><td class="n">5</td><td class="n">0.8</td></tr>
+<tr><td><code>os-debt-append</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.1</td></tr>
+<tr><td><code>os-debt-note-append</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.2</td></tr>
+<tr><td><code>os-debt-gate</code></td><td class="n">0</td><td class="n">5</td><td class="n">0</td><td>PASS 5/5</td><td class="n">5</td><td class="n">0.7</td></tr>
 <tr><td><code>os-debt-stale-open</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">1.7</td></tr>
 <tr><td><code>os-debt-close</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.5</td></tr>
-<tr><td><code>os-debt-item-unique</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.1</td></tr>
+<tr><td><code>os-debt-item-unique</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.2</td></tr>
 </table>
 <h3 style="font-size:14px;margin:16px 0 6px">闸门面 （7 行）</h3>
 <table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
-<tr><td><code>os-gate-drift</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.3</td></tr>
+<tr><td><code>os-gate-drift</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.4</td></tr>
 <tr><td><code>os-gate-decl-identity</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.8</td></tr>
-<tr><td><code>os-gate-decl-identity-wire</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.8</td></tr>
+<tr><td><code>os-gate-decl-identity-wire</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.0</td></tr>
 <tr><td><code>os-gate-decl-retire</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.8</td></tr>
 <tr><td><code>os-gate-decl-retire-wire</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.8</td></tr>
-<tr><td><code>os-gate-decl-retire-scope</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.1</td></tr>
-<tr><td><code>os-gate-decl-append</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.4</td></tr>
+<tr><td><code>os-gate-decl-retire-scope</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.8</td></tr>
+<tr><td><code>os-gate-decl-append</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.5</td></tr>
 </table>
 <h3 style="font-size:14px;margin:16px 0 6px">跑轮面 （7 行）</h3>
 <table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
-<tr><td><code>os-runner-suite-timeout-cap</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">4.1</td></tr>
-<tr><td><code>os-runner-suite-timeout-headroom</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.7</td></tr>
-<tr><td><code>os-runner-suite-timeout-headroom-overrides</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.9</td></tr>
-<tr><td><code>os-runner-abort-face</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.8</td></tr>
-<tr><td><code>os-runner-registry-face</code></td><td class="n">0</td><td class="n">28</td><td class="n">0</td><td>PASS 28/28</td><td class="n">28</td><td class="n">2.9</td></tr>
-<tr><td><code>os-runner-abort-history</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.6</td></tr>
+<tr><td><code>os-runner-suite-timeout-cap</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">4.2</td></tr>
+<tr><td><code>os-runner-suite-timeout-headroom</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.6</td></tr>
+<tr><td><code>os-runner-suite-timeout-headroom-overrides</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.0</td></tr>
+<tr><td><code>os-runner-abort-face</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.9</td></tr>
+<tr><td><code>os-runner-registry-face</code></td><td class="n">0</td><td class="n">28</td><td class="n">0</td><td>PASS 28/28</td><td class="n">28</td><td class="n">3.0</td></tr>
+<tr><td><code>os-runner-abort-history</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.9</td></tr>
 <tr><td><code>os-runner-arg-guard</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.2</td></tr>
 </table>
 <h3 style="font-size:14px;margin:16px 0 6px">状态面 （6 行）</h3>
 <table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
 <tr><td><code>os-state-fold</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.8</td></tr>
-<tr><td><code>os-state-fold-run</code></td><td class="n">0</td><td class="n">18</td><td class="n">0</td><td>PASS 18/18</td><td class="n">18</td><td class="n">0.7</td></tr>
+<tr><td><code>os-state-fold-run</code></td><td class="n">0</td><td class="n">18</td><td class="n">0</td><td>PASS 18/18</td><td class="n">18</td><td class="n">0.6</td></tr>
 <tr><td><code>os-state-io</code></td><td class="n">0</td><td class="n">12</td><td class="n">0</td><td>PASS 12/12</td><td class="n">12</td><td class="n">1.0</td></tr>
 <tr><td><code>os-state-append</code></td><td class="n">0</td><td class="n">13</td><td class="n">0</td><td>PASS 13/13</td><td class="n">13</td><td class="n">0.2</td></tr>
-<tr><td><code>os-state-seq</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">4.9</td></tr>
-<tr><td><code>os-state-seq-archive</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.4</td></tr>
+<tr><td><code>os-state-seq</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">5.0</td></tr>
+<tr><td><code>os-state-seq-archive</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.5</td></tr>
 </table>
 <h3 style="font-size:14px;margin:16px 0 6px">分页面 （6 行）</h3>
 <table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
-<tr><td><code>os-category-refund-months</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.7</td></tr>
-<tr><td><code>os-category-price-months-board</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.5</td></tr>
-<tr><td><code>os-category-velocity-months-board</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.4</td></tr>
+<tr><td><code>os-category-refund-months</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.5</td></tr>
+<tr><td><code>os-category-price-months-board</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.4</td></tr>
+<tr><td><code>os-category-velocity-months-board</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.2</td></tr>
 <tr><td><code>os-category-watch-months-board</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.5</td></tr>
-<tr><td><code>os-category-question-months-board</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.4</td></tr>
-<tr><td><code>os-category-history-board</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.7</td></tr>
+<tr><td><code>os-category-question-months-board</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.5</td></tr>
+<tr><td><code>os-category-history-board</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.6</td></tr>
 </table>
 <h3 style="font-size:14px;margin:16px 0 6px">收口面 （8 行）</h3>
 <table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
-<tr><td><code>os-closeout</code></td><td class="n">0</td><td class="n">29</td><td class="n">0</td><td>PASS 29/29</td><td class="n">29</td><td class="n">70.5</td></tr>
-<tr><td><code>os-closeout-carrier</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">5.1</td></tr>
-<tr><td><code>os-closeout-export-parity-text-binding</code></td><td class="n">0</td><td class="n">21</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.6</td></tr>
+<tr><td><code>os-closeout</code></td><td class="n">0</td><td class="n">29</td><td class="n">0</td><td>PASS 29/29</td><td class="n">29</td><td class="n">68.4</td></tr>
+<tr><td><code>os-closeout-carrier</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">5.5</td></tr>
+<tr><td><code>os-closeout-export-parity-text-binding</code></td><td class="n">0</td><td class="n">21</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.7</td></tr>
 <tr><td><code>os-closeout-export-parity-wire</code></td><td class="n">0</td><td class="n">16</td><td class="n">0</td><td>PASS 16/16</td><td class="n">16</td><td class="n">0.3</td></tr>
 <tr><td><code>os-closeout-export-parity-dialect-wire</code></td><td class="n">0</td><td class="n">20</td><td class="n">0</td><td>PASS 20/20</td><td class="n">20</td><td class="n">0.3</td></tr>
-<tr><td><code>os-closeout-export-parity-wire-binding-consumer</code></td><td class="n">0</td><td class="n">37</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">5.1</td></tr>
-<tr><td><code>os-closeout-gate</code></td><td class="n">0</td><td class="n">72</td><td class="n">0</td><td>PASS 72/72</td><td class="n">24</td><td class="n">41.1</td></tr>
-<tr><td><code>os-closeout-carrier-append</code></td><td class="n">0</td><td class="n">19</td><td class="n">0</td><td>PASS 19/19</td><td class="n">19</td><td class="n">42.5</td></tr>
+<tr><td><code>os-closeout-export-parity-wire-binding-consumer</code></td><td class="n">0</td><td class="n">37</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">5.7</td></tr>
+<tr><td><code>os-closeout-gate</code></td><td class="n">0</td><td class="n">72</td><td class="n">0</td><td>PASS 72/72</td><td class="n">24</td><td class="n">42.2</td></tr>
+<tr><td><code>os-closeout-carrier-append</code></td><td class="n">0</td><td class="n">19</td><td class="n">0</td><td>PASS 19/19</td><td class="n">19</td><td class="n">41.9</td></tr>
 </table>
 <h3 style="font-size:14px;margin:16px 0 6px">结算面 （2 行）</h3>
 <table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
@@ -613,13 +630,13 @@
 </table>
 <h3 style="font-size:14px;margin:16px 0 6px">陪伴面 （2 行）</h3>
 <table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
-<tr><td><code>ledger-companion</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
-<tr><td><code>ledger-companion-persist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">1.4</td></tr>
+<tr><td><code>ledger-companion</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.3</td></tr>
+<tr><td><code>ledger-companion-persist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
 </table>
 <h3 style="font-size:14px;margin:16px 0 6px">开发者分成面 （2 行）</h3>
 <table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
-<tr><td><code>ledger-devshare</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.4</td></tr>
-<tr><td><code>ledger-devshare-persist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.4</td></tr>
+<tr><td><code>ledger-devshare</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.3</td></tr>
+<tr><td><code>ledger-devshare-persist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.3</td></tr>
 </table>
 <h3 style="font-size:14px;margin:16px 0 6px">身份面 （2 行）</h3>
 <table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
@@ -634,7 +651,7 @@
 <h3 style="font-size:14px;margin:16px 0 6px">计量面 （2 行）</h3>
 <table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
 <tr><td><code>ledger-metered</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
-<tr><td><code>ledger-metered-persist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
+<tr><td><code>ledger-metered-persist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.3</td></tr>
 </table>
 <h3 style="font-size:14px;margin:16px 0 6px">场地面 （2 行）</h3>
 <table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
@@ -644,10 +661,93 @@
 <h3 style="font-size:14px;margin:16px 0 6px">道具面 （2 行）</h3>
 <table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
 <tr><td><code>ledger-props</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
-<tr><td><code>ledger-props-persist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
+<tr><td><code>ledger-props-persist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.3</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">语料供给面 （2 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-corpus-rewrite-audit</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">1</td><td class="n">7.3</td></tr>
+<tr><td><code>os-corpus-supply-chain</code></td><td class="n">0</td><td class="n">未申报</td><td class="n">未申报</td><td>PASS 34/34</td><td class="n">7</td><td class="n">17.4</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">申报面 （2 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-declaration-writer-noop-parity</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.6</td></tr>
+<tr><td><code>os-declaration-writer-dialect-preservation</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.5</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">平文面 （2 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-plain-import-alias-gate</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.0</td></tr>
+<tr><td><code>os-plain-import-comma-binding</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.0</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">裸块面 （2 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-bare-evidence-deep-pile</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.4</td></tr>
+<tr><td><code>os-bare-evidence-pile-refusal</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">1.2</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">库面 （2 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-library-declaration-dialect-sweep</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">3.7</td></tr>
+<tr><td><code>os-library-board</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.4</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">心跳面 （1 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-heartbeat</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">1</td><td class="n">0.4</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">普查面 （1 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-census-nul-class</code></td><td class="n">0</td><td class="n">9</td><td class="n">0</td><td>PASS 9/9</td><td class="n">7</td><td class="n">0.2</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">收藏品面 （2 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>ledger-collectibles</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
+<tr><td><code>ledger-collectibles-persist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">加急面 （2 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>ledger-expedite</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
+<tr><td><code>ledger-expedite-persist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">广告面 （2 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>ledger-ads</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
+<tr><td><code>ledger-ads-persist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">观测面 （2 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>ledger-observation</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
+<tr><td><code>ledger-observation-persist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">工作室面 （2 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>ledger-studio</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
+<tr><td><code>ledger-studio-persist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">增长面 （2 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>ledger-growth-archive</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
+<tr><td><code>ledger-growth-archive-persist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">票市场面 （2 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>ledger-tmarket</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
+<tr><td><code>ledger-tmarket-persist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.7</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">节庆面 （2 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>ledger-festival</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
+<tr><td><code>ledger-festival-persist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">展销面 （2 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>ledger-showroom</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
+<tr><td><code>ledger-showroom-persist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.4</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">友城面 （2 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>ledger-sistercity</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
+<tr><td><code>ledger-sistercity-persist</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.2</td></tr>
 </table>
 <h2>诚实注</h2><ul>
-<li>封面上的每个数都解析自分片器本次 stdout，源码不带这些数字的字面量；注册表大小取自本页跑的 50 族各自打印的 <code>SHARD scope=</code> 行，互不一致即拒渲染。</li>
+<li>封面上的每个数都解析自分片器本次 stdout，源码不带这些数字的字面量；注册表大小取自本页跑的 67 族各自打印的 <code>SHARD scope=</code> 行，互不一致即拒渲染。</li>
 <li>耗时逐次不同，所以 <code>--check</code> 不重跑套件；它复算的是json 逐字节重序列化、html 逐字节重渲染、各族判据数与注册表重新选择相等、汇总算术自洽、verdict=各族 rc 最大值映射。</li>
 <li>「未比较」取自每族尾行自报的 <code>crit_unchecked=</code>；该族尾行早于这个字段（R3081 之前）时页面写「未申报」，而不是实测的 0。</li>
 <li>本页不证明未被选中族的状态，也不替代全量电池；未覆盖套件数见首屏。</li>

@@ -121,18 +121,18 @@ class _FakeER(object):
         self.calls = []
         self.answers = []
 
-    def write(self, root, stamp):
+    def write(self, root, stamp, corpus=None):
         self.calls.append((root, stamp))
         return self.answers.pop(0)
 
 
 class _RefuseER(object):
-    def write(self, root, stamp):
+    def write(self, root, stamp, corpus=None):
         raise ValueError("E_EXPR_UNPROVEN the face cannot be judged")
 
 
 class _DirtyER(object):
-    def write(self, root, stamp):
+    def write(self, root, stamp, corpus=None):
         return (True, {"latest": "preview/x.html"}, {"gate": "DIRTY"})
 
 

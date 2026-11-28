@@ -543,7 +543,7 @@ def main():
     cut_order = face_order(cut)
     coupling_ok = (real_order == "after" and moved_order == "before"
                    and cut_order == "absent"
-                   and "ER.write(ROOT, stamp)" in src_tool)
+                   and "ER.write(ROOT, stamp, corpus=" in src_tool)
 
     # Behaviour: the tool must DELEGATE to the shipped writer, once, with the
     # repo root and a pinned ISO-8601 stamp, and carry its verdict back out.
@@ -552,7 +552,7 @@ def main():
         TZ = datetime.timezone.utc
 
         @staticmethod
-        def write(repo, stamp):
+        def write(repo, stamp, corpus=None):
             fake_calls.append((repo, stamp))
             return (True, {"latest": "preview/probe.html (1B) + "
                                      "preview/probe.json (1B)"},
@@ -563,7 +563,7 @@ def main():
         TZ = datetime.timezone.utc
 
         @staticmethod
-        def write(repo, stamp):
+        def write(repo, stamp, corpus=None):
             raise ValueError("E_EXPR_UNPROVEN the face cannot be judged "
                              "face=WRITTEN code=E_EXP_BAD_TS")
 

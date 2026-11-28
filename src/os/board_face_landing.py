@@ -26,6 +26,27 @@ import os
 import sys
 
 
+def tree_corpus(root):
+    """The gate's own corpus census, or None when this world keeps no baseline.
+
+    R3665 measured that this helper re-derived the CEO face with no corpus=
+    keyword, so the one reading the census pays for (files/bytes/readable) was
+    dropped from every face a board landing republished. There is exactly ONE
+    derivation: export_round.tree_corpus, which asks qa_writer_census's own
+    check_against_baseline for its stats out-parameter. This name stays because
+    the landing path is what most writers link; a world (or a test double) with
+    no readable writer reads None instead of inventing a zero.
+    """
+    try:
+        import export_round as ER
+    except Exception:
+        return None
+    try:
+        return ER.tree_corpus(root)
+    except Exception:
+        return None
+
+
 def refresh_export_face(root, stamp=None):
     """Re-derive docs/status-export.json for `root`. Returns (ok, note, proof).
 
@@ -44,7 +65,7 @@ def refresh_export_face(root, stamp=None):
         stamp = datetime.datetime.now().astimezone().replace(
             microsecond=0).isoformat()
     try:
-        ok, derived, proof = ER.write(root, stamp)
+        ok, derived, proof = ER.write(root, stamp, corpus=tree_corpus(root))
     except Exception as exc:
         return (False, "E_BFL_FACE_REFUSED %s: %s"
                 % (type(exc).__name__, exc), {})

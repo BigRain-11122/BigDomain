@@ -1,7 +1,7 @@
 {
   "ceo_face": {
-    "board_pages_skipped": ["preview/face-sweep.html (8877B)", "preview/battery-shard-report.html (102967B)"],
-    "current": "2026-11-29 R3664 PRODUCT: the CEO battery page grades twelve more ledger lines in one pass, and it is the cheapest widening the registry offers. Each leg was measured green standalone BEFORE any row existed: ledger-settlement 2/14 in 0.4s, ledger-clawback 2/15 in 1.6s, ledger-effects 2/14 in 0.6s, ledger-reports 2/14 in 0.5s, ledger-coverageboard 2/14 in 0.7s, ledger-companion 2/14 in 0.5s, ledger-devshare 2/14 in 1.0s, ledger-identity 2/14 in 0.5s, ledger-incentive 2/14 in 0.5s, ledger-metered 2/14 in 0.5s, ledger-venue 2/14 in 0.5s and ledger-props 2/14 in 0.5s, i.e. 24 suites / 169 criteria together. Twelve FAMILIES rows plus one comment were added (settlement, clawback, effects, reports, coverageboard, companion, devshare, identity, incentive, metered, venue, props), the tool source stayed pure ASCII at 42181 bytes with 0 bytes above 127 (was 40109B), and the shipped writer ran behind a 20s beat driver for 1240.0s: the page landed 50 families, selected=437, criteria=3523, uncovered=412, cover 51.5 percent, verdict PASS, every one of the 50 families rc=0, json=127198B and html=102967B, and the same pass re-derived the export face (stamp 2026-11-29T00:28:44+08:00).",
+    "board_pages_skipped": ["preview/face-sweep.html (8877B)", "preview/battery-shard-report.html (116198B)"],
+    "current": "2026-11-29 R3665 PRODUCT: the CEO battery page grades 17 more families, and the widening found a red that had been dropping a reading from the CEO face. Read-only first: 412 suites / 4022 criteria were uncovered; grouping by second token and grading each candidate standalone put 19 legs green (os-declaration 2/12 2.3s, os-plain 2/12 2.1s, os-bare 2/12 2.5s, os-library 2/12 4.0s, os-heartbeat 1/1 0.4s, os-census 1/7 0.1s, ten ledger pairs at 2/14 in ~0.4s each) and one RED: os-corpus 2/8 22.5s, case os-corpus-supply-chain rc=2 with no FAIL line printed. The red was named arm by arm with a memory-only patch (tmp/diag_R3665.py, zero tree write): AC-CSC1 a read 'write call without corpus= at src/os/board_face_landing.py:47' - the shared landing helper re-derived the CEO face with ER.write(root, stamp), and tools/battery_shard_report.py carried the same gap at line 71. Measured: docs/status-export.json held no corpus key at top level or under ceo_face, while closeout.py:642 has always passed corpus=(gate_verdict or {}).get('corpus') - so every board landing republished the face with the tree-gate census dropped. Repair: ONE derivation, export_round.tree_corpus(repo), which asks qa_writer_census's own check_against_baseline(qa, baseline, stats=) - not a second census; board_face_landing.tree_corpus delegates to it, the battery writer passes it, and export_round.main passes it too so a direct export no longer strips the block. All three ER.write call sites now carry corpus=. os-corpus-supply-chain reads SUITE PASS 34/34 and its leg rc=0 2/8. Then 17 FAMILIES rows plus one comment and a beated writer run: the page landed 67 families, selected=469, criteria=3727, uncovered=380, cover 55.2 percent, verdict PASS, every family rc=0, json=142441B and html=116198B, and the same pass re-derived the export face (stamp 2026-11-29T01:09:12+08:00) - which now carries corpus files=5098 bytes=512181512 mb=512.2 readable=5098 at BOTH levels.",
     "do": "2026-11-25 R3456 PRODUCT: the answer-revision question now has a door - api_answer_history (live with AC-AMAW1..8 and its own suite on disk) had zero readers across tools/, preview/ and src/os, so 'which answer was rewritten, what did it say before, what does it say now and how often did it change' could only be read by calling the sandbox from a shell - while api_seller_answers and api_listing_qna publish only the CURRENT wording.",
     "last_artifact": "preview/ugc-gate-report.html (28799B) + preview/ugc-gate-report.json (20170B) [2026-11-28 commit] (halves differ: html [2026-11-28 commit] + json [2026-11-27 commit]; later=html)",
     "latest_artifact": "preview/ugc-gate-report.html (28799B) + preview/ugc-gate-report.json (20170B) [2026-11-28 commit] (halves differ: html [2026-11-28 commit] + json [2026-11-27 commit]; later=html)",
@@ -10,11 +10,11 @@
     "latest_evidence": "qa/round-R3659.log (3242B, 2026-11-28, sha256 765d6b8300e5)",
     "newest_pair_on_disk_is_board": true,
     "next_milestone": "[R3665] next window (<=48h): (0) **carrier**: `python src/os/state_fold_run.py --check` and `python src/os/logs_toolkit.py append --check` first; the carrier reads 61937/78500 (margin 16563) after this round's append, so one round of this size fits and two cross it - take WHOLE rounds only. (1) **benchmarks refresh due 2026-12-01** (benchmarks_refreshed=2026-11-24): the next window on or after that date opens with the refresh round (P-2026-09-24-56). (2) **S4U still not landed**: BigDomain-OSLoop Principal.LogonType=Interactive (truncated)",
-    "next_milestone_due": "2026-12-01T00:36:45+08:00",
-    "updated_at": "2026-11-29T00:36:45+08:00",
+    "next_milestone_due": "2026-12-01T01:15:25+08:00",
+    "updated_at": "2026-11-29T01:15:25+08:00",
     "heartbeat": {
-      "tick": 3664,
-      "state_tick": 3664,
+      "tick": 3665,
+      "state_tick": 3665,
       "lag": 0,
       "verdict": "PASS",
       "reason": "fresh"
@@ -33,10 +33,16 @@
       "note_claims": 0,
       "criteria_stale": 0,
       "criteria_claims": 0
+    },
+    "corpus": {
+      "files": 5098,
+      "bytes": 512181512,
+      "mb": 512.2,
+      "readable": 5098
     }
   },
-  "current": "2026-11-29 R3664 PRODUCT: the CEO battery page grades twelve more ledger lines in one pass, and it is the cheapest widening the registry offers. Each leg was measured green standalone BEFORE any row existed: ledger-settlement 2/14 in 0.4s, ledger-clawback 2/15 in 1.6s, ledger-effects 2/14 in 0.6s, ledger-reports 2/14 in 0.5s, ledger-coverageboard 2/14 in 0.7s, ledger-companion 2/14 in 0.5s, ledger-devshare 2/14 in 1.0s, ledger-identity 2/14 in 0.5s, ledger-incentive 2/14 in 0.5s, ledger-metered 2/14 in 0.5s, ledger-venue 2/14 in 0.5s and ledger-props 2/14 in 0.5s, i.e. 24 suites / 169 criteria together. Twelve FAMILIES rows plus one comment were added (settlement, clawback, effects, reports, coverageboard, companion, devshare, identity, incentive, metered, venue, props), the tool source stayed pure ASCII at 42181 bytes with 0 bytes above 127 (was 40109B), and the shipped writer ran behind a 20s beat driver for 1240.0s: the page landed 50 families, selected=437, criteria=3523, uncovered=412, cover 51.5 percent, verdict PASS, every one of the 50 families rc=0, json=127198B and html=102967B, and the same pass re-derived the export face (stamp 2026-11-29T00:28:44+08:00).",
-  "claims": {"claimed": 18, "captured": 2, "contradicted": 0, "uncaptured": 16, "historic": 0, "rows": 106, "present": true, "census_ts": "2026-11-29T00:36:45+08:00"},
+  "current": "2026-11-29 R3665 PRODUCT: the CEO battery page grades 17 more families, and the widening found a red that had been dropping a reading from the CEO face. Read-only first: 412 suites / 4022 criteria were uncovered; grouping by second token and grading each candidate standalone put 19 legs green (os-declaration 2/12 2.3s, os-plain 2/12 2.1s, os-bare 2/12 2.5s, os-library 2/12 4.0s, os-heartbeat 1/1 0.4s, os-census 1/7 0.1s, ten ledger pairs at 2/14 in ~0.4s each) and one RED: os-corpus 2/8 22.5s, case os-corpus-supply-chain rc=2 with no FAIL line printed. The red was named arm by arm with a memory-only patch (tmp/diag_R3665.py, zero tree write): AC-CSC1 a read 'write call without corpus= at src/os/board_face_landing.py:47' - the shared landing helper re-derived the CEO face with ER.write(root, stamp), and tools/battery_shard_report.py carried the same gap at line 71. Measured: docs/status-export.json held no corpus key at top level or under ceo_face, while closeout.py:642 has always passed corpus=(gate_verdict or {}).get('corpus') - so every board landing republished the face with the tree-gate census dropped. Repair: ONE derivation, export_round.tree_corpus(repo), which asks qa_writer_census's own check_against_baseline(qa, baseline, stats=) - not a second census; board_face_landing.tree_corpus delegates to it, the battery writer passes it, and export_round.main passes it too so a direct export no longer strips the block. All three ER.write call sites now carry corpus=. os-corpus-supply-chain reads SUITE PASS 34/34 and its leg rc=0 2/8. Then 17 FAMILIES rows plus one comment and a beated writer run: the page landed 67 families, selected=469, criteria=3727, uncovered=380, cover 55.2 percent, verdict PASS, every family rc=0, json=142441B and html=116198B, and the same pass re-derived the export face (stamp 2026-11-29T01:09:12+08:00) - which now carries corpus files=5098 bytes=512181512 mb=512.2 readable=5098 at BOTH levels.",
+  "claims": {"claimed": 18, "captured": 2, "contradicted": 0, "uncaptured": 16, "historic": 0, "rows": 106, "present": true, "census_ts": "2026-11-29T01:15:25+08:00"},
   "chain": {"present": true, "rows": 106, "broken": 5, "path": "state/qa_replacements.jsonl", "partial": 5, "declared": 1, "unexplained": 0, "adjudication": "OK", "landed_ok": 6, "landed_missing": 0, "rewritten": 0, "excused": 1},
   "depts": [
     {
@@ -65,8 +71,8 @@
       "t": "复用 docs/research/ 调研面正名扩权（X068·零新编制零新循环零新台账）；席位=宿主 OSLoop 常驻执行体兼任（一人多岗·L0 承载）；台账=docs/research/ R-件编目 12 件（README=编目面）；节律=周轮前沿扫描寄宿 OSLoop 认领步+scan_five_still 条件项；职能三件套=即 hot 即报 24h+统计面板复用 status-export/global-benchmarks（M5 直读）+P-65 应用表挂承接；首件接产=U231 块面件（R318·总规 v1.1 收口 ≤09-28 12:00）"
     }
   ],
-  "do": "2026-11-29 R3664 PRODUCT: the CEO battery page grades twelve more ledger lines in one pass, and it is the cheapest widening the registry offers. Each leg was measured green standalone BEFORE any row existed: ledger-settlement 2/14 in 0.4s, ledger-clawback 2/15 in 1.6s, ledger-effects 2/14 in 0.6s, ledger-reports 2/14 in 0.5s, ledger-coverageboard 2/14 in 0.7s, ledger-companion 2/14 in 0.5s, ledger-devshare 2/14 in 1.0s, ledger-identity 2/14 in 0.5s, ledger-incentive 2/14 in 0.5s, ledger-metered 2/14 in 0.5s, ledger-venue 2/14 in 0.5s and ledger-props 2/14 in 0.5s, i.e. 24 suites / 169 criteria together. Twelve FAMILIES rows plus one comment were added (settlement, clawback, effects, reports, coverageboard, companion, devshare, identity, incentive, metered, venue, props), the tool source stayed pure ASCII at 42181 bytes with 0 bytes above 127 (was 40109B), and the shipped writer ran behind a 20s beat driver for 1240.0s: the page landed 50 families, selected=437, criteria=3523, uncovered=412, cover 51.5 percent, verdict PASS, every one of the 50 families rc=0, json=127198B and html=102967B, and the same pass re-derived the export face (stamp 2026-11-29T00:28:44+08:00).",
-  "export_ts": "2026-11-29T00:36:45+08:00",
+  "do": "2026-11-29 R3665 PRODUCT: the CEO battery page grades 17 more families, and the widening found a red that had been dropping a reading from the CEO face. Read-only first: 412 suites / 4022 criteria were uncovered; grouping by second token and grading each candidate standalone put 19 legs green (os-declaration 2/12 2.3s, os-plain 2/12 2.1s, os-bare 2/12 2.5s, os-library 2/12 4.0s, os-heartbeat 1/1 0.4s, os-census 1/7 0.1s, ten ledger pairs at 2/14 in ~0.4s each) and one RED: os-corpus 2/8 22.5s, case os-corpus-supply-chain rc=2 with no FAIL line printed. The red was named arm by arm with a memory-only patch (tmp/diag_R3665.py, zero tree write): AC-CSC1 a read 'write call without corpus= at src/os/board_face_landing.py:47' - the shared landing helper re-derived the CEO face with ER.write(root, stamp), and tools/battery_shard_report.py carried the same gap at line 71. Measured: docs/status-export.json held no corpus key at top level or under ceo_face, while closeout.py:642 has always passed corpus=(gate_verdict or {}).get('corpus') - so every board landing republished the face with the tree-gate census dropped. Repair: ONE derivation, export_round.tree_corpus(repo), which asks qa_writer_census's own check_against_baseline(qa, baseline, stats=) - not a second census; board_face_landing.tree_corpus delegates to it, the battery writer passes it, and export_round.main passes it too so a direct export no longer strips the block. All three ER.write call sites now carry corpus=. os-corpus-supply-chain reads SUITE PASS 34/34 and its leg rc=0 2/8. Then 17 FAMILIES rows plus one comment and a beated writer run: the page landed 67 families, selected=469, criteria=3727, uncovered=380, cover 55.2 percent, verdict PASS, every family rc=0, json=142441B and html=116198B, and the same pass re-derived the export face (stamp 2026-11-29T01:09:12+08:00) - which now carries corpus files=5098 bytes=512181512 mb=512.2 readable=5098 at BOTH levels.",
+  "export_ts": "2026-11-29T01:15:25+08:00",
   "latest_artifact": "preview/ugc-gate-report.html (28799B) + preview/ugc-gate-report.json (20170B) [2026-11-28 commit] (halves differ: html [2026-11-28 commit] + json [2026-11-27 commit]; later=html)",
   "latest_evidence": "qa/round-R3659.log (3242B, 2026-11-28, sha256 765d6b8300e5)",
   "next_milestone": "[R3665] next window (<=48h): (0) **carrier**: `python src/os/state_fold_run.py --check` and `python src/os/logs_toolkit.py append --check` first; the carrier reads 61937/78500 (margin 16563) after this round's append, so one round of this size fits and two cross it - take WHOLE rounds only. (1) **benchmarks refresh due 2026-12-01** (benchmarks_refreshed=2026-11-24): the next window on or after that date opens with the refresh round (P-2026-09-24-56). (2) **S4U still not landed**: BigDomain-OSLoop Principal.LogonType=Interactive (truncated)",
@@ -211,19 +217,19 @@
     "shortfall_total": 15,
     "verdict": "FLOOR-DEBT"
   },
-  "results": [["3664", "OSLoop 执行 tick"]],
+  "results": [["3665", "OSLoop 执行 tick"]],
   "results_archive": {
     "bytes": 336680,
     "count": 179,
     "path": "logs/status-export-legacy-2026-11.json",
     "sha256": "f69438b333bfdcbfdfdb15a0416cd84cae18fb5f4b7d5b1f4048e7489b62f8e7"
   },
-  "self_drive": {"window": "2026-11-23..2026-11-29", "window_days": 7, "log_lines_in_window": 59, "idle_fast_mention_lines": 0, "no_pullable_mention_lines": 0, "substantive_non_idle_mention_lines": 50, "proposals_total": 11, "proposals_open": 9, "queue_main_open": 6, "queue_tech_open": 5, "queue_explore_open": 1},
-  "state_bytes": 61937,
-  "next_milestone_due": "2026-12-01T00:36:45+08:00",
+  "self_drive": {"window": "2026-11-23..2026-11-29", "window_days": 7, "log_lines_in_window": 65, "idle_fast_mention_lines": 0, "no_pullable_mention_lines": 0, "substantive_non_idle_mention_lines": 55, "proposals_total": 11, "proposals_open": 9, "queue_main_open": 6, "queue_tech_open": 5, "queue_explore_open": 1},
+  "state_bytes": 70381,
+  "next_milestone_due": "2026-12-01T01:15:25+08:00",
   "heartbeat": {
-    "tick": 3664,
-    "state_tick": 3664,
+    "tick": 3665,
+    "state_tick": 3665,
     "lag": 0,
     "verdict": "PASS",
     "reason": "fresh"
@@ -242,5 +248,11 @@
     "note_claims": 0,
     "criteria_stale": 0,
     "criteria_claims": 0
+  },
+  "corpus": {
+    "files": 5098,
+    "bytes": 512181512,
+    "mb": 512.2,
+    "readable": 5098
   }
 }

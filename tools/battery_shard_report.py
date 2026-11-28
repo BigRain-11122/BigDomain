@@ -66,9 +66,10 @@ def refresh_export_face():
     if EXPORT_SRC not in sys.path:
         sys.path.insert(0, EXPORT_SRC)
     import export_round as ER
+    import board_face_landing as BFL
     stamp = ER.datetime.datetime.now(ER.TZ).replace(microsecond=0).isoformat()
     try:
-        ok, derived, proof = ER.write(ROOT, stamp)
+        ok, derived, proof = ER.write(ROOT, stamp, corpus=BFL.tree_corpus(ROOT))
     except Exception as exc:
         return (False, "E_BSR_FACE_REFUSED %s: %s"
                 % (type(exc).__name__, exc), {})
@@ -252,6 +253,32 @@ FAMILIES = (
     ("ledger-metered", "\u8ba1\u91cf\u9762", "\u8ba1\u91cf\u8d26\u3001\u8bfb\u6570\u4e0e\u6301\u4e45\u5316"),
     ("ledger-venue", "\u573a\u5730\u9762", "\u573a\u5730\u8d26\u3001\u9884\u7ea6\u4e0e\u6301\u4e45\u5316"),
     ("ledger-props", "\u9053\u5177\u9762", "\u9053\u5177\u8d26\u3001\u5e93\u5b58\u4e0e\u6301\u4e45\u5316"),
+    # R3665: seventeen cheap prefixes taken in one pass. Sixteen were measured
+    # green standalone before these rows existed (os-declaration 2/12 in 2.3s,
+    # os-plain 2/12 in 2.1s, os-bare 2/12 in 2.5s, os-library 2/12 in 4.0s,
+    # os-heartbeat 1/1 in 0.4s, os-census 1/7 in 0.1s and ten ledger pairs at
+    # 2/14 apiece in ~0.4s); os-corpus came back RED on os-corpus-supply-chain
+    # and went green once board_face_landing and this tool passed the gate's
+    # own corpus census to ER.write - the same fix that restores the corpus
+    # block on the CEO face. Together 32 suites / 204 criteria. No prefix is a
+    # prefix of another (AC-W16C reads the shipped table).
+    ("os-corpus", "\u8bed\u6599\u4f9b\u7ed9\u9762", "\u8bed\u6599\u666e\u67e5\u3001\u53ef\u8bfb\u8ba1\u6570\u4e0e\u53d1\u5e03\u5757\u8fb9\u754c"),
+    ("os-declaration", "\u7533\u62a5\u9762", "\u7533\u62a5\u5199\u5668\u7a7a\u8f6c\u5bf9\u9f50\u4e0e\u65b9\u8a00\u4fdd\u5168"),
+    ("os-plain", "\u5e73\u6587\u9762", "\u660e\u6587\u5bfc\u5165\u522b\u540d\u4e0e\u9017\u53f7\u7ed1\u5b9a\u95f8"),
+    ("os-bare", "\u88f8\u5757\u9762", "\u88f8\u8bc1\u636e\u5806\u4e0e\u62d2\u7edd\u9762"),
+    ("os-library", "\u5e93\u9762", "\u7533\u62a5\u65b9\u8a00\u904d\u5386\u4e0e\u5e93\u770b\u677f"),
+    ("os-heartbeat", "\u5fc3\u8df3\u9762", "\u5fc3\u8df3\u884c"),
+    ("os-census", "\u666e\u67e5\u9762", "NUL \u7c7b\u4e0e\u666e\u67e5\u5206\u7c7b"),
+    ("ledger-collectibles", "\u6536\u85cf\u54c1\u9762", "\u6536\u85cf\u54c1\u8d26\u4e0e\u6301\u4e45\u5316"),
+    ("ledger-expedite", "\u52a0\u6025\u9762", "\u52a0\u6025\u8d26\u4e0e\u6301\u4e45\u5316"),
+    ("ledger-ads", "\u5e7f\u544a\u9762", "\u5e7f\u544a\u8d26\u4e0e\u6301\u4e45\u5316"),
+    ("ledger-observation", "\u89c2\u6d4b\u9762", "\u89c2\u6d4b\u8d26\u4e0e\u6301\u4e45\u5316"),
+    ("ledger-studio", "\u5de5\u4f5c\u5ba4\u9762", "\u5de5\u4f5c\u5ba4\u8d26\u4e0e\u6301\u4e45\u5316"),
+    ("ledger-growth", "\u589e\u957f\u9762", "\u589e\u957f\u5f52\u6863\u8d26\u4e0e\u6301\u4e45\u5316"),
+    ("ledger-tmarket", "\u7968\u5e02\u573a\u9762", "\u7968\u5e02\u573a\u8d26\u4e0e\u6301\u4e45\u5316"),
+    ("ledger-festival", "\u8282\u5e86\u9762", "\u8282\u5e86\u8d26\u4e0e\u6301\u4e45\u5316"),
+    ("ledger-showroom", "\u5c55\u9500\u9762", "\u5c55\u9500\u8d26\u4e0e\u6301\u4e45\u5316"),
+    ("ledger-sistercity", "\u53cb\u57ce\u9762", "\u53cb\u57ce\u8d26\u4e0e\u6301\u4e45\u5316"),
 )
 
 LINKS = ("index.html", "lobby-session-trace.html", "ledger-reconcile-face.html")

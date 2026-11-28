@@ -1146,6 +1146,37 @@ def corpus_block(corpus):
     return block
 
 
+def tree_corpus(repo):
+    """The tree-gate corpus reading, asked of the gate's own census (R3665).
+
+    R3665 measured that this writer's CLI published the face with no corpus
+    block: `main()` called `write(repo, stamp)` with the keyword absent, so the
+    one reading the census pays for (files/bytes/readable) was dropped on every
+    direct export - the same gap the landing helper beside it carried. The
+    reading is NOT re-implemented here: it is qa_writer_census's own
+    check_against_baseline, asked for its `stats` out-parameter. A world with no
+    qa/ baseline reads None, and payload() then removes the block rather than
+    publishing a stale count.
+    """
+    tools = os.path.join(REPO, 'tools')
+    if tools not in sys.path:
+        sys.path.insert(0, tools)
+    try:
+        import qa_writer_census as QWC
+    except (ImportError, ValueError):
+        return None
+    qa = os.path.join(repo, 'qa')
+    baseline = os.path.join(qa, QWC.BASELINE_NAME)
+    if not (os.path.isdir(qa) and os.path.isfile(baseline)):
+        return None
+    stats = {}
+    try:
+        QWC.check_against_baseline(qa, baseline, stats=stats)
+    except Exception:
+        return None
+    return stats or None
+
+
 def payload(repo, state, stamp, corpus=None):
     """Build the new face WITHOUT writing it (AC-EXPW4 needs a pure path)."""
     import check_export_consistency as cec
@@ -1601,7 +1632,7 @@ def main(argv):
                          % str(cur.get('current') or '')[:28])
         return 0
     try:
-        ok, d, proof = write(repo, stamp)
+        ok, d, proof = write(repo, stamp, corpus=tree_corpus(repo))
     except ValueError as exc:
         sys.stdout.write('%s\n' % exc)
         return 2
