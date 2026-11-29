@@ -1,6 +1,6 @@
 {
   "ceo_face": {
-    "board_pages_skipped": ["preview/battery-shard-report.html (290872B)", "preview/preview-pair-census.html (8611B)"],
+    "board_pages_skipped": ["preview/preview-pair-census.html (8611B)", "preview/battery-shard-report.html (290872B)"],
     "current": "2026-11-30 R3723 STATUS (what this window leaves on the CEO face): the battery page preview/battery-shard-report.html can now be read as 'how much moved under each family, over how many files' - every one of the 241 live rows prints its commits-since-recheck next to the size of the repo read set that number was measured over, the first screen names the next family to re-run (OS 导出面, 6 commits over 107 files), and 24 of 241 families read non-zero instead of ten. The reading widened because the read set became an import closure over repo-only files (503 suites and 142 families grew, widest os-preview-writer-census 108 -> 226 files, zero vendored members), and the shipped gate now grades that width (checks 14) with three control arms on disk in qa/round-R3719-reads.log. Nothing was measured: totals are byte-for-byte the same 241 families / 846 suites / 7526 criteria / 3 uncovered / 99.6% coverage. Next milestone: the benchmarks refresh round on 2026-12-01 (due date, carried twice already), after folding the carrier first.",
     "do": "2026-11-25 R3456 PRODUCT: the answer-revision question now has a door - api_answer_history (live with AC-AMAW1..8 and its own suite on disk) had zero readers across tools/, preview/ and src/os, so 'which answer was rewritten, what did it say before, what does it say now and how often did it change' could only be read by calling the sandbox from a shell - while api_seller_answers and api_listing_qna publish only the CURRENT wording.",
     "last_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-30 commit] (halves differ: html [2026-11-30 commit] + json [2026-11-29 commit]; later=html)",
@@ -10,8 +10,8 @@
     "latest_evidence": "qa/round-R3719-reads.log (552B, 2026-11-30, sha256 ba2b70629cea)",
     "newest_pair_on_disk_is_board": true,
     "next_milestone": "[R3721] next window (<=48h): (0) **benchmarks refresh due 2026-12-01**（`benchmarks_refreshed=2026-11-24`）：下一窗以**刷新轮开局**（源 web 直采优先，毕更新字段+文件④更新记录行）——本条已顺延两窗，12-01 起不得再跳。 (1) **载体余量告急**：`state.json` 现 75546B，闸 78500B，**只剩 2954B**；下一窗**先折叠/归档再加行**（`state_fold_run --fold` 口径），否则追加会被闸拒。 (2) **一次 append 写完**：本窗把状态行拆成两次调用各耗一个 tick（3718→3719→3720→3721），逼出一次 `E_LAP_ROUND_ORPHAN`（ledger 行必须标 post tick）与一次重贴号；下次所有行**一次** append 进 R<post tick>。 (3) **读集下一步=真 import 图**：现在仍按 basename 匹配，同名模块会混；可改为按「文件所在目录 + 相对导入」解析，判据仍是超集与可核宽度。 (4) **S4U 仍未落地**（`LogonType=Interactive`），合法修法=提权会话跑 `src/os/register_loop_task.ps1`。 (5) 顺序律照旧：落板 → state 追加 → 重推 preview 面（first_yuan_chain / deliverable_index / fold_carry_census）→ 导出面 → 提交 → 配对普查（本窗实测：普查面在提交后重推才 `PPC round=3721`）。 (6) 心跳= `heartbeat.py --write <tick>` 后必须复读（本窗读回 lag=0）。 (7) 照旧挂账：全量 battery 未跑、reconcile 证据腿仍 `qa/reconcile-all-R2739.log`、`state/qa_replacements.jsonl` broken=5、三个 `qa/crawl-*` 非本窗所写。 (8) 声明口径债不改数：`os-logs` 四套件 `8!=20 / 6!=23 / 6!=18 / 12!=17`；裸标签 `ledger`(11)/`ledger-apimarket`(7) 永不入族。 (9) `BSR-CHECK` 现打印 `checks=14`。",
-    "next_milestone_due": "2026-12-02T01:53:59+08:00",
-    "updated_at": "2026-11-30T01:53:59+08:00",
+    "next_milestone_due": "2026-12-02T01:57:55+08:00",
+    "updated_at": "2026-11-30T01:57:55+08:00",
     "heartbeat": {
       "tick": 3723,
       "state_tick": 3723,
@@ -42,7 +42,7 @@
     }
   },
   "current": "2026-11-30 R3723 STATUS (what this window leaves on the CEO face): the battery page preview/battery-shard-report.html can now be read as 'how much moved under each family, over how many files' - every one of the 241 live rows prints its commits-since-recheck next to the size of the repo read set that number was measured over, the first screen names the next family to re-run (OS 导出面, 6 commits over 107 files), and 24 of 241 families read non-zero instead of ten. The reading widened because the read set became an import closure over repo-only files (503 suites and 142 families grew, widest os-preview-writer-census 108 -> 226 files, zero vendored members), and the shipped gate now grades that width (checks 14) with three control arms on disk in qa/round-R3719-reads.log. Nothing was measured: totals are byte-for-byte the same 241 families / 846 suites / 7526 criteria / 3 uncovered / 99.6% coverage. Next milestone: the benchmarks refresh round on 2026-12-01 (due date, carried twice already), after folding the carrier first.",
-  "claims": {"claimed": 20, "captured": 1, "contradicted": 1, "uncaptured": 18, "historic": 1, "rows": 157, "present": true, "census_ts": "2026-11-30T01:53:59+08:00"},
+  "claims": {"claimed": 20, "captured": 1, "contradicted": 1, "uncaptured": 18, "historic": 1, "rows": 157, "present": true, "census_ts": "2026-11-30T01:57:55+08:00"},
   "chain": {"present": true, "rows": 157, "broken": 5, "path": "state/qa_replacements.jsonl", "partial": 5, "declared": 1, "unexplained": 0, "adjudication": "OK", "landed_ok": 6, "landed_missing": 0, "rewritten": 0, "excused": 1},
   "depts": [
     {
@@ -72,7 +72,7 @@
     }
   ],
   "do": "2026-11-30 R3723 STATUS (what this window leaves on the CEO face): the battery page preview/battery-shard-report.html can now be read as 'how much moved under each family, over how many files' - every one of the 241 live rows prints its commits-since-recheck next to the size of the repo read set that number was measured over, the first screen names the next family to re-run (OS 导出面, 6 commits over 107 files), and 24 of 241 families read non-zero instead of ten. The reading widened because the read set became an import closure over repo-only files (503 suites and 142 families grew, widest os-preview-writer-census 108 -> 226 files, zero vendored members), and the shipped gate now grades that width (checks 14) with three control arms on disk in qa/round-R3719-reads.log. Nothing was measured: totals are byte-for-byte the same 241 families / 846 suites / 7526 criteria / 3 uncovered / 99.6% coverage. Next milestone: the benchmarks refresh round on 2026-12-01 (due date, carried twice already), after folding the carrier first.",
-  "export_ts": "2026-11-30T01:53:59+08:00",
+  "export_ts": "2026-11-30T01:57:55+08:00",
   "latest_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-30 commit] (halves differ: html [2026-11-30 commit] + json [2026-11-29 commit]; later=html)",
   "latest_evidence": "qa/round-R3719-reads.log (552B, 2026-11-30, sha256 ba2b70629cea)",
   "next_milestone": "[R3721] next window (<=48h): (0) **benchmarks refresh due 2026-12-01**（`benchmarks_refreshed=2026-11-24`）：下一窗以**刷新轮开局**（源 web 直采优先，毕更新字段+文件④更新记录行）——本条已顺延两窗，12-01 起不得再跳。 (1) **载体余量告急**：`state.json` 现 75546B，闸 78500B，**只剩 2954B**；下一窗**先折叠/归档再加行**（`state_fold_run --fold` 口径），否则追加会被闸拒。 (2) **一次 append 写完**：本窗把状态行拆成两次调用各耗一个 tick（3718→3719→3720→3721），逼出一次 `E_LAP_ROUND_ORPHAN`（ledger 行必须标 post tick）与一次重贴号；下次所有行**一次** append 进 R<post tick>。 (3) **读集下一步=真 import 图**：现在仍按 basename 匹配，同名模块会混；可改为按「文件所在目录 + 相对导入」解析，判据仍是超集与可核宽度。 (4) **S4U 仍未落地**（`LogonType=Interactive`），合法修法=提权会话跑 `src/os/register_loop_task.ps1`。 (5) 顺序律照旧：落板 → state 追加 → 重推 preview 面（first_yuan_chain / deliverable_index / fold_carry_census）→ 导出面 → 提交 → 配对普查（本窗实测：普查面在提交后重推才 `PPC round=3721`）。 (6) 心跳= `heartbeat.py --write <tick>` 后必须复读（本窗读回 lag=0）。 (7) 照旧挂账：全量 battery 未跑、reconcile 证据腿仍 `qa/reconcile-all-R2739.log`、`state/qa_replacements.jsonl` broken=5、三个 `qa/crawl-*` 非本窗所写。 (8) 声明口径债不改数：`os-logs` 四套件 `8!=20 / 6!=23 / 6!=18 / 12!=17`；裸标签 `ledger`(11)/`ledger-apimarket`(7) 永不入族。 (9) `BSR-CHECK` 现打印 `checks=14`。",
@@ -227,7 +227,7 @@
   },
   "self_drive": {"window": "2026-11-24..2026-11-30", "window_days": 7, "log_lines_in_window": 116, "idle_fast_mention_lines": 0, "no_pullable_mention_lines": 0, "substantive_non_idle_mention_lines": 99, "proposals_total": 11, "proposals_open": 9, "queue_main_open": 6, "queue_tech_open": 5, "queue_explore_open": 1},
   "state_bytes": 77805,
-  "next_milestone_due": "2026-12-02T01:53:59+08:00",
+  "next_milestone_due": "2026-12-02T01:57:55+08:00",
   "heartbeat": {
     "tick": 3723,
     "state_tick": 3723,
