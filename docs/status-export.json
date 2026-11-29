@@ -1,21 +1,21 @@
 {
   "ceo_face": {
     "board_pages_skipped": ["preview/face-sweep.html (8877B)"],
-    "current": "2026-11-29 R3678 PRODUCT: the census pair's landed staleness is explained and the entry page can now reproduce that pair, with every claim measured before it was written. Read-only first: tools/preview_pair_census.py --check refused BOTH halves and the census suite read 13/14 with AC-PPC4 landed_pair=False. A throwaway probe compared the landed pair against a fresh derivation row by row and named the movers - face-pair-receipt (R3677's receipt rewrite), face-sweep and membership-face - so the missing-writer hypothesis the board recorded is disproved: the pair was simply stale because the tree moved after R3676 republished it. Republishing with the shipped writer read PPC-CHECK VERDICT PASS and the suite read SUITE PASS 14/14 with AC-PPC4 landed_pair=True. Two shipped repairs came out of that measurement: (1) tools/preview_pair_census.py gained moved_pair(), so a stale refusal now names the first moved row instead of printing one generic sentence per half - the diagnosis this window had to write a throwaway probe for is now one line of output; (2) tools/deliverable_index.py gained the missing PAIR_PRODUCERS row for preview-pair-census.json, a real reproducible defect measured in this same window the moment that pair became the newest one (AC-DIX21/AC-DIX23 printed 'no producer is recorded').",
+    "current": "2026-11-29 R3679 PRODUCT: the fourth ring face R3678 named was declared, run and MEASURED RED, and that measurement is the product this window can honestly claim. tools/closeout_order.py was edited to declare preview-pair-census as a fifth face (STEPS chain,index,backhop,sweep,census,export; the census --check joined CHECKS; EDGES gained index<-census on the token preview-pair-census and census<-sweep on the token glob(os.path.join(PREVIEW; a new fifth_face_row() grades AC-COO14 over six arms: declared-in-steps, ordered-after-sweep-before-export, declared-in-checks, producer-writes-the-pair, reader-edge-declared, no-page-carries-it). --plan read VERDICT PASS edges=8 cycles=3 and AC-COO14 green on all six arms, source 39331 bytes with zero bytes above 127. On the converged four-face tree --check read chain PASS, index PASS 23/23, sweep PASS 21/21, census FAIL PPC-CHECK and export PASS, so the fourth face really was outside the order and really was stale. Then --write over six steps ran three passes in 670s and read VERDICT FAIL no fixed point in 3 passes: index FAIL 21/23 at every pass end with the judge itself naming AC-DIX21 (html-eq-row=False row-quotes-html=False) and AC-DIX23 (one-command-or-absence=False), while chain, sweep, census and export read PASS at every pass.",
     "do": "2026-11-25 R3456 PRODUCT: the answer-revision question now has a door - api_answer_history (live with AC-AMAW1..8 and its own suite on disk) had zero readers across tools/, preview/ and src/os, so 'which answer was rewritten, what did it say before, what does it say now and how often did it change' could only be read by calling the sandbox from a shell - while api_seller_answers and api_listing_qna publish only the CURRENT wording.",
-    "last_artifact": "preview/preview-pair-census.html (8462B) + preview/preview-pair-census.json (54560B) [2026-11-29 mtime]",
-    "latest_artifact": "preview/preview-pair-census.html (8462B) + preview/preview-pair-census.json (54560B) [2026-11-29 mtime]",
+    "last_artifact": "preview/preview-pair-census.html (8491B) + preview/preview-pair-census.json (56651B) [2026-11-29 commit]",
+    "latest_artifact": "preview/preview-pair-census.html (8491B) + preview/preview-pair-census.json (56651B) [2026-11-29 commit]",
     "latest_artifact_abs": "C:\\Users\\sjs20\\Desktop\\FluxGroup\\domain\\BigDomain\\preview\\preview-pair-census.html",
-    "latest_artifact_note": "",
-    "latest_evidence": "qa/round-R3677.log (2757B, 2026-11-29, sha256 7665aa61d2a1)",
+    "latest_artifact_note": "newest artifact this window is EVIDENCE, not a product page: qa/round-R3679.log (4429B, 2026-11-29, sha256 d0a33c0f7928)",
+    "latest_evidence": "qa/round-R3679.log (4429B, 2026-11-29, sha256 d0a33c0f7928)",
     "newest_pair_on_disk_is_board": true,
-    "next_milestone": "[R3678] next window (<=48h): (0) **carrier**：本窗 append 后 bytes=71652 / margin 6848 / log_lines=74——**下一窗第一动作=整轮 fold**（`state_fold_run.py --fold`，摘要须带归档未占的每个令牌），随后 `logs_toolkit.py append --check`。(1) **benchmarks refresh due 2026-12-01**（`benchmarks_refreshed=2026-11-24`）：12-01 起的第一个窗以刷新轮开局（P-2026-09-24-56）。(2) **四环是本窗最大发现且未治**：依赖=census → index(size) → chain → sweep → census(digest)，正法=把 `preview_pair_census` 声明为收口环内面（序在 index 之前或之后需实测定夺）、给它自己的臂（AC-COO 系新增一条「第五面」律）、再做一次整跑；治本前**任何一次 `preview_pair_census.py` 重发都会弄红收口环或反之**，下窗重发后须立即跑 `closeout_order.py --write` 让前门回绿并把 census 的陈旧如实记。(3) **S4U 仍未落地**：BigDomain-OSLoop `Principal.LogonType=Interactive`；正法=提权会话跑 `src/os/register_loop_task.ps1`，读回必须是 S4U。(4) **AC-PPC4 现为陈旧红（13/14）**：不要为它改臂——它是对新鲜性臂，重发即绿。(5) **电池页 payment 族仍未重量**：整跑 1380s 不在窗预算，页面 `--check` 若报该族红再按单族补量。(6) **三条成本墙照旧**：`os-probe` 53/318、`os-suite` 13/111 522.4s、`ledger-apimarket` 150/1194，任何一条须先 `--cap` 并分行入页。(7) **shipped `--widen` 开关仍欠 AC-WID1..3** 与一次整跑。(8) **本窗纪律欠账**：PIN 行落于源改动之后，如实记；且本窗远超 25 分钟预算。",
-    "next_milestone_due": "2026-12-01T07:45:09+08:00",
-    "updated_at": "2026-11-29T07:45:09+08:00",
+    "next_milestone": "[R3679] next window (<=48h): (0) **第五面的治本方（本窗实测得到的唯一正路）**：`tools/preview_pair_census.py` 目前只把「打印每个预览半页字节数的 index」记成 READING（MIRROR_REASON，R3508）；须把**把自身执行时刻写进字节的 sweep 板**也归入 READING 类（name+class+last commit，无 digest 无时钟），理由从落地页读出而非另立名单，并给这条排除**自己的臂**；做完再试第五面入环，否则任何排序都不可能有定点。别先改 sweep 的戳——那是它自己的判据面。(1) **carrier**：折叠后 26810B / margin 51690 / 30 行，本窗 append 后仍应远低于闸；下窗首动作照旧 `state_fold_run.py --check` + `logs_toolkit.py append --check`。(2) **benchmarks refresh due 2026-12-01**（`benchmarks_refreshed=2026-11-24`）：12-01 起的第一个窗以刷新轮开局（P-2026-09-24-56）。(3) **S4U 仍未落地**：BigDomain-OSLoop `Principal.LogonType=Interactive`；正法=提权会话跑 `src/os/register_loop_task.ps1`，读回必须是 S4U。(4) **AC-PPC4 仍是陈旧红**：census 对留陈旧是本窗前门的代价，重发即绿，别为它改臂。(5) **电池页 payment 族未重量**、三条成本墙（os-probe 53/318、os-suite 13/111 522.4s、ledger-apimarket 150/1194）与 shipped `--widen` 欠 AC-WID1..3 照旧挂账。(6) **沿用坑**：`closeout_order.py --write` 的 stdout 在管道下块缓冲，5 分钟静默门会杀掉轮询——必须 `python -u` 且后台跑；任何被 touch 的 preview 页（含 `git checkout`）都会让 sweep 的 AC-FSW10 变红，复原后必须重跑一次环。",
+    "next_milestone_due": "2026-12-01T08:20:06+08:00",
+    "updated_at": "2026-11-29T08:20:06+08:00",
     "heartbeat": {
       "tick": 3677,
-      "state_tick": 3678,
-      "lag": 1,
+      "state_tick": 3679,
+      "lag": 2,
       "verdict": "FLAG",
       "reason": "heartbeat_row_debt"
     },
@@ -35,14 +35,14 @@
       "criteria_claims": 0
     },
     "corpus": {
-      "files": 5099,
-      "bytes": 512184269,
+      "files": 5101,
+      "bytes": 512191695,
       "mb": 512.2,
-      "readable": 5099
+      "readable": 5101
     }
   },
-  "current": "2026-11-29 R3678 PRODUCT: the census pair's landed staleness is explained and the entry page can now reproduce that pair, with every claim measured before it was written. Read-only first: tools/preview_pair_census.py --check refused BOTH halves and the census suite read 13/14 with AC-PPC4 landed_pair=False. A throwaway probe compared the landed pair against a fresh derivation row by row and named the movers - face-pair-receipt (R3677's receipt rewrite), face-sweep and membership-face - so the missing-writer hypothesis the board recorded is disproved: the pair was simply stale because the tree moved after R3676 republished it. Republishing with the shipped writer read PPC-CHECK VERDICT PASS and the suite read SUITE PASS 14/14 with AC-PPC4 landed_pair=True. Two shipped repairs came out of that measurement: (1) tools/preview_pair_census.py gained moved_pair(), so a stale refusal now names the first moved row instead of printing one generic sentence per half - the diagnosis this window had to write a throwaway probe for is now one line of output; (2) tools/deliverable_index.py gained the missing PAIR_PRODUCERS row for preview-pair-census.json, a real reproducible defect measured in this same window the moment that pair became the newest one (AC-DIX21/AC-DIX23 printed 'no producer is recorded').",
-  "claims": {"claimed": 24, "captured": 2, "contradicted": 0, "uncaptured": 22, "historic": 0, "rows": 106, "present": true, "census_ts": "2026-11-29T07:45:09+08:00"},
+  "current": "2026-11-29 R3679 PRODUCT: the fourth ring face R3678 named was declared, run and MEASURED RED, and that measurement is the product this window can honestly claim. tools/closeout_order.py was edited to declare preview-pair-census as a fifth face (STEPS chain,index,backhop,sweep,census,export; the census --check joined CHECKS; EDGES gained index<-census on the token preview-pair-census and census<-sweep on the token glob(os.path.join(PREVIEW; a new fifth_face_row() grades AC-COO14 over six arms: declared-in-steps, ordered-after-sweep-before-export, declared-in-checks, producer-writes-the-pair, reader-edge-declared, no-page-carries-it). --plan read VERDICT PASS edges=8 cycles=3 and AC-COO14 green on all six arms, source 39331 bytes with zero bytes above 127. On the converged four-face tree --check read chain PASS, index PASS 23/23, sweep PASS 21/21, census FAIL PPC-CHECK and export PASS, so the fourth face really was outside the order and really was stale. Then --write over six steps ran three passes in 670s and read VERDICT FAIL no fixed point in 3 passes: index FAIL 21/23 at every pass end with the judge itself naming AC-DIX21 (html-eq-row=False row-quotes-html=False) and AC-DIX23 (one-command-or-absence=False), while chain, sweep, census and export read PASS at every pass.",
+  "claims": {"claimed": 21, "captured": 2, "contradicted": 0, "uncaptured": 19, "historic": 0, "rows": 106, "present": true, "census_ts": "2026-11-29T08:20:06+08:00"},
   "chain": {"present": true, "rows": 106, "broken": 5, "path": "state/qa_replacements.jsonl", "partial": 5, "declared": 1, "unexplained": 0, "adjudication": "OK", "landed_ok": 6, "landed_missing": 0, "rewritten": 0, "excused": 1},
   "depts": [
     {
@@ -71,13 +71,13 @@
       "t": "复用 docs/research/ 调研面正名扩权（X068·零新编制零新循环零新台账）；席位=宿主 OSLoop 常驻执行体兼任（一人多岗·L0 承载）；台账=docs/research/ R-件编目 12 件（README=编目面）；节律=周轮前沿扫描寄宿 OSLoop 认领步+scan_five_still 条件项；职能三件套=即 hot 即报 24h+统计面板复用 status-export/global-benchmarks（M5 直读）+P-65 应用表挂承接；首件接产=U231 块面件（R318·总规 v1.1 收口 ≤09-28 12:00）"
     }
   ],
-  "do": "2026-11-29 R3678 PRODUCT: the census pair's landed staleness is explained and the entry page can now reproduce that pair, with every claim measured before it was written. Read-only first: tools/preview_pair_census.py --check refused BOTH halves and the census suite read 13/14 with AC-PPC4 landed_pair=False. A throwaway probe compared the landed pair against a fresh derivation row by row and named the movers - face-pair-receipt (R3677's receipt rewrite), face-sweep and membership-face - so the missing-writer hypothesis the board recorded is disproved: the pair was simply stale because the tree moved after R3676 republished it. Republishing with the shipped writer read PPC-CHECK VERDICT PASS and the suite read SUITE PASS 14/14 with AC-PPC4 landed_pair=True. Two shipped repairs came out of that measurement: (1) tools/preview_pair_census.py gained moved_pair(), so a stale refusal now names the first moved row instead of printing one generic sentence per half - the diagnosis this window had to write a throwaway probe for is now one line of output; (2) tools/deliverable_index.py gained the missing PAIR_PRODUCERS row for preview-pair-census.json, a real reproducible defect measured in this same window the moment that pair became the newest one (AC-DIX21/AC-DIX23 printed 'no producer is recorded').",
-  "export_ts": "2026-11-29T07:45:09+08:00",
-  "latest_artifact": "preview/preview-pair-census.html (8462B) + preview/preview-pair-census.json (54560B) [2026-11-29 mtime]",
-  "latest_evidence": "qa/round-R3677.log (2757B, 2026-11-29, sha256 7665aa61d2a1)",
-  "next_milestone": "[R3678] next window (<=48h): (0) **carrier**：本窗 append 后 bytes=71652 / margin 6848 / log_lines=74——**下一窗第一动作=整轮 fold**（`state_fold_run.py --fold`，摘要须带归档未占的每个令牌），随后 `logs_toolkit.py append --check`。(1) **benchmarks refresh due 2026-12-01**（`benchmarks_refreshed=2026-11-24`）：12-01 起的第一个窗以刷新轮开局（P-2026-09-24-56）。(2) **四环是本窗最大发现且未治**：依赖=census → index(size) → chain → sweep → census(digest)，正法=把 `preview_pair_census` 声明为收口环内面（序在 index 之前或之后需实测定夺）、给它自己的臂（AC-COO 系新增一条「第五面」律）、再做一次整跑；治本前**任何一次 `preview_pair_census.py` 重发都会弄红收口环或反之**，下窗重发后须立即跑 `closeout_order.py --write` 让前门回绿并把 census 的陈旧如实记。(3) **S4U 仍未落地**：BigDomain-OSLoop `Principal.LogonType=Interactive`；正法=提权会话跑 `src/os/register_loop_task.ps1`，读回必须是 S4U。(4) **AC-PPC4 现为陈旧红（13/14）**：不要为它改臂——它是对新鲜性臂，重发即绿。(5) **电池页 payment 族仍未重量**：整跑 1380s 不在窗预算，页面 `--check` 若报该族红再按单族补量。(6) **三条成本墙照旧**：`os-probe` 53/318、`os-suite` 13/111 522.4s、`ledger-apimarket` 150/1194，任何一条须先 `--cap` 并分行入页。(7) **shipped `--widen` 开关仍欠 AC-WID1..3** 与一次整跑。(8) **本窗纪律欠账**：PIN 行落于源改动之后，如实记；且本窗远超 25 分钟预算。",
+  "do": "2026-11-29 R3679 PRODUCT: the fourth ring face R3678 named was declared, run and MEASURED RED, and that measurement is the product this window can honestly claim. tools/closeout_order.py was edited to declare preview-pair-census as a fifth face (STEPS chain,index,backhop,sweep,census,export; the census --check joined CHECKS; EDGES gained index<-census on the token preview-pair-census and census<-sweep on the token glob(os.path.join(PREVIEW; a new fifth_face_row() grades AC-COO14 over six arms: declared-in-steps, ordered-after-sweep-before-export, declared-in-checks, producer-writes-the-pair, reader-edge-declared, no-page-carries-it). --plan read VERDICT PASS edges=8 cycles=3 and AC-COO14 green on all six arms, source 39331 bytes with zero bytes above 127. On the converged four-face tree --check read chain PASS, index PASS 23/23, sweep PASS 21/21, census FAIL PPC-CHECK and export PASS, so the fourth face really was outside the order and really was stale. Then --write over six steps ran three passes in 670s and read VERDICT FAIL no fixed point in 3 passes: index FAIL 21/23 at every pass end with the judge itself naming AC-DIX21 (html-eq-row=False row-quotes-html=False) and AC-DIX23 (one-command-or-absence=False), while chain, sweep, census and export read PASS at every pass.",
+  "export_ts": "2026-11-29T08:20:06+08:00",
+  "latest_artifact": "preview/preview-pair-census.html (8491B) + preview/preview-pair-census.json (56651B) [2026-11-29 commit]",
+  "latest_evidence": "qa/round-R3679.log (4429B, 2026-11-29, sha256 d0a33c0f7928)",
+  "next_milestone": "[R3679] next window (<=48h): (0) **第五面的治本方（本窗实测得到的唯一正路）**：`tools/preview_pair_census.py` 目前只把「打印每个预览半页字节数的 index」记成 READING（MIRROR_REASON，R3508）；须把**把自身执行时刻写进字节的 sweep 板**也归入 READING 类（name+class+last commit，无 digest 无时钟），理由从落地页读出而非另立名单，并给这条排除**自己的臂**；做完再试第五面入环，否则任何排序都不可能有定点。别先改 sweep 的戳——那是它自己的判据面。(1) **carrier**：折叠后 26810B / margin 51690 / 30 行，本窗 append 后仍应远低于闸；下窗首动作照旧 `state_fold_run.py --check` + `logs_toolkit.py append --check`。(2) **benchmarks refresh due 2026-12-01**（`benchmarks_refreshed=2026-11-24`）：12-01 起的第一个窗以刷新轮开局（P-2026-09-24-56）。(3) **S4U 仍未落地**：BigDomain-OSLoop `Principal.LogonType=Interactive`；正法=提权会话跑 `src/os/register_loop_task.ps1`，读回必须是 S4U。(4) **AC-PPC4 仍是陈旧红**：census 对留陈旧是本窗前门的代价，重发即绿，别为它改臂。(5) **电池页 payment 族未重量**、三条成本墙（os-probe 53/318、os-suite 13/111 522.4s、ledger-apimarket 150/1194）与 shipped `--widen` 欠 AC-WID1..3 照旧挂账。(6) **沿用坑**：`closeout_order.py --write` 的 stdout 在管道下块缓冲，5 分钟静默门会杀掉轮询——必须 `python -u` 且后台跑；任何被 touch 的 preview 页（含 `git checkout`）都会让 sweep 的 AC-FSW10 变红，复原后必须重跑一次环。",
   "outs": [
-    "preview/preview-pair-census.html (8462B) + preview/preview-pair-census.json (54560B) [2026-11-29 mtime]",
+    "preview/preview-pair-census.html (8491B) + preview/preview-pair-census.json (56651B) [2026-11-29 commit]",
     "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 mtime] (halves differ: html [2026-11-29 mtime] + json [2026-11-28 commit]; later=html)",
     "preview/payment-gate-report.html (7729B) + preview/payment-gate-report.json (7032B) [2026-11-29 commit]",
     "preview/membership-face.html (10881B) + preview/membership-face.json (7051B) [2026-11-29 mtime]",
@@ -218,20 +218,20 @@
     "shortfall_total": 15,
     "verdict": "FLOOR-DEBT"
   },
-  "results": [["3678", "OSLoop 执行 tick"]],
+  "results": [["3679", "OSLoop 执行 tick"]],
   "results_archive": {
     "bytes": 336680,
     "count": 179,
     "path": "logs/status-export-legacy-2026-11.json",
     "sha256": "f69438b333bfdcbfdfdb15a0416cd84cae18fb5f4b7d5b1f4048e7489b62f8e7"
   },
-  "self_drive": {"window": "2026-11-23..2026-11-29", "window_days": 7, "log_lines_in_window": 67, "idle_fast_mention_lines": 0, "no_pullable_mention_lines": 0, "substantive_non_idle_mention_lines": 56, "proposals_total": 11, "proposals_open": 9, "queue_main_open": 6, "queue_tech_open": 5, "queue_explore_open": 1},
-  "state_bytes": 71652,
-  "next_milestone_due": "2026-12-01T07:45:09+08:00",
+  "self_drive": {"window": "2026-11-23..2026-11-29", "window_days": 7, "log_lines_in_window": 26, "idle_fast_mention_lines": 0, "no_pullable_mention_lines": 0, "substantive_non_idle_mention_lines": 21, "proposals_total": 11, "proposals_open": 9, "queue_main_open": 6, "queue_tech_open": 5, "queue_explore_open": 1},
+  "state_bytes": 31626,
+  "next_milestone_due": "2026-12-01T08:20:06+08:00",
   "heartbeat": {
     "tick": 3677,
-    "state_tick": 3678,
-    "lag": 1,
+    "state_tick": 3679,
+    "lag": 2,
     "verdict": "FLAG",
     "reason": "heartbeat_row_debt"
   },
@@ -251,9 +251,9 @@
     "criteria_claims": 0
   },
   "corpus": {
-    "files": 5099,
-    "bytes": 512184269,
+    "files": 5101,
+    "bytes": 512191695,
     "mb": 512.2,
-    "readable": 5099
+    "readable": 5101
   }
 }

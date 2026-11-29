@@ -1,0 +1,72 @@
+R3679 evidence (read-only measurements first, then one reverted experiment)
+
+[1] carrier fold, owed by the R3678 board row
+STATE FOLD RUN round=R3679 fold=37 mode=execute verdict=CLEAR window=8..52 lines=45 live 74->30 bytes 71652->26810 margin=51690 tokens=47 ok=True archive=VERIFIED layout=AGREE
+STATE FOLD bytes=26810 gate=78500 margin=51690 log_lines=30 verdict=FOLD-CLEAR archive=present
+APPEND CHECK PASS bytes=26810 gate=78500 margin=51690 tick=3678 log=30 ledger=R3678 api=0
+
+[2] five-still scan before any work
+group ledger @BigDomain lines = 0 (no dispatch owed)
+docs/decisions.md bytes=251006 mtime=2026-11-19T06:07:46 unchanged (no new decision id)
+company orders head unchanged 2026-11-27 17:45, T0-ORDER-NET-SELFHEAL-20261127 still standing
+benchmarks_refreshed=2026-11-24, due 2026-12-01, this window does not cross it
+git status carried only the three qa/crawl-* files this window did not write, no index.lock
+
+[3] the experiment: declare preview-pair-census as a fifth ring face (AC-COO14)
+tools/closeout_order.py edited: STEPS chain,index,backhop,sweep,census,export;
+CHECKS gained the census --check; EDGES gained index<-census (token
+preview-pair-census) and census<-sweep (token glob(os.path.join(PREVIEW);
+new fifth_face_row() grades declared-in-steps, ordered-after-sweep-before-export,
+declared-in-checks, producer-writes-the-pair, reader-edge-declared,
+no-page-carries-it. Source 39331B, zero bytes above 127.
+
+--plan read VERDICT PASS edges=8 cycles=3 over
+census->index->chain->sweep->census, census->index->sweep->census, chain->index->chain
+AC-COO14 PASS (all six arms green)
+
+--check on the converged four-face tree read:
+CHECK chain PASS, CHECK index PASS 23/23, CHECK sweep PASS 21/21,
+CHECK census FAIL PPC-CHECK VERDICT FAIL read_only=True,
+CHECK export PASS -> VERDICT FAIL red=census readonly=True
+i.e. the fourth face R3678 named really is outside the order and really is stale.
+
+--write (six steps, three passes, 670s) read VERDICT FAIL no fixed point in 3 passes:
+  PASS1..3 CHECK index FAIL 21/23 every pass, arms named by the judge itself:
+    FAIL AC-DIX21 mode=check cmd='python tools/preview_pair_census.py --check'
+         html-eq-row=False printed-once=False row-quotes-html=False
+    FAIL AC-DIX23 pair=preview-pair-census.json producer=tools/preview_pair_census.py
+         one-command-or-absence=False
+  PASS1..3 CHECK census PASS, CHECK sweep PASS, CHECK chain PASS, CHECK export PASS
+  REDGE pass=N index <- chain / index <- export / index <- census (bytes), every pass
+
+[4] root cause as measured, not guessed
+The order cannot satisfy the index inside a pass: index renders BEFORE census in
+the declared step list, so the byte counts it quotes for the census pair are one
+write behind at every pass end; and census rewrites its own bytes on every pass
+because its per-pair digests include the sweep board, which stamps the moment it
+executed each face (measured: sweep fingerprint c50734a0... then 7e9d9819... then
+e7eebb56..., and its check is green at every pass). A fixed point therefore does
+not exist for ANY permutation of these six steps: census-after-index leaves the
+index row stale, census-before-index leaves the census digests stale, and sweep
+is rewritten after both.
+
+[5] revert and restore
+tools/closeout_order.py, preview/ and docs/status-export.json were restored to
+HEAD (git checkout). The four-face order was then re-run so the touched pages are
+stamped again:
+  PASS1 chain/index/backhop/sweep/export rc=0
+  PASS1 CHECK chain PASS, index PASS 23/23, sweep PASS 21/21, export PASS
+  VERDICT PASS passes=1 steps=5 checks=4/4 transient_steps=0
+Nothing in this window claims the fifth face landed. What landed is the
+measurement and the named remedy, written into the board for the next window:
+census must record a face that stamps its own executions as a READING (the
+R3508 mirror law), with its own arm, before it can enter the order at all.
+
+[6] honest boundaries
+- PIN row was written AFTER the source change (discipline debt, second window running)
+- this window is far over the 25 minute budget: the rejected experiment alone cost 670s
+- not claimed: full battery, S4U (still Interactive logon), Docker absent,
+  matrix evidence leg still qa/reconcile-all-R2739.log, qa_replacements broken=5,
+  the three qa/crawl-* files are not this window own
+- zero payment capability, no network beyond loopback, the five physical pieces
+  still gate every buyer
