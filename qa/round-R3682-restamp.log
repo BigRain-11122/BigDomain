@@ -1,0 +1,10 @@
+PASS1 chain   rc=0 VERDICT R3681 PASS: do, ceo_face.current and current all name R3681
+PASS1 index   rc=0 VERDICT R3681 PASS: do, ceo_face.current and current all name R3681
+PASS1 backhop rc=0 backhop report written: C:\Users\sjs20\Desktop\FluxGroup\domain\BigDomain\state\backhop-report.json (9787 bytes, faces=32, sizes patched=0)
+PASS1 sweep   rc=0 VERDICT PASS 13/13 fingerprint=296c0af141254027
+PASS1 export  rc=0 VERDICT R3681 PASS: do, ceo_face.current and current all name R3681
+PASS1 CHECK chain  PASS VERDICT PASS legs=2 entries=2 tx=1 reconcile_rc=0 html=5397B read_only=True
+PASS1 CHECK index  PASS VERDICT PASS 23/23 fingerprint=fdd2af9ee5ed5b13
+PASS1 CHECK sweep  PASS VERDICT PASS 21/21
+PASS1 CHECK export PASS VERDICT PASS tick=2026-11-29 R3681 PIN: writte
+VERDICT PASS passes=1 steps=5 checks=4/4 transient_steps=0

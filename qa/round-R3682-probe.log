@@ -1,0 +1,6 @@
+first_yuan_chain.py      rc=0   9.0s | VERDICT R3681 PASS: do, ceo_face.current and current all name R3681
+deliverable_index.py     rc=0   8.9s | VERDICT R3681 PASS: do, ceo_face.current and current all name R3681
+face_backhop.py --write  rc=0   0.2s | backhop report written: C:\Users\sjs20\Desktop\FluxGroup\domain\BigDomain\state\backhop-report.json (9787 bytes, faces=32, sizes patched=0)
+preview_pair_census.py --write rc=0  65.5s | VERDICT R3681 PASS: do, ceo_face.current and current all name R3681
+preview_pair_census.py --check rc=0  58.2s | PPC-CHECK VERDICT PASS read_only=True html=108 paired=105 history_split=7 channel_receipt=6 frozen_excused=11 same_commit=5 explained=10
+deliverable_index.py --check rc=2  58.4s | VERDICT FAIL 21/23 fingerprint=56f4c8dce80820f9

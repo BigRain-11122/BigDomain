@@ -1,0 +1,20 @@
+STEP chain
+    rc=0 8.3s | VERDICT R3681 PASS: do, ceo_face.current and current all name R3681
+  moved pairs: 0 []
+STEP census
+    rc=0 63.9s | VERDICT R3681 PASS: do, ceo_face.current and current all name R3681
+  moved pairs: 2 ['preview-pair-census.html(3d530efee6b3->6306cb7c705f)', 'preview-pair-census.json(1dc23d21c339->07922d43a762)']
+STEP index
+    rc=0 65.8s | VERDICT R3681 PASS: do, ceo_face.current and current all name R3681
+  moved pairs: 1 ['index.html(cf835d8d9f1e->b04a8745742f)']
+STEP backhop
+    rc=0 0.2s | backhop report written: C:\Users\sjs20\Desktop\FluxGroup\domain\BigDomain\state\backhop-report.json (9787 bytes, faces=32, sizes patched=0)
+  moved pairs: 11 ['ceo-blockers.html(ea697da2b7d5->8c8224301878)', 'city-face-report.html(9923a7b9b79d->03f833159baa)', 'first-yuan-chain.html(75cbb3055d92->1c337686d406)', 'first-yuan.html(6f40c40d6ab3->d856d66dd1e0)', 'ledger-business-report.html(414b28f55134->dd34783e921c)', 'ledger-reconcile-face.html(b413b384c983->9a54a56c2d57)', 'live-sandbox.html(c0cbb5c6712b->c2af4889ca7e)', 'membership-benefit-report.html(b1165df45ecf->3215b1ac8c0f)', 'payment-gate-report.html(2ee055a47c86->288294d2dffc)', 'platform-live-report.html(31bf544539ce->394b1cc0731d)', 'ugc-gate-report.html(98d2328a4f92->e01a18107bb7)']
+STEP sweep
+    rc=2 83.3s | VERDICT FAIL 12/13 fingerprint=d6dac9ea4dfee23f
+  moved pairs: 2 ['face-sweep.html(fe7e98615b7f->ef096caf8185)', 'face-sweep.json(9c6e06b43b48->8a916b4930fb)']
+STEP export
+    rc=0 8.5s | VERDICT R3681 PASS: do, ceo_face.current and current all name R3681
+  moved pairs: 0 []
+FINAL census judge
+    rc=2 59.8s | PPC-CHECK VERDICT FAIL read_only=True

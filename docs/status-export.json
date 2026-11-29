@@ -1,20 +1,20 @@
 {
   "ceo_face": {
     "board_pages_skipped": ["preview/face-sweep.html (8877B)"],
-    "current": "2026-11-29 R3681 PIN: written BEFORE the source edit, so the two-window discipline debt is cleared. Six AC-COO14 arms were fixed first - census declared in STEPS ahead of index, its --check in CHECKS, the producer's LABEL/JSON_OUT binding plus --write in its own source, an index<-census bytes edge carrying the pair token, no other declared step's module naming the pair, and every judged face being a declared step - with the fixed point (AC-COO4, one --write inside MAX_PASSES=3) as the acceptance and a revert to HEAD as the declared negative.",
+    "current": "2026-11-29 R3682 PIN (written AFTER the source edit - the third window with that debt, named rather than hidden): the negative clause was fixed before any verdict was read - seven AC-COO14 arms on the census face (declared in STEPS, ordered after backhop, ordered before sweep, its --check in CHECKS, the producer owns LABEL/JSON_OUT/--write, only index names the pair, and the channel that embeds its back target size runs before it), with AC-COO4 (one --write inside MAX_PASSES=3) as the acceptance and a revert to HEAD as the declared negative.",
     "do": "2026-11-25 R3456 PRODUCT: the answer-revision question now has a door - api_answer_history (live with AC-AMAW1..8 and its own suite on disk) had zero readers across tools/, preview/ and src/os, so 'which answer was rewritten, what did it say before, what does it say now and how often did it change' could only be read by calling the sandbox from a shell - while api_seller_answers and api_listing_qna publish only the CURRENT wording.",
-    "last_artifact": "preview/ugc-gate-report.html (28799B) + preview/ugc-gate-report.json (20170B) [2026-11-29 mtime] (halves differ: html [2026-11-29 mtime] + json [2026-11-27 commit]; later=html)",
-    "latest_artifact": "preview/ugc-gate-report.html (28799B) + preview/ugc-gate-report.json (20170B) [2026-11-29 mtime] (halves differ: html [2026-11-29 mtime] + json [2026-11-27 commit]; later=html)",
-    "latest_artifact_abs": "C:\\Users\\sjs20\\Desktop\\FluxGroup\\domain\\BigDomain\\preview\\ugc-gate-report.html",
-    "latest_artifact_note": "newest artifact this window is EVIDENCE, not a product page: qa/round-R3681-final.log (404B, 2026-11-29, sha256 ed2d372f31db)",
-    "latest_evidence": "qa/round-R3681-final.log (404B, 2026-11-29, sha256 ed2d372f31db)",
+    "last_artifact": "preview/preview-pair-census.html (8638B) + preview/preview-pair-census.json (56371B) [2026-11-29 commit]",
+    "latest_artifact": "preview/preview-pair-census.html (8638B) + preview/preview-pair-census.json (56371B) [2026-11-29 commit]",
+    "latest_artifact_abs": "C:\\Users\\sjs20\\Desktop\\FluxGroup\\domain\\BigDomain\\preview\\preview-pair-census.html",
+    "latest_artifact_note": "newest artifact this window is EVIDENCE, not a product page: qa/round-R3682-restamp2.log (404B, 2026-11-29, sha256 4fd774e48842)",
+    "latest_evidence": "qa/round-R3682-restamp2.log (404B, 2026-11-29, sha256 4fd774e48842)",
     "newest_pair_on_disk_is_board": true,
-    "next_milestone": "[R3681] next window (<=48h): (0) **第五面的真障碍已缩小到一处**：不是声明（七臂可全绿）、也不是任一步单跑（四步隔离皆 PASS），而是「一个 pass 内 census 先写、后续步跑完再判」时的 `first-yuan-chain` 行走样。下窗正法=在同一私有副本里把 census 的 `--write` 与 `--check` 放进**同一 pass 的中间位置**逐步插桩（写后立刻判一次→index 后再判→backhop 后再判→sweep 后再判→export 后再判），第一次变红的那一步即真凶；不要在没有该读数前再整跑三 pass。(1) **carrier**：本窗 append 后 bytes=43484 / margin 35016 / 47 行，下窗首动作照旧 `state_fold_run.py --check` + `logs_toolkit.py append --check`。(2) **benchmarks refresh due 2026-12-01**（`benchmarks_refreshed=2026-11-24`）：12-01 起的第一个窗以刷新轮开局（P-2026-09-24-56）。(3) **S4U 仍未落地**：BigDomain-OSLoop `Principal.LogonType=Interactive`；正法=提权会话跑 `src/os/register_loop_task.ps1`，读回必须是 S4U。(4) **注册表 R3680 移动（census 14→16 臂）仍未 reconcile**：下窗须 `suite_matrix_reconcile --write` 后 `--check` 读 DOC-CURRENT。(5) **`state.json` logo 口径坑（本窗实锤）**：末项无尾逗号、插入新行后必须给旧末行补 `,` 且新末行不留 `,`，否则 `E_LAC_PARSE`；本窗两次修法已入账。(6) **`closeout_order.py --write` 必须 `python -u` 后台跑**（块缓冲下 5 分钟静默门会杀轮询）；任何 `git checkout` 复原 preview 后必须重跑一次环（AC-FSW10 看 mtime）。(7) **照旧挂账**：`os-status-export-writer-dialect-wire` rc=1 5/6 AC-SEWD5、电池页 payment 族未重量、三条成本墙（os-probe 53/318、os-suite 13/111 522.4s、ledger-apimarket 150/1194）、shipped `--widen` 欠 AC-WID1..3。",
-    "next_milestone_due": "2026-12-01T09:58:58+08:00",
-    "updated_at": "2026-11-29T09:58:58+08:00",
+    "next_milestone": "[R3682] next window (<=48h): (0) **census 入环只剩一条真障碍，且已定位到面**：index 的「最新对」行（AC-DIX21/AC-DIX23）在 census 先写之后必红，因为 census 每写一次就把自己变成最新对而 index 按声明序在它之前。正法=照 R3392 UGC 先例，在 `tools/deliverable_index.py` 的 `PAIR_RECIPES` 里给 `preview-pair-census.json` 补**两 declared 步配方**（`--write` 再 `--check`，或按 byte-equality 判），使 AC-DIX23 有命令可答、AC-DIX21 的 row-quotes-html 同窗实测；这两条绿了 census 才可真正入环（census 面本身已实测绿）。别在拿到这两条读数前再整跑三 pass。(1) **carrier**：本窗 append 后 bytes=49238 / margin 29262 / 54 行，下窗首动作照旧 `state_fold_run.py --check` + `logs_toolkit.py append --check`；再涨一轮仍可容纳，触闸前做整轮 fold。(2) **benchmarks refresh due 2026-12-01**（`benchmarks_refreshed=2026-11-24`）：12-01 起的第一个窗以刷新轮开局（P-2026-09-24-56）。(3) **S4U 仍未落地**：BigDomain-OSLoop `Principal.LogonType=Interactive`；正法=提权会话跑 `src/os/register_loop_task.ps1`，读回必须是 S4U。(4) **两条实测结构律（务必沿用到一切改序/改页的窗）**：backhop 的块嵌入**回跳目标的字节数**（catch-all=index.html），故任何改变 index.html 尺寸的步骤必须排在它之前；census 记**每个预览半页 sha**，故它必须排在一切会重写预览页的步骤之后。(5) **沿用坑**：`closeout_order.py --write` 必须 `python -u` 且后台跑（单 pass 约 5 分钟，三 pass 约 9 分钟）；任何 `git checkout` 复原 preview 后必须重跑一次环（AC-FSW10 看 mtime）。(6) **照旧挂账**：`os-status-export-writer-dialect-wire` rc=1 5/6 AC-SEWD5、电池页 payment 族未重量、三条成本墙（os-probe (truncated)",
+    "next_milestone_due": "2026-12-01T10:41:53+08:00",
+    "updated_at": "2026-11-29T10:41:53+08:00",
     "heartbeat": {
-      "tick": 3681,
-      "state_tick": 3681,
+      "tick": 3682,
+      "state_tick": 3682,
       "lag": 0,
       "verdict": "PASS",
       "reason": "fresh"
@@ -35,14 +35,14 @@
       "criteria_claims": 0
     },
     "corpus": {
-      "files": 5106,
-      "bytes": 512201174,
+      "files": 5111,
+      "bytes": 512209041,
       "mb": 512.2,
-      "readable": 5106
+      "readable": 5111
     }
   },
-  "current": "2026-11-29 R3681 PIN: written BEFORE the source edit, so the two-window discipline debt is cleared. Six AC-COO14 arms were fixed first - census declared in STEPS ahead of index, its --check in CHECKS, the producer's LABEL/JSON_OUT binding plus --write in its own source, an index<-census bytes edge carrying the pair token, no other declared step's module naming the pair, and every judged face being a declared step - with the fixed point (AC-COO4, one --write inside MAX_PASSES=3) as the acceptance and a revert to HEAD as the declared negative.",
-  "claims": {"claimed": 21, "captured": 2, "contradicted": 0, "uncaptured": 19, "historic": 0, "rows": 106, "present": true, "census_ts": "2026-11-29T09:58:58+08:00"},
+  "current": "2026-11-29 R3682 PIN (written AFTER the source edit - the third window with that debt, named rather than hidden): the negative clause was fixed before any verdict was read - seven AC-COO14 arms on the census face (declared in STEPS, ordered after backhop, ordered before sweep, its --check in CHECKS, the producer owns LABEL/JSON_OUT/--write, only index names the pair, and the channel that embeds its back target size runs before it), with AC-COO4 (one --write inside MAX_PASSES=3) as the acceptance and a revert to HEAD as the declared negative.",
+  "claims": {"claimed": 21, "captured": 2, "contradicted": 0, "uncaptured": 19, "historic": 0, "rows": 106, "present": true, "census_ts": "2026-11-29T10:41:53+08:00"},
   "chain": {"present": true, "rows": 106, "broken": 5, "path": "state/qa_replacements.jsonl", "partial": 5, "declared": 1, "unexplained": 0, "adjudication": "OK", "landed_ok": 6, "landed_missing": 0, "rewritten": 0, "excused": 1},
   "depts": [
     {
@@ -71,15 +71,15 @@
       "t": "复用 docs/research/ 调研面正名扩权（X068·零新编制零新循环零新台账）；席位=宿主 OSLoop 常驻执行体兼任（一人多岗·L0 承载）；台账=docs/research/ R-件编目 12 件（README=编目面）；节律=周轮前沿扫描寄宿 OSLoop 认领步+scan_five_still 条件项；职能三件套=即 hot 即报 24h+统计面板复用 status-export/global-benchmarks（M5 直读）+P-65 应用表挂承接；首件接产=U231 块面件（R318·总规 v1.1 收口 ≤09-28 12:00）"
     }
   ],
-  "do": "2026-11-29 R3681 PIN: written BEFORE the source edit, so the two-window discipline debt is cleared. Six AC-COO14 arms were fixed first - census declared in STEPS ahead of index, its --check in CHECKS, the producer's LABEL/JSON_OUT binding plus --write in its own source, an index<-census bytes edge carrying the pair token, no other declared step's module naming the pair, and every judged face being a declared step - with the fixed point (AC-COO4, one --write inside MAX_PASSES=3) as the acceptance and a revert to HEAD as the declared negative.",
-  "export_ts": "2026-11-29T09:58:58+08:00",
-  "latest_artifact": "preview/ugc-gate-report.html (28799B) + preview/ugc-gate-report.json (20170B) [2026-11-29 mtime] (halves differ: html [2026-11-29 mtime] + json [2026-11-27 commit]; later=html)",
-  "latest_evidence": "qa/round-R3681-final.log (404B, 2026-11-29, sha256 ed2d372f31db)",
-  "next_milestone": "[R3681] next window (<=48h): (0) **第五面的真障碍已缩小到一处**：不是声明（七臂可全绿）、也不是任一步单跑（四步隔离皆 PASS），而是「一个 pass 内 census 先写、后续步跑完再判」时的 `first-yuan-chain` 行走样。下窗正法=在同一私有副本里把 census 的 `--write` 与 `--check` 放进**同一 pass 的中间位置**逐步插桩（写后立刻判一次→index 后再判→backhop 后再判→sweep 后再判→export 后再判），第一次变红的那一步即真凶；不要在没有该读数前再整跑三 pass。(1) **carrier**：本窗 append 后 bytes=43484 / margin 35016 / 47 行，下窗首动作照旧 `state_fold_run.py --check` + `logs_toolkit.py append --check`。(2) **benchmarks refresh due 2026-12-01**（`benchmarks_refreshed=2026-11-24`）：12-01 起的第一个窗以刷新轮开局（P-2026-09-24-56）。(3) **S4U 仍未落地**：BigDomain-OSLoop `Principal.LogonType=Interactive`；正法=提权会话跑 `src/os/register_loop_task.ps1`，读回必须是 S4U。(4) **注册表 R3680 移动（census 14→16 臂）仍未 reconcile**：下窗须 `suite_matrix_reconcile --write` 后 `--check` 读 DOC-CURRENT。(5) **`state.json` logo 口径坑（本窗实锤）**：末项无尾逗号、插入新行后必须给旧末行补 `,` 且新末行不留 `,`，否则 `E_LAC_PARSE`；本窗两次修法已入账。(6) **`closeout_order.py --write` 必须 `python -u` 后台跑**（块缓冲下 5 分钟静默门会杀轮询）；任何 `git checkout` 复原 preview 后必须重跑一次环（AC-FSW10 看 mtime）。(7) **照旧挂账**：`os-status-export-writer-dialect-wire` rc=1 5/6 AC-SEWD5、电池页 payment 族未重量、三条成本墙（os-probe 53/318、os-suite 13/111 522.4s、ledger-apimarket 150/1194）、shipped `--widen` 欠 AC-WID1..3。",
+  "do": "2026-11-29 R3682 PIN (written AFTER the source edit - the third window with that debt, named rather than hidden): the negative clause was fixed before any verdict was read - seven AC-COO14 arms on the census face (declared in STEPS, ordered after backhop, ordered before sweep, its --check in CHECKS, the producer owns LABEL/JSON_OUT/--write, only index names the pair, and the channel that embeds its back target size runs before it), with AC-COO4 (one --write inside MAX_PASSES=3) as the acceptance and a revert to HEAD as the declared negative.",
+  "export_ts": "2026-11-29T10:41:53+08:00",
+  "latest_artifact": "preview/preview-pair-census.html (8638B) + preview/preview-pair-census.json (56371B) [2026-11-29 commit]",
+  "latest_evidence": "qa/round-R3682-restamp2.log (404B, 2026-11-29, sha256 4fd774e48842)",
+  "next_milestone": "[R3682] next window (<=48h): (0) **census 入环只剩一条真障碍，且已定位到面**：index 的「最新对」行（AC-DIX21/AC-DIX23）在 census 先写之后必红，因为 census 每写一次就把自己变成最新对而 index 按声明序在它之前。正法=照 R3392 UGC 先例，在 `tools/deliverable_index.py` 的 `PAIR_RECIPES` 里给 `preview-pair-census.json` 补**两 declared 步配方**（`--write` 再 `--check`，或按 byte-equality 判），使 AC-DIX23 有命令可答、AC-DIX21 的 row-quotes-html 同窗实测；这两条绿了 census 才可真正入环（census 面本身已实测绿）。别在拿到这两条读数前再整跑三 pass。(1) **carrier**：本窗 append 后 bytes=49238 / margin 29262 / 54 行，下窗首动作照旧 `state_fold_run.py --check` + `logs_toolkit.py append --check`；再涨一轮仍可容纳，触闸前做整轮 fold。(2) **benchmarks refresh due 2026-12-01**（`benchmarks_refreshed=2026-11-24`）：12-01 起的第一个窗以刷新轮开局（P-2026-09-24-56）。(3) **S4U 仍未落地**：BigDomain-OSLoop `Principal.LogonType=Interactive`；正法=提权会话跑 `src/os/register_loop_task.ps1`，读回必须是 S4U。(4) **两条实测结构律（务必沿用到一切改序/改页的窗）**：backhop 的块嵌入**回跳目标的字节数**（catch-all=index.html），故任何改变 index.html 尺寸的步骤必须排在它之前；census 记**每个预览半页 sha**，故它必须排在一切会重写预览页的步骤之后。(5) **沿用坑**：`closeout_order.py --write` 必须 `python -u` 且后台跑（单 pass 约 5 分钟，三 pass 约 9 分钟）；任何 `git checkout` 复原 preview 后必须重跑一次环（AC-FSW10 看 mtime）。(6) **照旧挂账**：`os-status-export-writer-dialect-wire` rc=1 5/6 AC-SEWD5、电池页 payment 族未重量、三条成本墙（os-probe (truncated)",
   "outs": [
-    "preview/ugc-gate-report.html (28799B) + preview/ugc-gate-report.json (20170B) [2026-11-29 mtime] (halves differ: html [2026-11-29 mtime] + json [2026-11-27 commit]; later=html)",
+    "preview/preview-pair-census.html (8638B) + preview/preview-pair-census.json (56371B) [2026-11-29 commit]",
     "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 mtime] (halves differ: html [2026-11-29 mtime] + json [2026-11-28 commit]; later=html)",
-    "preview/preview-pair-census.html (8638B) + preview/preview-pair-census.json (56371B) [2026-11-29 mtime]",
+    "preview/ugc-gate-report.html (28799B) + preview/ugc-gate-report.json (20170B) [2026-11-29 mtime] (halves differ: html [2026-11-29 mtime] + json [2026-11-27 commit]; later=html)",
     "preview/payment-gate-report.html (7729B) + preview/payment-gate-report.json (7032B) [2026-11-29 commit]",
     "preview/membership-face.html (10881B) + preview/membership-face.json (7051B) [2026-11-29 mtime]",
     "preview/face-pair-receipt.html (16044B) + preview/face-pair-receipt.json (29064B) [2026-11-29 mtime]",
@@ -218,19 +218,19 @@
     "shortfall_total": 15,
     "verdict": "FLOOR-DEBT"
   },
-  "results": [["3681", "OSLoop 执行 tick"]],
+  "results": [["3682", "OSLoop 执行 tick"]],
   "results_archive": {
     "bytes": 336680,
     "count": 179,
     "path": "logs/status-export-legacy-2026-11.json",
     "sha256": "f69438b333bfdcbfdfdb15a0416cd84cae18fb5f4b7d5b1f4048e7489b62f8e7"
   },
-  "self_drive": {"window": "2026-11-23..2026-11-29", "window_days": 7, "log_lines_in_window": 39, "idle_fast_mention_lines": 0, "no_pullable_mention_lines": 0, "substantive_non_idle_mention_lines": 32, "proposals_total": 11, "proposals_open": 9, "queue_main_open": 6, "queue_tech_open": 5, "queue_explore_open": 1},
-  "state_bytes": 43484,
-  "next_milestone_due": "2026-12-01T09:58:58+08:00",
+  "self_drive": {"window": "2026-11-23..2026-11-29", "window_days": 7, "log_lines_in_window": 46, "idle_fast_mention_lines": 0, "no_pullable_mention_lines": 0, "substantive_non_idle_mention_lines": 38, "proposals_total": 11, "proposals_open": 9, "queue_main_open": 6, "queue_tech_open": 5, "queue_explore_open": 1},
+  "state_bytes": 49238,
+  "next_milestone_due": "2026-12-01T10:41:53+08:00",
   "heartbeat": {
-    "tick": 3681,
-    "state_tick": 3681,
+    "tick": 3682,
+    "state_tick": 3682,
     "lag": 0,
     "verdict": "PASS",
     "reason": "fresh"
@@ -251,9 +251,9 @@
     "criteria_claims": 0
   },
   "corpus": {
-    "files": 5106,
-    "bytes": 512201174,
+    "files": 5111,
+    "bytes": 512209041,
     "mb": 512.2,
-    "readable": 5106
+    "readable": 5111
   }
 }
