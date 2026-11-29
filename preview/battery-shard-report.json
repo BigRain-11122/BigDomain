@@ -10959,26 +10959,1076 @@
           "suite": "PASS 8/8"
         }
       ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 2.2,
+      "executed": 4,
+      "green": 4,
+      "guards": "价格分位、改价、价梯、价波动四条看板",
+      "key": "价格四看面",
+      "match": "ledger-apimarket-price",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7568,
+      "registry_suites": 849,
+      "selected": 4,
+      "selected_criteria": 32,
+      "suites": [
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 0.3,
+          "fail": 0,
+          "label": "ledger-apimarket-pricerev",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        },
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 0.6,
+          "fail": 0,
+          "label": "ledger-apimarket-pricevolatility",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        },
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 0.4,
+          "fail": 0,
+          "label": "ledger-apimarket-pricesteps",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        },
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 0.9,
+          "fail": 0,
+          "label": "ledger-apimarket-pricepercentiles",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 2.1,
+      "executed": 4,
+      "green": 4,
+      "guards": "评分聚合、评分月、评分回复时延、评分修订",
+      "key": "评分四看面",
+      "match": "ledger-apimarket-rating",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7568,
+      "registry_suites": 849,
+      "selected": 4,
+      "selected_criteria": 32,
+      "suites": [
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 0.9,
+          "fail": 0,
+          "label": "ledger-apimarket-ratingagg",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        },
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 0.6,
+          "fail": 0,
+          "label": "ledger-apimarket-ratingmonths",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        },
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 0.4,
+          "fail": 0,
+          "label": "ledger-apimarket-ratingreplylatency",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        },
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 0.3,
+          "fail": 0,
+          "label": "ledger-apimarket-ratingrev",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 1.1,
+      "executed": 3,
+      "green": 3,
+      "guards": "信息流开发、挂牌、月三条看板",
+      "key": "信息流三月面",
+      "match": "ledger-apimarket-feed",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7568,
+      "registry_suites": 849,
+      "selected": 3,
+      "selected_criteria": 24,
+      "suites": [
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 0.4,
+          "fail": 0,
+          "label": "ledger-apimarket-feedmonths",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        },
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 0.3,
+          "fail": 0,
+          "label": "ledger-apimarket-feedlisting",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        },
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 0.4,
+          "fail": 0,
+          "label": "ledger-apimarket-feeddev",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 1.2,
+      "executed": 3,
+      "green": 3,
+      "guards": "挂牌需求、位置、速度三条看板",
+      "key": "挂牌三看面",
+      "match": "ledger-apimarket-listing",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7568,
+      "registry_suites": 849,
+      "selected": 3,
+      "selected_criteria": 24,
+      "suites": [
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 0.3,
+          "fail": 0,
+          "label": "ledger-apimarket-listingposition",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        },
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 0.5,
+          "fail": 0,
+          "label": "ledger-apimarket-listingvelocity",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        },
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 0.4,
+          "fail": 0,
+          "label": "ledger-apimarket-listingdemand",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 0.7,
+      "executed": 2,
+      "green": 2,
+      "guards": "供给方身份与供给方修订",
+      "key": "供给方两面",
+      "match": "ledger-apimarket-provider",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7568,
+      "registry_suites": 849,
+      "selected": 2,
+      "selected_criteria": 16,
+      "suites": [
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 0.3,
+          "fail": 0,
+          "label": "ledger-apimarket-providerrev",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        },
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 0.4,
+          "fail": 0,
+          "label": "ledger-apimarket-provideridentity",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 1.6,
+      "executed": 2,
+      "green": 2,
+      "guards": "重挂与重挂缺口",
+      "key": "重挂两面",
+      "match": "ledger-apimarket-relist",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7568,
+      "registry_suites": 849,
+      "selected": 2,
+      "selected_criteria": 16,
+      "suites": [
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 1.1,
+          "fail": 0,
+          "label": "ledger-apimarket-relist",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        },
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 0.5,
+          "fail": 0,
+          "label": "ledger-apimarket-relistgap",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 8.9,
+      "executed": 1,
+      "green": 1,
+      "guards": "开发发布活性",
+      "key": "发布活性面",
+      "match": "ledger-apimarket-activity",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7568,
+      "registry_suites": 849,
+      "selected": 1,
+      "selected_criteria": 8,
+      "suites": [
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 8.9,
+          "fail": 0,
+          "label": "ledger-apimarket-activity",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 0.3,
+      "executed": 1,
+      "green": 1,
+      "guards": "卖家答复修订轨迹",
+      "key": "答复修订轨迹面",
+      "match": "ledger-apimarket-answerrev",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7568,
+      "registry_suites": 849,
+      "selected": 1,
+      "selected_criteria": 8,
+      "suites": [
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 0.3,
+          "fail": 0,
+          "label": "ledger-apimarket-answerrev",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 1.1,
+      "executed": 1,
+      "green": 1,
+      "guards": "挂牌关注度",
+      "key": "关注度面",
+      "match": "ledger-apimarket-attention",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7568,
+      "registry_suites": 849,
+      "selected": 1,
+      "selected_criteria": 9,
+      "suites": [
+        {
+          "crit": 9,
+          "detail": "yes",
+          "elapsed_s": 1.1,
+          "fail": 0,
+          "label": "ledger-apimarket-attention",
+          "pass": 9,
+          "rc": 0,
+          "suite": "PASS 9/9"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 0.4,
+      "executed": 1,
+      "green": 1,
+      "guards": "积压按月分布",
+      "key": "积压月面",
+      "match": "ledger-apimarket-backlogmonths",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7568,
+      "registry_suites": 849,
+      "selected": 1,
+      "selected_criteria": 8,
+      "suites": [
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 0.4,
+          "fail": 0,
+          "label": "ledger-apimarket-backlogmonths",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 0.5,
+      "executed": 1,
+      "green": 1,
+      "guards": "卖家集中度",
+      "key": "集中度面",
+      "match": "ledger-apimarket-concentration",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7568,
+      "registry_suites": 849,
+      "selected": 1,
+      "selected_criteria": 8,
+      "suites": [
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 0.5,
+          "fail": 0,
+          "label": "ledger-apimarket-concentration",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 0.4,
+      "executed": 1,
+      "green": 1,
+      "guards": "下架行为",
+      "key": "下架面",
+      "match": "ledger-apimarket-delist",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7568,
+      "registry_suites": 849,
+      "selected": 1,
+      "selected_criteria": 8,
+      "suites": [
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 0.4,
+          "fail": 0,
+          "label": "ledger-apimarket-delist",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 0.4,
+      "executed": 1,
+      "green": 1,
+      "guards": "开发者档案",
+      "key": "开发档案面",
+      "match": "ledger-apimarket-devprofile",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7568,
+      "registry_suites": 849,
+      "selected": 1,
+      "selected_criteria": 8,
+      "suites": [
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 0.4,
+          "fail": 0,
+          "label": "ledger-apimarket-devprofile",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 0.4,
+      "executed": 1,
+      "green": 1,
+      "guards": "开发成交持久化",
+      "key": "开发成交持久面",
+      "match": "ledger-apimarket-devsalespersist",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7568,
+      "registry_suites": 849,
+      "selected": 1,
+      "selected_criteria": 7,
+      "suites": [
+        {
+          "crit": 7,
+          "detail": "yes",
+          "elapsed_s": 0.4,
+          "fail": 0,
+          "label": "ledger-apimarket-devsalespersist",
+          "pass": 7,
+          "rc": 0,
+          "suite": "PASS 7/7"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 0.4,
+      "executed": 1,
+      "green": 1,
+      "guards": "折扣按月分布",
+      "key": "折扣月面",
+      "match": "ledger-apimarket-discountmonths",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7568,
+      "registry_suites": 849,
+      "selected": 1,
+      "selected_criteria": 8,
+      "suites": [
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 0.4,
+          "fail": 0,
+          "label": "ledger-apimarket-discountmonths",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 0.5,
+      "executed": 1,
+      "green": 1,
+      "guards": "成交时段热力",
+      "key": "时段热力面",
+      "match": "ledger-apimarket-hourheatmap",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7568,
+      "registry_suites": 849,
+      "selected": 1,
+      "selected_criteria": 8,
+      "suites": [
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 0.5,
+          "fail": 0,
+          "label": "ledger-apimarket-hourheatmap",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 0.3,
+      "executed": 1,
+      "green": 1,
+      "guards": "挂牌元数据",
+      "key": "元数据面",
+      "match": "ledger-apimarket-metadata",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7568,
+      "registry_suites": 849,
+      "selected": 1,
+      "selected_criteria": 8,
+      "suites": [
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 0.3,
+          "fail": 0,
+          "label": "ledger-apimarket-metadata",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 1.0,
+      "executed": 1,
+      "green": 1,
+      "guards": "市场持久化",
+      "key": "持久化面",
+      "match": "ledger-apimarket-persist",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7568,
+      "registry_suites": 849,
+      "selected": 1,
+      "selected_criteria": 7,
+      "suites": [
+        {
+          "crit": 7,
+          "detail": "yes",
+          "elapsed_s": 1.0,
+          "fail": 0,
+          "label": "ledger-apimarket-persist",
+          "pass": 7,
+          "rc": 0,
+          "suite": "PASS 7/7"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 0.3,
+      "executed": 1,
+      "green": 1,
+      "guards": "买家购买卷宗",
+      "key": "购买卷宗面",
+      "match": "ledger-apimarket-purchasedossier",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7568,
+      "registry_suites": 849,
+      "selected": 1,
+      "selected_criteria": 8,
+      "suites": [
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 0.3,
+          "fail": 0,
+          "label": "ledger-apimarket-purchasedossier",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 0.4,
+      "executed": 1,
+      "green": 1,
+      "guards": "市场问答",
+      "key": "问答面",
+      "match": "ledger-apimarket-qna",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7568,
+      "registry_suites": 849,
+      "selected": 1,
+      "selected_criteria": 8,
+      "suites": [
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 0.4,
+          "fail": 0,
+          "label": "ledger-apimarket-qna",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 0.4,
+      "executed": 1,
+      "green": 1,
+      "guards": "提问按月分布",
+      "key": "提问月面",
+      "match": "ledger-apimarket-questionmonths",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7568,
+      "registry_suites": 849,
+      "selected": 1,
+      "selected_criteria": 8,
+      "suites": [
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 0.4,
+          "fail": 0,
+          "label": "ledger-apimarket-questionmonths",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 0.4,
+      "executed": 1,
+      "green": 1,
+      "guards": "评分答复",
+      "key": "评分答复面",
+      "match": "ledger-apimarket-ratreply",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7568,
+      "registry_suites": 849,
+      "selected": 1,
+      "selected_criteria": 8,
+      "suites": [
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 0.4,
+          "fail": 0,
+          "label": "ledger-apimarket-ratreply",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 1.0,
+      "executed": 1,
+      "green": 1,
+      "guards": "复购行为",
+      "key": "复购面",
+      "match": "ledger-apimarket-repeatpurchase",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7568,
+      "registry_suites": 849,
+      "selected": 1,
+      "selected_criteria": 8,
+      "suites": [
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 1.0,
+          "fail": 0,
+          "label": "ledger-apimarket-repeatpurchase",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 0.3,
+      "executed": 1,
+      "green": 1,
+      "guards": "回复修订",
+      "key": "回复修订面",
+      "match": "ledger-apimarket-replyrev",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7568,
+      "registry_suites": 849,
+      "selected": 1,
+      "selected_criteria": 8,
+      "suites": [
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 0.3,
+          "fail": 0,
+          "label": "ledger-apimarket-replyrev",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 0.5,
+      "executed": 1,
+      "green": 1,
+      "guards": "补货行为",
+      "key": "补货面",
+      "match": "ledger-apimarket-restock",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7568,
+      "registry_suites": 849,
+      "selected": 1,
+      "selected_criteria": 8,
+      "suites": [
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 0.5,
+          "fail": 0,
+          "label": "ledger-apimarket-restock",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 0.3,
+      "executed": 1,
+      "green": 1,
+      "guards": "营收按月分布",
+      "key": "营收月面",
+      "match": "ledger-apimarket-revenuemonths",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7568,
+      "registry_suites": 849,
+      "selected": 1,
+      "selected_criteria": 8,
+      "suites": [
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 0.3,
+          "fail": 0,
+          "label": "ledger-apimarket-revenuemonths",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 1.6,
+      "executed": 1,
+      "green": 1,
+      "guards": "评价周期",
+      "key": "评价周期面",
+      "match": "ledger-apimarket-reviewcycle",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7568,
+      "registry_suites": 849,
+      "selected": 1,
+      "selected_criteria": 8,
+      "suites": [
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 1.6,
+          "fail": 0,
+          "label": "ledger-apimarket-reviewcycle",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 0.3,
+      "executed": 1,
+      "green": 1,
+      "guards": "结算 CSV 导出",
+      "key": "结算导出面",
+      "match": "ledger-apimarket-settlementcsv",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7568,
+      "registry_suites": 849,
+      "selected": 1,
+      "selected_criteria": 8,
+      "suites": [
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 0.3,
+          "fail": 0,
+          "label": "ledger-apimarket-settlementcsv",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 0.6,
+      "executed": 1,
+      "green": 1,
+      "guards": "相似挂牌匹配",
+      "key": "相似挂牌匹配面",
+      "match": "ledger-apimarket-similar",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7568,
+      "registry_suites": 849,
+      "selected": 1,
+      "selected_criteria": 8,
+      "suites": [
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 0.6,
+          "fail": 0,
+          "label": "ledger-apimarket-similar",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 0.6,
+      "executed": 1,
+      "green": 1,
+      "guards": "开发供给",
+      "key": "供给面",
+      "match": "ledger-apimarket-supply",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7568,
+      "registry_suites": 849,
+      "selected": 1,
+      "selected_criteria": 8,
+      "suites": [
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 0.6,
+          "fail": 0,
+          "label": "ledger-apimarket-supply",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 1.2,
+      "executed": 1,
+      "green": 1,
+      "guards": "客单价分布",
+      "key": "客单面",
+      "match": "ledger-apimarket-ticketsize",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7568,
+      "registry_suites": 849,
+      "selected": 1,
+      "selected_criteria": 8,
+      "suites": [
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 1.2,
+          "fail": 0,
+          "label": "ledger-apimarket-ticketsize",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        }
+      ]
     }
   ],
-  "generated_at": "2026-11-29T15:05:17",
-  "not_the_battery": "本页是分片，不是全量电池：它只跑下列族，未覆盖的 111 套件仍是欠账。",
+  "generated_at": "2026-11-29T15:29:24",
+  "not_the_battery": "本页是分片，不是全量电池：它只跑下列族，未覆盖的 68 套件仍是欠账。",
   "registry": {
     "criteria": 7568,
     "suites": 849
   },
-  "round": "R3690",
+  "round": "R3691",
   "totals": {
-    "cover_pct": 86.9,
+    "cover_pct": 92.0,
     "crit_mismatch": 4,
     "crit_unchecked": 0,
-    "crit_unchecked_seen": 179,
-    "families": 179,
-    "green_families": 179,
+    "crit_unchecked_seen": 210,
+    "families": 210,
+    "green_families": 210,
     "red_families": 0,
-    "selected": 738,
-    "selected_criteria": 6778,
-    "uncovered_suites": 111
+    "selected": 781,
+    "selected_criteria": 7121,
+    "uncovered_suites": 68
   },
   "verdict": "PASS"
 }

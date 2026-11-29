@@ -478,6 +478,43 @@ FAMILIES = (
     ("ledger-apimarket-report", "\u62a5\u8868\u5de5\u4f5c\u53f0\u9762", "\u62a5\u8868\u3001\u5de5\u4f5c\u53f0\u3001\u53f0\u8d26\u4e0e\u6162\u7b54"),
     ("ledger-apimarket-category", "\u7c7b\u76ee\u6708\u62a5\u9762", "\u7c7b\u76ee\u9700\u6c42\u3001\u4ef7\u683c\u3001\u4f9b\u7ed9\u4e0e\u5173\u6ce8\u6708\u805a\u5408"),
     ("ledger-apimarket-market", "\u5e02\u573a\u6708\u62a5\u9762", "\u5e02\u573a\u7edf\u8ba1\u3001\u65e5\u62a5\u3001\u4f9b\u7ed9\u4e0e\u8f6c\u5316\u6708\u805a\u5408"),
+    # R3691: the rest of the apimarket wall, cut by the faces its boards
+    # already name - six grouped prefixes (price, rating, feed, listing,
+    # provider, relist) plus 25 single-board families. All 31 legs were graded
+    # green standalone BEFORE their rows existed (qa/round-R3691-plan.log,
+    # 43 suites / 343 criteria in ~27s). The bare ledger-apimarket suite
+    # (7 criteria) stays out: it is a prefix of every row here.
+    ("ledger-apimarket-price", "\u4ef7\u683c\u56db\u770b\u9762", "\u4ef7\u683c\u5206\u4f4d\u3001\u6539\u4ef7\u3001\u4ef7\u68af\u3001\u4ef7\u6ce2\u52a8\u56db\u6761\u770b\u677f"),
+    ("ledger-apimarket-rating", "\u8bc4\u5206\u56db\u770b\u9762", "\u8bc4\u5206\u805a\u5408\u3001\u8bc4\u5206\u6708\u3001\u8bc4\u5206\u56de\u590d\u65f6\u5ef6\u3001\u8bc4\u5206\u4fee\u8ba2"),
+    ("ledger-apimarket-feed", "\u4fe1\u606f\u6d41\u4e09\u6708\u9762", "\u4fe1\u606f\u6d41\u5f00\u53d1\u3001\u6302\u724c\u3001\u6708\u4e09\u6761\u770b\u677f"),
+    ("ledger-apimarket-listing", "\u6302\u724c\u4e09\u770b\u9762", "\u6302\u724c\u9700\u6c42\u3001\u4f4d\u7f6e\u3001\u901f\u5ea6\u4e09\u6761\u770b\u677f"),
+    ("ledger-apimarket-provider", "\u4f9b\u7ed9\u65b9\u4e24\u9762", "\u4f9b\u7ed9\u65b9\u8eab\u4efd\u4e0e\u4f9b\u7ed9\u65b9\u4fee\u8ba2"),
+    ("ledger-apimarket-relist", "\u91cd\u6302\u4e24\u9762", "\u91cd\u6302\u4e0e\u91cd\u6302\u7f3a\u53e3"),
+    ("ledger-apimarket-activity", "\u53d1\u5e03\u6d3b\u6027\u9762", "\u5f00\u53d1\u53d1\u5e03\u6d3b\u6027"),
+    ("ledger-apimarket-answerrev", "\u7b54\u590d\u4fee\u8ba2\u8f68\u8ff9\u9762", "\u5356\u5bb6\u7b54\u590d\u4fee\u8ba2\u8f68\u8ff9"),
+    ("ledger-apimarket-attention", "\u5173\u6ce8\u5ea6\u9762", "\u6302\u724c\u5173\u6ce8\u5ea6"),
+    ("ledger-apimarket-backlogmonths", "\u79ef\u538b\u6708\u9762", "\u79ef\u538b\u6309\u6708\u5206\u5e03"),
+    ("ledger-apimarket-concentration", "\u96c6\u4e2d\u5ea6\u9762", "\u5356\u5bb6\u96c6\u4e2d\u5ea6"),
+    ("ledger-apimarket-delist", "\u4e0b\u67b6\u9762", "\u4e0b\u67b6\u884c\u4e3a"),
+    ("ledger-apimarket-devprofile", "\u5f00\u53d1\u6863\u6848\u9762", "\u5f00\u53d1\u8005\u6863\u6848"),
+    ("ledger-apimarket-devsalespersist", "\u5f00\u53d1\u6210\u4ea4\u6301\u4e45\u9762", "\u5f00\u53d1\u6210\u4ea4\u6301\u4e45\u5316"),
+    ("ledger-apimarket-discountmonths", "\u6298\u6263\u6708\u9762", "\u6298\u6263\u6309\u6708\u5206\u5e03"),
+    ("ledger-apimarket-hourheatmap", "\u65f6\u6bb5\u70ed\u529b\u9762", "\u6210\u4ea4\u65f6\u6bb5\u70ed\u529b"),
+    ("ledger-apimarket-metadata", "\u5143\u6570\u636e\u9762", "\u6302\u724c\u5143\u6570\u636e"),
+    ("ledger-apimarket-persist", "\u6301\u4e45\u5316\u9762", "\u5e02\u573a\u6301\u4e45\u5316"),
+    ("ledger-apimarket-purchasedossier", "\u8d2d\u4e70\u5377\u5b97\u9762", "\u4e70\u5bb6\u8d2d\u4e70\u5377\u5b97"),
+    ("ledger-apimarket-qna", "\u95ee\u7b54\u9762", "\u5e02\u573a\u95ee\u7b54"),
+    ("ledger-apimarket-questionmonths", "\u63d0\u95ee\u6708\u9762", "\u63d0\u95ee\u6309\u6708\u5206\u5e03"),
+    ("ledger-apimarket-ratreply", "\u8bc4\u5206\u7b54\u590d\u9762", "\u8bc4\u5206\u7b54\u590d"),
+    ("ledger-apimarket-repeatpurchase", "\u590d\u8d2d\u9762", "\u590d\u8d2d\u884c\u4e3a"),
+    ("ledger-apimarket-replyrev", "\u56de\u590d\u4fee\u8ba2\u9762", "\u56de\u590d\u4fee\u8ba2"),
+    ("ledger-apimarket-restock", "\u8865\u8d27\u9762", "\u8865\u8d27\u884c\u4e3a"),
+    ("ledger-apimarket-revenuemonths", "\u8425\u6536\u6708\u9762", "\u8425\u6536\u6309\u6708\u5206\u5e03"),
+    ("ledger-apimarket-reviewcycle", "\u8bc4\u4ef7\u5468\u671f\u9762", "\u8bc4\u4ef7\u5468\u671f"),
+    ("ledger-apimarket-settlementcsv", "\u7ed3\u7b97\u5bfc\u51fa\u9762", "\u7ed3\u7b97 CSV \u5bfc\u51fa"),
+    ("ledger-apimarket-similar", "\u76f8\u4f3c\u6302\u724c\u5339\u914d\u9762", "\u76f8\u4f3c\u6302\u724c\u5339\u914d"),
+    ("ledger-apimarket-supply", "\u4f9b\u7ed9\u9762", "\u5f00\u53d1\u4f9b\u7ed9"),
+    ("ledger-apimarket-ticketsize", "\u5ba2\u5355\u9762", "\u5ba2\u5355\u4ef7\u5206\u5e03"),
 )
 LINKS = ("index.html", "lobby-session-trace.html", "ledger-reconcile-face.html")
 

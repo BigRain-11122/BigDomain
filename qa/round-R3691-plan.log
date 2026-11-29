@@ -1,0 +1,66 @@
+uncovered before: suites=111 criteria=790
+plan ledger-apimarket-price                 key=价格四看面 selected=4 criteria=32
+plan ledger-apimarket-rating                key=评分四看面 selected=4 criteria=32
+plan ledger-apimarket-feed                  key=信息流三月面 selected=3 criteria=24
+plan ledger-apimarket-listing               key=挂牌三看面 selected=3 criteria=24
+plan ledger-apimarket-provider              key=供给方两面 selected=2 criteria=16
+plan ledger-apimarket-relist                key=重挂两面 selected=2 criteria=16
+plan ledger-apimarket-activity              key=发布活性面 selected=1 criteria=8
+plan ledger-apimarket-answerrev             key=答复修订轨迹面 selected=1 criteria=8
+plan ledger-apimarket-attention             key=关注度面 selected=1 criteria=9
+plan ledger-apimarket-backlogmonths         key=积压月面 selected=1 criteria=8
+plan ledger-apimarket-concentration         key=集中度面 selected=1 criteria=8
+plan ledger-apimarket-delist                key=下架面 selected=1 criteria=8
+plan ledger-apimarket-devprofile            key=开发档案面 selected=1 criteria=8
+plan ledger-apimarket-devsalespersist       key=开发成交持久面 selected=1 criteria=7
+plan ledger-apimarket-discountmonths        key=折扣月面 selected=1 criteria=8
+plan ledger-apimarket-hourheatmap           key=时段热力面 selected=1 criteria=8
+plan ledger-apimarket-metadata              key=元数据面 selected=1 criteria=8
+plan ledger-apimarket-persist               key=持久化面 selected=1 criteria=7
+plan ledger-apimarket-purchasedossier       key=购买卷宗面 selected=1 criteria=8
+plan ledger-apimarket-qna                   key=问答面 selected=1 criteria=8
+plan ledger-apimarket-questionmonths        key=提问月面 selected=1 criteria=8
+plan ledger-apimarket-ratreply              key=评分答复面 selected=1 criteria=8
+plan ledger-apimarket-repeatpurchase        key=复购面 selected=1 criteria=8
+plan ledger-apimarket-replyrev              key=回复修订面 selected=1 criteria=8
+plan ledger-apimarket-restock               key=补货面 selected=1 criteria=8
+plan ledger-apimarket-revenuemonths         key=营收月面 selected=1 criteria=8
+plan ledger-apimarket-reviewcycle           key=评价周期面 selected=1 criteria=8
+plan ledger-apimarket-settlementcsv         key=结算导出面 selected=1 criteria=8
+plan ledger-apimarket-similar               key=相似挂牌匹配面 selected=1 criteria=8
+plan ledger-apimarket-supply                key=供给面 selected=1 criteria=8
+plan ledger-apimarket-ticketsize            key=客单面 selected=1 criteria=8
+after plan uncovered: ['ledger', 'ledger-apimarket', 'os-suite-matrix-reconcile', 'os-suite-matrix-reconcile-walk-bound', 'os-suite-matrix-reconcile-evidence-face', 'os-suite-matrix-reconcile-table-shape', 'os-suite-matrix-reconcile-shape', 'os-suite-matrix-reconcile-fence', 'os-suite-matrix-reconcile-fence-rows', 'os-suite-matrix-reconcile-fence-table', 'os-suite-matrix-reconcile-row-shape', 'os-suite-matrix-reconcile-row-membership', 'os-suite-matrix-reconcile-second-table-separator', 'os-probe-seam-registry', 'os-probe-seam-fanout-map', 'os-probe-seam-forwarding-scope', 'os-probe-seam-lazy-scope', 'os-probe-seam-dynamic-import-scope', 'os-probe-seam-constant-binding-scope', 'os-probe-seam-local-constant-scope', 'os-probe-seam-annotated-constant-scope', 'os-probe-seam-constant-alias-scope', 'os-probe-seam-alias-expression-scope', 'os-probe-seam-for-container-name', 'os-probe-seam-subscript-container-scope', 'os-probe-seam-nested-subscript-scope', 'os-probe-seam-nested-key-binding-scope', 'os-probe-seam-name-binding-scope-awareness', 'os-probe-seam-name-binding-position-scope', 'os-probe-seam-name-binding-control-flow-scope', 'os-probe-seam-name-binding-control-flow-guard-scope', 'os-probe-seam-name-binding-control-flow-guard-exhaustive', 'os-probe-seam-name-binding-nested-exhaustive-path', 'os-probe-seam-name-binding-nested-arm-mixed-scope', 'os-probe-seam-name-binding-arm-mixed-residual-naming', 'os-probe-seam-name-binding-arm-mixed-residual-alias-chain', 'os-probe-seam-name-binding-arm-mixed-residual-alias-position', 'os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-base', 'os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-predicate', 'os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope', 'os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-from-scope', 'os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-call-target-scope', 'os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-two-level-scope', 'os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-class-base-scope', 'os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-class-source-scope', 'os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-module-alias-chain-scope', 'os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-module-alias-attribute-scope', 'os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-module-alias-attribute-alias-scope', 'os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-module-alias-attribute-alias-walrus-relative-scope', 'os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-module-alias-attribute-alias-walrus-relative-branch-scope', 'os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-module-alias-attribute-alias-walrus-relative-branch-elif-with-scope', 'os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-module-alias-attribute-alias-walrus-relative-branch-elif-with-while-match-scope', 'os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-module-alias-attribute-alias-walrus-relative-branch-elif-with-while-match-while-else-nested-scope', 'os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-module-alias-attribute-alias-walrus-relative-branch-elif-with-while-match-while-else-nested-match-ordinal-scope', 'os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-module-alias-attribute-alias-walrus-relative-branch-elif-with-while-match-while-else-nested-match-ordinal-unique-scope', 'os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-module-alias-attribute-alias-walrus-relative-branch-elif-with-while-match-while-else-nested-match-ordinal-unique-prefix-scope', 'os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-module-alias-attribute-alias-walrus-relative-branch-elif-with-while-match-while-else-nested-match-ordinal-unique-prefix-unnameable-scope', 'os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-module-alias-attribute-alias-walrus-relative-branch-elif-with-while-match-while-else-nested-match-ordinal-unique-prefix-unnameable-siblings-scope', 'os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-module-alias-attribute-alias-walrus-relative-branch-elif-with-while-match-while-else-nested-match-ordinal-unique-prefix-unnameable-siblings-escaped-scope', 'os-probe-seam-unnameable-part-joiner-escaped-scope', 'os-probe-seam-unnameable-dialect-marker-scope', 'os-probe-seam-dialect-tag-guard-scope', 'os-probe-seam-dialect-shape-guard-scope', 'os-probe-seam-dialect-canonical-guard-scope', 'os-probe-seam-dialect-escape-guard-scope', 'os-probe-seam-dialect-marker-escape-guard-scope', 'os-suite-output-audit', 'os-suite-closing-row-census']
+predicted families=210 selected=781 criteria=7121 uncovered=68 cover=92.0
+leg ledger-apimarket-price                 rc=0 parse=ok selected=4 criteria=32 green=4/4 mismatch=0 unchecked=0 1.9s OK
+leg ledger-apimarket-rating                rc=0 parse=ok selected=4 criteria=32 green=4/4 mismatch=0 unchecked=0 1.4s OK
+leg ledger-apimarket-feed                  rc=0 parse=ok selected=3 criteria=24 green=3/3 mismatch=0 unchecked=0 1.3s OK
+leg ledger-apimarket-listing               rc=0 parse=ok selected=3 criteria=24 green=3/3 mismatch=0 unchecked=0 1.2s OK
+leg ledger-apimarket-provider              rc=0 parse=ok selected=2 criteria=16 green=2/2 mismatch=0 unchecked=0 0.6s OK
+leg ledger-apimarket-relist                rc=0 parse=ok selected=2 criteria=16 green=2/2 mismatch=0 unchecked=0 1.5s OK
+leg ledger-apimarket-activity              rc=0 parse=ok selected=1 criteria=8 green=1/1 mismatch=0 unchecked=0 8.8s OK
+leg ledger-apimarket-answerrev             rc=0 parse=ok selected=1 criteria=8 green=1/1 mismatch=0 unchecked=0 0.4s OK
+leg ledger-apimarket-attention             rc=0 parse=ok selected=1 criteria=9 green=1/1 mismatch=0 unchecked=0 0.9s OK
+leg ledger-apimarket-backlogmonths         rc=0 parse=ok selected=1 criteria=8 green=1/1 mismatch=0 unchecked=0 0.4s OK
+leg ledger-apimarket-concentration         rc=0 parse=ok selected=1 criteria=8 green=1/1 mismatch=0 unchecked=0 0.9s OK
+leg ledger-apimarket-delist                rc=0 parse=ok selected=1 criteria=8 green=1/1 mismatch=0 unchecked=0 0.4s OK
+leg ledger-apimarket-devprofile            rc=0 parse=ok selected=1 criteria=8 green=1/1 mismatch=0 unchecked=0 0.4s OK
+leg ledger-apimarket-devsalespersist       rc=0 parse=ok selected=1 criteria=7 green=1/1 mismatch=0 unchecked=0 0.4s OK
+leg ledger-apimarket-discountmonths        rc=0 parse=ok selected=1 criteria=8 green=1/1 mismatch=0 unchecked=0 0.4s OK
+leg ledger-apimarket-hourheatmap           rc=0 parse=ok selected=1 criteria=8 green=1/1 mismatch=0 unchecked=0 0.6s OK
+leg ledger-apimarket-metadata              rc=0 parse=ok selected=1 criteria=8 green=1/1 mismatch=0 unchecked=0 0.3s OK
+leg ledger-apimarket-persist               rc=0 parse=ok selected=1 criteria=7 green=1/1 mismatch=0 unchecked=0 0.4s OK
+leg ledger-apimarket-purchasedossier       rc=0 parse=ok selected=1 criteria=8 green=1/1 mismatch=0 unchecked=0 0.3s OK
+leg ledger-apimarket-qna                   rc=0 parse=ok selected=1 criteria=8 green=1/1 mismatch=0 unchecked=0 0.3s OK
+leg ledger-apimarket-questionmonths        rc=0 parse=ok selected=1 criteria=8 green=1/1 mismatch=0 unchecked=0 0.9s OK
+leg ledger-apimarket-ratreply              rc=0 parse=ok selected=1 criteria=8 green=1/1 mismatch=0 unchecked=0 0.3s OK
+leg ledger-apimarket-repeatpurchase        rc=0 parse=ok selected=1 criteria=8 green=1/1 mismatch=0 unchecked=0 0.4s OK
+leg ledger-apimarket-replyrev              rc=0 parse=ok selected=1 criteria=8 green=1/1 mismatch=0 unchecked=0 0.3s OK
+leg ledger-apimarket-restock               rc=0 parse=ok selected=1 criteria=8 green=1/1 mismatch=0 unchecked=0 0.4s OK
+leg ledger-apimarket-revenuemonths         rc=0 parse=ok selected=1 criteria=8 green=1/1 mismatch=0 unchecked=0 0.3s OK
+leg ledger-apimarket-reviewcycle           rc=0 parse=ok selected=1 criteria=8 green=1/1 mismatch=0 unchecked=0 0.6s OK
+leg ledger-apimarket-settlementcsv         rc=0 parse=ok selected=1 criteria=8 green=1/1 mismatch=0 unchecked=0 0.3s OK
+leg ledger-apimarket-similar               rc=0 parse=ok selected=1 criteria=8 green=1/1 mismatch=0 unchecked=0 0.3s OK
+leg ledger-apimarket-supply                rc=0 parse=ok selected=1 criteria=8 green=1/1 mismatch=0 unchecked=0 0.6s OK
+leg ledger-apimarket-ticketsize            rc=0 parse=ok selected=1 criteria=8 green=1/1 mismatch=0 unchecked=0 1.6s OK
+PROBE PASS fails=0 

@@ -564,7 +564,7 @@ def main():
         ok('AC-EXPW22 a round carrying only the waiting line still publishes it',
            'MONITORED-WAIT' in cur6, cur6[:60])
         measured = {'GROUP', 'MONITORED-WAIT', 'DECISIONS', 'BOARD', 'BATTERY',
-                    'REGISTRY', 'FOLD', 'GORD', 'DEC', 'DEC/GORD'}
+                    'REGISTRY', 'FOLD', 'GORD', 'DEC', 'DEC/GORD', 'PIN'}
         ok('AC-EXPW22 the meta set equals the measured corpus (no guessed word '
            'can enter, and no measured word can silently leave)',
            set(mod.LL.META_LABELS) == measured,
@@ -576,6 +576,23 @@ def main():
                       '2026-11-23 R9011 %s: one thing' % lab)]
         ok('AC-EXPW22 product and evidence labels are never classified as meta',
            leaked == [], repr(leaked))
+
+        # R3691 AC-EXPW22: the pre-work declaration is a meta label too. The
+        # live face read "R3691 PIN (written BEFORE the source edit)" while
+        # every check passed, so the arm holds both edges: a PIN line above
+        # the product line loses the slot, and a round carrying only the
+        # declaration still publishes it rather than falling back a round.
+        pin_line = ('2026-11-29 R9011 PIN (written BEFORE the source edit): '
+                    'the criteria rows were declared first')
+        s11['log'] = [pin_line, prod, range_only]
+        curp = mod.derive(w11, s11, 'T11')['current']
+        ok('AC-EXPW22 a PIN declaration above the product line never becomes '
+           'current',
+           'PRODUCT+ENGINEERING' in curp and 'PIN' not in curp, curp[:60])
+        s11['log'] = [pin_line]
+        curp2 = mod.derive(w11, s11, 'T11')['current']
+        ok('AC-EXPW22 a round carrying only the declaration still publishes it',
+           'PIN' in curp2, curp2[:60])
 
         # R3312 AC-EXPW23: the set was missing the words this register writes
         # for its SCAN steps, measured over live+archive (GORD 30 headlines,

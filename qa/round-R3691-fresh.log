@@ -1,0 +1,6 @@
+VERDICT R3691 PASS: do, ceo_face.current and current all name R3691
+state_bytes=58755 export_bytes=44276 archive=logs/status-export-legacy-2026-11.json
+export_ts=2026-11-29T15:36:12+08:00
+chain rows=112 broken=5 path=state/qa_replacements.jsonl
+claims claimed=20 captured=1 uncaptured=18 contradicted=1 historic=1 rows=112 present=true
+claims age=2026-11-29T15:36:12+08:00 (pinned to export_ts by AC-SXF33)

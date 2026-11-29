@@ -164,8 +164,17 @@ ROUND_LABEL_RE = re.compile(
 #       actual work line, with no round losing its line and none falling back
 #       to an older round. The live window holds 0 such headlines today, so
 #       the published ceo_face.current does not move.
+#   (d) R3691 measured a word this register writes for its PRE-WORK step: the
+#       criterion rows the recent windows write before touching source open
+#       with PIN, and the reader preferred them over the round's own product
+#       line - the CEO face published "R3691 PIN (written BEFORE the source
+#       edit)" while every check read PASS (the same shape as the R3310 scan
+#       case, one label later). The corpus carries PIN 11 times, so the word
+#       is measured rather than guessed; like every meta label it only loses
+#       the headline slot, and a round carrying nothing else still publishes
+#       it. qa/round-R3691-face.log holds the before/after reading.
 META_LABELS = ("GROUP", "MONITORED-WAIT", "DECISIONS", "BOARD", "BATTERY",
-               "REGISTRY", "FOLD", "GORD", "DEC", "DEC/GORD")
+               "REGISTRY", "FOLD", "GORD", "DEC", "DEC/GORD", "PIN")
 ROUND_META_RE = re.compile(
     r"^(?:\d{4}-\d{2}-\d{2}\s+)?R\d{3,5}\s+(?:"
     + "|".join(META_LABELS) + r")\b")

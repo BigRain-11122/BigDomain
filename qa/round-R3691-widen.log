@@ -1,0 +1,34 @@
+WIDEN landed rows=179
+WIDEN family 价格四看面 rc=0 parse=ok selected=4 green=4 criteria=32 mismatch=0 unchecked=0 2.2s
+WIDEN family 评分四看面 rc=0 parse=ok selected=4 green=4 criteria=32 mismatch=0 unchecked=0 2.1s
+WIDEN family 信息流三月面 rc=0 parse=ok selected=3 green=3 criteria=24 mismatch=0 unchecked=0 1.1s
+WIDEN family 挂牌三看面 rc=0 parse=ok selected=3 green=3 criteria=24 mismatch=0 unchecked=0 1.2s
+WIDEN family 供给方两面 rc=0 parse=ok selected=2 green=2 criteria=16 mismatch=0 unchecked=0 0.7s
+WIDEN family 重挂两面 rc=0 parse=ok selected=2 green=2 criteria=16 mismatch=0 unchecked=0 1.6s
+WIDEN family 发布活性面 rc=0 parse=ok selected=1 green=1 criteria=8 mismatch=0 unchecked=0 8.9s
+WIDEN family 答复修订轨迹面 rc=0 parse=ok selected=1 green=1 criteria=8 mismatch=0 unchecked=0 0.3s
+WIDEN family 关注度面 rc=0 parse=ok selected=1 green=1 criteria=9 mismatch=0 unchecked=0 1.1s
+WIDEN family 积压月面 rc=0 parse=ok selected=1 green=1 criteria=8 mismatch=0 unchecked=0 0.4s
+WIDEN family 集中度面 rc=0 parse=ok selected=1 green=1 criteria=8 mismatch=0 unchecked=0 0.5s
+WIDEN family 下架面 rc=0 parse=ok selected=1 green=1 criteria=8 mismatch=0 unchecked=0 0.4s
+WIDEN family 开发档案面 rc=0 parse=ok selected=1 green=1 criteria=8 mismatch=0 unchecked=0 0.4s
+WIDEN family 开发成交持久面 rc=0 parse=ok selected=1 green=1 criteria=7 mismatch=0 unchecked=0 0.4s
+WIDEN family 折扣月面 rc=0 parse=ok selected=1 green=1 criteria=8 mismatch=0 unchecked=0 0.4s
+WIDEN family 时段热力面 rc=0 parse=ok selected=1 green=1 criteria=8 mismatch=0 unchecked=0 0.5s
+WIDEN family 元数据面 rc=0 parse=ok selected=1 green=1 criteria=8 mismatch=0 unchecked=0 0.3s
+WIDEN family 持久化面 rc=0 parse=ok selected=1 green=1 criteria=7 mismatch=0 unchecked=0 1.0s
+WIDEN family 购买卷宗面 rc=0 parse=ok selected=1 green=1 criteria=8 mismatch=0 unchecked=0 0.3s
+WIDEN family 问答面 rc=0 parse=ok selected=1 green=1 criteria=8 mismatch=0 unchecked=0 0.4s
+WIDEN family 提问月面 rc=0 parse=ok selected=1 green=1 criteria=8 mismatch=0 unchecked=0 0.4s
+WIDEN family 评分答复面 rc=0 parse=ok selected=1 green=1 criteria=8 mismatch=0 unchecked=0 0.4s
+WIDEN family 复购面 rc=0 parse=ok selected=1 green=1 criteria=8 mismatch=0 unchecked=0 1.0s
+WIDEN family 回复修订面 rc=0 parse=ok selected=1 green=1 criteria=8 mismatch=0 unchecked=0 0.3s
+WIDEN family 补货面 rc=0 parse=ok selected=1 green=1 criteria=8 mismatch=0 unchecked=0 0.5s
+WIDEN family 营收月面 rc=0 parse=ok selected=1 green=1 criteria=8 mismatch=0 unchecked=0 0.3s
+WIDEN family 评价周期面 rc=0 parse=ok selected=1 green=1 criteria=8 mismatch=0 unchecked=0 1.6s
+WIDEN family 结算导出面 rc=0 parse=ok selected=1 green=1 criteria=8 mismatch=0 unchecked=0 0.3s
+WIDEN family 相似挂牌匹配面 rc=0 parse=ok selected=1 green=1 criteria=8 mismatch=0 unchecked=0 0.6s
+WIDEN family 供给面 rc=0 parse=ok selected=1 green=1 criteria=8 mismatch=0 unchecked=0 0.6s
+WIDEN family 客单面 rc=0 parse=ok selected=1 green=1 criteria=8 mismatch=0 unchecked=0 1.2s
+WIDEN landed json=283778B html=238511B verdict=PASS families=210 selected=781 criteria=7121 uncovered=68 cover=92.0
+WIDEN check=PASS

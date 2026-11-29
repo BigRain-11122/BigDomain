@@ -1,0 +1,466 @@
+self_drive graded=0 skipped=private-world: C:\Users\sjs20\AppData\Local\Temp\sxf-R2821-3t0qcnjm\src\os\state.json is not the real tree state, so the shipped recount does not describe it
+export_round graded=0 skipped=private-world: C:\Users\sjs20\AppData\Local\Temp\sxf-R2821-3t0qcnjm\docs\status-export.json is not the live docs/status-export.json
+VERDICT R2821 FAIL
+E_SXF_STALE: current leads with R2814, expected R2821
+self_drive graded=0 skipped=private-world: C:\Users\sjs20\AppData\Local\Temp\sxf-R2821-3t0qcnjm\src\os\state.json is not the real tree state, so the shipped recount does not describe it
+export_round graded=0 skipped=private-world: C:\Users\sjs20\AppData\Local\Temp\sxf-R2821-3t0qcnjm\docs\status-export.json is not the live docs/status-export.json
+VERDICT R2821 PASS: do, ceo_face.current and current all name R2821
+state_bytes=107 export_bytes=1877 archive=none
+export_ts=2026-11-16T00:00:00+08:00
+chain rows=0 broken=0 path=state/qa_replacements.jsonl
+claims claimed=0 captured=0 uncaptured=0 contradicted=0 historic=0 rows=0 present=false
+claims age=2026-11-16T00:00:00+08:00 (pinned to export_ts by AC-SXF33)
+PASS AC-SXFB2 rewound=2 restored=0
+self_drive graded=0 skipped=private-world: C:\Users\sjs20\AppData\Local\Temp\sxf-R2821-3t0qcnjm\src\os\state.json is not the real tree state, so the shipped recount does not describe it
+export_round graded=0 skipped=private-world: C:\Users\sjs20\AppData\Local\Temp\sxf-R2821-3t0qcnjm\docs\status-export.json is not the live docs/status-export.json
+VERDICT R2821 FAIL
+E_SXF_STATE_BYTES: doc state_bytes=108 real=107
+E_SXF_SELF_DRIVE_UNDERIVED: [Errno 2] No such file or directory: 'C:\\Users\\sjs20\\AppData\\Local\\Temp\\sxf-R2821-3t0qcnjm\\src\\os\\export_consistency_patterns.json'
+APPLIED R2821 changed=True bytes=1789 lf_only=True bom=False
+do->R2821 ENGINEERING: fixture narrative for the private world at length
+latest_artifact->preview/fixture.html (21B) + preview/fixture.json (3B) [2026-11-29 mtime]
+next_milestone->R2821 [R2821] next window (<=12h): fixture milestone row... due=2026-11-30T03:37:10+08:00
+self_drive graded=0 skipped=private-world: C:\Users\sjs20\AppData\Local\Temp\sxf-R2821-3t0qcnjm\src\os\state.json is not the real tree state, so the shipped recount does not describe it
+export_round graded=0 skipped=private-world: C:\Users\sjs20\AppData\Local\Temp\sxf-R2821-3t0qcnjm\docs\status-export.json is not the live docs/status-export.json
+VERDICT R2821 PASS: do, ceo_face.current and current all name R2821
+state_bytes=107 export_bytes=1789 archive=none
+export_ts=2026-11-29T15:37:10+08:00
+chain rows=0 broken=0 path=state/qa_replacements.jsonl
+claims claimed=0 captured=0 uncaptured=0 contradicted=0 historic=0 rows=0 present=false
+claims age=2026-11-29T15:37:10+08:00 (pinned to export_ts by AC-SXF33)
+PASS AC-SXFB3 skewed=2 applied=0 state_bytes=107
+ARCHIVED logs/status-export-legacy-2026-11.json 3 entries 482B sha256=25a9864740034db9
+live 1789 -> 1829B keys_drift=none archive=logs/status-export-legacy-2026-11.json
+self_drive graded=0 skipped=private-world: C:\Users\sjs20\AppData\Local\Temp\sxf-R2821-3t0qcnjm\src\os\state.json is not the real tree state, so the shipped recount does not describe it
+export_round graded=0 skipped=private-world: C:\Users\sjs20\AppData\Local\Temp\sxf-R2821-3t0qcnjm\docs\status-export.json is not the live docs/status-export.json
+VERDICT R2821 FAIL
+E_SXF_ARCHIVE: archive sha256 25a9864740034db9d118a93c914e07e2a6364baf6ea35af38ff4283fba26ca1e != disk 230b1b90df948ae41616b332a7936fc2ada34631e22f2da8ab305110fe633d7b
+PASS AC-SXFB4 tampered archive sha256 rc=2
+self_drive graded=0 skipped=private-world: C:\Users\sjs20\AppData\Local\Temp\sxf-R2821-3t0qcnjm\src\os\state.json is not the real tree state, so the shipped recount does not describe it
+export_round graded=0 skipped=private-world: C:\Users\sjs20\AppData\Local\Temp\sxf-R2821-3t0qcnjm\docs\status-export.json is not the live docs/status-export.json
+VERDICT R2821 FAIL
+E_SXF_ARCHIVE: results_archive.path='logs/status-export-legacy-2026-11.json' is not on disk
+PASS AC-SXFB5 missing archive rc=2
+self_drive graded=0 skipped=private-world: C:\Users\sjs20\AppData\Local\Temp\sxf-R2821-3t0qcnjm\src\os\state.json is not the real tree state, so the shipped recount does not describe it
+export_round graded=0 skipped=private-world: C:\Users\sjs20\AppData\Local\Temp\sxf-R2821-3t0qcnjm\docs\status-export.json is not the live docs/status-export.json
+VERDICT R2821 FAIL
+E_SXF_TOO_BIG: export 1829B over waterline 8B
+PASS AC-SXFB6 waterline 8B rc=2
+PASS AC-SXFB7 kept=True count=True dropped=True drift=none
+self_drive graded=0 skipped=private-world: C:\Users\sjs20\AppData\Local\Temp\sxf-R2821-3t0qcnjm\src\os\state.json is not the real tree state, so the shipped recount does not describe it
+export_round graded=0 skipped=private-world: C:\Users\sjs20\AppData\Local\Temp\sxf-R2821-3t0qcnjm\docs\status-export.json is not the live docs/status-export.json
+VERDICT R2821 PASS: do, ceo_face.current and current all name R2821
+state_bytes=107 export_bytes=1829 archive=logs/status-export-legacy-2026-11.json
+export_ts=2026-11-29T15:37:10+08:00
+chain rows=0 broken=0 path=state/qa_replacements.jsonl
+claims claimed=0 captured=0 uncaptured=0 contradicted=0 historic=0 rows=0 present=false
+claims age=2026-11-29T15:37:10+08:00 (pinned to export_ts by AC-SXF33)
+PASS AC-SXFB8 size+mtime unchanged
+E_SXF_NO_ROUND: state.json log carries no narrative round line
+PASS AC-SXFB9 no-round rc=5 writes=0
+PASS AC-SXFB11 picked='R2821 ENGINEERING: the round-aligned fold finally ran an'
+E_SXF_SELF_DRIVE_UNDERIVED: [Errno 2] No such file or directory: 'C:\\Users\\sjs20\\AppData\\Local\\Temp\\sxf-R2821-3t0qcnjm\\src\\os\\export_consistency_patterns.json'
+APPLIED R2821 changed=True bytes=1837 lf_only=True bom=False
+do->R2821 ENGINEERING: the round-aligned fold finally ran and the log items budget moved
+latest_artifact->preview/fixture.html (21B) + preview/fixture.json (3B) [2026-11-29 mtime]
+next_milestone->R2821 [R2821] next window (<=12h): fixture milestone row... due=2026-11-30T03:37:10+08:00
+self_drive graded=0 skipped=private-world: C:\Users\sjs20\AppData\Local\Temp\sxf-R2821-3t0qcnjm\src\os\state.json is not the real tree state, so the shipped recount does not describe it
+export_round graded=0 skipped=private-world: C:\Users\sjs20\AppData\Local\Temp\sxf-R2821-3t0qcnjm\docs\status-export.json is not the live docs/status-export.json
+VERDICT R2821 PASS: do, ceo_face.current and current all name R2821
+state_bytes=319 export_bytes=1837 archive=none
+export_ts=2026-11-29T15:37:10+08:00
+chain rows=0 broken=0 path=state/qa_replacements.jsonl
+claims claimed=0 captured=0 uncaptured=0 contradicted=0 historic=0 rows=0 present=false
+claims age=2026-11-29T15:37:10+08:00 (pinned to export_ts by AC-SXF33)
+PASS AC-SXFB12 fragment=2 named=True applied=0
+PASS AC-SXFB13 published='preview/fixture.html (21B) + preview/fix' skipped=1 repeated='none'
+self_drive graded=0 skipped=private-world: C:\Users\sjs20\AppData\Local\Temp\sxf-R2821-3t0qcnjm\src\os\state.json is not the real tree state, so the shipped recount does not describe it
+export_round graded=0 skipped=private-world: C:\Users\sjs20\AppData\Local\Temp\sxf-R2821-3t0qcnjm\docs\status-export.json is not the live docs/status-export.json
+VERDICT R2821 FAIL
+E_SXF_BOARD_SKIP_STALE: ceo_face.board_pages_skipped landed=[] derived=['preview/face-sweep.html (19B)']
+E_SXF_MILESTONE_STALE: next_milestone top='R2821 ENGINEERING: a milestone sentence left behind by an ea' ceo_face='[R2821] next window (<=12h): fixture milestone row' derived='[R2821] next window (<=12h): fixture milestone row'
+E_SXF_SELF_DRIVE_UNDERIVED: [Errno 2] No such file or directory: 'C:\\Users\\sjs20\\AppData\\Local\\Temp\\sxf-R2821-3t0qcnjm\\src\\os\\export_consistency_patterns.json'
+APPLIED R2821 changed=True bytes=1868 lf_only=True bom=False
+do->R2821 ENGINEERING: the round-aligned fold finally ran and the log items budget moved
+latest_artifact->preview/fixture.html (21B) + preview/fixture.json (3B) [2026-11-29 mtime]
+next_milestone->R2821 [R2821] next window (<=12h): fixture milestone row... due=2026-11-30T03:37:10+08:00
+self_drive graded=0 skipped=private-world: C:\Users\sjs20\AppData\Local\Temp\sxf-R2821-3t0qcnjm\src\os\state.json is not the real tree state, so the shipped recount does not describe it
+export_round graded=0 skipped=private-world: C:\Users\sjs20\AppData\Local\Temp\sxf-R2821-3t0qcnjm\docs\status-export.json is not the live docs/status-export.json
+VERDICT R2821 PASS: do, ceo_face.current and current all name R2821
+state_bytes=319 export_bytes=1868 archive=none
+export_ts=2026-11-29T15:37:10+08:00
+chain rows=0 broken=0 path=state/qa_replacements.jsonl
+claims claimed=0 captured=0 uncaptured=0 contradicted=0 historic=0 rows=0 present=false
+claims age=2026-11-29T15:37:10+08:00 (pinned to export_ts by AC-SXF33)
+PASS AC-SXFB14 inner=2 top=2 cut=2 fixed=0 fragment_named=True
+self_drive graded=0 skipped=private-world: C:\Users\sjs20\AppData\Local\Temp\sxf-R2821-3t0qcnjm\src\os\state.json is not the real tree state, so the shipped recount does not describe it
+export_round graded=0 skipped=private-world: C:\Users\sjs20\AppData\Local\Temp\sxf-R2821-3t0qcnjm\docs\status-export.json is not the live docs/status-export.json
+VERDICT R2821 FAIL
+E_SXF_ARTIFACT_STALE: latest_artifact top='preview/fixture.html (21B) + preview/fixture.json (3B) [2026' ceo_face='qa/ugc-gate-suite-R2814.log (835B, sha256 676bd87df8c9250c)' derived='preview/fixture.html (21B) + preview/fixture.json (3B) [2026'
+E_SXF_SELF_DRIVE_UNDERIVED: [Errno 2] No such file or directory: 'C:\\Users\\sjs20\\AppData\\Local\\Temp\\sxf-R2821-3t0qcnjm\\src\\os\\export_consistency_patterns.json'
+APPLIED R2821 changed=True bytes=1868 lf_only=True bom=False
+do->R2821 ENGINEERING: the round-aligned fold finally ran and the log items budget moved
+latest_artifact->preview/fixture.html (21B) + preview/fixture.json (3B) [2026-11-29 mtime]
+next_milestone->R2821 [R2821] next window (<=12h): fixture milestone row... due=2026-11-30T03:37:10+08:00
+self_drive graded=0 skipped=private-world: C:\Users\sjs20\AppData\Local\Temp\sxf-R2821-3t0qcnjm\src\os\state.json is not the real tree state, so the shipped recount does not describe it
+export_round graded=0 skipped=private-world: C:\Users\sjs20\AppData\Local\Temp\sxf-R2821-3t0qcnjm\docs\status-export.json is not the live docs/status-export.json
+VERDICT R2821 PASS: do, ceo_face.current and current all name R2821
+state_bytes=319 export_bytes=1868 archive=none
+export_ts=2026-11-29T15:37:10+08:00
+chain rows=0 broken=0 path=state/qa_replacements.jsonl
+claims claimed=0 captured=0 uncaptured=0 contradicted=0 historic=0 rows=0 present=false
+claims age=2026-11-29T15:37:10+08:00 (pinned to export_ts by AC-SXF33)
+PASS AC-SXFB15 top=2 inner=2 fixed=0
+self_drive graded=0 skipped=private-world: C:\Users\sjs20\AppData\Local\Temp\sxf-R2821-3t0qcnjm\src\os\state.json is not the real tree state, so the shipped recount does not describe it
+export_round graded=0 skipped=private-world: C:\Users\sjs20\AppData\Local\Temp\sxf-R2821-3t0qcnjm\docs\status-export.json is not the live docs/status-export.json
+VERDICT R2821 FAIL
+E_SXF_DUE_STALE: next_milestone_due top='2026-11-17T23:00:00+08:00' ceo_face='2026-11-17T23:00:00+08:00' derived='2026-11-16T12:00:00+08:00'
+E_SXF_SELF_DRIVE_UNDERIVED: [Errno 2] No such file or directory: 'C:\\Users\\sjs20\\AppData\\Local\\Temp\\sxf-R2821-3t0qcnjm\\src\\os\\export_consistency_patterns.json'
+APPLIED R2821 changed=True bytes=1820 lf_only=True bom=False
+do->R2821 ENGINEERING: fixture narrative for the private world at length
+latest_artifact->preview/fixture.html (21B) + preview/fixture.json (3B) [2026-11-29 mtime]
+next_milestone->R2821 [R2821] next window (<=12h): fixture milestone row... due=2026-11-30T03:37:10+08:00
+self_drive graded=0 skipped=private-world: C:\Users\sjs20\AppData\Local\Temp\sxf-R2821-3t0qcnjm\src\os\state.json is not the real tree state, so the shipped recount does not describe it
+export_round graded=0 skipped=private-world: C:\Users\sjs20\AppData\Local\Temp\sxf-R2821-3t0qcnjm\docs\status-export.json is not the live docs/status-export.json
+VERDICT R2821 PASS: do, ceo_face.current and current all name R2821
+state_bytes=107 export_bytes=1820 archive=none
+export_ts=2026-11-29T15:37:10+08:00
+chain rows=0 broken=0 path=state/qa_replacements.jsonl
+claims claimed=0 captured=0 uncaptured=0 contradicted=0 historic=0 rows=0 present=false
+claims age=2026-11-29T15:37:10+08:00 (pinned to export_ts by AC-SXF33)
+PASS AC-SXF21 top=2 inner=2 same_wrong=2 fixed=0 derived=2026-11-30T03:37:10+08:00
+E_SXF_SELF_DRIVE_UNDERIVED: [Errno 2] No such file or directory: 'C:\\Users\\sjs20\\AppData\\Local\\Temp\\sxf-R2821-3t0qcnjm\\src\\os\\export_consistency_patterns.json'
+APPLIED R2821 changed=True bytes=4094 lf_only=True bom=False
+do->R2821 ENGINEERING: fixture narrative for the private world at length
+latest_artifact->preview/fixture.html (21B) + preview/fixture.json (3B) [2026-11-29 mtime]
+next_milestone->R2821 [R2821] next window (<=12h): clause 00 carries one fact; clause 01 carries one f... due=2026-11-30T03:37:10+08:00
+self_drive graded=0 skipped=private-world: C:\Users\sjs20\AppData\Local\Temp\sxf-R2821-3t0qcnjm\src\os\state.json is not the real tree state, so the shipped recount does not describe it
+export_round graded=0 skipped=private-world: C:\Users\sjs20\AppData\Local\Temp\sxf-R2821-3t0qcnjm\docs\status-export.json is not the live docs/status-export.json
+VERDICT R2821 PASS: do, ceo_face.current and current all name R2821
+state_bytes=107 export_bytes=4094 archive=none
+export_ts=2026-11-29T15:37:10+08:00
+chain rows=0 broken=0 path=state/qa_replacements.jsonl
+claims claimed=0 captured=0 uncaptured=0 contradicted=0 historic=0 rows=0 present=false
+claims age=2026-11-29T15:37:10+08:00 (pinned to export_ts by AC-SXF33)
+E_SXF_SELF_DRIVE_UNDERIVED: [Errno 2] No such file or directory: 'C:\\Users\\sjs20\\AppData\\Local\\Temp\\sxf-R2821-3t0qcnjm\\src\\os\\export_consistency_patterns.json'
+APPLIED R2821 changed=True bytes=1832 lf_only=True bom=False
+do->R2821 ENGINEERING: fixture narrative for the private world at length
+latest_artifact->preview/fixture.html (21B) + preview/fixture.json (3B) [2026-11-29 mtime]
+next_milestone->R2821 [R2821] next window (<=12h): a short row that fits whole... due=2026-11-30T03:37:10+08:00
+self_drive graded=0 skipped=private-world: C:\Users\sjs20\AppData\Local\Temp\sxf-R2821-3t0qcnjm\src\os\state.json is not the real tree state, so the shipped recount does not describe it
+export_round graded=0 skipped=private-world: C:\Users\sjs20\AppData\Local\Temp\sxf-R2821-3t0qcnjm\docs\status-export.json is not the live docs/status-export.json
+VERDICT R2821 PASS: do, ceo_face.current and current all name R2821
+state_bytes=107 export_bytes=1832 archive=none
+export_ts=2026-11-29T15:37:10+08:00
+chain rows=0 broken=0 path=state/qa_replacements.jsonl
+claims claimed=0 captured=0 uncaptured=0 contradicted=0 historic=0 rows=0 present=false
+claims age=2026-11-29T15:37:10+08:00 (pinned to export_ts by AC-SXF33)
+PASS AC-SXFB16 short_whole=True clause_cut=True long_rc=0 shared_def=True restored=0
+self_drive graded=0 skipped=private-world: C:\Users\sjs20\AppData\Local\Temp\sxf-R2821-3t0qcnjm\src\os\state.json is not the real tree state, so the shipped recount does not describe it
+export_round graded=0 skipped=private-world: C:\Users\sjs20\AppData\Local\Temp\sxf-R2821-3t0qcnjm\docs\status-export.json is not the live docs/status-export.json
+VERDICT R2821 PASS: do, ceo_face.current and current all name R2821
+state_bytes=178 export_bytes=1920 archive=none
+export_ts=2026-11-16T00:00:00+08:00
+chain rows=0 broken=0 path=state/qa_replacements.jsonl
+claims claimed=0 captured=0 uncaptured=0 contradicted=0 historic=0 rows=0 present=false
+claims age=2026-11-16T00:00:00+08:00 (pinned to export_ts by AC-SXF33)
+PASS AC-SXF17 rc=0 round=2821 headline=True
+PASS AC-SXF18 round=2814 line='a note that mentions R2814 in passing'
+PASS AC-SXF19 round=2902 picked_newer=True
+PASS AC-SXF20 round=2821 label='2821'
+PASS AC-SXF23 round=9101 line='2026-11-23 R9101 PRODUCT+ENGINEERING: the round shipped one thing' only='2026-11-23 R9101 GROUP SCAN (content-addressed, read before any work): the ledger carried 0 rows' shared=True
+PASS AC-SXF24 round=9102 line='2026-11-14 R9102 PRODUCT+ENGINEERING: the round shipped one thing' only='2026-11-14 R9102 MONITORED-WAIT window: the leg is STILL LIVE at closeout' not_meta=True
+PASS AC-SXF22 a=True b=True c=True d=True e=True rc=8/0/8/0
+E_SXF_SELF_DRIVE_UNDERIVED: [Errno 2] No such file or directory: 'C:\\Users\\sjs20\\AppData\\Local\\Temp\\sxf-R2821-3t0qcnjm\\src\\os\\export_consistency_patterns.json'
+APPLIED R2821 changed=True bytes=1774 lf_only=True bom=False
+do->R2821 ENGINEERING: fixture narrative for the private world at length
+latest_artifact->preview/fixture.html (21B) + preview/fixture.json (3B) [2026-11-29 mtime]
+next_milestone->R2821 [R2821] next window (<=12h): fixture milestone row... due=2026-11-30T03:37:11+08:00
+self_drive graded=0 skipped=private-world: C:\Users\sjs20\AppData\Local\Temp\sxf-R2821-3t0qcnjm\src\os\state.json is not the real tree state, so the shipped recount does not describe it
+export_round graded=0 skipped=private-world: C:\Users\sjs20\AppData\Local\Temp\sxf-R2821-3t0qcnjm\docs\status-export.json is not the live docs/status-export.json
+VERDICT R2821 PASS: do, ceo_face.current and current all name R2821
+state_bytes=107 export_bytes=1774 archive=logs/status-export-legacy-2026-11-1.json
+export_ts=2026-11-29T15:37:11+08:00
+chain rows=0 broken=0 path=state/qa_replacements.jsonl
+claims claimed=0 captured=0 uncaptured=0 contradicted=0 historic=0 rows=0 present=false
+claims age=2026-11-29T15:37:11+08:00 (pinned to export_ts by AC-SXF33)
+self_drive graded=0 skipped=private-world: C:\Users\sjs20\AppData\Local\Temp\sxf-R2821-3t0qcnjm\src\os\state.json is not the real tree state, so the shipped recount does not describe it
+export_round graded=0 skipped=private-world: C:\Users\sjs20\AppData\Local\Temp\sxf-R2821-3t0qcnjm\docs\status-export.json is not the live docs/status-export.json
+VERDICT R2821 FAIL
+E_SXF_CHAIN_STALE: landed={"adjudication": "OK", "broken": 1, "declared": 0, "excused": 0, "landed_missing": 0, "landed_ok": 0, "partial": 0, "path": "state/qa_replacements.jsonl", "present": false, "rewritten": 0, "rows": 0, "unexplained": 0} derived={"adjudication": "OK", "broken": 0, "declared": 0, "excused": 0, "landed_missing": 0, "landed_ok": 0, "partial": 0, "path": "state/qa_replacements.jsonl", "present": false, "rewritten": 0, "rows": 0, "unexplained": 0}
+self_drive graded=0 skipped=private-world: C:\Users\sjs20\AppData\Local\Temp\sxf-R2821-3t0qcnjm\src\os\state.json is not the real tree state, so the shipped recount does not describe it
+export_round graded=0 skipped=private-world: C:\Users\sjs20\AppData\Local\Temp\sxf-R2821-3t0qcnjm\docs\status-export.json is not the live docs/status-export.json
+VERDICT R2821 FAIL
+E_SXF_CHAIN_MISSING: chain absent; derived={"adjudication": "OK", "broken": 0, "declared": 0, "excused": 0, "landed_missing": 0, "landed_ok": 0, "partial": 0, "path": "state/qa_replacements.jsonl", "present": false, "rewritten": 0, "rows": 0, "unexplained": 0}
+PASS AC-SXFB17 ok=0 tampered=2 absent=2 chain={"adjudication": "OK", "broken": 0, "declared": 0, "excused": 0, "landed_missing": 0, "landed_ok": 0, "partial": 0, "path": "state/qa_replacements.jsonl", "present": false, "rewritten": 0, "rows": 0, "unexplained": 0}
+E_SXF_SELF_DRIVE_UNDERIVED: [Errno 2] No such file or directory: 'C:\\Users\\sjs20\\AppData\\Local\\Temp\\sxf-R2821-3t0qcnjm\\src\\os\\export_consistency_patterns.json'
+APPLIED R2821 changed=True bytes=1773 lf_only=True bom=False
+do->R2821 ENGINEERING: fixture narrative for the private world at length
+latest_artifact->preview/fixture.html (21B) + preview/fixture.json (3B) [2026-11-29 mtime]
+next_milestone->R2821 [R2821] next window (<=12h): fixture milestone row... due=2026-11-30T03:37:11+08:00
+self_drive graded=0 skipped=private-world: C:\Users\sjs20\AppData\Local\Temp\sxf-R2821-3t0qcnjm\src\os\state.json is not the real tree state, so the shipped recount does not describe it
+export_round graded=0 skipped=private-world: C:\Users\sjs20\AppData\Local\Temp\sxf-R2821-3t0qcnjm\docs\status-export.json is not the live docs/status-export.json
+VERDICT R2821 PASS: do, ceo_face.current and current all name R2821
+state_bytes=107 export_bytes=1773 archive=logs/status-export-legacy-2026-11-1.json
+export_ts=2026-11-29T15:37:11+08:00
+chain rows=2 broken=1 path=state/qa_replacements.jsonl
+claims claimed=0 captured=0 uncaptured=0 contradicted=0 historic=0 rows=2 present=true
+claims age=2026-11-29T15:37:11+08:00 (pinned to export_ts by AC-SXF33)
+PASS AC-SXFB18 chain={"adjudication": "RED", "broken": 1, "declared": 0, "excused": 0, "landed_missing": 1, "landed_ok": 0, "partial": 0, "path": "state/qa_replacements.jsonl", "present": true, "rewritten": 0, "rows": 2, "unexplained": 1} rc=0
+E_SXF_SELF_DRIVE_UNDERIVED: [Errno 2] No such file or directory: 'C:\\Users\\sjs20\\AppData\\Local\\Temp\\sxf-R2821-3t0qcnjm\\src\\os\\export_consistency_patterns.json'
+APPLIED R2821 changed=True bytes=1773 lf_only=True bom=False
+do->R2821 ENGINEERING: fixture narrative for the private world at length
+latest_artifact->preview/fixture.html (21B) + preview/fixture.json (3B) [2026-11-29 mtime]
+next_milestone->R2821 [R2821] next window (<=12h): fixture milestone row... due=2026-11-22T16:00:00+08:00
+E_SXF_SELF_DRIVE_UNDERIVED: [Errno 2] No such file or directory: 'C:\\Users\\sjs20\\AppData\\Local\\Temp\\sxf-R2821-3t0qcnjm\\src\\os\\export_consistency_patterns.json'
+APPLIED R2821 changed=False bytes=1773 lf_only=True bom=False
+do->R2821 ENGINEERING: fixture narrative for the private world at length
+latest_artifact->preview/fixture.html (21B) + preview/fixture.json (3B) [2026-11-29 mtime]
+next_milestone->R2821 [R2821] next window (<=12h): fixture milestone row... due=2026-11-22T16:00:00+08:00
+self_drive graded=0 skipped=private-world: C:\Users\sjs20\AppData\Local\Temp\sxf-R2821-3t0qcnjm\src\os\state.json is not the real tree state, so the shipped recount does not describe it
+export_round graded=0 skipped=private-world: C:\Users\sjs20\AppData\Local\Temp\sxf-R2821-3t0qcnjm\docs\status-export.json is not the live docs/status-export.json
+VERDICT R2821 PASS: do, ceo_face.current and current all name R2821
+state_bytes=107 export_bytes=1773 archive=logs/status-export-legacy-2026-11-1.json
+export_ts=2026-11-22T04:00:00+08:00
+chain rows=2 broken=1 path=state/qa_replacements.jsonl
+claims claimed=0 captured=0 uncaptured=0 contradicted=0 historic=0 rows=2 present=true
+claims age=2026-11-22T04:00:00+08:00 (pinned to export_ts by AC-SXF33)
+PASS AC-SXFB19 apply=0/0 identical=True check=0
+E_SXF_SELF_DRIVE_UNDERIVED: [Errno 2] No such file or directory: 'C:\\Users\\sjs20\\AppData\\Local\\Temp\\sxf-R2821-3t0qcnjm\\src\\os\\export_consistency_patterns.json'
+APPLIED R2821 changed=True bytes=1773 lf_only=True bom=False
+do->R2821 ENGINEERING: fixture narrative for the private world at length
+latest_artifact->preview/fixture.html (21B) + preview/fixture.json (3B) [2026-11-29 mtime]
+next_milestone->R2821 [R2821] next window (<=12h): fixture milestone row... due=2026-11-30T03:37:11+08:00
+self_drive graded=0 skipped=private-world: C:\Users\sjs20\AppData\Local\Temp\sxf-R2821-3t0qcnjm\src\os\state.json is not the real tree state, so the shipped recount does not describe it
+export_round graded=0 skipped=private-world: C:\Users\sjs20\AppData\Local\Temp\sxf-R2821-3t0qcnjm\docs\status-export.json is not the live docs/status-export.json
+VERDICT R2821 PASS: do, ceo_face.current and current all name R2821
+state_bytes=107 export_bytes=1773 archive=logs/status-export-legacy-2026-11-1.json
+export_ts=2026-11-29T15:37:11+08:00
+chain rows=2 broken=1 path=state/qa_replacements.jsonl
+claims claimed=0 captured=0 uncaptured=0 contradicted=0 historic=0 rows=2 present=true
+claims age=2026-11-29T15:37:11+08:00 (pinned to export_ts by AC-SXF33)
+PASS AC-SXF26 p=True q=True r=True s=True absent={"adjudication": "OK", "broken": 0, "declared": 0, "excused": 0, "landed_missing": 0, "landed_ok": 0, "partial": 0, "path": "state/qa_replacements.jsonl", "present": false, "rewritten": 0, "rows": 0, "unexplained": 0} empty={"adjudication": "OK", "broken": 0, "declared": 0, "excused": 0, "landed_missing": 0, "landed_ok": 0, "partial": 0, "path": "state/qa_replacements.jsonl", "present": true, "rewritten": 0, "rows": 0, "unexplained": 0} rows={"adjudication": "OK", "broken": 0, "declared": 0, "excused": 0, "landed_missing": 0, "landed_ok": 0, "partial": 0, "path": "state/qa_replacements.jsonl", "present": true, "rewritten": 0, "rows": 1, "unexplained": 0} rc=0
+E_SXF_SELF_DRIVE_UNDERIVED: [Errno 2] No such file or directory: 'C:\\Users\\sjs20\\AppData\\Local\\Temp\\sxf-R2821-3t0qcnjm\\src\\os\\export_consistency_patterns.json'
+APPLIED R2821 changed=False bytes=1773 lf_only=True bom=False
+do->R2821 ENGINEERING: fixture narrative for the private world at length
+latest_artifact->preview/fixture.html (21B) + preview/fixture.json (3B) [2026-11-29 mtime]
+next_milestone->R2821 [R2821] next window (<=12h): fixture milestone row... due=2026-11-30T03:37:11+08:00
+self_drive graded=0 skipped=private-world: C:\Users\sjs20\AppData\Local\Temp\sxf-R2821-3t0qcnjm\src\os\state.json is not the real tree state, so the shipped recount does not describe it
+export_round graded=0 skipped=private-world: C:\Users\sjs20\AppData\Local\Temp\sxf-R2821-3t0qcnjm\docs\status-export.json is not the live docs/status-export.json
+VERDICT R2821 PASS: do, ceo_face.current and current all name R2821
+state_bytes=107 export_bytes=1773 archive=logs/status-export-legacy-2026-11-1.json
+export_ts=2026-11-29T15:37:11+08:00
+chain rows=2 broken=1 path=state/qa_replacements.jsonl
+claims claimed=0 captured=0 uncaptured=0 contradicted=0 historic=0 rows=2 present=true
+claims age=2026-11-29T15:37:11+08:00 (pinned to export_ts by AC-SXF33)
+PASS AC-SXFB20 block=True derived_equal=True rc=0/2/2 codes=True/True
+E_SXF_SELF_DRIVE_UNDERIVED: [Errno 2] No such file or directory: 'C:\\Users\\sjs20\\AppData\\Local\\Temp\\sxf-R2821-3t0qcnjm\\src\\os\\export_consistency_patterns.json'
+APPLIED R2821 changed=True bytes=1773 lf_only=True bom=False
+do->R2821 ENGINEERING: fixture narrative for the private world at length
+latest_artifact->preview/fixture.html (21B) + preview/fixture.json (3B) [2026-11-29 mtime]
+next_milestone->R2821 [R2821] next window (<=12h): fixture milestone row... due=2026-11-30T03:37:11+08:00
+E_SXF_SELF_DRIVE_UNDERIVED: [Errno 2] No such file or directory: 'C:\\Users\\sjs20\\AppData\\Local\\Temp\\sxf-R2821-3t0qcnjm\\src\\os\\export_consistency_patterns.json'
+APPLIED R2821 changed=True bytes=1773 lf_only=True bom=False
+do->R2821 ENGINEERING: fixture narrative for the private world at length
+latest_artifact->preview/fixture.html (21B) + preview/fixture.json (3B) [2026-11-29 mtime]
+next_milestone->R2821 [R2821] next window (<=12h): fixture milestone row... due=2026-11-22T17:00:00+08:00
+E_SXF_SELF_DRIVE_UNDERIVED: [Errno 2] No such file or directory: 'C:\\Users\\sjs20\\AppData\\Local\\Temp\\sxf-R2821-3t0qcnjm\\src\\os\\export_consistency_patterns.json'
+APPLIED R2821 changed=False bytes=1773 lf_only=True bom=False
+do->R2821 ENGINEERING: fixture narrative for the private world at length
+latest_artifact->preview/fixture.html (21B) + preview/fixture.json (3B) [2026-11-29 mtime]
+next_milestone->R2821 [R2821] next window (<=12h): fixture milestone row... due=2026-11-22T17:00:00+08:00
+PASS AC-SXFB21 landed={"captured": 0, "census_ts": "2026-11-29T15:37:11+08:00", "claimed": 1, "contradicted": 1, "historic": 0, "present": true, "rows": 2, "uncaptured": 0} derived={"captured": 0, "claimed": 1, "contradicted": 1, "historic": 0, "present": true, "rows": 2, "uncaptured": 0} idempotent=True rc=0/0/0
+self_drive graded=0 skipped=private-world: C:\Users\sjs20\AppData\Local\Temp\sxf-R2821-3t0qcnjm\src\os\state.json is not the real tree state, so the shipped recount does not describe it
+export_round graded=0 skipped=private-world: C:\Users\sjs20\AppData\Local\Temp\sxf-R2821-3t0qcnjm\docs\status-export.json is not the live docs/status-export.json
+VERDICT R2821 PASS: do, ceo_face.current and current all name R2821
+state_bytes=107 export_bytes=1773 archive=logs/status-export-legacy-2026-11-1.json
+export_ts=2026-11-22T05:00:00+08:00
+chain rows=2 broken=1 path=state/qa_replacements.jsonl
+claims claimed=1 captured=0 uncaptured=0 contradicted=1 historic=0 rows=2 present=true
+claims age=2026-11-22T05:00:00+08:00 (pinned to export_ts by AC-SXF33)
+PASS AC-SXFB22 gate=0 lines=1 tokens=True chain=adjudication,broken,declared,excused,landed_missing,landed_ok,partial,path,present,rewritten,rows,unexplained do=True
+E_SXF_SELF_DRIVE_UNDERIVED: [Errno 2] No such file or directory: 'C:\\Users\\sjs20\\AppData\\Local\\Temp\\sxf-R2821-3t0qcnjm\\src\\os\\export_consistency_patterns.json'
+APPLIED R2821 changed=True bytes=1773 lf_only=True bom=False
+do->R2821 ENGINEERING: fixture narrative for the private world at length
+latest_artifact->preview/fixture.html (21B) + preview/fixture.json (3B) [2026-11-29 mtime]
+next_milestone->R2821 [R2821] next window (<=12h): fixture milestone row... due=2026-11-30T03:37:11+08:00
+self_drive graded=0 skipped=private-world: C:\Users\sjs20\AppData\Local\Temp\sxf-R2821-3t0qcnjm\src\os\state.json is not the real tree state, so the shipped recount does not describe it
+export_round graded=0 skipped=private-world: C:\Users\sjs20\AppData\Local\Temp\sxf-R2821-3t0qcnjm\docs\status-export.json is not the live docs/status-export.json
+VERDICT R2821 PASS: do, ceo_face.current and current all name R2821
+state_bytes=107 export_bytes=1773 archive=logs/status-export-legacy-2026-11-1.json
+export_ts=2026-11-29T15:37:11+08:00
+chain rows=2 broken=1 path=state/qa_replacements.jsonl
+claims claimed=1 captured=0 uncaptured=0 contradicted=1 historic=0 rows=2 present=true
+claims age=2026-11-29T15:37:11+08:00 (pinned to export_ts by AC-SXF33)
+E_SXF_SELF_DRIVE_UNDERIVED: [Errno 2] No such file or directory: 'C:\\Users\\sjs20\\AppData\\Local\\Temp\\sxf-R2821-3t0qcnjm\\src\\os\\export_consistency_patterns.json'
+APPLIED R2821 changed=True bytes=1773 lf_only=True bom=False
+do->R2821 ENGINEERING: fixture narrative for the private world at length
+latest_artifact->preview/fixture.html (21B) + preview/fixture.json (3B) [2026-11-29 mtime]
+next_milestone->R2821 [R2821] next window (<=12h): fixture milestone row... due=2026-11-30T03:37:11+08:00
+PASS AC-SXFB23 keys=True equal=True landed=True rc=0/2/2 named=True/True
+E_SXF_SELF_DRIVE_UNDERIVED: [Errno 2] No such file or directory: 'C:\\Users\\sjs20\\AppData\\Local\\Temp\\sxf-R2821-3t0qcnjm\\src\\os\\export_consistency_patterns.json'
+APPLIED R2821 changed=True bytes=1773 lf_only=True bom=False
+do->R2821 ENGINEERING: fixture narrative for the private world at length
+latest_artifact->preview/fixture.html (21B) + preview/fixture.json (3B) [2026-11-29 mtime]
+next_milestone->R2821 [R2821] next window (<=12h): fixture milestone row... due=2026-11-30T03:37:11+08:00
+PASS AC-SXFB24 still=True blocks=1 tokens=True conserves=True claimed/captured/uncaptured=3/1/1
+E_SXF_SELF_DRIVE_UNDERIVED: [Errno 2] No such file or directory: 'C:\\Users\\sjs20\\AppData\\Local\\Temp\\sxf-R2821-3t0qcnjm\\src\\os\\export_consistency_patterns.json'
+APPLIED R2821 changed=True bytes=1773 lf_only=True bom=False
+do->R2821 ENGINEERING: fixture narrative for the private world at length
+latest_artifact->preview/fixture.html (21B) + preview/fixture.json (3B) [2026-11-29 mtime]
+next_milestone->R2821 [R2821] next window (<=12h): fixture milestone row... due=2026-11-22T18:00:00+08:00
+E_SXF_SELF_DRIVE_UNDERIVED: [Errno 2] No such file or directory: 'C:\\Users\\sjs20\\AppData\\Local\\Temp\\sxf-R2821-3t0qcnjm\\src\\os\\export_consistency_patterns.json'
+APPLIED R2821 changed=False bytes=1773 lf_only=True bom=False
+do->R2821 ENGINEERING: fixture narrative for the private world at length
+latest_artifact->preview/fixture.html (21B) + preview/fixture.json (3B) [2026-11-29 mtime]
+next_milestone->R2821 [R2821] next window (<=12h): fixture milestone row... due=2026-11-22T18:00:00+08:00
+PASS AC-SXFB25 rc=0/0 idempotent=True chain=adjudication,broken,declared,excused,landed_missing,landed_ok,partial,path,present,rewritten,rows,unexplained do=True due=2026-11-22T18:00:00+08:00 keys=8
+E_SXF_SELF_DRIVE_UNDERIVED: [Errno 2] No such file or directory: 'C:\\Users\\sjs20\\AppData\\Local\\Temp\\sxf-R2821-3t0qcnjm\\src\\os\\export_consistency_patterns.json'
+APPLIED R2821 changed=True bytes=1773 lf_only=True bom=False
+do->R2821 ENGINEERING: fixture narrative for the private world at length
+latest_artifact->preview/fixture.html (21B) + preview/fixture.json (3B) [2026-11-29 mtime]
+next_milestone->R2821 [R2821] next window (<=12h): fixture milestone row... due=2026-11-22T19:00:00+08:00
+self_drive graded=0 skipped=private-world: C:\Users\sjs20\AppData\Local\Temp\sxf-R2821-3t0qcnjm\src\os\state.json is not the real tree state, so the shipped recount does not describe it
+export_round graded=0 skipped=private-world: C:\Users\sjs20\AppData\Local\Temp\sxf-R2821-3t0qcnjm\docs\status-export.json is not the live docs/status-export.json
+VERDICT R2821 PASS: do, ceo_face.current and current all name R2821
+state_bytes=107 export_bytes=1773 archive=logs/status-export-legacy-2026-11-1.json
+export_ts=2026-11-22T07:00:00+08:00
+chain rows=2 broken=1 path=state/qa_replacements.jsonl
+claims claimed=3 captured=1 uncaptured=1 contradicted=1 historic=0 rows=2 present=true
+claims age=2026-11-22T07:00:00+08:00 (pinned to export_ts by AC-SXF33)
+E_SXF_SELF_DRIVE_UNDERIVED: [Errno 2] No such file or directory: 'C:\\Users\\sjs20\\AppData\\Local\\Temp\\sxf-R2821-3t0qcnjm\\src\\os\\export_consistency_patterns.json'
+APPLIED R2821 changed=True bytes=1773 lf_only=True bom=False
+do->R2821 ENGINEERING: fixture narrative for the private world at length
+latest_artifact->preview/fixture.html (21B) + preview/fixture.json (3B) [2026-11-29 mtime]
+next_milestone->R2821 [R2821] next window (<=12h): fixture milestone row... due=2026-11-30T03:37:11+08:00
+self_drive graded=0 skipped=private-world: C:\Users\sjs20\AppData\Local\Temp\sxf-R2821-3t0qcnjm\src\os\state.json is not the real tree state, so the shipped recount does not describe it
+export_round graded=0 skipped=private-world: C:\Users\sjs20\AppData\Local\Temp\sxf-R2821-3t0qcnjm\docs\status-export.json is not the live docs/status-export.json
+VERDICT R2821 PASS: do, ceo_face.current and current all name R2821
+state_bytes=107 export_bytes=1773 archive=logs/status-export-legacy-2026-11-1.json
+export_ts=2026-11-29T15:37:11+08:00
+chain rows=2 broken=1 path=state/qa_replacements.jsonl
+claims claimed=3 captured=1 uncaptured=1 contradicted=1 historic=0 rows=2 present=true
+claims age=2026-11-29T15:37:11+08:00 (pinned to export_ts by AC-SXF33)
+PASS AC-SXFB33 same=True rc=0/0/2/2/2 missing=True bad=True split=True split_only=True
+E_SXF_SELF_DRIVE_UNDERIVED: [Errno 2] No such file or directory: 'C:\\Users\\sjs20\\AppData\\Local\\Temp\\sxf-R2821-3t0qcnjm\\src\\os\\export_consistency_patterns.json'
+APPLIED R2821 changed=True bytes=1773 lf_only=True bom=False
+do->R2821 ENGINEERING: fixture narrative for the private world at length
+latest_artifact->preview/fixture.html (21B) + preview/fixture.json (3B) [2026-11-29 mtime]
+next_milestone->R2821 [R2821] next window (<=12h): fixture milestone row... due=2026-11-22T20:00:00+08:00
+E_SXF_SELF_DRIVE_UNDERIVED: [Errno 2] No such file or directory: 'C:\\Users\\sjs20\\AppData\\Local\\Temp\\sxf-R2821-3t0qcnjm\\src\\os\\export_consistency_patterns.json'
+APPLIED R2821 changed=False bytes=1773 lf_only=True bom=False
+do->R2821 ENGINEERING: fixture narrative for the private world at length
+latest_artifact->preview/fixture.html (21B) + preview/fixture.json (3B) [2026-11-29 mtime]
+next_milestone->R2821 [R2821] next window (<=12h): fixture milestone row... due=2026-11-22T20:00:00+08:00
+PASS AC-SXFB34 rc=0/0 idempotent=True chain=adjudication,broken,declared,excused,landed_missing,landed_ok,partial,path,present,rewritten,rows,unexplained due=2026-11-22T20:00:00+08:00 keys=8 counters=True tokens=True
+PASS AC-SXFB35 arms=sum rc=2 hit=True,historic rc=2 hit=True,negative rc=2 hit=True,type rc=2 hit=True
+E_SXF_SELF_DRIVE_UNDERIVED: [Errno 2] No such file or directory: 'C:\\Users\\sjs20\\AppData\\Local\\Temp\\sxf-R2821-3t0qcnjm\\src\\os\\export_consistency_patterns.json'
+APPLIED R2821 changed=True bytes=1773 lf_only=True bom=False
+do->R2821 ENGINEERING: fixture narrative for the private world at length
+latest_artifact->preview/fixture.html (21B) + preview/fixture.json (3B) [2026-11-29 mtime]
+next_milestone->R2821 [R2821] next window (<=12h): fixture milestone row... due=2026-11-30T03:37:11+08:00
+PASS AC-SXFB36 rc=2 arith=True stale=False
+E_SXF_SELF_DRIVE_UNDERIVED: [Errno 2] No such file or directory: 'C:\\Users\\sjs20\\AppData\\Local\\Temp\\sxf-R2821-3t0qcnjm\\src\\os\\export_consistency_patterns.json'
+APPLIED R2821 changed=True bytes=1773 lf_only=True bom=False
+do->R2821 ENGINEERING: fixture narrative for the private world at length
+latest_artifact->preview/fixture.html (21B) + preview/fixture.json (3B) [2026-11-29 mtime]
+next_milestone->R2821 [R2821] next window (<=12h): fixture milestone row... due=2026-11-22T21:00:00+08:00
+E_SXF_SELF_DRIVE_UNDERIVED: [Errno 2] No such file or directory: 'C:\\Users\\sjs20\\AppData\\Local\\Temp\\sxf-R2821-3t0qcnjm\\src\\os\\export_consistency_patterns.json'
+APPLIED R2821 changed=False bytes=1773 lf_only=True bom=False
+do->R2821 ENGINEERING: fixture narrative for the private world at length
+latest_artifact->preview/fixture.html (21B) + preview/fixture.json (3B) [2026-11-29 mtime]
+next_milestone->R2821 [R2821] next window (<=12h): fixture milestone row... due=2026-11-22T21:00:00+08:00
+self_drive graded=0 skipped=private-world: C:\Users\sjs20\AppData\Local\Temp\sxf-R2821-3t0qcnjm\src\os\state.json is not the real tree state, so the shipped recount does not describe it
+export_round graded=0 skipped=private-world: C:\Users\sjs20\AppData\Local\Temp\sxf-R2821-3t0qcnjm\docs\status-export.json is not the live docs/status-export.json
+VERDICT R2821 PASS: do, ceo_face.current and current all name R2821
+state_bytes=107 export_bytes=1773 archive=logs/status-export-legacy-2026-11-1.json
+export_ts=2026-11-22T09:00:00+08:00
+chain rows=2 broken=1 path=state/qa_replacements.jsonl
+claims claimed=3 captured=1 uncaptured=1 contradicted=1 historic=0 rows=2 present=true
+claims age=2026-11-22T09:00:00+08:00 (pinned to export_ts by AC-SXF33)
+PASS AC-SXFB37 rc=0/0/0 idempotent=True keys=8 live_clean=True
+PASS AC-SXFB10 matrix_row=True declared=46 matrix=46
+PASS AC-SXFB38 pure=True live=0 wire=2 named=True skip_line=True skip_rc=0 real_face_untouched=True
+E_SXF_SELF_DRIVE_UNDERIVED: [Errno 2] No such file or directory: 'C:\\Users\\sjs20\\AppData\\Local\\Temp\\sxf-fixpoint-R3383-7jqncd57\\src\\os\\export_consistency_patterns.json'
+APPLIED R2821 changed=True bytes=1824 lf_only=True bom=False
+do->R2821 ENGINEERING: fixture narrative for the private world at length
+latest_artifact->preview/fixture.html (21B) + preview/fixture.json (3B) [2026-11-29 mtime]
+next_milestone->R2821 [R2821] next window: fixture milestone, rows=1042 of the ledger... due=2026-12-01T15:37:17+08:00
+self_drive graded=0 skipped=private-world: C:\Users\sjs20\AppData\Local\Temp\sxf-fixpoint-R3383-7jqncd57\src\os\state.json is not the real tree state, so the shipped recount does not describe it
+export_round graded=0 skipped=private-world: C:\Users\sjs20\AppData\Local\Temp\sxf-fixpoint-R3383-7jqncd57\docs\status-export.json is not the live docs/status-export.json
+VERDICT R2821 PASS: do, ceo_face.current and current all name R2821
+state_bytes=107 export_bytes=1824 archive=none
+export_ts=2026-11-29T15:37:17+08:00
+chain rows=0 broken=0 path=state/qa_replacements.jsonl
+claims claimed=3 captured=0 uncaptured=3 contradicted=0 historic=0 rows=0 present=false
+claims age=2026-11-29T15:37:17+08:00 (pinned to export_ts by AC-SXF33)
+PASS AC-SXFB39 apply=0 check=0 moved=True landed={"captured": 0, "claimed": 3, "contradicted": 0, "historic": 0, "present": false, "rows": 0, "uncaptured": 3} live={"captured": 0, "claimed": 3, "contradicted": 0, "historic": 0, "present": false, "rows": 0, "uncaptured": 3}
+self_drive graded=0 skipped=private-world: C:\Users\sjs20\AppData\Local\Temp\sxf-fixpoint-R3383-7jqncd57\src\os\state.json is not the real tree state, so the shipped recount does not describe it
+export_round graded=0 skipped=private-world: C:\Users\sjs20\AppData\Local\Temp\sxf-fixpoint-R3383-7jqncd57\docs\status-export.json is not the live docs/status-export.json
+VERDICT R2821 PASS: do, ceo_face.current and current all name R2821
+state_bytes=107 export_bytes=1912 archive=none
+export_ts=2026-11-29T15:37:17+08:00
+chain rows=0 broken=0 path=state/qa_replacements.jsonl
+claims claimed=3 captured=0 uncaptured=3 contradicted=0 historic=0 rows=0 present=false
+claims age=2026-11-29T15:37:17+08:00 (pinned to export_ts by AC-SXF33)
+PASS AC-SXFB40 stale_rc=2 named=True restored_rc=0
+self_drive graded=0 skipped=private-world: C:\Users\sjs20\AppData\Local\Temp\sxf-fixpoint-R3383-7jqncd57\src\os\state.json is not the real tree state, so the shipped recount does not describe it
+export_round graded=0 skipped=private-world: C:\Users\sjs20\AppData\Local\Temp\sxf-fixpoint-R3383-7jqncd57\docs\status-export.json is not the live docs/status-export.json
+VERDICT R2821 PASS: do, ceo_face.current and current all name R2821
+state_bytes=107 export_bytes=1912 archive=none
+export_ts=2026-11-29T15:37:17+08:00
+chain rows=0 broken=0 path=state/qa_replacements.jsonl
+claims claimed=3 captured=0 uncaptured=3 contradicted=0 historic=0 rows=0 present=false
+claims age=2026-11-29T15:37:17+08:00 (pinned to export_ts by AC-SXF33)
+E_SXF_SELF_DRIVE_UNDERIVED: [Errno 2] No such file or directory: 'C:\\Users\\sjs20\\AppData\\Local\\Temp\\sxf-fixpoint-R3383-7jqncd57\\src\\os\\export_consistency_patterns.json'
+APPLIED R2821 changed=True bytes=1824 lf_only=True bom=False
+do->R2821 ENGINEERING: fixture narrative for the private world at length
+latest_artifact->preview/fixture.html (21B) + preview/fixture.json (3B) [2026-11-29 mtime]
+next_milestone->R2821 [R2821] next window: fixture milestone, rows=1042 of the ledger... due=2026-11-25T09:00:00+08:00
+E_SXF_SELF_DRIVE_UNDERIVED: [Errno 2] No such file or directory: 'C:\\Users\\sjs20\\AppData\\Local\\Temp\\sxf-fixpoint-R3383-7jqncd57\\src\\os\\export_consistency_patterns.json'
+APPLIED R2821 changed=False bytes=1824 lf_only=True bom=False
+do->R2821 ENGINEERING: fixture narrative for the private world at length
+latest_artifact->preview/fixture.html (21B) + preview/fixture.json (3B) [2026-11-29 mtime]
+next_milestone->R2821 [R2821] next window: fixture milestone, rows=1042 of the ledger... due=2026-11-25T09:00:00+08:00
+PASS AC-SXFB41 check_writes=True apply=0/0 idempotent=True inputs_untouched=True
+PASS AC-SXFB42 rc=9 named=True wrote=False
+PASS AC-SXFB39-ISO real export+state untouched by the fixed-point arms
+APPLIED R3460 changed=True bytes=1836 lf_only=True bom=False
+do->2026-11-23 R3460 PRODUCT: writer arm narrative
+latest_artifact->preview/fixture.html (21B) + preview/fixture.json (3B) [2026-11-29 mtime]
+next_milestone->R2821 [R2821] next window (<=12h): fixture milestone row... due=2026-11-30T03:37:17+08:00
+APPLIED R3460 changed=True bytes=1836 lf_only=True bom=False
+do->2026-11-23 R3460 PRODUCT: writer arm narrative
+latest_artifact->preview/fixture.html (21B) + preview/fixture.json (3B) [2026-11-29 mtime]
+next_milestone->R2821 [R2821] next window (<=12h): fixture milestone row... due=2026-11-23T18:00:00+08:00
+APPLIED R3460 changed=False bytes=1836 lf_only=True bom=False
+do->2026-11-23 R3460 PRODUCT: writer arm narrative
+latest_artifact->preview/fixture.html (21B) + preview/fixture.json (3B) [2026-11-29 mtime]
+next_milestone->R2821 [R2821] next window (<=12h): fixture milestone row... due=2026-11-23T18:00:00+08:00
+APPLIED R3460 changed=True bytes=1836 lf_only=True bom=False
+do->2026-11-23 R3460 PRODUCT: writer arm narrative
+latest_artifact->preview/fixture.html (21B) + preview/fixture.json (3B) [2026-11-29 mtime]
+next_milestone->R2821 [R2821] next window (<=12h): fixture milestone row... due=2026-11-23T18:00:00+08:00
+APPLIED R3460 changed=True bytes=1921 lf_only=True bom=False
+do->2026-11-23 R3460 PRODUCT: writer arm narrative
+latest_artifact->preview/fixture.html (21B) + preview/fixture.json (3B) [2026-11-29 mtime]
+next_milestone->R2821 [R2821] next window (<=12h): fixture milestone row... due=2026-11-23T18:00:00+08:00
+PASS AC-SXFB40 first=0 block=True tick=True idempotent=True repair=True ambiguous=True real_untouched=True
+E_SXF_SELF_DRIVE_UNDERIVED: E_EC_NO_DATE_ANCHOR: the live log holds 1 line(s) and none carries a YYYY-MM-DD prefix, so the window has no anchor; newest round=2821 first line='R2821 ENGINEERING: fixture narrative for' - a round main line must start with 'YYYY-MM-DD R<n> '
+APPLIED R2821 changed=True bytes=1826 lf_only=True bom=False
+do->R2821 ENGINEERING: fixture narrative for the private world at length
+latest_artifact->preview/fixture.html (21B) + preview/fixture.json (3B) [2026-11-29 mtime]
+next_milestone->R2821 [R2821] next window (<=12h): fixture milestone row... due=2026-11-27T18:00:00+08:00
+E_SXF_SELF_DRIVE_UNDERIVED: E_EC_NO_DATE_ANCHOR: the live log holds 1 line(s) and none carries a YYYY-MM-DD prefix, so the window has no anchor; newest round=2821 first line='R2821 ENGINEERING: fixture narrative for' - a round main line must start with 'YYYY-MM-DD R<n> '
+APPLIED R2821 changed=False bytes=1826 lf_only=True bom=False
+do->R2821 ENGINEERING: fixture narrative for the private world at length
+latest_artifact->preview/fixture.html (21B) + preview/fixture.json (3B) [2026-11-29 mtime]
+next_milestone->R2821 [R2821] next window (<=12h): fixture milestone row... due=2026-11-27T18:00:00+08:00
+E_SXF_SELF_DRIVE_UNDERIVED: E_EC_NO_DATE_ANCHOR: the live log holds 1 line(s) and none carries a YYYY-MM-DD prefix, so the window has no anchor; newest round=2821 first line='R2821 ENGINEERING: fixture narrative for' - a round main line must start with 'YYYY-MM-DD R<n> '
+APPLIED R2821 changed=True bytes=1826 lf_only=True bom=False
+do->R2821 ENGINEERING: fixture narrative for the private world at length
+latest_artifact->preview/fixture.html (21B) + preview/fixture.json (3B) [2026-11-29 mtime]
+next_milestone->R2821 [R2821] next window (<=12h): fixture milestone row... due=2026-11-27T18:00:00+08:00
+PASS AC-SXFB41 nonempty=True stale=True derived=True missing=True publish=True idem=True repair=True real_untouched=True skipped=['preview/index.html (19B)']
+PASS ISOLATION real export+state untouched
+SUITE PASS 47/47 criteria=46

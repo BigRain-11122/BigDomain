@@ -1,0 +1,11 @@
+APPLIED R3691 changed=True bytes=44276 lf_only=True bom=False
+do->2026-11-29 R3691 PRODUCT: the CEO battery page now carries the WHOLE marketplace board wall - one file moved (tools/battery_shard_report.py): 31 FAMILIES rows p
+latest_artifact->preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]
+next_milestone->R3691 [R3691] next window (<=48h): (0) **carrier**：`state_fold_run.py --check` + `logs... due=2026-12-01T15:36:12+08:00
+VERDICT R3691 PASS: do, ceo_face.current and current all name R3691
+state_bytes=58755 export_bytes=44276 archive=logs/status-export-legacy-2026-11.json
+export_ts=2026-11-29T15:36:12+08:00
+chain rows=112 broken=5 path=state/qa_replacements.jsonl
+claims claimed=20 captured=1 uncaptured=18 contradicted=1 historic=1 rows=112 present=true
+claims age=2026-11-29T15:36:12+08:00 (pinned to export_ts by AC-SXF33)
+WROTE tick=3691 ok=True queue=CURRENT queue_bytes=43156 latest=preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]
