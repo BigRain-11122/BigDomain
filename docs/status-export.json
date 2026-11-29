@@ -1,20 +1,20 @@
 {
   "ceo_face": {
-    "board_pages_skipped": ["preview/preview-pair-census.html (8611B)", "preview/battery-shard-report.html (290872B)"],
-    "current": "2026-11-30 R3721 LABEL (bookkeeping, not a new window): splitting the state lines into two append calls consumed two ticks (3718 -> 3719 -> 3720), and the ledger row rule demands the row name the post tick, so this window's label settles at R3721 and the landed page is re-labelled through the shipped --relabel path under the same gate. This is the R3716 precedent applied deliberately rather than discovered late; the earlier R3719 rows stay as written because they are narrative, not ledger.",
+    "board_pages_skipped": [],
+    "current": "2026-11-30 R3722 LABEL (bookkeeping, not a new window): the R3719 narrative rows were written in a call of their own and therefore held no ledger row of their own, which the carrier read back as DEBT rounds=R3719; this call closes that round through the shipped --close-round path and lands this window's final label at the post tick. Everything product-shaped in this window was landed and gated under R3721.",
     "do": "2026-11-25 R3456 PRODUCT: the answer-revision question now has a door - api_answer_history (live with AC-AMAW1..8 and its own suite on disk) had zero readers across tools/, preview/ and src/os, so 'which answer was rewritten, what did it say before, what does it say now and how often did it change' could only be read by calling the sandbox from a shell - while api_seller_answers and api_listing_qna publish only the CURRENT wording.",
-    "last_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]",
-    "latest_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]",
+    "last_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-30 mtime] (halves differ: html [2026-11-30 mtime] + json [2026-11-29 commit]; later=html)",
+    "latest_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-30 mtime] (halves differ: html [2026-11-30 mtime] + json [2026-11-29 commit]; later=html)",
     "latest_artifact_abs": "C:\\Users\\sjs20\\Desktop\\FluxGroup\\domain\\BigDomain\\preview\\first-yuan-chain.html",
-    "latest_artifact_note": "newest artifact this window is EVIDENCE, not a product page: qa/round-R3719-reads.log (552B, 2026-11-30, sha256 ba2b70629cea)",
+    "latest_artifact_note": "",
     "latest_evidence": "qa/round-R3719-reads.log (552B, 2026-11-30, sha256 ba2b70629cea)",
-    "newest_pair_on_disk_is_board": true,
-    "next_milestone": "[R3718] next window (<=48h): (0) **benchmarks refresh due 2026-12-01**（`benchmarks_refreshed=2026-11-24`）：下一窗以刷新轮开局（源 web 直采优先，毕更新字段+文件④更新记录行）。 (1) 读集是**静态下限**：下一步可用「套件运行时真打开的文件」（审计钩子/atime 口径）补足动态面，再决定是否把列名从「提交数」改准。 (2) **ARM-E 今天不判别**：把轮次改到 2026-10-05 仍读 4，因为该读集 10 月以来无提交——判别性控制要选一个真正跨越提交窗口的日期。 (3) **PIN 必须先写板**（本窗第二次后置）。 (4) 顺序律照旧：落板 → state 追加 → 重推 preview 面（first_yuan_chain / deliverable_index / fold_carry_census）→ 导出面 → 提交 → 配对普查。 (5) 心跳= `heartbeat.py --write <tick>` 后必须复读。 (6) S4U 仍未落地（`LogonType=Interactive`）。 (7) 照旧挂账：全量 battery 未跑、reconcile 证据腿仍 `qa/reconcile-all-R2739.log`、`state/qa_replacements.jsonl` broken=5、三个 `qa/crawl-*` 非本窗所写。 (8) 声明口径债不改数：`os-logs` 四套件 `8!=20 / 6!=23 / 6!=18 / 12!=17`；裸标签 `ledger`(11)/`ledger-apimarket`(7) 永不入族。 (9) 套件一律 `python src/os/test_<name>.py` 直跑（本机无 pytest）。",
-    "next_milestone_due": "2026-12-02T01:39:56+08:00",
-    "updated_at": "2026-11-30T01:39:56+08:00",
+    "newest_pair_on_disk_is_board": false,
+    "next_milestone": "[R3721] next window (<=48h): (0) **benchmarks refresh due 2026-12-01**（`benchmarks_refreshed=2026-11-24`）：下一窗以**刷新轮开局**（源 web 直采优先，毕更新字段+文件④更新记录行）——本条已顺延两窗，12-01 起不得再跳。 (1) **载体余量告急**：`state.json` 现 75546B，闸 78500B，**只剩 2954B**；下一窗**先折叠/归档再加行**（`state_fold_run --fold` 口径），否则追加会被闸拒。 (2) **一次 append 写完**：本窗把状态行拆成两次调用各耗一个 tick（3718→3719→3720→3721），逼出一次 `E_LAP_ROUND_ORPHAN`（ledger 行必须标 post tick）与一次重贴号；下次所有行**一次** append 进 R<post tick>。 (3) **读集下一步=真 import 图**：现在仍按 basename 匹配，同名模块会混；可改为按「文件所在目录 + 相对导入」解析，判据仍是超集与可核宽度。 (4) **S4U 仍未落地**（`LogonType=Interactive`），合法修法=提权会话跑 `src/os/register_loop_task.ps1`。 (5) 顺序律照旧：落板 → state 追加 → 重推 preview 面（first_yuan_chain / deliverable_index / fold_carry_census）→ 导出面 → 提交 → 配对普查（本窗实测：普查面在提交后重推才 `PPC round=3721`）。 (6) 心跳= `heartbeat.py --write <tick>` 后必须复读（本窗读回 lag=0）。 (7) 照旧挂账：全量 battery 未跑、reconcile 证据腿仍 `qa/reconcile-all-R2739.log`、`state/qa_replacements.jsonl` broken=5、三个 `qa/crawl-*` 非本窗所写。 (8) 声明口径债不改数：`os-logs` 四套件 `8!=20 / 6!=23 / 6!=18 / 12!=17`；裸标签 `ledger`(11)/`ledger-apimarket`(7) 永不入族。 (9) `BSR-CHECK` 现打印 `checks=14`。",
+    "next_milestone_due": "2026-12-02T01:45:44+08:00",
+    "updated_at": "2026-11-30T01:45:44+08:00",
     "heartbeat": {
-      "tick": 3721,
-      "state_tick": 3721,
+      "tick": 3722,
+      "state_tick": 3722,
       "lag": 0,
       "verdict": "PASS",
       "reason": "fresh"
@@ -41,8 +41,8 @@
       "readable": 5183
     }
   },
-  "current": "2026-11-30 R3721 LABEL (bookkeeping, not a new window): splitting the state lines into two append calls consumed two ticks (3718 -> 3719 -> 3720), and the ledger row rule demands the row name the post tick, so this window's label settles at R3721 and the landed page is re-labelled through the shipped --relabel path under the same gate. This is the R3716 precedent applied deliberately rather than discovered late; the earlier R3719 rows stay as written because they are narrative, not ledger.",
-  "claims": {"claimed": 20, "captured": 1, "contradicted": 1, "uncaptured": 18, "historic": 1, "rows": 157, "present": true, "census_ts": "2026-11-30T01:39:56+08:00"},
+  "current": "2026-11-30 R3722 LABEL (bookkeeping, not a new window): the R3719 narrative rows were written in a call of their own and therefore held no ledger row of their own, which the carrier read back as DEBT rounds=R3719; this call closes that round through the shipped --close-round path and lands this window's final label at the post tick. Everything product-shaped in this window was landed and gated under R3721.",
+  "claims": {"claimed": 20, "captured": 1, "contradicted": 1, "uncaptured": 18, "historic": 1, "rows": 157, "present": true, "census_ts": "2026-11-30T01:45:44+08:00"},
   "chain": {"present": true, "rows": 157, "broken": 5, "path": "state/qa_replacements.jsonl", "partial": 5, "declared": 1, "unexplained": 0, "adjudication": "OK", "landed_ok": 6, "landed_missing": 0, "rewritten": 0, "excused": 1},
   "depts": [
     {
@@ -71,13 +71,13 @@
       "t": "复用 docs/research/ 调研面正名扩权（X068·零新编制零新循环零新台账）；席位=宿主 OSLoop 常驻执行体兼任（一人多岗·L0 承载）；台账=docs/research/ R-件编目 12 件（README=编目面）；节律=周轮前沿扫描寄宿 OSLoop 认领步+scan_five_still 条件项；职能三件套=即 hot 即报 24h+统计面板复用 status-export/global-benchmarks（M5 直读）+P-65 应用表挂承接；首件接产=U231 块面件（R318·总规 v1.1 收口 ≤09-28 12:00）"
     }
   ],
-  "do": "2026-11-30 R3721 LABEL (bookkeeping, not a new window): splitting the state lines into two append calls consumed two ticks (3718 -> 3719 -> 3720), and the ledger row rule demands the row name the post tick, so this window's label settles at R3721 and the landed page is re-labelled through the shipped --relabel path under the same gate. This is the R3716 precedent applied deliberately rather than discovered late; the earlier R3719 rows stay as written because they are narrative, not ledger.",
-  "export_ts": "2026-11-30T01:39:56+08:00",
-  "latest_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]",
+  "do": "2026-11-30 R3722 LABEL (bookkeeping, not a new window): the R3719 narrative rows were written in a call of their own and therefore held no ledger row of their own, which the carrier read back as DEBT rounds=R3719; this call closes that round through the shipped --close-round path and lands this window's final label at the post tick. Everything product-shaped in this window was landed and gated under R3721.",
+  "export_ts": "2026-11-30T01:45:44+08:00",
+  "latest_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-30 mtime] (halves differ: html [2026-11-30 mtime] + json [2026-11-29 commit]; later=html)",
   "latest_evidence": "qa/round-R3719-reads.log (552B, 2026-11-30, sha256 ba2b70629cea)",
-  "next_milestone": "[R3718] next window (<=48h): (0) **benchmarks refresh due 2026-12-01**（`benchmarks_refreshed=2026-11-24`）：下一窗以刷新轮开局（源 web 直采优先，毕更新字段+文件④更新记录行）。 (1) 读集是**静态下限**：下一步可用「套件运行时真打开的文件」（审计钩子/atime 口径）补足动态面，再决定是否把列名从「提交数」改准。 (2) **ARM-E 今天不判别**：把轮次改到 2026-10-05 仍读 4，因为该读集 10 月以来无提交——判别性控制要选一个真正跨越提交窗口的日期。 (3) **PIN 必须先写板**（本窗第二次后置）。 (4) 顺序律照旧：落板 → state 追加 → 重推 preview 面（first_yuan_chain / deliverable_index / fold_carry_census）→ 导出面 → 提交 → 配对普查。 (5) 心跳= `heartbeat.py --write <tick>` 后必须复读。 (6) S4U 仍未落地（`LogonType=Interactive`）。 (7) 照旧挂账：全量 battery 未跑、reconcile 证据腿仍 `qa/reconcile-all-R2739.log`、`state/qa_replacements.jsonl` broken=5、三个 `qa/crawl-*` 非本窗所写。 (8) 声明口径债不改数：`os-logs` 四套件 `8!=20 / 6!=23 / 6!=18 / 12!=17`；裸标签 `ledger`(11)/`ledger-apimarket`(7) 永不入族。 (9) 套件一律 `python src/os/test_<name>.py` 直跑（本机无 pytest）。",
+  "next_milestone": "[R3721] next window (<=48h): (0) **benchmarks refresh due 2026-12-01**（`benchmarks_refreshed=2026-11-24`）：下一窗以**刷新轮开局**（源 web 直采优先，毕更新字段+文件④更新记录行）——本条已顺延两窗，12-01 起不得再跳。 (1) **载体余量告急**：`state.json` 现 75546B，闸 78500B，**只剩 2954B**；下一窗**先折叠/归档再加行**（`state_fold_run --fold` 口径），否则追加会被闸拒。 (2) **一次 append 写完**：本窗把状态行拆成两次调用各耗一个 tick（3718→3719→3720→3721），逼出一次 `E_LAP_ROUND_ORPHAN`（ledger 行必须标 post tick）与一次重贴号；下次所有行**一次** append 进 R<post tick>。 (3) **读集下一步=真 import 图**：现在仍按 basename 匹配，同名模块会混；可改为按「文件所在目录 + 相对导入」解析，判据仍是超集与可核宽度。 (4) **S4U 仍未落地**（`LogonType=Interactive`），合法修法=提权会话跑 `src/os/register_loop_task.ps1`。 (5) 顺序律照旧：落板 → state 追加 → 重推 preview 面（first_yuan_chain / deliverable_index / fold_carry_census）→ 导出面 → 提交 → 配对普查（本窗实测：普查面在提交后重推才 `PPC round=3721`）。 (6) 心跳= `heartbeat.py --write <tick>` 后必须复读（本窗读回 lag=0）。 (7) 照旧挂账：全量 battery 未跑、reconcile 证据腿仍 `qa/reconcile-all-R2739.log`、`state/qa_replacements.jsonl` broken=5、三个 `qa/crawl-*` 非本窗所写。 (8) 声明口径债不改数：`os-logs` 四套件 `8!=20 / 6!=23 / 6!=18 / 12!=17`；裸标签 `ledger`(11)/`ledger-apimarket`(7) 永不入族。 (9) `BSR-CHECK` 现打印 `checks=14`。",
   "outs": [
-    "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]",
+    "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-30 mtime] (halves differ: html [2026-11-30 mtime] + json [2026-11-29 commit]; later=html)",
     "preview/journey-19.9.html (12907B) + preview/journey-19.9.json (8012B) [2026-11-29 commit]",
     "preview/money-path-demo.html (13359B) + preview/money-path-demo.json (6141B) [2026-11-29 mtime]",
     "preview/payment-gate-report.html (7729B) + preview/payment-gate-report.json (7032B) [2026-11-29 commit]",
@@ -218,19 +218,19 @@
     "shortfall_total": 15,
     "verdict": "FLOOR-DEBT"
   },
-  "results": [["3721", "OSLoop 执行 tick"]],
+  "results": [["3722", "OSLoop 执行 tick"]],
   "results_archive": {
     "bytes": 336680,
     "count": 179,
     "path": "logs/status-export-legacy-2026-11.json",
     "sha256": "f69438b333bfdcbfdfdb15a0416cd84cae18fb5f4b7d5b1f4048e7489b62f8e7"
   },
-  "self_drive": {"window": "2026-11-24..2026-11-30", "window_days": 7, "log_lines_in_window": 111, "idle_fast_mention_lines": 0, "no_pullable_mention_lines": 0, "substantive_non_idle_mention_lines": 97, "proposals_total": 11, "proposals_open": 9, "queue_main_open": 6, "queue_tech_open": 5, "queue_explore_open": 1},
-  "state_bytes": 75546,
-  "next_milestone_due": "2026-12-02T01:39:56+08:00",
+  "self_drive": {"window": "2026-11-24..2026-11-30", "window_days": 7, "log_lines_in_window": 114, "idle_fast_mention_lines": 0, "no_pullable_mention_lines": 0, "substantive_non_idle_mention_lines": 98, "proposals_total": 11, "proposals_open": 9, "queue_main_open": 6, "queue_tech_open": 5, "queue_explore_open": 1},
+  "state_bytes": 76501,
+  "next_milestone_due": "2026-12-02T01:45:44+08:00",
   "heartbeat": {
-    "tick": 3721,
-    "state_tick": 3721,
+    "tick": 3722,
+    "state_tick": 3722,
     "lag": 0,
     "verdict": "PASS",
     "reason": "fresh"
