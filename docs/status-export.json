@@ -1,17 +1,17 @@
 {
   "ceo_face": {
-    "board_pages_skipped": ["preview/preview-pair-census.html (8611B)"],
-    "current": "2026-11-29 R3710 MEASURED: the family ran live through the shipped runner and matched its page row field for field - selected 5 / criteria 30 / green 5 / executed 5 / mismatch 0 in 290.4s (wall 290.7s, qa/round-R3710-remeasure.json and its .log rewritten through tools/qa_log.py --from to 1478 bytes utf-8/lf 13 lines, --check OK). Every suite read rc=0 suite=PASS 6/6 at 40.0 / 51.5 / 59.0 / 63.0 / 76.9s, and the child printed 12 lines against a worst quiet stretch of 76.8s.",
+    "board_pages_skipped": [],
+    "current": "2026-11-29 R3711 LIVE (product increment): the CEO battery page live re-check reached 241/241 - every family now carries a live reading of this tree. The last one, alias-attribute-import-chain (os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope), ran 20 selected / 120 criteria / 20 executed / 20 green / 0 crit_mismatch in 1422.4s against a landed reading of 1461.6s, so all five fields match with rc=0 and no red. The selection was proven before the leg was paid for: --plan read the landed row and the shipped --dry selection both at 20.",
     "do": "2026-11-25 R3456 PRODUCT: the answer-revision question now has a door - api_answer_history (live with AC-AMAW1..8 and its own suite on disk) had zero readers across tools/, preview/ and src/os, so 'which answer was rewritten, what did it say before, what does it say now and how often did it change' could only be read by calling the sandbox from a shell - while api_seller_answers and api_listing_qna publish only the CURRENT wording.",
-    "last_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]",
-    "latest_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]",
+    "last_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 mtime]",
+    "latest_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 mtime]",
     "latest_artifact_abs": "C:\\Users\\sjs20\\Desktop\\FluxGroup\\domain\\BigDomain\\preview\\first-yuan-chain.html",
     "latest_artifact_note": "",
-    "latest_evidence": "qa/round-R3710-remeasure.log (1478B, 2026-11-29, sha256 0e8e483f7373)",
-    "newest_pair_on_disk_is_board": true,
-    "next_milestone": "[R3710] next window (≤48h): (0) **重测收尾只剩 1 族**：`os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope`（sel 20 / crit 120 / 落地 1461.6s）独占一窗，用本窗已证成的**流式驱动**（`tmp/remeasure_R3710.py` 范式：子进程 `-u` 逐行回显 + 5s 心跳 + 硬帽），帽设 1900s；该族落地后 241/241 全量实测，届时可把「实测复核」从计数升级为「全量现测」判据。",
-    "next_milestone_due": "2026-12-01T22:50:43+08:00",
-    "updated_at": "2026-11-29T22:50:43+08:00",
+    "latest_evidence": "qa/round-R3711-remeasure.log (11325B, 2026-11-29, sha256 85264b418ce0)",
+    "newest_pair_on_disk_is_board": false,
+    "next_milestone": "[R3711] next window (<=48h): (0) **the page can now state more than a count** - with 241/241 live and 0 differing on all five fields, the next product step is to let the CEO face say the stronger fact (\"every family re-run against this tree, zero differing\") and pin it as a criterion (AC-FULL1..n) instead of leaving the reader to interpret \"N / M re-run\"; the wording change must still go through the shipped build_payload()/render_html() and keep the numbers derived (delete-one control again). (1) **Order law**: anything that re-renders the preview face (first_yuan_chain, deliverable_index, face_sweep, battery page landing) runs BEFORE the pair census; land + commit, then re-derive census, else AC-PPC4 reds. (2) **Export face** status_export_fresh.py --apply before the page commit. (3) **benchmarks refresh due 2026-12-01** (benchmarks_refreshed=2026-11-24) - the first window on or after 12-01 opens with the refresh round. (4) **S4U still not landed** (LogonType=Interactive) (truncated)",
+    "next_milestone_due": "2026-12-01T23:22:16+08:00",
+    "updated_at": "2026-11-29T23:22:16+08:00",
     "heartbeat": {
       "tick": 3710,
       "state_tick": 3710,
@@ -27,7 +27,7 @@
       "over7": 0,
       "dup_rows": 0,
       "distinct": 85,
-      "collapsed": 1,
+      "collapsed": 0,
       "labels_refreshed": 0,
       "notes_stale": 0,
       "note_claims": 0,
@@ -35,15 +35,15 @@
       "criteria_claims": 0
     },
     "corpus": {
-      "files": 5176,
-      "bytes": 512600835,
+      "files": 5177,
+      "bytes": 512612160,
       "mb": 512.6,
-      "readable": 5176
+      "readable": 5177
     }
   },
-  "current": "2026-11-29 R3710 MEASURED: the family ran live through the shipped runner and matched its page row field for field - selected 5 / criteria 30 / green 5 / executed 5 / mismatch 0 in 290.4s (wall 290.7s, qa/round-R3710-remeasure.json and its .log rewritten through tools/qa_log.py --from to 1478 bytes utf-8/lf 13 lines, --check OK). Every suite read rc=0 suite=PASS 6/6 at 40.0 / 51.5 / 59.0 / 63.0 / 76.9s, and the child printed 12 lines against a worst quiet stretch of 76.8s.",
-  "claims": {"claimed": 19, "captured": 1, "contradicted": 1, "uncaptured": 17, "historic": 1, "rows": 156, "present": true, "census_ts": "2026-11-29T22:50:43+08:00"},
-  "chain": {"present": true, "rows": 156, "broken": 5, "path": "state/qa_replacements.jsonl", "partial": 5, "declared": 1, "unexplained": 0, "adjudication": "OK", "landed_ok": 6, "landed_missing": 0, "rewritten": 0, "excused": 1},
+  "current": "2026-11-29 R3711 LIVE (product increment): the CEO battery page live re-check reached 241/241 - every family now carries a live reading of this tree. The last one, alias-attribute-import-chain (os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope), ran 20 selected / 120 criteria / 20 executed / 20 green / 0 crit_mismatch in 1422.4s against a landed reading of 1461.6s, so all five fields match with rc=0 and no red. The selection was proven before the leg was paid for: --plan read the landed row and the shipped --dry selection both at 20.",
+  "claims": {"claimed": 20, "captured": 1, "contradicted": 1, "uncaptured": 18, "historic": 1, "rows": 157, "present": true, "census_ts": "2026-11-29T23:22:16+08:00"},
+  "chain": {"present": true, "rows": 157, "broken": 5, "path": "state/qa_replacements.jsonl", "partial": 5, "declared": 1, "unexplained": 0, "adjudication": "OK", "landed_ok": 6, "landed_missing": 0, "rewritten": 0, "excused": 1},
   "depts": [
     {
       "n": "OSLoop 自领池（L0·唯一执行面）",
@@ -71,13 +71,13 @@
       "t": "复用 docs/research/ 调研面正名扩权（X068·零新编制零新循环零新台账）；席位=宿主 OSLoop 常驻执行体兼任（一人多岗·L0 承载）；台账=docs/research/ R-件编目 12 件（README=编目面）；节律=周轮前沿扫描寄宿 OSLoop 认领步+scan_five_still 条件项；职能三件套=即 hot 即报 24h+统计面板复用 status-export/global-benchmarks（M5 直读）+P-65 应用表挂承接；首件接产=U231 块面件（R318·总规 v1.1 收口 ≤09-28 12:00）"
     }
   ],
-  "do": "2026-11-29 R3710 MEASURED: the family ran live through the shipped runner and matched its page row field for field - selected 5 / criteria 30 / green 5 / executed 5 / mismatch 0 in 290.4s (wall 290.7s, qa/round-R3710-remeasure.json and its .log rewritten through tools/qa_log.py --from to 1478 bytes utf-8/lf 13 lines, --check OK). Every suite read rc=0 suite=PASS 6/6 at 40.0 / 51.5 / 59.0 / 63.0 / 76.9s, and the child printed 12 lines against a worst quiet stretch of 76.8s.",
-  "export_ts": "2026-11-29T22:50:43+08:00",
-  "latest_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]",
-  "latest_evidence": "qa/round-R3710-remeasure.log (1478B, 2026-11-29, sha256 0e8e483f7373)",
-  "next_milestone": "[R3710] next window (≤48h): (0) **重测收尾只剩 1 族**：`os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope`（sel 20 / crit 120 / 落地 1461.6s）独占一窗，用本窗已证成的**流式驱动**（`tmp/remeasure_R3710.py` 范式：子进程 `-u` 逐行回显 + 5s 心跳 + 硬帽），帽设 1900s；该族落地后 241/241 全量实测，届时可把「实测复核」从计数升级为「全量现测」判据。",
+  "do": "2026-11-29 R3711 LIVE (product increment): the CEO battery page live re-check reached 241/241 - every family now carries a live reading of this tree. The last one, alias-attribute-import-chain (os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope), ran 20 selected / 120 criteria / 20 executed / 20 green / 0 crit_mismatch in 1422.4s against a landed reading of 1461.6s, so all five fields match with rc=0 and no red. The selection was proven before the leg was paid for: --plan read the landed row and the shipped --dry selection both at 20.",
+  "export_ts": "2026-11-29T23:22:16+08:00",
+  "latest_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 mtime]",
+  "latest_evidence": "qa/round-R3711-remeasure.log (11325B, 2026-11-29, sha256 85264b418ce0)",
+  "next_milestone": "[R3711] next window (<=48h): (0) **the page can now state more than a count** - with 241/241 live and 0 differing on all five fields, the next product step is to let the CEO face say the stronger fact (\"every family re-run against this tree, zero differing\") and pin it as a criterion (AC-FULL1..n) instead of leaving the reader to interpret \"N / M re-run\"; the wording change must still go through the shipped build_payload()/render_html() and keep the numbers derived (delete-one control again). (1) **Order law**: anything that re-renders the preview face (first_yuan_chain, deliverable_index, face_sweep, battery page landing) runs BEFORE the pair census; land + commit, then re-derive census, else AC-PPC4 reds. (2) **Export face** status_export_fresh.py --apply before the page commit. (3) **benchmarks refresh due 2026-12-01** (benchmarks_refreshed=2026-11-24) - the first window on or after 12-01 opens with the refresh round. (4) **S4U still not landed** (LogonType=Interactive) (truncated)",
   "outs": [
-    "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]",
+    "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 mtime]",
     "preview/journey-19.9.html (12907B) + preview/journey-19.9.json (8012B) [2026-11-29 commit]",
     "preview/money-path-demo.html (13359B) + preview/money-path-demo.json (6141B) [2026-11-29 mtime]",
     "preview/payment-gate-report.html (7729B) + preview/payment-gate-report.json (7032B) [2026-11-29 commit]",
@@ -218,16 +218,16 @@
     "shortfall_total": 15,
     "verdict": "FLOOR-DEBT"
   },
-  "results": [["3710", "OSLoop 执行 tick"]],
+  "results": [["3711", "OSLoop 执行 tick"]],
   "results_archive": {
     "bytes": 336680,
     "count": 179,
     "path": "logs/status-export-legacy-2026-11.json",
     "sha256": "f69438b333bfdcbfdfdb15a0416cd84cae18fb5f4b7d5b1f4048e7489b62f8e7"
   },
-  "self_drive": {"window": "2026-11-23..2026-11-29", "window_days": 7, "log_lines_in_window": 54, "idle_fast_mention_lines": 0, "no_pullable_mention_lines": 0, "substantive_non_idle_mention_lines": 48, "proposals_total": 11, "proposals_open": 9, "queue_main_open": 6, "queue_tech_open": 5, "queue_explore_open": 1},
-  "state_bytes": 37910,
-  "next_milestone_due": "2026-12-01T22:50:43+08:00",
+  "self_drive": {"window": "2026-11-23..2026-11-29", "window_days": 7, "log_lines_in_window": 61, "idle_fast_mention_lines": 0, "no_pullable_mention_lines": 0, "substantive_non_idle_mention_lines": 54, "proposals_total": 11, "proposals_open": 9, "queue_main_open": 6, "queue_tech_open": 5, "queue_explore_open": 1},
+  "state_bytes": 40974,
+  "next_milestone_due": "2026-12-01T23:22:16+08:00",
   "heartbeat": {
     "tick": 3710,
     "state_tick": 3710,
@@ -243,7 +243,7 @@
     "over7": 0,
     "dup_rows": 0,
     "distinct": 85,
-    "collapsed": 1,
+    "collapsed": 0,
     "labels_refreshed": 0,
     "notes_stale": 0,
     "note_claims": 0,
@@ -251,9 +251,9 @@
     "criteria_claims": 0
   },
   "corpus": {
-    "files": 5176,
-    "bytes": 512600835,
+    "files": 5177,
+    "bytes": 512612160,
     "mb": 512.6,
-    "readable": 5176
+    "readable": 5177
   }
 }

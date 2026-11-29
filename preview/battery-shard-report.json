@@ -14456,6 +14456,12 @@
       "green": 20,
       "guards": "别名属性导入的作用域链",
       "key": "别名属性导入链面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3711"
+        ]
+      },
       "match": "os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope",
       "parse": "ok",
       "rc": 0,
@@ -14744,13 +14750,13 @@
       ]
     }
   ],
-  "generated_at": "2026-11-29T22:45:54",
+  "generated_at": "2026-11-29T23:20:41",
   "not_the_battery": "本页是分片，不是全量电池：它只跑下列族，未覆盖的 3 套件仍是欠账。",
   "registry": {
     "criteria": 7568,
     "suites": 849
   },
-  "round": "R3710",
+  "round": "R3711",
   "totals": {
     "cover_pct": 99.6,
     "crit_mismatch": 4,

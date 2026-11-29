@@ -1,0 +1,44 @@
+{
+  "round": "R3711",
+  "driver": "streaming heartbeat (10s) with a 1900s cap",
+  "families": [
+    {
+      "match": "os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope",
+      "rc": 0,
+      "timed_out": false,
+      "cap_s": 1900.0,
+      "wall_s": 1422.6,
+      "lines": 42,
+      "worst_quiet_s": 275.0,
+      "raw_tail": [
+        "SHARD row os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-module-alias-attribute-alias-walrus-relative-branch-elif-with-while-match-while-else-nested-match-ordinal-unique-prefix-unnameable-siblings-scope rc=0 pass=29 fail=0 detail=yes suite=PASS 6/6 crit=6 61.5s",
+        "SHARD row os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-module-alias-attribute-alias-walrus-relative-branch-elif-with-while-match-while-else-nested-match-ordinal-unique-prefix-unnameable-siblings-escaped-scope rc=0 pass=38 fail=0 detail=yes suite=PASS 6/6 crit=6 61.4s",
+        "SHARD rc=0 scope=SHARD selected=20 executed=20 green=20 criteria=120 crit_mismatch=0 elapsed=1422.4s crit_checked=20 crit_unchecked=0"
+      ],
+      "live": {
+        "rc": 0,
+        "selected": 20,
+        "executed": 20,
+        "green": 20,
+        "selected_criteria": 120,
+        "crit_mismatch": 0,
+        "elapsed_s": 1422.4
+      },
+      "key": "别名属性导入链面",
+      "landed": {
+        "selected": 20,
+        "selected_criteria": 120,
+        "green": 20,
+        "executed": 20,
+        "crit_mismatch": 0
+      },
+      "diffs": [],
+      "equal": true
+    }
+  ],
+  "picked": 1,
+  "equal": 1,
+  "differing": 0,
+  "differing_names": [],
+  "elapsed_s": 1422.6
+}
