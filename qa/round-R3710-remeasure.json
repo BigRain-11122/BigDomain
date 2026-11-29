@@ -1,0 +1,44 @@
+{
+  "round": "R3710",
+  "driver": "streaming heartbeat (5s) with a 460s cap",
+  "families": [
+    {
+      "match": "os-probe-seam-dialect-",
+      "rc": 0,
+      "timed_out": false,
+      "cap_s": 460,
+      "wall_s": 290.7,
+      "lines": 12,
+      "worst_quiet_s": 76.8,
+      "raw_tail": [
+        "SHARD row os-probe-seam-dialect-escape-guard-scope rc=0 pass=131 fail=0 detail=yes suite=PASS 6/6 crit=6 63.0s",
+        "SHARD row os-probe-seam-dialect-marker-escape-guard-scope rc=0 pass=111 fail=0 detail=yes suite=PASS 6/6 crit=6 76.9s",
+        "SHARD rc=0 scope=SHARD selected=5 executed=5 green=5 criteria=30 crit_mismatch=0 elapsed=290.4s crit_checked=5 crit_unchecked=0"
+      ],
+      "live": {
+        "rc": 0,
+        "selected": 5,
+        "executed": 5,
+        "green": 5,
+        "selected_criteria": 30,
+        "crit_mismatch": 0,
+        "elapsed_s": 290.4
+      },
+      "key": "探针方言守卫尾面",
+      "landed": {
+        "selected": 5,
+        "selected_criteria": 30,
+        "green": 5,
+        "executed": 5,
+        "crit_mismatch": 0
+      },
+      "diffs": [],
+      "equal": true
+    }
+  ],
+  "picked": 1,
+  "equal": 1,
+  "differing": 0,
+  "differing_names": [],
+  "elapsed_s": 290.7
+}

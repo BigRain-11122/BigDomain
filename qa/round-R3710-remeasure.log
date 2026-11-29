@@ -1,0 +1,13 @@
+# os-probe-seam-dialect- rc=0
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=5 selected_criteria=30 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-probe-seam-dialect-tag-guard-scope crit=6 path=..\os\test_probe_seam_dialect_tag_guard_scope.py
+SHARD selected os-probe-seam-dialect-shape-guard-scope crit=6 path=..\os\test_probe_seam_dialect_shape_guard_scope.py
+SHARD selected os-probe-seam-dialect-canonical-guard-scope crit=6 path=..\os\test_probe_seam_dialect_canonical_guard_scope.py
+SHARD selected os-probe-seam-dialect-escape-guard-scope crit=6 path=..\os\test_probe_seam_dialect_escape_guard_scope.py
+SHARD selected os-probe-seam-dialect-marker-escape-guard-scope crit=6 path=..\os\test_probe_seam_dialect_marker_escape_guard_scope.py
+SHARD row os-probe-seam-dialect-tag-guard-scope rc=0 pass=102 fail=0 detail=yes suite=PASS 6/6 crit=6 40.0s
+SHARD row os-probe-seam-dialect-shape-guard-scope rc=0 pass=172 fail=0 detail=yes suite=PASS 6/6 crit=6 51.5s
+SHARD row os-probe-seam-dialect-canonical-guard-scope rc=0 pass=149 fail=0 detail=yes suite=PASS 6/6 crit=6 59.0s
+SHARD row os-probe-seam-dialect-escape-guard-scope rc=0 pass=131 fail=0 detail=yes suite=PASS 6/6 crit=6 63.0s
+SHARD row os-probe-seam-dialect-marker-escape-guard-scope rc=0 pass=111 fail=0 detail=yes suite=PASS 6/6 crit=6 76.9s
+SHARD rc=0 scope=SHARD selected=5 executed=5 green=5 criteria=30 crit_mismatch=0 elapsed=290.4s crit_checked=5 crit_unchecked=0
