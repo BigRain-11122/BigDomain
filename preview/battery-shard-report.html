@@ -1,11 +1,11 @@
 <!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
-<title>BigDomain 分片电池面 R3692</title>
+<title>BigDomain 分片电池面 R3693</title>
 <style>body{font-family:system-ui,'Microsoft YaHei',sans-serif;margin:28px;max-width:1000px;line-height:1.6;color:#222}h1{font-size:22px;margin:0 0 6px}h2{font-size:16px;margin:22px 0 8px;border-bottom:1px solid #ddd;padding-bottom:4px}table{border-collapse:collapse;width:100%;font-size:13px}th,td{border:1px solid #ddd;padding:5px 7px;text-align:left}th{background:#f4f4f4}td.n{text-align:right;font-variant-numeric:tabular-nums}.pass{color:#0a6b28;font-weight:600}.red{color:#a11;font-weight:600}.note{background:#fbf7e6;border-left:4px solid #d9b74a;padding:9px 12px;margin:12px 0;font-size:13px}code{background:#f2f2f2;padding:1px 4px}</style></head><body>
-<h1>BigDomain 分片电池面 · R3692</h1>
-<div>渲染自 <code>tools/battery_shard_report.py</code>（跑 <code>tools/battery_shard.py</code> 的真实 stdout）· 2026-11-29T16:11:48</div>
-<div class="note"><b>本页是分片，不是全量电池：它只跑下列族，未覆盖的 61 套件仍是欠账。</b><br>全表册 849 套件 / 7568 判据；本页覆盖 788 套件 / 7163 判据（92.8%），未覆盖 61 套件。<br>分片不构成电池覆盖——<code>battery_shard.py</code> 自己拒绝 <code>--claim full</code>。</div>
+<h1>BigDomain 分片电池面 · R3693</h1>
+<div>渲染自 <code>tools/battery_shard_report.py</code>（跑 <code>tools/battery_shard.py</code> 的真实 stdout）· 2026-11-29T16:36:12</div>
+<div class="note"><b>本页是分片，不是全量电池：它只跑下列族，未覆盖的 31 套件仍是欠账。</b><br>全表册 849 套件 / 7568 判据；本页覆盖 818 套件 / 7358 判据（96.3%），未覆盖 31 套件。<br>分片不构成电池覆盖——<code>battery_shard.py</code> 自己拒绝 <code>--claim full</code>。</div>
 <h2>结论</h2>
-<p>VERDICT <span class="pass">PASS</span> · 绿族 217 / 217 · 族内套件 788 / 788 执行绿 · 判据 7163 · 判据数不一致 4 · 未比较判据 0（217/217 族已申报）</p>
+<p>VERDICT <span class="pass">PASS</span> · 绿族 237 / 237 · 族内套件 818 / 818 执行绿 · 判据 7358 · 判据数不一致 4 · 未比较判据 0（237/237 族已申报）</p>
 <h2>族读数</h2><table><tr><th>族</th><th>标签前缀</th><th>守护面</th><th>rc</th><th>套件</th><th>判据</th><th>未比较</th><th>绿/执行</th><th>耗时</th><th>结论</th></tr>
 <tr><td>大厅实时层</td><td><code>lobby</code></td><td>会话、房间、限流、UGC 闸、持久化</td><td class="n">0</td><td class="n">7</td><td class="n">118</td><td class="n">0</td><td class="n">7 / 7</td><td class="n">193.5s</td><td class="pass">GREEN</td></tr>
 <tr><td>OS 导出面</td><td><code>os-export</code></td><td>导出新鲜度、发布路径、一致性</td><td class="n">0</td><td class="n">23</td><td class="n">195</td><td class="n">0</td><td class="n">23 / 23</td><td class="n">58.5s</td><td class="pass">GREEN</td></tr>
@@ -224,6 +224,26 @@
 <tr><td>探针动态导入作用域面</td><td><code>os-probe-seam-dynamic-import-scope</code></td><td>动态导入的作用域判定</td><td class="n">0</td><td class="n">1</td><td class="n">6</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">41.2s</td><td class="pass">GREEN</td></tr>
 <tr><td>探针常量绑定作用域面</td><td><code>os-probe-seam-constant-binding-scope</code></td><td>常量绑定的作用域判定</td><td class="n">0</td><td class="n">1</td><td class="n">6</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">0.2s</td><td class="pass">GREEN</td></tr>
 <tr><td>套件输出审计面</td><td><code>os-suite-output-audit</code></td><td>套件输出格式与审计闸</td><td class="n">0</td><td class="n">1</td><td class="n">6</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">2.8s</td><td class="pass">GREEN</td></tr>
+<tr><td>局部常量作用域面</td><td><code>os-probe-seam-local-constant-scope</code></td><td>局部常量绑定的作用域判定</td><td class="n">0</td><td class="n">1</td><td class="n">6</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">0.3s</td><td class="pass">GREEN</td></tr>
+<tr><td>下标容器作用域面</td><td><code>os-probe-seam-subscript-container-scope</code></td><td>下标容器的名字绑定</td><td class="n">0</td><td class="n">1</td><td class="n">6</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">0.2s</td><td class="pass">GREEN</td></tr>
+<tr><td>循环容器名面</td><td><code>os-probe-seam-for-container-name</code></td><td>for 容器名绑定</td><td class="n">0</td><td class="n">1</td><td class="n">6</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">0.2s</td><td class="pass">GREEN</td></tr>
+<tr><td>注解常量作用域面</td><td><code>os-probe-seam-annotated-constant-scope</code></td><td>注解常量的作用域判定</td><td class="n">0</td><td class="n">1</td><td class="n">6</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">0.2s</td><td class="pass">GREEN</td></tr>
+<tr><td>常量别名作用域面</td><td><code>os-probe-seam-constant-alias-scope</code></td><td>常量别名链的作用域</td><td class="n">0</td><td class="n">1</td><td class="n">6</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">0.2s</td><td class="pass">GREEN</td></tr>
+<tr><td>嵌套下标作用域面</td><td><code>os-probe-seam-nested-subscript-scope</code></td><td>嵌套下标的作用域</td><td class="n">0</td><td class="n">1</td><td class="n">6</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">0.3s</td><td class="pass">GREEN</td></tr>
+<tr><td>嵌套键绑定作用域面</td><td><code>os-probe-seam-nested-key-binding-scope</code></td><td>嵌套键绑定的作用域</td><td class="n">0</td><td class="n">1</td><td class="n">6</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">0.3s</td><td class="pass">GREEN</td></tr>
+<tr><td>名绑定作用域意识面</td><td><code>os-probe-seam-name-binding-scope-awareness</code></td><td>名绑定与作用域识别</td><td class="n">0</td><td class="n">1</td><td class="n">6</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">0.2s</td><td class="pass">GREEN</td></tr>
+<tr><td>名绑定位置作用域面</td><td><code>os-probe-seam-name-binding-position-scope</code></td><td>名绑定的位置作用域</td><td class="n">0</td><td class="n">1</td><td class="n">6</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">0.2s</td><td class="pass">GREEN</td></tr>
+<tr><td>控制流作用域面</td><td><code>os-probe-seam-name-binding-control-flow-scope</code></td><td>控制流中的名绑定</td><td class="n">0</td><td class="n">1</td><td class="n">6</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">0.2s</td><td class="pass">GREEN</td></tr>
+<tr><td>控制流守卫作用域面</td><td><code>os-probe-seam-name-binding-control-flow-guard-scope</code></td><td>控制流守卫的作用域</td><td class="n">0</td><td class="n">1</td><td class="n">6</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">0.2s</td><td class="pass">GREEN</td></tr>
+<tr><td>守卫穷尽面</td><td><code>os-probe-seam-name-binding-control-flow-guard-exhaustive</code></td><td>控制流守卫的穷尽判定</td><td class="n">0</td><td class="n">1</td><td class="n">6</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">0.2s</td><td class="pass">GREEN</td></tr>
+<tr><td>嵌套穷尽路径面</td><td><code>os-probe-seam-name-binding-nested-exhaustive-path</code></td><td>嵌套穷尽路径判定</td><td class="n">0</td><td class="n">1</td><td class="n">6</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">0.2s</td><td class="pass">GREEN</td></tr>
+<tr><td>嵌套混合臂作用域面</td><td><code>os-probe-seam-name-binding-nested-arm-mixed-scope</code></td><td>嵌套混合臂的作用域</td><td class="n">0</td><td class="n">1</td><td class="n">6</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">0.2s</td><td class="pass">GREEN</td></tr>
+<tr><td>混合臂余名面</td><td><code>os-probe-seam-name-binding-arm-mixed-residual-naming</code></td><td>混合臂的残余命名</td><td class="n">0</td><td class="n">1</td><td class="n">6</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">0.2s</td><td class="pass">GREEN</td></tr>
+<tr><td>残余别名链面</td><td><code>os-probe-seam-name-binding-arm-mixed-residual-alias-chain</code></td><td>残余别名链</td><td class="n">0</td><td class="n">1</td><td class="n">6</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">0.2s</td><td class="pass">GREEN</td></tr>
+<tr><td>残余别名位置面</td><td><code>os-probe-seam-name-binding-arm-mixed-residual-alias-position</code></td><td>残余别名的位置</td><td class="n">0</td><td class="n">1</td><td class="n">6</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">0.3s</td><td class="pass">GREEN</td></tr>
+<tr><td>别名属性基面</td><td><code>os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-base</code></td><td>别名属性基判定</td><td class="n">0</td><td class="n">1</td><td class="n">6</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">0.3s</td><td class="pass">GREEN</td></tr>
+<tr><td>别名属性谓词面</td><td><code>os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-predicate</code></td><td>别名属性谓词判定</td><td class="n">0</td><td class="n">1</td><td class="n">6</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">0.2s</td><td class="pass">GREEN</td></tr>
+<tr><td>矩阵对账面</td><td><code>os-suite-matrix-reconcile</code></td><td>沙箱套件矩阵与注册表对账</td><td class="n">0</td><td class="n">11</td><td class="n">81</td><td class="n">0</td><td class="n">11 / 11</td><td class="n">25.4s</td><td class="pass">GREEN</td></tr>
 </table>
 <h2>逐套件行</h2>
 <h3 style="font-size:14px;margin:16px 0 6px">大厅实时层 （7 行）</h3>
@@ -1665,8 +1685,98 @@
 <table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
 <tr><td><code>os-suite-output-audit</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">2.8</td></tr>
 </table>
+<h3 style="font-size:14px;margin:16px 0 6px">局部常量作用域面 （1 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-probe-seam-local-constant-scope</code></td><td class="n">0</td><td class="n">37</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.3</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">下标容器作用域面 （1 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-probe-seam-subscript-container-scope</code></td><td class="n">0</td><td class="n">38</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.2</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">循环容器名面 （1 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-probe-seam-for-container-name</code></td><td class="n">0</td><td class="n">36</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.2</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">注解常量作用域面 （1 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-probe-seam-annotated-constant-scope</code></td><td class="n">0</td><td class="n">43</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.2</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">常量别名作用域面 （1 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-probe-seam-constant-alias-scope</code></td><td class="n">0</td><td class="n">39</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.2</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">嵌套下标作用域面 （1 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-probe-seam-nested-subscript-scope</code></td><td class="n">0</td><td class="n">37</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.3</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">嵌套键绑定作用域面 （1 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-probe-seam-nested-key-binding-scope</code></td><td class="n">0</td><td class="n">36</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.3</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">名绑定作用域意识面 （1 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-probe-seam-name-binding-scope-awareness</code></td><td class="n">0</td><td class="n">32</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.2</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">名绑定位置作用域面 （1 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-probe-seam-name-binding-position-scope</code></td><td class="n">0</td><td class="n">38</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.2</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">控制流作用域面 （1 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-probe-seam-name-binding-control-flow-scope</code></td><td class="n">0</td><td class="n">33</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.2</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">控制流守卫作用域面 （1 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-probe-seam-name-binding-control-flow-guard-scope</code></td><td class="n">0</td><td class="n">41</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.2</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">守卫穷尽面 （1 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-probe-seam-name-binding-control-flow-guard-exhaustive</code></td><td class="n">0</td><td class="n">55</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.2</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">嵌套穷尽路径面 （1 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-probe-seam-name-binding-nested-exhaustive-path</code></td><td class="n">0</td><td class="n">45</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.2</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">嵌套混合臂作用域面 （1 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-probe-seam-name-binding-nested-arm-mixed-scope</code></td><td class="n">0</td><td class="n">55</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.2</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">混合臂余名面 （1 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-probe-seam-name-binding-arm-mixed-residual-naming</code></td><td class="n">0</td><td class="n">54</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.2</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">残余别名链面 （1 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-probe-seam-name-binding-arm-mixed-residual-alias-chain</code></td><td class="n">0</td><td class="n">31</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.2</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">残余别名位置面 （1 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-probe-seam-name-binding-arm-mixed-residual-alias-position</code></td><td class="n">0</td><td class="n">31</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.3</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">别名属性基面 （1 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-base</code></td><td class="n">0</td><td class="n">29</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.3</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">别名属性谓词面 （1 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-predicate</code></td><td class="n">0</td><td class="n">30</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.2</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">矩阵对账面 （11 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-suite-matrix-reconcile</code></td><td class="n">0</td><td class="n">15</td><td class="n">0</td><td>PASS 15/15</td><td class="n">15</td><td class="n">1.6</td></tr>
+<tr><td><code>os-suite-matrix-reconcile-walk-bound</code></td><td class="n">0</td><td class="n">11</td><td class="n">0</td><td>PASS 11/11</td><td class="n">11</td><td class="n">0.9</td></tr>
+<tr><td><code>os-suite-matrix-reconcile-evidence-face</code></td><td class="n">0</td><td class="n">7</td><td class="n">0</td><td>PASS 7/7</td><td class="n">7</td><td class="n">0.7</td></tr>
+<tr><td><code>os-suite-matrix-reconcile-table-shape</code></td><td class="n">0</td><td class="n">52</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">18.3</td></tr>
+<tr><td><code>os-suite-matrix-reconcile-shape</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.6</td></tr>
+<tr><td><code>os-suite-matrix-reconcile-fence</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.6</td></tr>
+<tr><td><code>os-suite-matrix-reconcile-fence-rows</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.6</td></tr>
+<tr><td><code>os-suite-matrix-reconcile-fence-table</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.5</td></tr>
+<tr><td><code>os-suite-matrix-reconcile-row-shape</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.7</td></tr>
+<tr><td><code>os-suite-matrix-reconcile-row-membership</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.6</td></tr>
+<tr><td><code>os-suite-matrix-reconcile-second-table-separator</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.5</td></tr>
+</table>
 <h2>诚实注</h2><ul>
-<li>封面上的每个数都解析自分片器本次 stdout，源码不带这些数字的字面量；注册表大小取自本页跑的 217 族各自打印的 <code>SHARD scope=</code> 行，互不一致即拒渲染。</li>
+<li>封面上的每个数都解析自分片器本次 stdout，源码不带这些数字的字面量；注册表大小取自本页跑的 237 族各自打印的 <code>SHARD scope=</code> 行，互不一致即拒渲染。</li>
 <li>耗时逐次不同，所以 <code>--check</code> 不重跑套件；它复算的是json 逐字节重序列化、html 逐字节重渲染、各族判据数与注册表重新选择相等、汇总算术自洽、verdict=各族 rc 最大值映射。</li>
 <li>「未比较」取自每族尾行自报的 <code>crit_unchecked=</code>；该族尾行早于这个字段（R3081 之前）时页面写「未申报」，而不是实测的 0。</li>
 <li>本页不证明未被选中族的状态，也不替代全量电池；未覆盖套件数见首屏。</li>

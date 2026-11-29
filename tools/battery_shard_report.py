@@ -529,6 +529,33 @@ FAMILIES = (
     ("os-probe-seam-dynamic-import-scope", "\u63a2\u9488\u52a8\u6001\u5bfc\u5165\u4f5c\u7528\u57df\u9762", "\u52a8\u6001\u5bfc\u5165\u7684\u4f5c\u7528\u57df\u5224\u5b9a"),
     ("os-probe-seam-constant-binding-scope", "\u63a2\u9488\u5e38\u91cf\u7ed1\u5b9a\u4f5c\u7528\u57df\u9762", "\u5e38\u91cf\u7ed1\u5b9a\u7684\u4f5c\u7528\u57df\u5224\u5b9a"),
     ("os-suite-output-audit", "\u5957\u4ef6\u8f93\u51fa\u5ba1\u8ba1\u9762", "\u5957\u4ef6\u8f93\u51fa\u683c\u5f0f\u4e0e\u5ba1\u8ba1\u95f8"),
+    # R3693: the two walls were priced leg by leg BEFORE any row was written
+    # (tmp/probe_R3693_price.py, 45-120s hard cap, python -u). The constant and
+    # name-binding shallow legs measured 0.3-0.5s each, so nineteen of them fit
+    # one window; the import-alias subtree selected 20 suites and did not close
+    # inside 45s, and the dialect group did not close inside 180s (3 of 5 legs),
+    # so both stay out by cost. The os-suite matrix board measured 25.6s for 11
+    # suites, so it is taken whole as one group.
+    ("os-probe-seam-local-constant-scope", "\u5c40\u90e8\u5e38\u91cf\u4f5c\u7528\u57df\u9762", "\u5c40\u90e8\u5e38\u91cf\u7ed1\u5b9a\u7684\u4f5c\u7528\u57df\u5224\u5b9a"),
+    ("os-probe-seam-subscript-container-scope", "\u4e0b\u6807\u5bb9\u5668\u4f5c\u7528\u57df\u9762", "\u4e0b\u6807\u5bb9\u5668\u7684\u540d\u5b57\u7ed1\u5b9a"),
+    ("os-probe-seam-for-container-name", "\u5faa\u73af\u5bb9\u5668\u540d\u9762", "for \u5bb9\u5668\u540d\u7ed1\u5b9a"),
+    ("os-probe-seam-annotated-constant-scope", "\u6ce8\u89e3\u5e38\u91cf\u4f5c\u7528\u57df\u9762", "\u6ce8\u89e3\u5e38\u91cf\u7684\u4f5c\u7528\u57df\u5224\u5b9a"),
+    ("os-probe-seam-constant-alias-scope", "\u5e38\u91cf\u522b\u540d\u4f5c\u7528\u57df\u9762", "\u5e38\u91cf\u522b\u540d\u94fe\u7684\u4f5c\u7528\u57df"),
+    ("os-probe-seam-nested-subscript-scope", "\u5d4c\u5957\u4e0b\u6807\u4f5c\u7528\u57df\u9762", "\u5d4c\u5957\u4e0b\u6807\u7684\u4f5c\u7528\u57df"),
+    ("os-probe-seam-nested-key-binding-scope", "\u5d4c\u5957\u952e\u7ed1\u5b9a\u4f5c\u7528\u57df\u9762", "\u5d4c\u5957\u952e\u7ed1\u5b9a\u7684\u4f5c\u7528\u57df"),
+    ("os-probe-seam-name-binding-scope-awareness", "\u540d\u7ed1\u5b9a\u4f5c\u7528\u57df\u610f\u8bc6\u9762", "\u540d\u7ed1\u5b9a\u4e0e\u4f5c\u7528\u57df\u8bc6\u522b"),
+    ("os-probe-seam-name-binding-position-scope", "\u540d\u7ed1\u5b9a\u4f4d\u7f6e\u4f5c\u7528\u57df\u9762", "\u540d\u7ed1\u5b9a\u7684\u4f4d\u7f6e\u4f5c\u7528\u57df"),
+    ("os-probe-seam-name-binding-control-flow-scope", "\u63a7\u5236\u6d41\u4f5c\u7528\u57df\u9762", "\u63a7\u5236\u6d41\u4e2d\u7684\u540d\u7ed1\u5b9a"),
+    ("os-probe-seam-name-binding-control-flow-guard-scope", "\u63a7\u5236\u6d41\u5b88\u536b\u4f5c\u7528\u57df\u9762", "\u63a7\u5236\u6d41\u5b88\u536b\u7684\u4f5c\u7528\u57df"),
+    ("os-probe-seam-name-binding-control-flow-guard-exhaustive", "\u5b88\u536b\u7a77\u5c3d\u9762", "\u63a7\u5236\u6d41\u5b88\u536b\u7684\u7a77\u5c3d\u5224\u5b9a"),
+    ("os-probe-seam-name-binding-nested-exhaustive-path", "\u5d4c\u5957\u7a77\u5c3d\u8def\u5f84\u9762", "\u5d4c\u5957\u7a77\u5c3d\u8def\u5f84\u5224\u5b9a"),
+    ("os-probe-seam-name-binding-nested-arm-mixed-scope", "\u5d4c\u5957\u6df7\u5408\u81c2\u4f5c\u7528\u57df\u9762", "\u5d4c\u5957\u6df7\u5408\u81c2\u7684\u4f5c\u7528\u57df"),
+    ("os-probe-seam-name-binding-arm-mixed-residual-naming", "\u6df7\u5408\u81c2\u4f59\u540d\u9762", "\u6df7\u5408\u81c2\u7684\u6b8b\u4f59\u547d\u540d"),
+    ("os-probe-seam-name-binding-arm-mixed-residual-alias-chain", "\u6b8b\u4f59\u522b\u540d\u94fe\u9762", "\u6b8b\u4f59\u522b\u540d\u94fe"),
+    ("os-probe-seam-name-binding-arm-mixed-residual-alias-position", "\u6b8b\u4f59\u522b\u540d\u4f4d\u7f6e\u9762", "\u6b8b\u4f59\u522b\u540d\u7684\u4f4d\u7f6e"),
+    ("os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-base", "\u522b\u540d\u5c5e\u6027\u57fa\u9762", "\u522b\u540d\u5c5e\u6027\u57fa\u5224\u5b9a"),
+    ("os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-predicate", "\u522b\u540d\u5c5e\u6027\u8c13\u8bcd\u9762", "\u522b\u540d\u5c5e\u6027\u8c13\u8bcd\u5224\u5b9a"),
+    ("os-suite-matrix-reconcile", "\u77e9\u9635\u5bf9\u8d26\u9762", "\u6c99\u7bb1\u5957\u4ef6\u77e9\u9635\u4e0e\u6ce8\u518c\u8868\u5bf9\u8d26"),
 )
 LINKS = ("index.html", "lobby-session-trace.html", "ledger-reconcile-face.html")
 

@@ -12219,26 +12219,726 @@
           "suite": "PASS 6/6"
         }
       ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 0.3,
+      "executed": 1,
+      "green": 1,
+      "guards": "局部常量绑定的作用域判定",
+      "key": "局部常量作用域面",
+      "match": "os-probe-seam-local-constant-scope",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7568,
+      "registry_suites": 849,
+      "selected": 1,
+      "selected_criteria": 6,
+      "suites": [
+        {
+          "crit": 6,
+          "detail": "yes",
+          "elapsed_s": 0.3,
+          "fail": 0,
+          "label": "os-probe-seam-local-constant-scope",
+          "pass": 37,
+          "rc": 0,
+          "suite": "PASS 6/6"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 0.2,
+      "executed": 1,
+      "green": 1,
+      "guards": "下标容器的名字绑定",
+      "key": "下标容器作用域面",
+      "match": "os-probe-seam-subscript-container-scope",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7568,
+      "registry_suites": 849,
+      "selected": 1,
+      "selected_criteria": 6,
+      "suites": [
+        {
+          "crit": 6,
+          "detail": "yes",
+          "elapsed_s": 0.2,
+          "fail": 0,
+          "label": "os-probe-seam-subscript-container-scope",
+          "pass": 38,
+          "rc": 0,
+          "suite": "PASS 6/6"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 0.2,
+      "executed": 1,
+      "green": 1,
+      "guards": "for 容器名绑定",
+      "key": "循环容器名面",
+      "match": "os-probe-seam-for-container-name",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7568,
+      "registry_suites": 849,
+      "selected": 1,
+      "selected_criteria": 6,
+      "suites": [
+        {
+          "crit": 6,
+          "detail": "yes",
+          "elapsed_s": 0.2,
+          "fail": 0,
+          "label": "os-probe-seam-for-container-name",
+          "pass": 36,
+          "rc": 0,
+          "suite": "PASS 6/6"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 0.2,
+      "executed": 1,
+      "green": 1,
+      "guards": "注解常量的作用域判定",
+      "key": "注解常量作用域面",
+      "match": "os-probe-seam-annotated-constant-scope",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7568,
+      "registry_suites": 849,
+      "selected": 1,
+      "selected_criteria": 6,
+      "suites": [
+        {
+          "crit": 6,
+          "detail": "yes",
+          "elapsed_s": 0.2,
+          "fail": 0,
+          "label": "os-probe-seam-annotated-constant-scope",
+          "pass": 43,
+          "rc": 0,
+          "suite": "PASS 6/6"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 0.2,
+      "executed": 1,
+      "green": 1,
+      "guards": "常量别名链的作用域",
+      "key": "常量别名作用域面",
+      "match": "os-probe-seam-constant-alias-scope",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7568,
+      "registry_suites": 849,
+      "selected": 1,
+      "selected_criteria": 6,
+      "suites": [
+        {
+          "crit": 6,
+          "detail": "yes",
+          "elapsed_s": 0.2,
+          "fail": 0,
+          "label": "os-probe-seam-constant-alias-scope",
+          "pass": 39,
+          "rc": 0,
+          "suite": "PASS 6/6"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 0.3,
+      "executed": 1,
+      "green": 1,
+      "guards": "嵌套下标的作用域",
+      "key": "嵌套下标作用域面",
+      "match": "os-probe-seam-nested-subscript-scope",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7568,
+      "registry_suites": 849,
+      "selected": 1,
+      "selected_criteria": 6,
+      "suites": [
+        {
+          "crit": 6,
+          "detail": "yes",
+          "elapsed_s": 0.3,
+          "fail": 0,
+          "label": "os-probe-seam-nested-subscript-scope",
+          "pass": 37,
+          "rc": 0,
+          "suite": "PASS 6/6"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 0.3,
+      "executed": 1,
+      "green": 1,
+      "guards": "嵌套键绑定的作用域",
+      "key": "嵌套键绑定作用域面",
+      "match": "os-probe-seam-nested-key-binding-scope",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7568,
+      "registry_suites": 849,
+      "selected": 1,
+      "selected_criteria": 6,
+      "suites": [
+        {
+          "crit": 6,
+          "detail": "yes",
+          "elapsed_s": 0.3,
+          "fail": 0,
+          "label": "os-probe-seam-nested-key-binding-scope",
+          "pass": 36,
+          "rc": 0,
+          "suite": "PASS 6/6"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 0.2,
+      "executed": 1,
+      "green": 1,
+      "guards": "名绑定与作用域识别",
+      "key": "名绑定作用域意识面",
+      "match": "os-probe-seam-name-binding-scope-awareness",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7568,
+      "registry_suites": 849,
+      "selected": 1,
+      "selected_criteria": 6,
+      "suites": [
+        {
+          "crit": 6,
+          "detail": "yes",
+          "elapsed_s": 0.2,
+          "fail": 0,
+          "label": "os-probe-seam-name-binding-scope-awareness",
+          "pass": 32,
+          "rc": 0,
+          "suite": "PASS 6/6"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 0.2,
+      "executed": 1,
+      "green": 1,
+      "guards": "名绑定的位置作用域",
+      "key": "名绑定位置作用域面",
+      "match": "os-probe-seam-name-binding-position-scope",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7568,
+      "registry_suites": 849,
+      "selected": 1,
+      "selected_criteria": 6,
+      "suites": [
+        {
+          "crit": 6,
+          "detail": "yes",
+          "elapsed_s": 0.2,
+          "fail": 0,
+          "label": "os-probe-seam-name-binding-position-scope",
+          "pass": 38,
+          "rc": 0,
+          "suite": "PASS 6/6"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 0.2,
+      "executed": 1,
+      "green": 1,
+      "guards": "控制流中的名绑定",
+      "key": "控制流作用域面",
+      "match": "os-probe-seam-name-binding-control-flow-scope",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7568,
+      "registry_suites": 849,
+      "selected": 1,
+      "selected_criteria": 6,
+      "suites": [
+        {
+          "crit": 6,
+          "detail": "yes",
+          "elapsed_s": 0.2,
+          "fail": 0,
+          "label": "os-probe-seam-name-binding-control-flow-scope",
+          "pass": 33,
+          "rc": 0,
+          "suite": "PASS 6/6"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 0.2,
+      "executed": 1,
+      "green": 1,
+      "guards": "控制流守卫的作用域",
+      "key": "控制流守卫作用域面",
+      "match": "os-probe-seam-name-binding-control-flow-guard-scope",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7568,
+      "registry_suites": 849,
+      "selected": 1,
+      "selected_criteria": 6,
+      "suites": [
+        {
+          "crit": 6,
+          "detail": "yes",
+          "elapsed_s": 0.2,
+          "fail": 0,
+          "label": "os-probe-seam-name-binding-control-flow-guard-scope",
+          "pass": 41,
+          "rc": 0,
+          "suite": "PASS 6/6"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 0.2,
+      "executed": 1,
+      "green": 1,
+      "guards": "控制流守卫的穷尽判定",
+      "key": "守卫穷尽面",
+      "match": "os-probe-seam-name-binding-control-flow-guard-exhaustive",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7568,
+      "registry_suites": 849,
+      "selected": 1,
+      "selected_criteria": 6,
+      "suites": [
+        {
+          "crit": 6,
+          "detail": "yes",
+          "elapsed_s": 0.2,
+          "fail": 0,
+          "label": "os-probe-seam-name-binding-control-flow-guard-exhaustive",
+          "pass": 55,
+          "rc": 0,
+          "suite": "PASS 6/6"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 0.2,
+      "executed": 1,
+      "green": 1,
+      "guards": "嵌套穷尽路径判定",
+      "key": "嵌套穷尽路径面",
+      "match": "os-probe-seam-name-binding-nested-exhaustive-path",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7568,
+      "registry_suites": 849,
+      "selected": 1,
+      "selected_criteria": 6,
+      "suites": [
+        {
+          "crit": 6,
+          "detail": "yes",
+          "elapsed_s": 0.2,
+          "fail": 0,
+          "label": "os-probe-seam-name-binding-nested-exhaustive-path",
+          "pass": 45,
+          "rc": 0,
+          "suite": "PASS 6/6"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 0.2,
+      "executed": 1,
+      "green": 1,
+      "guards": "嵌套混合臂的作用域",
+      "key": "嵌套混合臂作用域面",
+      "match": "os-probe-seam-name-binding-nested-arm-mixed-scope",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7568,
+      "registry_suites": 849,
+      "selected": 1,
+      "selected_criteria": 6,
+      "suites": [
+        {
+          "crit": 6,
+          "detail": "yes",
+          "elapsed_s": 0.2,
+          "fail": 0,
+          "label": "os-probe-seam-name-binding-nested-arm-mixed-scope",
+          "pass": 55,
+          "rc": 0,
+          "suite": "PASS 6/6"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 0.2,
+      "executed": 1,
+      "green": 1,
+      "guards": "混合臂的残余命名",
+      "key": "混合臂余名面",
+      "match": "os-probe-seam-name-binding-arm-mixed-residual-naming",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7568,
+      "registry_suites": 849,
+      "selected": 1,
+      "selected_criteria": 6,
+      "suites": [
+        {
+          "crit": 6,
+          "detail": "yes",
+          "elapsed_s": 0.2,
+          "fail": 0,
+          "label": "os-probe-seam-name-binding-arm-mixed-residual-naming",
+          "pass": 54,
+          "rc": 0,
+          "suite": "PASS 6/6"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 0.2,
+      "executed": 1,
+      "green": 1,
+      "guards": "残余别名链",
+      "key": "残余别名链面",
+      "match": "os-probe-seam-name-binding-arm-mixed-residual-alias-chain",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7568,
+      "registry_suites": 849,
+      "selected": 1,
+      "selected_criteria": 6,
+      "suites": [
+        {
+          "crit": 6,
+          "detail": "yes",
+          "elapsed_s": 0.2,
+          "fail": 0,
+          "label": "os-probe-seam-name-binding-arm-mixed-residual-alias-chain",
+          "pass": 31,
+          "rc": 0,
+          "suite": "PASS 6/6"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 0.3,
+      "executed": 1,
+      "green": 1,
+      "guards": "残余别名的位置",
+      "key": "残余别名位置面",
+      "match": "os-probe-seam-name-binding-arm-mixed-residual-alias-position",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7568,
+      "registry_suites": 849,
+      "selected": 1,
+      "selected_criteria": 6,
+      "suites": [
+        {
+          "crit": 6,
+          "detail": "yes",
+          "elapsed_s": 0.3,
+          "fail": 0,
+          "label": "os-probe-seam-name-binding-arm-mixed-residual-alias-position",
+          "pass": 31,
+          "rc": 0,
+          "suite": "PASS 6/6"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 0.3,
+      "executed": 1,
+      "green": 1,
+      "guards": "别名属性基判定",
+      "key": "别名属性基面",
+      "match": "os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-base",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7568,
+      "registry_suites": 849,
+      "selected": 1,
+      "selected_criteria": 6,
+      "suites": [
+        {
+          "crit": 6,
+          "detail": "yes",
+          "elapsed_s": 0.3,
+          "fail": 0,
+          "label": "os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-base",
+          "pass": 29,
+          "rc": 0,
+          "suite": "PASS 6/6"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 0.2,
+      "executed": 1,
+      "green": 1,
+      "guards": "别名属性谓词判定",
+      "key": "别名属性谓词面",
+      "match": "os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-predicate",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7568,
+      "registry_suites": 849,
+      "selected": 1,
+      "selected_criteria": 6,
+      "suites": [
+        {
+          "crit": 6,
+          "detail": "yes",
+          "elapsed_s": 0.2,
+          "fail": 0,
+          "label": "os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-predicate",
+          "pass": 30,
+          "rc": 0,
+          "suite": "PASS 6/6"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 25.4,
+      "executed": 11,
+      "green": 11,
+      "guards": "沙箱套件矩阵与注册表对账",
+      "key": "矩阵对账面",
+      "match": "os-suite-matrix-reconcile",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7568,
+      "registry_suites": 849,
+      "selected": 11,
+      "selected_criteria": 81,
+      "suites": [
+        {
+          "crit": 15,
+          "detail": "yes",
+          "elapsed_s": 1.6,
+          "fail": 0,
+          "label": "os-suite-matrix-reconcile",
+          "pass": 15,
+          "rc": 0,
+          "suite": "PASS 15/15"
+        },
+        {
+          "crit": 11,
+          "detail": "yes",
+          "elapsed_s": 0.9,
+          "fail": 0,
+          "label": "os-suite-matrix-reconcile-walk-bound",
+          "pass": 11,
+          "rc": 0,
+          "suite": "PASS 11/11"
+        },
+        {
+          "crit": 7,
+          "detail": "yes",
+          "elapsed_s": 0.7,
+          "fail": 0,
+          "label": "os-suite-matrix-reconcile-evidence-face",
+          "pass": 7,
+          "rc": 0,
+          "suite": "PASS 7/7"
+        },
+        {
+          "crit": 6,
+          "detail": "yes",
+          "elapsed_s": 18.3,
+          "fail": 0,
+          "label": "os-suite-matrix-reconcile-table-shape",
+          "pass": 52,
+          "rc": 0,
+          "suite": "PASS 6/6"
+        },
+        {
+          "crit": 6,
+          "detail": "yes",
+          "elapsed_s": 0.6,
+          "fail": 0,
+          "label": "os-suite-matrix-reconcile-shape",
+          "pass": 6,
+          "rc": 0,
+          "suite": "PASS 6/6"
+        },
+        {
+          "crit": 6,
+          "detail": "yes",
+          "elapsed_s": 0.6,
+          "fail": 0,
+          "label": "os-suite-matrix-reconcile-fence",
+          "pass": 6,
+          "rc": 0,
+          "suite": "PASS 6/6"
+        },
+        {
+          "crit": 6,
+          "detail": "yes",
+          "elapsed_s": 0.6,
+          "fail": 0,
+          "label": "os-suite-matrix-reconcile-fence-rows",
+          "pass": 6,
+          "rc": 0,
+          "suite": "PASS 6/6"
+        },
+        {
+          "crit": 6,
+          "detail": "yes",
+          "elapsed_s": 0.5,
+          "fail": 0,
+          "label": "os-suite-matrix-reconcile-fence-table",
+          "pass": 6,
+          "rc": 0,
+          "suite": "PASS 6/6"
+        },
+        {
+          "crit": 6,
+          "detail": "yes",
+          "elapsed_s": 0.7,
+          "fail": 0,
+          "label": "os-suite-matrix-reconcile-row-shape",
+          "pass": 6,
+          "rc": 0,
+          "suite": "PASS 6/6"
+        },
+        {
+          "crit": 6,
+          "detail": "yes",
+          "elapsed_s": 0.6,
+          "fail": 0,
+          "label": "os-suite-matrix-reconcile-row-membership",
+          "pass": 6,
+          "rc": 0,
+          "suite": "PASS 6/6"
+        },
+        {
+          "crit": 6,
+          "detail": "yes",
+          "elapsed_s": 0.5,
+          "fail": 0,
+          "label": "os-suite-matrix-reconcile-second-table-separator",
+          "pass": 6,
+          "rc": 0,
+          "suite": "PASS 6/6"
+        }
+      ]
     }
   ],
-  "generated_at": "2026-11-29T16:11:48",
-  "not_the_battery": "本页是分片，不是全量电池：它只跑下列族，未覆盖的 61 套件仍是欠账。",
+  "generated_at": "2026-11-29T16:36:12",
+  "not_the_battery": "本页是分片，不是全量电池：它只跑下列族，未覆盖的 31 套件仍是欠账。",
   "registry": {
     "criteria": 7568,
     "suites": 849
   },
-  "round": "R3692",
+  "round": "R3693",
   "totals": {
-    "cover_pct": 92.8,
+    "cover_pct": 96.3,
     "crit_mismatch": 4,
     "crit_unchecked": 0,
-    "crit_unchecked_seen": 217,
-    "families": 217,
-    "green_families": 217,
+    "crit_unchecked_seen": 237,
+    "families": 237,
+    "green_families": 237,
     "red_families": 0,
-    "selected": 788,
-    "selected_criteria": 7163,
-    "uncovered_suites": 61
+    "selected": 818,
+    "selected_criteria": 7358,
+    "uncovered_suites": 31
   },
   "verdict": "PASS"
 }

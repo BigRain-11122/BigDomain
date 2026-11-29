@@ -1,0 +1,32 @@
+WIDEN family 局部常量作用域面 rc=0 selected=1 criteria=6 0.3s
+WIDEN family 下标容器作用域面 rc=0 selected=1 criteria=6 0.2s
+WIDEN family 循环容器名面 rc=0 selected=1 criteria=6 0.2s
+WIDEN family 注解常量作用域面 rc=0 selected=1 criteria=6 0.2s
+WIDEN family 常量别名作用域面 rc=0 selected=1 criteria=6 0.2s
+WIDEN family 嵌套下标作用域面 rc=0 selected=1 criteria=6 0.3s
+WIDEN family 嵌套键绑定作用域面 rc=0 selected=1 criteria=6 0.3s
+WIDEN family 名绑定作用域意识面 rc=0 selected=1 criteria=6 0.2s
+WIDEN family 名绑定位置作用域面 rc=0 selected=1 criteria=6 0.2s
+WIDEN family 控制流作用域面 rc=0 selected=1 criteria=6 0.2s
+WIDEN family 控制流守卫作用域面 rc=0 selected=1 criteria=6 0.2s
+WIDEN family 守卫穷尽面 rc=0 selected=1 criteria=6 0.2s
+WIDEN family 嵌套穷尽路径面 rc=0 selected=1 criteria=6 0.2s
+WIDEN family 嵌套混合臂作用域面 rc=0 selected=1 criteria=6 0.2s
+WIDEN family 混合臂余名面 rc=0 selected=1 criteria=6 0.2s
+WIDEN family 残余别名链面 rc=0 selected=1 criteria=6 0.2s
+WIDEN family 残余别名位置面 rc=0 selected=1 criteria=6 0.3s
+WIDEN family 别名属性基面 rc=0 selected=1 criteria=6 0.3s
+WIDEN family 别名属性谓词面 rc=0 selected=1 criteria=6 0.2s
+WIDEN family 矩阵对账面 rc=0 selected=11 criteria=81 25.4s
+WIDEN landed json=306615B html=259306B verdict=PASS families=237 selected=818 criteria=7358 uncovered=31 cover=96.3 new_rows=20
+APPLIED R3692 changed=True bytes=44688 lf_only=True bom=False
+do->2026-11-29 R3692 PRODUCT: the CEO battery page now grades the first slice of the probe wall and the os-suite output board - one file moved (tools/battery_shard_
+latest_artifact->preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]
+next_milestone->R3692 [R3692] next window (<=48h): (0) **carrier 首动作**：`state_fold_run.py --check` + `... due=2026-12-01T16:36:19+08:00
+VERDICT R3692 PASS: do, ceo_face.current and current all name R3692
+state_bytes=30443 export_bytes=44688 archive=logs/status-export-legacy-2026-11.json
+export_ts=2026-11-29T16:36:19+08:00
+chain rows=126 broken=5 path=state/qa_replacements.jsonl
+claims claimed=19 captured=1 uncaptured=17 contradicted=1 historic=1 rows=126 present=true
+claims age=2026-11-29T16:36:19+08:00 (pinned to export_ts by AC-SXF33)
+WIDEN face export=WRITTEN stamp=2026-11-29T16:36:12+08:00 latest=preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit] bytes=43159
