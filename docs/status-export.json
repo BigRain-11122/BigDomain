@@ -10,8 +10,8 @@
     "latest_evidence": "qa/round-R3712-liveclaim.log (347B, 2026-11-29, sha256 e331c718dfc6)",
     "newest_pair_on_disk_is_board": true,
     "next_milestone": "[R3712] next window (<=48h): (0) **全量态的下一层=「多久之前测的」**：页面现在能说「全部族都测过」，但测过的时间散在 241 条 live 记录里、没有一处汇总，读的人无法判断这份「全量」有多新鲜——下一步给 `live_state` 加日期维度（每条 live 记录带最近复测轮次/日期，页面出一行「其中最近 N 族 ≤7 天」），仍走 `build_payload`/`render_html` 与删一条控制；**先把 5 条 `repaired` 的现况复核一遍**（os-ledger / os-runner / os-heartbeat / os-fold / preview-pair-census），它们是全量结论里唯一带修补故事的族。 (1) **顺序律**：任何重渲染 preview 面的步骤（first_yuan_chain、deliverable_index、face_sweep、battery 页落板）跑在普查之前；落板+提交之后再重推普查，否则 AC-PPC4 必红。 (2) **导出面在页提交前跑**（`closeout.py` 已把 state→heart→face 固化成一条命令，用它）。 (3) **benchmarks refresh due 2026-12-01**（`benchmarks_refreshed=2026-11-24`）——12-01 起首个窗以刷新轮开局。 (4) **S4U 仍未落地**（`LogonType=Interactive`），合法修法=提权会话跑 `src/os/register_loop_task.ps1`。 (5) 心跳债：收口用 `closeout.py`（内含 heart 步并读回）。 (6) 照旧挂账：全量 battery 未跑、reconcile 证据腿仍 `qa/reconcile-all-R2739.log`、`state/qa_replacements.jsonl` broken=5、三个 `qa/crawl-*` 非本窗所写。 (7) **声明口径债不改数**：`os-logs` 四套件 `8!=20 / 6!=23 / 6!=18 / 12!=17`；裸标签 `ledger`(11) / `ledger-apimarket`(7) 永不入族。 (8) `pytest` 不是本机模块：套件一律 `python src/os/test_<name>.py` 直跑。 (9) `BSR-CHECK` 行现在打印 `checks=10`（R3712 加了两个判据）；若有旧笔记按 `checks=8` 匹配，以本行为准。",
-    "next_milestone_due": "2026-12-01T23:51:13+08:00",
-    "updated_at": "2026-11-29T23:51:13+08:00",
+    "next_milestone_due": "2026-12-01T23:53:06+08:00",
+    "updated_at": "2026-11-29T23:53:06+08:00",
     "heartbeat": {
       "tick": 3714,
       "state_tick": 3714,
@@ -42,7 +42,7 @@
     }
   },
   "current": "2026-11-29 R3714 RE-RUNG: after the wording rewrite the full gate set was re-read over the page labelled R3714 - BSR-CHECK checks=10 VERDICT PASS read_only=True, BSR-CONTROL CONFIRMED on the +7 tamper, the five control arms PASS with the marker present and the delete-one arm still moving the printed count, and the page suite SUITE PASS 32/32 with AC-RL4 re-reading this round. The entry pages were re-rendered before the export face and the commit, so the deliverable index fingerprint moved with the new sender bytes (b65070a25c00f8cc, defects=0).",
-  "claims": {"claimed": 20, "captured": 1, "contradicted": 1, "uncaptured": 18, "historic": 1, "rows": 157, "present": true, "census_ts": "2026-11-29T23:51:13+08:00"},
+  "claims": {"claimed": 20, "captured": 1, "contradicted": 1, "uncaptured": 18, "historic": 1, "rows": 157, "present": true, "census_ts": "2026-11-29T23:53:06+08:00"},
   "chain": {"present": true, "rows": 157, "broken": 5, "path": "state/qa_replacements.jsonl", "partial": 5, "declared": 1, "unexplained": 0, "adjudication": "OK", "landed_ok": 6, "landed_missing": 0, "rewritten": 0, "excused": 1},
   "depts": [
     {
@@ -72,7 +72,7 @@
     }
   ],
   "do": "2026-11-29 R3714 RE-RUNG: after the wording rewrite the full gate set was re-read over the page labelled R3714 - BSR-CHECK checks=10 VERDICT PASS read_only=True, BSR-CONTROL CONFIRMED on the +7 tamper, the five control arms PASS with the marker present and the delete-one arm still moving the printed count, and the page suite SUITE PASS 32/32 with AC-RL4 re-reading this round. The entry pages were re-rendered before the export face and the commit, so the deliverable index fingerprint moved with the new sender bytes (b65070a25c00f8cc, defects=0).",
-  "export_ts": "2026-11-29T23:51:13+08:00",
+  "export_ts": "2026-11-29T23:53:06+08:00",
   "latest_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]",
   "latest_evidence": "qa/round-R3712-liveclaim.log (347B, 2026-11-29, sha256 e331c718dfc6)",
   "next_milestone": "[R3712] next window (<=48h): (0) **全量态的下一层=「多久之前测的」**：页面现在能说「全部族都测过」，但测过的时间散在 241 条 live 记录里、没有一处汇总，读的人无法判断这份「全量」有多新鲜——下一步给 `live_state` 加日期维度（每条 live 记录带最近复测轮次/日期，页面出一行「其中最近 N 族 ≤7 天」），仍走 `build_payload`/`render_html` 与删一条控制；**先把 5 条 `repaired` 的现况复核一遍**（os-ledger / os-runner / os-heartbeat / os-fold / preview-pair-census），它们是全量结论里唯一带修补故事的族。 (1) **顺序律**：任何重渲染 preview 面的步骤（first_yuan_chain、deliverable_index、face_sweep、battery 页落板）跑在普查之前；落板+提交之后再重推普查，否则 AC-PPC4 必红。 (2) **导出面在页提交前跑**（`closeout.py` 已把 state→heart→face 固化成一条命令，用它）。 (3) **benchmarks refresh due 2026-12-01**（`benchmarks_refreshed=2026-11-24`）——12-01 起首个窗以刷新轮开局。 (4) **S4U 仍未落地**（`LogonType=Interactive`），合法修法=提权会话跑 `src/os/register_loop_task.ps1`。 (5) 心跳债：收口用 `closeout.py`（内含 heart 步并读回）。 (6) 照旧挂账：全量 battery 未跑、reconcile 证据腿仍 `qa/reconcile-all-R2739.log`、`state/qa_replacements.jsonl` broken=5、三个 `qa/crawl-*` 非本窗所写。 (7) **声明口径债不改数**：`os-logs` 四套件 `8!=20 / 6!=23 / 6!=18 / 12!=17`；裸标签 `ledger`(11) / `ledger-apimarket`(7) 永不入族。 (8) `pytest` 不是本机模块：套件一律 `python src/os/test_<name>.py` 直跑。 (9) `BSR-CHECK` 行现在打印 `checks=10`（R3712 加了两个判据）；若有旧笔记按 `checks=8` 匹配，以本行为准。",
@@ -227,7 +227,7 @@
   },
   "self_drive": {"window": "2026-11-23..2026-11-29", "window_days": 7, "log_lines_in_window": 74, "idle_fast_mention_lines": 0, "no_pullable_mention_lines": 0, "substantive_non_idle_mention_lines": 65, "proposals_total": 11, "proposals_open": 9, "queue_main_open": 6, "queue_tech_open": 5, "queue_explore_open": 1},
   "state_bytes": 49116,
-  "next_milestone_due": "2026-12-01T23:51:13+08:00",
+  "next_milestone_due": "2026-12-01T23:53:06+08:00",
   "heartbeat": {
     "tick": 3714,
     "state_tick": 3714,
