@@ -1,0 +1,6 @@
+CTL A0-baseline PASS recent=241/241 oldest=1 fails=none
+CTL A-delete-one PASS live=240 recent=240 dash=True fails=none
+CTL B-undatable PASS undated=1 mark=True named=True fails=none
+CTL C-tamper-oldest PASS named=['E_LIVE_OLDEST'] fails=['E_HTML_FIXED_POINT', 'E_LIVE_OLDEST']
+CTL D-decay-8d PASS asof=2026-12-08 recent=0 stale=241 oldest=9/大厅实时层 fails=none
+CTL VERDICT PASS arms=5/5

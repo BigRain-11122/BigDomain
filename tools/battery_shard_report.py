@@ -826,6 +826,7 @@ def live_state(p):
     stale = []
     undated = []
     ages = []
+    by_match = {}
     for f in live:
         labels = f["live"].get("rounds") or []
         seen = [dates[r] for r in labels if r in dates]
@@ -837,16 +838,47 @@ def live_state(p):
             undated.append(f)
             continue
         ages.append(age)
+        by_match[f["match"]] = age
         if age <= FRESH_DAYS:
             recent.append(f)
         else:
             stale.append(f)
+    # AC-FULL6 (R3717): the count said "all recent" and left the reader unable
+    # to name which row goes stale first. The per-row ages are the same numbers
+    # the count is summed from, so the table column, the sentence and the gate
+    # cannot disagree; the oldest row is the first one carrying the maximum age,
+    # so a tie resolves by row order rather than by chance.
+    oldest_days = max(ages) if ages else None
+    oldest = None
+    for f in live:
+        if by_match.get(f["match"]) == oldest_days:
+            oldest = f
+            break
     return {"n_live": len(live), "n_total": len(rows),
             "bad": bad, "fixed": fixed, "asof": asof,
             "n_recent": len(recent), "n_stale": len(stale),
-            "undated": undated, "oldest_days": max(ages) if ages else None,
+            "undated": undated, "oldest_days": oldest_days,
+            "oldest": oldest, "ages": by_match,
             "fresh_days": FRESH_DAYS,
             "full": len(rows) > 0 and len(live) == len(rows)}
+
+
+def age_cell(fam, st):
+    """AC-FULL6 (R3717): one source for the page cell and the gate.
+
+    A row without a live record has no age and prints an em dash rather than a
+    zero; a row whose labels the carrier log cannot date prints a question mark,
+    because "unknown age" is not "fresh today". A row past the horizon is
+    marked red, which is the point of the column: the reader can see which
+    reading goes stale first instead of reading a single reassuring total.
+    """
+    if not fam.get("live"):
+        return "<td class=\"n\">\u2014</td>"
+    age = st["ages"].get(fam["match"])
+    if age is None:
+        return "<td class=\"n red\">?</td>"
+    cls = "n red" if age > st["fresh_days"] else "n"
+    return "<td class=\"%s\">%d \u5929</td>" % (cls, age)
 
 
 def measure(round_label=None):
@@ -954,24 +986,35 @@ def render_html(p):
                             % (len(st["undated"]),
                                "\u3001".join("<code>%s</code>" % f["key"]
                                             for f in st["undated"])))
+        oldest_key = st["oldest"]["key"] if st["oldest"] else ""
+        oldest_days = st["oldest_days"] if st["oldest_days"] is not None else -1
+        # AC-FULL6 (R3717): a total answers "is anything stale"; the reader's
+        # actual question is "what goes stale first". The oldest row is named
+        # with its age, and both are carried in data attributes so the gate
+        # re-reads the same two values rather than trusting this sentence.
+        oldest_tail = ("\uff1b\u6700\u65e7\u7684\u4e00\u65cf "
+                       "<code>%s</code> \u5df2 %d \u5929"
+                       % (oldest_key, oldest_days)) if st["oldest"] else ""
         if st["n_recent"] == st["n_live"]:
             fresh_text = ("<b>\u65b0\u9c9c\u5ea6</b>\uff1a\u5168\u90e8 %d \u65cf"
                           "\u7684\u5b9e\u6d4b\u8bfb\u6570\u8ddd %s \u5747\u5728 %d \u5929"
-                          "\u5185\u3002"
-                          % (st["n_live"], st["asof"], st["fresh_days"]))
+                          "\u5185%s\u3002"
+                          % (st["n_live"], st["asof"], st["fresh_days"],
+                             oldest_tail))
         else:
             fresh_text = ("<b>\u65b0\u9c9c\u5ea6</b>\uff1a\u5176\u4e2d %d / %d \u65cf"
                           "\u7684\u5b9e\u6d4b\u8bfb\u6570\u8ddd %s \u4e0d\u8d85\u8fc7 "
-                          "%d \u5929%s\u3002"
+                          "%d \u5929%s%s\u3002"
                           % (st["n_recent"], st["n_live"], st["asof"],
                              st["fresh_days"],
                              ("\uff1b" + "\uff1b".join(age_tail))
-                             if age_tail else ""))
+                             if age_tail else "", oldest_tail))
         a("<div class=\"note\" id=\"live-fresh\" data-recent=\"%d\" "
-          "data-total=\"%d\" data-asof=\"%s\" data-fresh-days=\"%d\">"
+          "data-total=\"%d\" data-asof=\"%s\" data-fresh-days=\"%d\" "
+          "data-oldest=\"%d\" data-oldest-key=\"%s\">"
           "%s</div>"
           % (st["n_recent"], st["n_live"], st["asof"], st["fresh_days"],
-             fresh_text))
+             oldest_days, oldest_key, fresh_text))
     # R3699: the closing count above says how many declared-vs-printed
     # disagreements exist; naming them on the face is what makes the number
     # auditable rather than a footnote a reader cannot act on.
@@ -1005,16 +1048,17 @@ def render_html(p):
              "".join(items)))
     a("<h2>\u65cf\u8bfb\u6570</h2><table><tr><th>\u65cf</th><th>\u6807\u7b7e\u524d\u7f00</th><th>\u5b88\u62a4\u9762</th>"
       "<th>rc</th><th>\u5957\u4ef6</th><th>\u5224\u636e</th><th>\u672a\u6bd4\u8f83</th><th>\u7eff/\u6267\u884c</th><th>\u8017\u65f6</th>"
-      "<th>\u7ed3\u8bba</th></tr>")
+      "<th>\u8ddd\u590d\u6d4b</th><th>\u7ed3\u8bba</th></tr>")
     for f in p["families"]:
         ok = f["rc"] == 0 and f["parse"] == "ok"
         a("<tr><td>%s</td><td><code>%s</code></td><td>%s</td>"
           "<td class=\"n\">%d</td><td class=\"n\">%d</td><td class=\"n\">%d</td>"
           "<td class=\"n\">%s</td><td class=\"n\">%d / %d</td><td class=\"n\">%.1fs</td>"
+          "%s"
           "<td class=\"%s\">%s</td></tr>"
           % (f["key"], f["match"], f["guards"], f["rc"], f["selected"],
              f["selected_criteria"], unchecked_cell(f), f["green"], f["executed"],
-             f["elapsed_s"], "pass" if ok else "red",
+             f["elapsed_s"], age_cell(f, st), "pass" if ok else "red",
              "GREEN" if ok else "RED"))
     a("</table>")
     a("<h2>\u9010\u5957\u4ef6\u884c</h2>")
@@ -1036,6 +1080,12 @@ def render_html(p):
        "\u6e90\u7801\u4e0d\u5e26\u8fd9\u4e9b\u6570\u5b57\u7684\u5b57\u9762\u91cf\uff1b\u6ce8\u518c\u8868\u5927\u5c0f\u53d6\u81ea\u672c\u9875\u8dd1\u7684 "
        "%d \u65cf\u5404\u81ea\u6253\u5370\u7684 <code>SHARD scope=</code> \u884c\uff0c\u4e92\u4e0d\u4e00\u81f4\u5373\u62d2\u6e32\u67d3\u3002</li>")
       % len(p["families"]))
+    a("<li>\u300c\u8ddd\u590d\u6d4b\u300d\u5217\u4e0e\u9996\u5c4f\u6700\u65e7\u65cf\u540c\u6e90\uff1a"
+      "\u90fd\u7531 <code>live.rounds</code> \u7ecf\u8f7d\u4f53\u65e5\u5fd7\uff08"
+      "<code>state.json</code> \u4e0e\u6708\u5f52\u6863\u7684 <code>YYYY-MM-DD R####</code> "
+      "\u884c\uff09\u6d3e\u751f\uff0c\u968f\u7740\u6811\u8001\u53bb\u800c\u8870\u51cf\uff1b"
+      "\u65e0 live \u8bb0\u5f55\u7684\u884c\u6253\u7834\u6298\u53f7\uff0c"
+      "\u65e5\u5fd7\u65e0\u6cd5\u5b9a\u65e5\u7684\u884c\u6253\u95ee\u53f7\u3002</li>")
     a("<li>\u8017\u65f6\u9010\u6b21\u4e0d\u540c\uff0c\u6240\u4ee5 <code>--check</code> \u4e0d\u91cd\u8dd1\u5957\u4ef6\uff1b\u5b83\u590d\u7b97\u7684\u662f"
       "json \u9010\u5b57\u8282\u91cd\u5e8f\u5217\u5316\u3001html \u9010\u5b57\u8282\u91cd\u6e32\u67d3\u3001\u5404\u65cf\u5224\u636e\u6570\u4e0e\u6ce8\u518c\u8868\u91cd\u65b0\u9009\u62e9\u76f8\u7b49\u3001"
       "\u6c47\u603b\u7b97\u672f\u81ea\u6d3d\u3001verdict=\u5404\u65cf rc \u6700\u5927\u503c\u6620\u5c04\u3002</li>")
@@ -1160,7 +1210,8 @@ def check_payload(payload, html_text, json_text, reg_suites, reg_criteria, exp):
     # the reader must see, not a number that simply disappears from the total.
     m_fresh = re.search(r'id="live-fresh" data-recent="(\d+)" '
                         r'data-total="(\d+)" data-asof="([^"]*)" '
-                        r'data-fresh-days="(\d+)"', html_text)
+                        r'data-fresh-days="(\d+)" data-oldest="(-?\d+)" '
+                        r'data-oldest-key="([^"]*)"', html_text)
     if st_live["n_live"]:
         if m_fresh is None:
             fails.append("E_LIVE_FRESH")
@@ -1170,6 +1221,25 @@ def check_payload(payload, html_text, json_text, reg_suites, reg_criteria, exp):
                     st_live["n_recent"], st_live["n_live"], st_live["asof"],
                     st_live["fresh_days"]):
                 fails.append("E_LIVE_FRESH_COUNT")
+            # AC-FULL6 (R3717): the total says how many readings are recent;
+            # the reader needs to know WHICH reading goes stale first, so the
+            # oldest row and its age are graded here and the per-row column is
+            # graded below. Both come from live_state(), so a page that names a
+            # different row, or a row whose printed age differs from the
+            # derivation, is refused rather than merely looking odd.
+            want_oldest = (st_live["oldest_days"] if st_live["oldest_days"]
+                           is not None else -1)
+            want_key = st_live["oldest"]["key"] if st_live["oldest"] else ""
+            if (int(m_fresh.group(5)), m_fresh.group(6)) != (want_oldest,
+                                                             want_key):
+                fails.append("E_LIVE_OLDEST")
+            if "\u8ddd\u590d\u6d4b" not in html_text:
+                fails.append("E_LIVE_AGE_HEADER")
+            for fam in payload["families"]:
+                if age_cell(fam, st_live) not in html_text:
+                    fails.append("%s:%s" % (
+                        "E_LIVE_AGE" if fam.get("live")
+                        else "E_LIVE_AGE_PHANTOM", fam["key"]))
             for f in st_live["undated"]:
                 if "<code>%s</code>" % f["key"] not in html_text:
                     fails.append("E_LIVE_UNDATED:%s" % f["key"])
@@ -1226,7 +1296,10 @@ def do_check():
     # R3712: two judgements joined this gate (AC-FULL2/AC-FULL3), so the
     # announced count is 10 rather than the 8 printed for ~900 rounds.
     # R3716: the freshness arm joins as two more judgements (AC-FULL4/AC-FULL5).
-    print("BSR-CHECK name=battery-shard-report checks=12 html=%dB json=%dB "
+    # R3717: the per-row age column and the named oldest row join as one more
+    # (AC-FULL6), so the count is 13 and every rise is named here rather than
+    # left for a reader to diff.
+    print("BSR-CHECK name=battery-shard-report checks=13 html=%dB json=%dB "
           "bytes_html=%d bytes_json=%d verdict=%s read_only=True"
           % (stats[OUT_HTML][0], stats[OUT_JSON][0],
              stats[OUT_HTML][0], stats[OUT_JSON][0], payload["verdict"]))
