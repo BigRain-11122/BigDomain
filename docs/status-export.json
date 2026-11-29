@@ -1,17 +1,17 @@
 {
   "ceo_face": {
-    "board_pages_skipped": ["preview/preview-pair-census.html (8611B)", "preview/face-sweep.html (8877B)"],
+    "board_pages_skipped": [],
     "current": "2026-11-29 R3701 REMEASURED: all 65 families of the <=30s bucket ran live through the shipped runner in 750.6s (tmp/remeasure_R3701.py, 300s cap per family, qa/round-R3701-remeasure.json plus its raw .log) and 62 matched their page rows field by field; three did not - os-fold (green 3 -> 2), os-runner (7 -> 6) and os-ledger (16 -> 10), all reading rc=2 today where the page carried green. 212 of 241 families are now live-verified and 29 still carry landing-time readings.",
     "do": "2026-11-25 R3456 PRODUCT: the answer-revision question now has a door - api_answer_history (live with AC-AMAW1..8 and its own suite on disk) had zero readers across tools/, preview/ and src/os, so 'which answer was rewritten, what did it say before, what does it say now and how often did it change' could only be read by calling the sandbox from a shell - while api_seller_answers and api_listing_qna publish only the CURRENT wording.",
-    "last_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 mtime]",
-    "latest_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 mtime]",
+    "last_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]",
+    "latest_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]",
     "latest_artifact_abs": "C:\\Users\\sjs20\\Desktop\\FluxGroup\\domain\\BigDomain\\preview\\first-yuan-chain.html",
     "latest_artifact_note": "",
     "latest_evidence": "qa/round-R3701-control.log (128B, 2026-11-29, sha256 5dfeedfb7fe3)",
-    "newest_pair_on_disk_is_board": true,
+    "newest_pair_on_disk_is_board": false,
     "next_milestone": "[R3701] next window (<=48h): (0) **同一处立法缺口必须先裁决**：R3697 的 spend 行被钉在 R3698 标签下（append 一轮只锚一个 round），折叠被 `carry-gap` 拒（窗口 12..16 干跑 rc=2：narrative 不得无自身账本行移动），而 `os-ledger-lines` 的 AC-LGR8 又要求豁免名单**为空**——于是 `state/ledger_gaps.json` 的声明与 AC-LGR8 正面冲突。正法二选一：①让 append 面能在落地时指名账本行所属 round（改写入器，非改测试）；②让 AC-LGR8 接受「不可折叠块的声明」并按名放过其余一切。**禁**把名单当垃圾抽屉、禁伪造账本行。(1) **三族复绿判定**：os-ledger（10→11/16）、os-runner（AC-RCA6(f) 依赖 os-ledger-lines 的 rc=0）、os-fold（AC-FCW3/4 census_page/pages=RED）都是同一根因的下游，根因解除后逐族复跑再谈。(2) **重测续批次**：212/241 已实测复核，余 **29 族**=elapsed<=120s 桶 23 族 + >120s 桶 6 族（长族留单独窗）；格式同 `qa/round-R3701-remeasure.json`。(3) **52 判据多计未愈**（os-logs 四套件申报 20/23/18/17 实打 8/6/6/6）。(4) `os-suite-closing-row-census` 已定价不入族。(5) 裸标签 `ledger`(11)/`ledger-apimarket`(7) 永不入族。(6) benchmarks refresh due 2026-12-01。(7) S4U 仍未落地（LogonType=Interactive）。(8) 照旧挂账：全量 battery 未跑、reconcile 证据腿仍 qa/reconcile-all-R2739.log、state/qa_replacements.jsonl broken=5、三个 qa/crawl-* 非本窗所写。(9) **R3701 判例**：①`state_fold_run` 的五谓词可用「末行落在 tokens 行 + 折后 ≥30 行」一次满足（本窗 2..65 一次通过，R3700 两拒）；②现场红线先查 preop 备份——`logs/state-preop-<R>.bak` 可作「漂移早于本窗」的负控；③审计面与基线面是两条法：raw `audit()` clean 与 `apply_baseline()` clean 不可混称。",
-    "next_milestone_due": "2026-12-01T19:40:57+08:00",
-    "updated_at": "2026-11-29T19:40:57+08:00",
+    "next_milestone_due": "2026-12-01T19:44:47+08:00",
+    "updated_at": "2026-11-29T19:44:47+08:00",
     "heartbeat": {
       "tick": 3701,
       "state_tick": 3701,
@@ -42,7 +42,7 @@
     }
   },
   "current": "2026-11-29 R3701 REMEASURED: all 65 families of the <=30s bucket ran live through the shipped runner in 750.6s (tmp/remeasure_R3701.py, 300s cap per family, qa/round-R3701-remeasure.json plus its raw .log) and 62 matched their page rows field by field; three did not - os-fold (green 3 -> 2), os-runner (7 -> 6) and os-ledger (16 -> 10), all reading rc=2 today where the page carried green. 212 of 241 families are now live-verified and 29 still carry landing-time readings.",
-  "claims": {"claimed": 19, "captured": 1, "contradicted": 1, "uncaptured": 17, "historic": 1, "rows": 147, "present": true, "census_ts": "2026-11-29T19:40:57+08:00"},
+  "claims": {"claimed": 19, "captured": 1, "contradicted": 1, "uncaptured": 17, "historic": 1, "rows": 147, "present": true, "census_ts": "2026-11-29T19:44:47+08:00"},
   "chain": {"present": true, "rows": 147, "broken": 5, "path": "state/qa_replacements.jsonl", "partial": 5, "declared": 1, "unexplained": 0, "adjudication": "OK", "landed_ok": 6, "landed_missing": 0, "rewritten": 0, "excused": 1},
   "depts": [
     {
@@ -72,12 +72,12 @@
     }
   ],
   "do": "2026-11-29 R3701 REMEASURED: all 65 families of the <=30s bucket ran live through the shipped runner in 750.6s (tmp/remeasure_R3701.py, 300s cap per family, qa/round-R3701-remeasure.json plus its raw .log) and 62 matched their page rows field by field; three did not - os-fold (green 3 -> 2), os-runner (7 -> 6) and os-ledger (16 -> 10), all reading rc=2 today where the page carried green. 212 of 241 families are now live-verified and 29 still carry landing-time readings.",
-  "export_ts": "2026-11-29T19:40:57+08:00",
-  "latest_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 mtime]",
+  "export_ts": "2026-11-29T19:44:47+08:00",
+  "latest_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]",
   "latest_evidence": "qa/round-R3701-control.log (128B, 2026-11-29, sha256 5dfeedfb7fe3)",
   "next_milestone": "[R3701] next window (<=48h): (0) **同一处立法缺口必须先裁决**：R3697 的 spend 行被钉在 R3698 标签下（append 一轮只锚一个 round），折叠被 `carry-gap` 拒（窗口 12..16 干跑 rc=2：narrative 不得无自身账本行移动），而 `os-ledger-lines` 的 AC-LGR8 又要求豁免名单**为空**——于是 `state/ledger_gaps.json` 的声明与 AC-LGR8 正面冲突。正法二选一：①让 append 面能在落地时指名账本行所属 round（改写入器，非改测试）；②让 AC-LGR8 接受「不可折叠块的声明」并按名放过其余一切。**禁**把名单当垃圾抽屉、禁伪造账本行。(1) **三族复绿判定**：os-ledger（10→11/16）、os-runner（AC-RCA6(f) 依赖 os-ledger-lines 的 rc=0）、os-fold（AC-FCW3/4 census_page/pages=RED）都是同一根因的下游，根因解除后逐族复跑再谈。(2) **重测续批次**：212/241 已实测复核，余 **29 族**=elapsed<=120s 桶 23 族 + >120s 桶 6 族（长族留单独窗）；格式同 `qa/round-R3701-remeasure.json`。(3) **52 判据多计未愈**（os-logs 四套件申报 20/23/18/17 实打 8/6/6/6）。(4) `os-suite-closing-row-census` 已定价不入族。(5) 裸标签 `ledger`(11)/`ledger-apimarket`(7) 永不入族。(6) benchmarks refresh due 2026-12-01。(7) S4U 仍未落地（LogonType=Interactive）。(8) 照旧挂账：全量 battery 未跑、reconcile 证据腿仍 qa/reconcile-all-R2739.log、state/qa_replacements.jsonl broken=5、三个 qa/crawl-* 非本窗所写。(9) **R3701 判例**：①`state_fold_run` 的五谓词可用「末行落在 tokens 行 + 折后 ≥30 行」一次满足（本窗 2..65 一次通过，R3700 两拒）；②现场红线先查 preop 备份——`logs/state-preop-<R>.bak` 可作「漂移早于本窗」的负控；③审计面与基线面是两条法：raw `audit()` clean 与 `apply_baseline()` clean 不可混称。",
   "outs": [
-    "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 mtime]",
+    "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]",
     "preview/journey-19.9.html (12907B) + preview/journey-19.9.json (8012B) [2026-11-29 commit]",
     "preview/money-path-demo.html (13359B) + preview/money-path-demo.json (6141B) [2026-11-29 mtime]",
     "preview/payment-gate-report.html (7729B) + preview/payment-gate-report.json (7032B) [2026-11-29 commit]",
@@ -227,7 +227,7 @@
   },
   "self_drive": {"window": "2026-11-23..2026-11-29", "window_days": 7, "log_lines_in_window": 41, "idle_fast_mention_lines": 0, "no_pullable_mention_lines": 0, "substantive_non_idle_mention_lines": 36, "proposals_total": 11, "proposals_open": 9, "queue_main_open": 6, "queue_tech_open": 5, "queue_explore_open": 1},
   "state_bytes": 32676,
-  "next_milestone_due": "2026-12-01T19:40:57+08:00",
+  "next_milestone_due": "2026-12-01T19:44:47+08:00",
   "heartbeat": {
     "tick": 3701,
     "state_tick": 3701,
