@@ -144,3 +144,4 @@
 {"event": "REPLACED", "name": "round-R3699-drive.log", "new_bytes": 3919, "new_sha16": "e046ca2fdc62fdd8", "old_bytes": 7940, "old_sha16": "da6eec34a92c693f", "prev_kind": "evidence", "ts": "2026-11-29T10:42:50Z"}
 {"event": "REPLACED", "name": "round-R3699-land.log", "new_bytes": 337, "new_sha16": "cdd897725d3b81f9", "old_bytes": 680, "old_sha16": "ba1a7b94bd918e61", "prev_kind": "evidence", "ts": "2026-11-29T10:42:51Z"}
 {"event": "REPLACED", "name": "round-R3699-remeasure.log", "new_bytes": 27384, "new_sha16": "d218a1987d25871c", "old_bytes": 27541, "old_sha16": "d3b2704c04918b74", "prev_kind": "evidence", "ts": "2026-11-29T10:42:51Z"}
+{"event": "REPLACED", "name": "round-R3700-remeasure.log", "new_bytes": 70244, "new_sha16": "dfa282da7fd3a430", "old_bytes": 70756, "old_sha16": "9fe26938684b5179", "prev_kind": "evidence", "ts": "2026-11-29T11:09:54Z"}
