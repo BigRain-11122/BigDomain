@@ -2870,6 +2870,12 @@
       "green": 8,
       "guards": "水位写入、鲁棒扫描、规模恢复与绑定位/双比特",
       "key": "水位面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3706"
+        ]
+      },
       "match": "watermark",
       "parse": "ok",
       "rc": 0,
@@ -9676,6 +9682,12 @@
       "green": 1,
       "guards": "全链启动、就绪、入口自证",
       "key": "启动全检面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3706"
+        ]
+      },
       "match": "start-all",
       "parse": "ok",
       "rc": 0,
@@ -10328,6 +10340,12 @@
       "green": 1,
       "guards": "绑定位点、扫描面、只读",
       "key": "位点扫描面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3706"
+        ]
+      },
       "match": "bind-site-scan",
       "parse": "ok",
       "rc": 0,
@@ -10662,6 +10680,12 @@
       "green": 1,
       "guards": "逐面回执、渲染比对、发布通道",
       "key": "逐面配对回执面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3706"
+        ]
+      },
       "match": "face-pair-receipt",
       "parse": "ok",
       "rc": 0,
@@ -10940,6 +10964,12 @@
       "green": 6,
       "guards": "退款原因、敞口、登记册",
       "key": "市场退款面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3706"
+        ]
+      },
       "match": "ledger-apimarket-refund",
       "parse": "ok",
       "rc": 0,
@@ -14354,6 +14384,12 @@
       "green": 1,
       "guards": "别名表达式的作用域",
       "key": "别名表达式面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3706"
+        ]
+      },
       "match": "os-probe-seam-alias-expression-scope",
       "parse": "ok",
       "rc": 0,
@@ -14666,13 +14702,13 @@
       ]
     }
   ],
-  "generated_at": "2026-11-29T21:00:58",
+  "generated_at": "2026-11-29T21:18:50",
   "not_the_battery": "本页是分片，不是全量电池：它只跑下列族，未覆盖的 3 套件仍是欠账。",
   "registry": {
     "criteria": 7568,
     "suites": 849
   },
-  "round": "R3705",
+  "round": "R3706",
   "totals": {
     "cover_pct": 99.6,
     "crit_mismatch": 4,

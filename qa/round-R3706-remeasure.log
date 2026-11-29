@@ -1,0 +1,59 @@
+# os-probe-seam-alias-expression-scope rc=0
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=6 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-probe-seam-alias-expression-scope crit=6 path=..\os\test_probe_seam_alias_expression_scope.py
+SHARD row os-probe-seam-alias-expression-scope rc=0 pass=40 fail=0 detail=yes suite=PASS 6/6 crit=6 68.1s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=6 crit_mismatch=0 elapsed=68.1s crit_checked=1 crit_unchecked=0
+
+# start-all rc=0
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=20 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected start-all crit=20 path=test_start_all.py
+SHARD row start-all rc=0 pass=20 fail=0 detail=yes suite=PASS 20/20 crit=20 73.7s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=20 crit_mismatch=0 elapsed=73.7s crit_checked=1 crit_unchecked=0
+
+# ledger-apimarket-refund rc=0
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=6 selected_criteria=48 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected ledger-apimarket-refund crit=8 path=ledger\test_apimarket_refund.py
+SHARD selected ledger-apimarket-refundpropensity crit=8 path=ledger\test_apimarket_buyerrefundpropensity.py
+SHARD selected ledger-apimarket-refundlatency crit=8 path=ledger\test_apimarket_refundlatency.py
+SHARD selected ledger-apimarket-refundreasons crit=8 path=ledger\test_apimarket_refundreasons.py
+SHARD selected ledger-apimarket-refundexposure crit=8 path=ledger\test_apimarket_refundexposure.py
+SHARD selected ledger-apimarket-refundregister crit=8 path=ledger\test_apimarket_report_refundregister.py
+SHARD row ledger-apimarket-refund rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.4s
+SHARD row ledger-apimarket-refundpropensity rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.6s
+SHARD row ledger-apimarket-refundlatency rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.4s
+SHARD row ledger-apimarket-refundreasons rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.4s
+SHARD row ledger-apimarket-refundexposure rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.3s
+SHARD row ledger-apimarket-refundregister rc=0 pass=13 fail=0 detail=yes suite=PASS 13/13 crit=8 78.7s
+SHARD rc=0 scope=SHARD selected=6 executed=6 green=6 criteria=48 crit_mismatch=0 elapsed=81.0s crit_checked=6 crit_unchecked=0
+
+# watermark rc=0
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=8 selected_criteria=50 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected watermark crit=5 path=watermark\test_watermark.py
+SHARD selected watermark-robust crit=6 path=watermark\test_watermark_robust.py
+SHARD selected watermark-sweep crit=6 path=watermark\test_watermark_sweep.py
+SHARD selected watermark-scale-recover crit=7 path=watermark\test_scale_recover.py
+SHARD selected watermark-scale-unknown crit=6 path=watermark\test_scale_unknown.py
+SHARD selected watermark-scale-refine crit=6 path=watermark\test_scale_refine.py
+SHARD selected watermark-bindbit crit=7 path=watermark\test_bind_bit.py
+SHARD selected watermark-dualbit crit=7 path=watermark\test_dual_bit.py
+SHARD row watermark rc=0 pass=5 fail=0 detail=yes suite=PASS 5/5 crit=5 1.9s
+SHARD row watermark-robust rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 2.0s
+SHARD row watermark-sweep rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 28.5s
+SHARD row watermark-scale-recover rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 8.8s
+SHARD row watermark-scale-unknown rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 13.9s
+SHARD row watermark-scale-refine rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 17.5s
+SHARD row watermark-bindbit rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 3.1s
+SHARD row watermark-dualbit rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 2.4s
+SHARD rc=0 scope=SHARD selected=8 executed=8 green=8 criteria=50 crit_mismatch=0 elapsed=78.2s crit_checked=8 crit_unchecked=0
+
+# bind-site-scan rc=0
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=27 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected bind-site-scan crit=27 path=test_bind_site_scan.py
+SHARD row bind-site-scan rc=0 pass=27 fail=0 detail=yes suite=PASS 27/27 crit=27 85.6s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=27 crit_mismatch=0 elapsed=85.6s crit_checked=1 crit_unchecked=0
+
+# face-pair-receipt rc=0
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=18 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected face-pair-receipt crit=18 path=..\os\test_face_pair_receipt.py
+SHARD row face-pair-receipt rc=0 pass=23 fail=0 detail=yes suite=PASS 18/18 crit=18 83.6s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=18 crit_mismatch=0 elapsed=83.6s crit_checked=1 crit_unchecked=0

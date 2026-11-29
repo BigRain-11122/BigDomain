@@ -1,20 +1,20 @@
 {
   "ceo_face": {
-    "board_pages_skipped": ["preview/preview-pair-census.html (8611B)", "preview/battery-shard-report.html (269955B)"],
-    "current": "2026-11-29 R3705 REMEASURED: the eight cheapest of the 22 unverified families were derived from the page rows by live-record absence rather than by Chinese label (R3704 lesson 1) and ran live through the shipped runner in 387.0s total (tmp/remeasure_R3705.py, 300s per-family cap, qa/round-R3705-remeasure.json plus its raw .log): os-comma, os-status-export, panel, ledger-apimarket-buyer, os-lobby, os-pre-commit-gate, os-export matched their landed rows field by field, and preview-pair-census did not - landed green=1 against a live green=0 with the suite reading FAIL 15/16 on AC-PPC4.",
+    "board_pages_skipped": ["preview/preview-pair-census.html (8611B)", "preview/face-sweep.html (8877B)"],
+    "current": "2026-11-29 R3706 MEASURED: the six cheapest of the fourteen families that still carried landing-time readings were re-run live through the shipped battery_shard runner with a 300s per-family cap (tmp/remeasure_R3706.py, qa/round-R3706-remeasure.json plus its raw .log rewritten through tools/qa_log.py --from so the artifact is utf-8/lf at 4961 bytes and 59 lines). All six matched their landed rows field for field on selected, selected_criteria, green, executed and crit_mismatch - os-probe-seam-alias-expression-scope 1/6, start-all 1/20, ledger-apimarket-refund 6/48, watermark 8/50, bind-site-scan 1/27 and face-pair-receipt 1/18 - with zero red and 470.9s wall against the 462.4s the landed rows cost.",
     "do": "2026-11-25 R3456 PRODUCT: the answer-revision question now has a door - api_answer_history (live with AC-AMAW1..8 and its own suite on disk) had zero readers across tools/, preview/ and src/os, so 'which answer was rewritten, what did it say before, what does it say now and how often did it change' could only be read by calling the sandbox from a shell - while api_seller_answers and api_listing_qna publish only the CURRENT wording.",
-    "last_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]",
-    "latest_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]",
+    "last_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 mtime]",
+    "latest_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 mtime]",
     "latest_artifact_abs": "C:\\Users\\sjs20\\Desktop\\FluxGroup\\domain\\BigDomain\\preview\\first-yuan-chain.html",
-    "latest_artifact_note": "newest artifact this window is EVIDENCE, not a product page: qa/round-R3705-remeasure.log (15505B, 2026-11-29, sha256 bffc49b50ddf)",
-    "latest_evidence": "qa/round-R3705-remeasure.log (15505B, 2026-11-29, sha256 bffc49b50ddf)",
+    "latest_artifact_note": "",
+    "latest_evidence": "qa/round-R3706-remeasure.log (4961B, 2026-11-29, sha256 2b7d85a62292)",
     "newest_pair_on_disk_is_board": true,
-    "next_milestone": "[R3705] next window (<=48h): (0) **重测续批次**：227/241 已实测，余 **14 族**仍未复核=`elapsed<=120s` 桶剩 8 族（别名表达式面 68.4、启动全检面 74.2、水位面 76.6、市场退款面 76.6、位点扫描面 83.0、逐面配对回执面 83.6、前门卡面 100.6、不可命名尾面 118.0）+ `>120s` 六族（OS 电池面 134.0、OS 交付面 142.9、收口面 171.8、大厅实时层 193.5、探针方言守卫尾面 295.6、别名属性导入链面 1461.6——长族单独窗）。格式同 `qa/round-R3705-remeasure.json`，日志须经 `tools/qa_log.py --from` 原生重写。 (1) **普查配对必须每窗重推**（本窗实证）：`preview/preview-pair-census.*` 覆盖 `preview/` 全部配对且按提交历史分类，所以任何一次 preview 写入或提交都会让它过期，AC-PPC4 随即读红——正法=**preview 落板 → 提交 → 重推普查 → 再提交**，把普查放在窗口最后一件。 (2) **`tools/preview_pair_census.py` 没有 `--help` 分支**：不带旗即落盘（本窗误触即写），探针要用 `--check`。 (3) 声明口径债：`os-logs` 四套件现读 `8!=20 / 6!=23 / 6!=18 / 12!=17`，注册表申报口径，不改数。 (4) `os-suite-closing-row-census` 已定价不入族（≥285s 未收口）。 (5) 裸标签 `ledger`(11)/`ledger-apimarket`(7) 永不入族。 (6) **benchmarks refresh due 2026-12-01**（`benchmarks_refreshed=2026-11-24`）。 (7) **S4U 仍未落地**（`LogonType=Interactive`）。 (8) 照旧挂账：全量 battery 未跑、reconcile 证据腿仍 `qa/reconcile-all-R2739.log`、`state/qa_replacements.jsonl` broken=5、三个 `qa/crawl-*` 非本窗所写。",
-    "next_milestone_due": "2026-12-01T21:06:32+08:00",
-    "updated_at": "2026-11-29T21:06:32+08:00",
+    "next_milestone": "[R3706] next window (≤48h): (0) **重测续批**：233/241 已实测，余 **8 族**仍带落地读数——便宜两族 frontdoor 100.6 / os-probe-seam-unnameable- 118.0，再上 >120s 六族（os-battery 134.0、os-deliverable 142.9、os-closeout 171.8、lobby 193.5、os-probe-seam-dialect- 295.6、别名属性导入链 1461.6——长族单独窗、别与其他族同批）。格式同 `qa/round-R3706-remeasure.json`，日志须经 `tools/qa_log.py --from` 原生重写。(1) **顺序律（本窗实锤）**：任何会重渲染 preview 面的步骤（first_yuan_chain、deliverable_index、face_sweep）必须跑在普查之前；普查落盘后再跑上述任一件=AC-PPC4 必红。(2) **benchmarks refresh due 2026-12-01**（`benchmarks_refreshed=2026-11-24`）：12-01 及以后的首窗开场就跑刷新轮（P-2026-09-24-56）。(3) **S4U 仍未落地**（`LogonType=Interactive`），合法修法=提权会话跑 `src/os/register_loop_task.ps1`。(4) **照旧挂账**：全量 battery 未跑、reconcile 证据腿仍 `qa/reconcile-all-R2739.log`、`state/qa_replacements.jsonl` broken=5。(5) **声明口径债不改数**：`os-logs` 四套件 `8!=20 / 6!=23 / 6!=18 / 12!=17`；裸标签 `ledger`(11) / `ledger-apimarket`(7) 永不入族。",
+    "next_milestone_due": "2026-12-01T21:37:30+08:00",
+    "updated_at": "2026-11-29T21:37:30+08:00",
     "heartbeat": {
-      "tick": 3705,
-      "state_tick": 3705,
+      "tick": 3706,
+      "state_tick": 3706,
       "lag": 0,
       "verdict": "PASS",
       "reason": "fresh"
@@ -35,15 +35,15 @@
       "criteria_claims": 0
     },
     "corpus": {
-      "files": 5171,
-      "bytes": 512587417,
+      "files": 5172,
+      "bytes": 512592378,
       "mb": 512.6,
-      "readable": 5171
+      "readable": 5172
     }
   },
-  "current": "2026-11-29 R3705 REMEASURED: the eight cheapest of the 22 unverified families were derived from the page rows by live-record absence rather than by Chinese label (R3704 lesson 1) and ran live through the shipped runner in 387.0s total (tmp/remeasure_R3705.py, 300s per-family cap, qa/round-R3705-remeasure.json plus its raw .log): os-comma, os-status-export, panel, ledger-apimarket-buyer, os-lobby, os-pre-commit-gate, os-export matched their landed rows field by field, and preview-pair-census did not - landed green=1 against a live green=0 with the suite reading FAIL 15/16 on AC-PPC4.",
-  "claims": {"claimed": 19, "captured": 1, "contradicted": 1, "uncaptured": 17, "historic": 1, "rows": 151, "present": true, "census_ts": "2026-11-29T21:06:32+08:00"},
-  "chain": {"present": true, "rows": 151, "broken": 5, "path": "state/qa_replacements.jsonl", "partial": 5, "declared": 1, "unexplained": 0, "adjudication": "OK", "landed_ok": 6, "landed_missing": 0, "rewritten": 0, "excused": 1},
+  "current": "2026-11-29 R3706 MEASURED: the six cheapest of the fourteen families that still carried landing-time readings were re-run live through the shipped battery_shard runner with a 300s per-family cap (tmp/remeasure_R3706.py, qa/round-R3706-remeasure.json plus its raw .log rewritten through tools/qa_log.py --from so the artifact is utf-8/lf at 4961 bytes and 59 lines). All six matched their landed rows field for field on selected, selected_criteria, green, executed and crit_mismatch - os-probe-seam-alias-expression-scope 1/6, start-all 1/20, ledger-apimarket-refund 6/48, watermark 8/50, bind-site-scan 1/27 and face-pair-receipt 1/18 - with zero red and 470.9s wall against the 462.4s the landed rows cost.",
+  "claims": {"claimed": 19, "captured": 1, "contradicted": 1, "uncaptured": 17, "historic": 1, "rows": 152, "present": true, "census_ts": "2026-11-29T21:37:30+08:00"},
+  "chain": {"present": true, "rows": 152, "broken": 5, "path": "state/qa_replacements.jsonl", "partial": 5, "declared": 1, "unexplained": 0, "adjudication": "OK", "landed_ok": 6, "landed_missing": 0, "rewritten": 0, "excused": 1},
   "depts": [
     {
       "n": "OSLoop 自领池（L0·唯一执行面）",
@@ -71,17 +71,17 @@
       "t": "复用 docs/research/ 调研面正名扩权（X068·零新编制零新循环零新台账）；席位=宿主 OSLoop 常驻执行体兼任（一人多岗·L0 承载）；台账=docs/research/ R-件编目 12 件（README=编目面）；节律=周轮前沿扫描寄宿 OSLoop 认领步+scan_five_still 条件项；职能三件套=即 hot 即报 24h+统计面板复用 status-export/global-benchmarks（M5 直读）+P-65 应用表挂承接；首件接产=U231 块面件（R318·总规 v1.1 收口 ≤09-28 12:00）"
     }
   ],
-  "do": "2026-11-29 R3705 REMEASURED: the eight cheapest of the 22 unverified families were derived from the page rows by live-record absence rather than by Chinese label (R3704 lesson 1) and ran live through the shipped runner in 387.0s total (tmp/remeasure_R3705.py, 300s per-family cap, qa/round-R3705-remeasure.json plus its raw .log): os-comma, os-status-export, panel, ledger-apimarket-buyer, os-lobby, os-pre-commit-gate, os-export matched their landed rows field by field, and preview-pair-census did not - landed green=1 against a live green=0 with the suite reading FAIL 15/16 on AC-PPC4.",
-  "export_ts": "2026-11-29T21:06:32+08:00",
-  "latest_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]",
-  "latest_evidence": "qa/round-R3705-remeasure.log (15505B, 2026-11-29, sha256 bffc49b50ddf)",
-  "next_milestone": "[R3705] next window (<=48h): (0) **重测续批次**：227/241 已实测，余 **14 族**仍未复核=`elapsed<=120s` 桶剩 8 族（别名表达式面 68.4、启动全检面 74.2、水位面 76.6、市场退款面 76.6、位点扫描面 83.0、逐面配对回执面 83.6、前门卡面 100.6、不可命名尾面 118.0）+ `>120s` 六族（OS 电池面 134.0、OS 交付面 142.9、收口面 171.8、大厅实时层 193.5、探针方言守卫尾面 295.6、别名属性导入链面 1461.6——长族单独窗）。格式同 `qa/round-R3705-remeasure.json`，日志须经 `tools/qa_log.py --from` 原生重写。 (1) **普查配对必须每窗重推**（本窗实证）：`preview/preview-pair-census.*` 覆盖 `preview/` 全部配对且按提交历史分类，所以任何一次 preview 写入或提交都会让它过期，AC-PPC4 随即读红——正法=**preview 落板 → 提交 → 重推普查 → 再提交**，把普查放在窗口最后一件。 (2) **`tools/preview_pair_census.py` 没有 `--help` 分支**：不带旗即落盘（本窗误触即写），探针要用 `--check`。 (3) 声明口径债：`os-logs` 四套件现读 `8!=20 / 6!=23 / 6!=18 / 12!=17`，注册表申报口径，不改数。 (4) `os-suite-closing-row-census` 已定价不入族（≥285s 未收口）。 (5) 裸标签 `ledger`(11)/`ledger-apimarket`(7) 永不入族。 (6) **benchmarks refresh due 2026-12-01**（`benchmarks_refreshed=2026-11-24`）。 (7) **S4U 仍未落地**（`LogonType=Interactive`）。 (8) 照旧挂账：全量 battery 未跑、reconcile 证据腿仍 `qa/reconcile-all-R2739.log`、`state/qa_replacements.jsonl` broken=5、三个 `qa/crawl-*` 非本窗所写。",
+  "do": "2026-11-29 R3706 MEASURED: the six cheapest of the fourteen families that still carried landing-time readings were re-run live through the shipped battery_shard runner with a 300s per-family cap (tmp/remeasure_R3706.py, qa/round-R3706-remeasure.json plus its raw .log rewritten through tools/qa_log.py --from so the artifact is utf-8/lf at 4961 bytes and 59 lines). All six matched their landed rows field for field on selected, selected_criteria, green, executed and crit_mismatch - os-probe-seam-alias-expression-scope 1/6, start-all 1/20, ledger-apimarket-refund 6/48, watermark 8/50, bind-site-scan 1/27 and face-pair-receipt 1/18 - with zero red and 470.9s wall against the 462.4s the landed rows cost.",
+  "export_ts": "2026-11-29T21:37:30+08:00",
+  "latest_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 mtime]",
+  "latest_evidence": "qa/round-R3706-remeasure.log (4961B, 2026-11-29, sha256 2b7d85a62292)",
+  "next_milestone": "[R3706] next window (≤48h): (0) **重测续批**：233/241 已实测，余 **8 族**仍带落地读数——便宜两族 frontdoor 100.6 / os-probe-seam-unnameable- 118.0，再上 >120s 六族（os-battery 134.0、os-deliverable 142.9、os-closeout 171.8、lobby 193.5、os-probe-seam-dialect- 295.6、别名属性导入链 1461.6——长族单独窗、别与其他族同批）。格式同 `qa/round-R3706-remeasure.json`，日志须经 `tools/qa_log.py --from` 原生重写。(1) **顺序律（本窗实锤）**：任何会重渲染 preview 面的步骤（first_yuan_chain、deliverable_index、face_sweep）必须跑在普查之前；普查落盘后再跑上述任一件=AC-PPC4 必红。(2) **benchmarks refresh due 2026-12-01**（`benchmarks_refreshed=2026-11-24`）：12-01 及以后的首窗开场就跑刷新轮（P-2026-09-24-56）。(3) **S4U 仍未落地**（`LogonType=Interactive`），合法修法=提权会话跑 `src/os/register_loop_task.ps1`。(4) **照旧挂账**：全量 battery 未跑、reconcile 证据腿仍 `qa/reconcile-all-R2739.log`、`state/qa_replacements.jsonl` broken=5。(5) **声明口径债不改数**：`os-logs` 四套件 `8!=20 / 6!=23 / 6!=18 / 12!=17`；裸标签 `ledger`(11) / `ledger-apimarket`(7) 永不入族。",
   "outs": [
-    "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]",
+    "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 mtime]",
     "preview/journey-19.9.html (12907B) + preview/journey-19.9.json (8012B) [2026-11-29 commit]",
     "preview/money-path-demo.html (13359B) + preview/money-path-demo.json (6141B) [2026-11-29 mtime]",
     "preview/payment-gate-report.html (7729B) + preview/payment-gate-report.json (7032B) [2026-11-29 commit]",
-    "preview/preview-pair-census.html (8611B) + preview/preview-pair-census.json (54040B) [2026-11-29 commit]",
+    "preview/preview-pair-census.html (8611B) + preview/preview-pair-census.json (54041B) [2026-11-29 commit]",
     "preview/ugc-gate-report.html (28799B) + preview/ugc-gate-report.json (20170B) [2026-11-29 mtime] (halves differ: html [2026-11-29 mtime] + json [2026-11-27 commit]; later=html)",
     "preview/membership-face.html (10881B) + preview/membership-face.json (7051B) [2026-11-29 mtime]",
     "preview/face-pair-receipt.html (16044B) + preview/face-pair-receipt.json (29064B) [2026-11-29 mtime]",
@@ -218,19 +218,19 @@
     "shortfall_total": 15,
     "verdict": "FLOOR-DEBT"
   },
-  "results": [["3705", "OSLoop 执行 tick"]],
+  "results": [["3706", "OSLoop 执行 tick"]],
   "results_archive": {
     "bytes": 336680,
     "count": 179,
     "path": "logs/status-export-legacy-2026-11.json",
     "sha256": "f69438b333bfdcbfdfdb15a0416cd84cae18fb5f4b7d5b1f4048e7489b62f8e7"
   },
-  "self_drive": {"window": "2026-11-23..2026-11-29", "window_days": 7, "log_lines_in_window": 74, "idle_fast_mention_lines": 0, "no_pullable_mention_lines": 0, "substantive_non_idle_mention_lines": 65, "proposals_total": 11, "proposals_open": 9, "queue_main_open": 6, "queue_tech_open": 5, "queue_explore_open": 1},
-  "state_bytes": 54625,
-  "next_milestone_due": "2026-12-01T21:06:32+08:00",
+  "self_drive": {"window": "2026-11-23..2026-11-29", "window_days": 7, "log_lines_in_window": 82, "idle_fast_mention_lines": 0, "no_pullable_mention_lines": 0, "substantive_non_idle_mention_lines": 72, "proposals_total": 11, "proposals_open": 9, "queue_main_open": 6, "queue_tech_open": 5, "queue_explore_open": 1},
+  "state_bytes": 60112,
+  "next_milestone_due": "2026-12-01T21:37:30+08:00",
   "heartbeat": {
-    "tick": 3705,
-    "state_tick": 3705,
+    "tick": 3706,
+    "state_tick": 3706,
     "lag": 0,
     "verdict": "PASS",
     "reason": "fresh"
@@ -251,9 +251,9 @@
     "criteria_claims": 0
   },
   "corpus": {
-    "files": 5171,
-    "bytes": 512587417,
+    "files": 5172,
+    "bytes": 512592378,
     "mb": 512.6,
-    "readable": 5171
+    "readable": 5172
   }
 }

@@ -1,0 +1,190 @@
+{
+  "round": "R3706",
+  "families": [
+    {
+      "match": "os-probe-seam-alias-expression-scope",
+      "rc": 0,
+      "timed_out": false,
+      "wall_s": 68.3,
+      "raw_tail": [
+        "SHARD selected os-probe-seam-alias-expression-scope crit=6 path=..\\os\\test_probe_seam_alias_expression_scope.py",
+        "SHARD row os-probe-seam-alias-expression-scope rc=0 pass=40 fail=0 detail=yes suite=PASS 6/6 crit=6 68.1s",
+        "SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=6 crit_mismatch=0 elapsed=68.1s crit_checked=1 crit_unchecked=0"
+      ],
+      "live": {
+        "rc": 0,
+        "selected": 1,
+        "executed": 1,
+        "green": 1,
+        "selected_criteria": 6,
+        "crit_mismatch": 0,
+        "elapsed_s": 68.1
+      },
+      "key": "别名表达式面",
+      "landed": {
+        "selected": 1,
+        "selected_criteria": 6,
+        "green": 1,
+        "executed": 1,
+        "crit_mismatch": 0
+      },
+      "diffs": [],
+      "equal": true
+    },
+    {
+      "match": "start-all",
+      "rc": 0,
+      "timed_out": false,
+      "wall_s": 73.8,
+      "raw_tail": [
+        "SHARD selected start-all crit=20 path=test_start_all.py",
+        "SHARD row start-all rc=0 pass=20 fail=0 detail=yes suite=PASS 20/20 crit=20 73.7s",
+        "SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=20 crit_mismatch=0 elapsed=73.7s crit_checked=1 crit_unchecked=0"
+      ],
+      "live": {
+        "rc": 0,
+        "selected": 1,
+        "executed": 1,
+        "green": 1,
+        "selected_criteria": 20,
+        "crit_mismatch": 0,
+        "elapsed_s": 73.7
+      },
+      "key": "启动全检面",
+      "landed": {
+        "selected": 1,
+        "selected_criteria": 20,
+        "green": 1,
+        "executed": 1,
+        "crit_mismatch": 0
+      },
+      "diffs": [],
+      "equal": true
+    },
+    {
+      "match": "ledger-apimarket-refund",
+      "rc": 0,
+      "timed_out": false,
+      "wall_s": 81.1,
+      "raw_tail": [
+        "SHARD row ledger-apimarket-refundexposure rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.3s",
+        "SHARD row ledger-apimarket-refundregister rc=0 pass=13 fail=0 detail=yes suite=PASS 13/13 crit=8 78.7s",
+        "SHARD rc=0 scope=SHARD selected=6 executed=6 green=6 criteria=48 crit_mismatch=0 elapsed=81.0s crit_checked=6 crit_unchecked=0"
+      ],
+      "live": {
+        "rc": 0,
+        "selected": 6,
+        "executed": 6,
+        "green": 6,
+        "selected_criteria": 48,
+        "crit_mismatch": 0,
+        "elapsed_s": 81.0
+      },
+      "key": "市场退款面",
+      "landed": {
+        "selected": 6,
+        "selected_criteria": 48,
+        "green": 6,
+        "executed": 6,
+        "crit_mismatch": 0
+      },
+      "diffs": [],
+      "equal": true
+    },
+    {
+      "match": "watermark",
+      "rc": 0,
+      "timed_out": false,
+      "wall_s": 78.3,
+      "raw_tail": [
+        "SHARD row watermark-bindbit rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 3.1s",
+        "SHARD row watermark-dualbit rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 2.4s",
+        "SHARD rc=0 scope=SHARD selected=8 executed=8 green=8 criteria=50 crit_mismatch=0 elapsed=78.2s crit_checked=8 crit_unchecked=0"
+      ],
+      "live": {
+        "rc": 0,
+        "selected": 8,
+        "executed": 8,
+        "green": 8,
+        "selected_criteria": 50,
+        "crit_mismatch": 0,
+        "elapsed_s": 78.2
+      },
+      "key": "水位面",
+      "landed": {
+        "selected": 8,
+        "selected_criteria": 50,
+        "green": 8,
+        "executed": 8,
+        "crit_mismatch": 0
+      },
+      "diffs": [],
+      "equal": true
+    },
+    {
+      "match": "bind-site-scan",
+      "rc": 0,
+      "timed_out": false,
+      "wall_s": 85.7,
+      "raw_tail": [
+        "SHARD selected bind-site-scan crit=27 path=test_bind_site_scan.py",
+        "SHARD row bind-site-scan rc=0 pass=27 fail=0 detail=yes suite=PASS 27/27 crit=27 85.6s",
+        "SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=27 crit_mismatch=0 elapsed=85.6s crit_checked=1 crit_unchecked=0"
+      ],
+      "live": {
+        "rc": 0,
+        "selected": 1,
+        "executed": 1,
+        "green": 1,
+        "selected_criteria": 27,
+        "crit_mismatch": 0,
+        "elapsed_s": 85.6
+      },
+      "key": "位点扫描面",
+      "landed": {
+        "selected": 1,
+        "selected_criteria": 27,
+        "green": 1,
+        "executed": 1,
+        "crit_mismatch": 0
+      },
+      "diffs": [],
+      "equal": true
+    },
+    {
+      "match": "face-pair-receipt",
+      "rc": 0,
+      "timed_out": false,
+      "wall_s": 83.7,
+      "raw_tail": [
+        "SHARD selected face-pair-receipt crit=18 path=..\\os\\test_face_pair_receipt.py",
+        "SHARD row face-pair-receipt rc=0 pass=23 fail=0 detail=yes suite=PASS 18/18 crit=18 83.6s",
+        "SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=18 crit_mismatch=0 elapsed=83.6s crit_checked=1 crit_unchecked=0"
+      ],
+      "live": {
+        "rc": 0,
+        "selected": 1,
+        "executed": 1,
+        "green": 1,
+        "selected_criteria": 18,
+        "crit_mismatch": 0,
+        "elapsed_s": 83.6
+      },
+      "key": "逐面配对回执面",
+      "landed": {
+        "selected": 1,
+        "selected_criteria": 18,
+        "green": 1,
+        "executed": 1,
+        "crit_mismatch": 0
+      },
+      "diffs": [],
+      "equal": true
+    }
+  ],
+  "picked": 6,
+  "equal": 6,
+  "differing": 0,
+  "differing_names": [],
+  "elapsed_s": 470.9
+}
