@@ -21,6 +21,7 @@ import hashlib
 import io
 import json
 import os
+import re
 import shutil
 import sys
 import tempfile
@@ -211,6 +212,15 @@ def main():
         if PPC.LABEL in text:
             names_page.append(stem)
     names_page.sort()
+    # R3680: a second reading class - a landed face that prints how long each face
+    # took to run records its own execution moment and moves on every sweep. The
+    # set of reading rows is therefore the census-naming faces PLUS the run-time
+    # printing faces, both read off the landed html by their own predicate.
+    stamp_names = sorted(os.path.basename(p)[:-5]
+                         for p in glob.glob(os.path.join(PREVIEW, "*.html"))
+                         if os.path.basename(p)[:-5] != PPC.LABEL
+                         and PPC.prints_own_run_time(p))
+    reading_names = sorted(set(names_page + stamp_names))
     measured_keys = ("bytes", "sha", "mtime", "mtime_epoch")
     mirror_drops_measurement = all(
         not any(k in (r.get("html") or {}) for k in measured_keys)
@@ -239,10 +249,11 @@ def main():
         reading_compared = (PPC.normalized(json.dumps(moved, indent=2, sort_keys=True,
                                                       ensure_ascii=False))
                             != PPC.normalized(read_bytes(JSON_HALF)))
-    ok("AC-PPC8", mirror_names == names_page and bool(names_page)
+    ok("AC-PPC8", mirror_names == reading_names and bool(names_page) and bool(stamp_names)
        and mirror_drops_measurement and narrow and detect and reading_compared,
-       "mirrors=%s named_in_html=%s no_measurement=%s narrow=%s detect=%s reading_compared=%s"
-       % (mirror_names, names_page, mirror_drops_measurement, narrow, detect, reading_compared))
+       "mirrors=%s named_in_html=%s run_time_faces=%s no_measurement=%s narrow=%s detect=%s reading_compared=%s"
+       % (mirror_names, names_page, stamp_names, mirror_drops_measurement, narrow, detect,
+          reading_compared))
 
     # AC-PPC9: a mirror row carries no clock at all, so a page that embeds this
     # page's own size can no longer redden the pair by being re-derived - while
@@ -268,6 +279,104 @@ def main():
     ok("AC-PPC9", bool(mirrors) and mirror_rows_have_no_clock and commit_still_compared,
        "mirror_without_clock=%s paired_rows=%d commit_still_compared=%s"
        % (mirror_rows_have_no_clock, len(paired), commit_still_compared))
+
+    # AC-PPC13: the second reading class gets its own arm (R3680). A face that
+    # prints how long each face took to run records its own execution moment, so
+    # its digest can never settle while the sweep re-runs - the census and the
+    # sweep took turns exactly as the census and the entry index once did
+    # (measured: sweep re-run, census --check names face-sweep as first moved row).
+    # The exclusion is read off the landed html, it is graded by a two-way
+    # negative control, the row carries its own reason string, and its class is
+    # still compared so a stamp face that really changed hands is still named.
+    stamp_rows = [r for r in mirrors if r.get("mirror") == PPC.STAMP_REASON]
+    stamp_row_names = sorted(r["name"] for r in stamp_rows)
+    work3 = tempfile.mkdtemp(prefix="ppc3680-")
+    try:
+        plain = os.path.join(work3, "plain.html")
+        timed = os.path.join(work3, "timed.html")
+        coarse = os.path.join(work3, "coarse.html")
+        with io.open(plain, "wb") as f:
+            f.write(b"<html><body>all faces green</body></html>")
+        with io.open(timed, "wb") as f:
+            f.write(b"<html><body><td>0.70s</td><td>4.85s</td></body></html>")
+        with io.open(coarse, "wb") as f:
+            f.write(b"<html><body><td>70s</td></body></html>")
+        stamp_detect = (not PPC.prints_own_run_time(plain)
+                        and PPC.prints_own_run_time(timed)
+                        and not PPC.prints_own_run_time(coarse))
+    finally:
+        shutil.rmtree(work3, ignore_errors=True)
+    stamp_drops_measurement = all(
+        not any(k in (r.get("html") or {}) for k in measured_keys)
+        and not any(k in (r.get("json") or {}) for k in measured_keys)
+        and "delta_seconds" not in r
+        for r in stamp_rows)
+    stamp_class_compared = False
+    if stamp_rows:
+        moved2 = json.loads(PPC.dumps(payload))
+        for row in moved2["pairs"]:
+            if row["name"] == stamp_rows[0]["name"]:
+                row["verdict"] = "history-split"
+                break
+        stamp_class_compared = (PPC.normalized(json.dumps(moved2, indent=2, sort_keys=True,
+                                                          ensure_ascii=False))
+                                != PPC.normalized(read_bytes(JSON_HALF)))
+    ok("AC-PPC13", stamp_row_names == stamp_names and bool(stamp_names) and stamp_detect
+       and stamp_drops_measurement and stamp_class_compared,
+       "stamp_rows=%s run_time_faces=%s detected=%s no_measurement=%s class_compared=%s"
+       % (stamp_row_names, stamp_names, stamp_detect, stamp_drops_measurement,
+          stamp_class_compared))
+
+    # AC-PPC14: the top oldest-split block repeats the clocks the rows already
+    # carry, and the ring re-derives those report pages every pass, so the block
+    # moved while no pair had changed hands (measured: 844.1h -> 844.4h off the
+    # ring's own stamp). It is blanked with the row clocks, a different pair
+    # taking the crown still reddens the gate, and the first-moved-row naming
+    # agrees with the gate instead of drifting from it.
+    base = PPC.dumps(payload)
+    detail = {"clock_only_silent": False, "crown_loud": False, "naming_agrees": False}
+    if payload.get("oldest_split"):
+        clocked = json.loads(base)
+        clocked["oldest_split"]["delta_hours"] = 999.9
+        clocked["oldest_split"]["html_mtime"] = "2030-01-01T00:00:00+08:00"
+        clock_text = json.dumps(clocked, indent=2, sort_keys=True, ensure_ascii=False)
+        detail["clock_only_silent"] = PPC.normalized(clock_text) == PPC.normalized(base)
+        crowned = json.loads(base)
+        crowned["oldest_split"]["name"] = "some-other-pair"
+        crown_text = json.dumps(crowned, indent=2, sort_keys=True, ensure_ascii=False)
+        detail["crown_loud"] = PPC.normalized(crown_text) != PPC.normalized(base)
+        detail["naming_agrees"] = PPC.moved_pair(base, crown_text) == "(top-level oldest_split)"
+    # the same clocks reach the html half as text on the oldest-split line, so the
+    # exclusion is graded there too: a moved hours figure is silent, a moved name
+    # is not.
+    html_clock_moved = re.sub(r"\d+\.\d+h", "999.9h", fresh_html_text, count=1)
+    detail["html_clock_silent"] = (html_clock_moved != fresh_html_text
+                                   and PPC.normalized(html_clock_moved)
+                                   == PPC.normalized(fresh_html_text))
+    named_line = re.search(r"Oldest history split: <b>([^<]+)</b>", fresh_html_text)
+    if named_line:
+        html_name_moved = fresh_html_text.replace(named_line.group(1), "some-other-pair", 1)
+        detail["html_name_loud"] = (html_name_moved != fresh_html_text
+                                    and PPC.normalized(html_name_moved)
+                                    != PPC.normalized(fresh_html_text))
+    # the table is ordered by the split size, and that size is a clock, so the row
+    # order must not be a measurement - while a row's own text still is.
+    row_lines = [ln for ln in fresh_html_text.split("\n") if ln.startswith('<tr><td class="n">')]
+    if len(row_lines) >= 2:
+        swapped = fresh_html_text.replace(row_lines[0], "\x00", 1)
+        swapped = swapped.replace(row_lines[1], row_lines[0], 1).replace("\x00", row_lines[1], 1)
+        detail["row_order_silent"] = (swapped != fresh_html_text
+                                      and PPC.normalized(swapped) == PPC.normalized(fresh_html_text))
+        row_moved = fresh_html_text.replace(row_lines[0], row_lines[0].replace('<td class="n">',
+                                                                               '<td class="x">', 1), 1)
+        detail["row_text_loud"] = (row_moved != fresh_html_text
+                                   and PPC.normalized(row_moved) != PPC.normalized(fresh_html_text))
+    ok("AC-PPC14", all(detail.values()),
+       "clock_only_silent=%s crown_loud=%s naming_agrees=%s html_clock_silent=%s html_name_loud=%s "
+       "row_order_silent=%s row_text_loud=%s"
+       % (detail["clock_only_silent"], detail["crown_loud"], detail["naming_agrees"],
+          detail["html_clock_silent"], detail.get("html_name_loud"), detail.get("row_order_silent"),
+          detail.get("row_text_loud")))
 
     # AC-PPA1: the admissibility face covers exactly the splits the law counts
     # and its arithmetic is its own - admitted plus blocked is the whole face,

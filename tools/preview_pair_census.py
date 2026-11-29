@@ -89,6 +89,39 @@ TICK_RE = re.compile(r"Tick \d+")
 # A pair whose bytes really moved still reads drift through its digest, and a
 # pair whose class really changed still reads it through the verdict.
 PAIR_CLOCKS = ("mtime", "mtime_epoch")
+# R3680: the oldest-split block repeats the same clocks the rows already carry
+# (two mtimes and the age they produce). See blank_oldest() for the measurement.
+OLDEST_CLOCKS = ("html_mtime", "json_mtime", "delta_hours")
+# R3680: the same clocks reach the html half as text, on the oldest-split line
+# ("Oldest history split: name - <mtime> vs <mtime> - 844.1h - a vs b"). Blanked
+# on that line only, so the name and both commits stay compared and the gate
+# still catches a different pair taking the crown.
+OLDEST_LINE_RE = re.compile(r"Oldest history split:.*")
+OLDEST_HOURS_RE = re.compile(r"\d+\.\d+h")
+OLDEST_STAMP_RE = re.compile(r"\d{4}-\d{2}-\d{2} \d{2}:\d{2}")
+# R3680: each rendered row prints the same two clocks as text (the half mtimes and
+# the hours between them), so the html half went stale on every ring pass while the
+# json half compared equal. Blanked cell by cell, exactly like the json clocks; the
+# row name, the digest cells and the class stay compared.
+CELL_STAMP_RE = re.compile(r'(<td class="m">)\d{4}-\d{2}-\d{2} \d{2}:\d{2}(</td>)')
+CELL_HOURS_RE = re.compile(r'(<td class="m">)\d+\.\d+h(</td>)')
+# R3680: the rendered table is ordered by the split's size, and that size is a
+# clock, so a re-derived half could move a row without any class changing (measured:
+# ceo-blockers kept history-split in the json half while the html half moved it).
+# Rows are therefore compared sorted by their own text; the page keeps its human
+# reading order and every row's name, digests and class stay compared.
+ROW_RE = re.compile(r"^<tr><td class=\"n\">")
+
+
+def fold_rows(text):
+    """Sort the table rows of one html half, keeping every other line in place."""
+    lines = text.split("\n")
+    at = [i for i, line in enumerate(lines) if ROW_RE.match(line)]
+    if not at:
+        return text
+    for i, row in zip(at, sorted(lines[i] for i in at)):
+        lines[i] = row
+    return "\n".join(lines)
 FREEZE_REGISTER = os.path.join(REPO, "state", "apimarket-face-freeze.json")
 # R3508: one landed face prints a byte count for EVERY preview half, this page's
 # own two included (measured: exactly one html under preview/ names this label).
@@ -103,6 +136,19 @@ FREEZE_REGISTER = os.path.join(REPO, "state", "apimarket-face-freeze.json")
 # digest and its class.
 MIRROR_REASON = ("prints a byte count for every preview half, this page's own included, "
                  "so its bytes move whenever a listed page is re-derived")
+# R3680: a second landed face prints, in its own bytes, HOW LONG each face took to
+# run (measured: exactly one preview html prints elapsed seconds in that shape, and
+# it is the sweep board). Its bytes therefore record the moment it executed each
+# face and move on every sweep, so its digest can never be a stable measurement
+# either - recording it made the census and the sweep take turns exactly as the
+# census and the entry index once did (measured: sweep re-run, census --check
+# names face-sweep as first moved row). The exclusion is read off the landed html
+# by the predicate below, never trusted from a name list, and it is NARROW:
+# every other pair keeps its measurements, so a face that really changed still
+# reads drift through its digest and its class.
+STAMP_RE = re.compile(r">\d+\.\d{2}s<")
+STAMP_REASON = ("prints how long each face took to run, so its bytes record the "
+                "moment it executed them and move on every sweep")
 # R3500: per-face receipts (tools/face_pair_receipt.py) say WHY a split exists.
 # Only a receipt that reproduces the landed html byte for byte may excuse it;
 # a version-drift receipt explains the split and leaves it standing.
@@ -513,8 +559,21 @@ def prints_this_page(path):
         return False
 
 
-def mirror_row(stem, h, j):
-    """A pair whose html half prints this page's size: a reading, not a measurement.
+def prints_own_run_time(path):
+    """True when a landed html half prints how long each face took to run.
+
+    The sweep board writes its own execution clock into its bytes (one elapsed
+    seconds figure per face), so its digest moves every time it is re-run.
+    """
+    try:
+        return bool(STAMP_RE.search(rd_bytes(path).decode("utf-8", "replace")))
+    except OSError:
+        return False
+
+
+def mirror_row(stem, h, j, reason=MIRROR_REASON):
+    """A pair whose html half prints its own re-derivation input: a reading, not a
+    measurement.
 
     The class is computed exactly as for every other pair, so a mirror pair that
     really changed hands is still named; the two clocks, the two digests and both
@@ -526,7 +585,7 @@ def mirror_row(stem, h, j):
         verdict = "no-json"
     else:
         verdict = classify(abs(h["mtime_epoch"] - j["mtime_epoch"]), h["commit"], j["commit"])
-    return {"name": stem, "verdict": verdict, "mirror": MIRROR_REASON}
+    return {"name": stem, "verdict": verdict, "mirror": reason}
 
 
 def census():
@@ -540,11 +599,16 @@ def census():
         json_path = html[:-5] + ".json"
         rel_h = "preview/" + os.path.basename(html)
         h = side(html, rel_h)
+        reading = None
         if prints_this_page(html):
+            reading = MIRROR_REASON
+        elif prints_own_run_time(html):
+            reading = STAMP_REASON
+        if reading is not None:
             j = None
             if os.path.exists(json_path):
                 j = side(json_path, "preview/" + os.path.basename(json_path))
-            rows.append(mirror_row(stem, h, j))
+            rows.append(mirror_row(stem, h, j, reading))
             continue
         if not os.path.exists(json_path):
             rows.append({"name": stem, "verdict": "no-json", "delta_seconds": 0,
@@ -665,7 +729,9 @@ def html_of(payload):
             'This page excludes its own pair by name, so committing it cannot change its own '
             'reading. A pair whose html half prints this page\'s own byte count (the entry '
             'index does) is recorded as a reading - class and last commit, no clocks and no '
-            'digests - because its bytes move whenever any listed page is re-derived. '
+            'digests - because its bytes move whenever any listed page is re-derived. The '
+            'same holds for a face that prints how long each face took to run (the sweep '
+            'board does), because its bytes record the moment it executed them. '
             'Non-advisory notice: this is a build status page, not investment advice.'
             '</footer>'
             '</div></body></html>\n'
@@ -677,6 +743,24 @@ def html_of(payload):
 
 def dumps(payload):
     return json.dumps(payload, indent=2, sort_keys=True, ensure_ascii=False) + "\n"
+
+
+def blank_oldest(obj):
+    """Blank the clocks the top block repeats from the rows (R3680).
+
+    The oldest-split block carries the same two mtimes and the age they produce,
+    hoisted to the top level, and the ring re-derives those report pages every
+    pass, so the block moved while no pair had changed hands (measured: the oldest
+    split's html half carried the ring's own stamp, 844.1h -> 844.4h). Blanked
+    exactly like the per-pair clocks; the name and both commits stay compared, so
+    a different pair taking the crown still reddens the gate. One helper so the
+    comparison and the first-moved-row naming can never drift apart.
+    """
+    oldest = obj.get("oldest_split")
+    if isinstance(oldest, dict):
+        for key in OLDEST_CLOCKS:
+            if key in oldest:
+                oldest[key] = "<clock>"
 
 
 def normalized(data):
@@ -691,10 +775,17 @@ def normalized(data):
         obj = json.loads(text)
     except Exception:
         folded = "\n".join(line.rstrip() for line in text.replace("\r\n", "\n").split("\n"))
+        folded = OLDEST_LINE_RE.sub(
+            lambda m: OLDEST_STAMP_RE.sub("<clock>",
+                                          OLDEST_HOURS_RE.sub("<clock>", m.group(0))), folded)
+        folded = CELL_STAMP_RE.sub(r"\1<clock>\2", folded)
+        folded = CELL_HOURS_RE.sub(r"\1<clock>\2", folded)
+        folded = fold_rows(folded)
         return TICK_RE.sub("Tick <label>", folded)
     for key in VOLATILE:
         if key in obj:
             obj[key] = "<volatile>"
+    blank_oldest(obj)
     for pair in obj.get("pairs") or ():
         if not isinstance(pair, dict):
             continue
@@ -731,6 +822,7 @@ def moved_pair(landed, fresh):
         a.pop(key, None)
         b.pop(key, None)
     for doc in (a, b):
+        blank_oldest(doc)
         for pair in doc.get("pairs") or ():
             pair.pop("delta_seconds", None)
             for half in ("html", "json"):
