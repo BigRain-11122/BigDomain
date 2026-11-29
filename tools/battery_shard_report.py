@@ -828,12 +828,13 @@ def render_html(p):
         fixed = st["fixed"]
         parts = []
         if bad:
-            parts.append("\u4e0d\u4e00\u81f4 " + "".join(
+            parts.append("%d \u65cf\u4e0d\u4e00\u81f4 " % len(bad) + "".join(
                 "<code>%s</code>\uff08%s\uff09" % (f["key"],
                                                   f["live"].get("found") or "?")
                 for f in bad))
         if fixed:
-            parts.append("\u73b0\u6d4b\u66fe\u7ea2\u5df2\u4fee\u590d " + "".join(
+            parts.append("%d \u65cf\u73b0\u6d4b\u66fe\u7ea2\uff0c\u5df2\u5c31\u5730\u4fee\u590d " % len(fixed)
+                         + "".join(
                 "<code>%s</code>\uff08%s\uff09" % (f["key"],
                                                   f["live"].get("found") or "?")
                 for f in fixed))
@@ -842,10 +843,10 @@ def render_html(p):
               "data-total=\"%d\"><b>\u5168\u91cf\u5b9e\u6d4b</b>\uff1a"
               "\u5168\u90e8 %d \u65cf\uff08\u672c\u9875\u5171 %d \u65cf\uff09"
               "\u5747\u5df2\u6309\u843d\u5730\u8bfb\u6570\u5728\u672c\u6811\u91cd"
-              "\u8dd1\u6bd4\u5bf9%s\u3002</div>"
+              "\u8dd1\u6bd4\u5bf9\uff0c%s\u3002</div>"
               % (st["n_live"], st["n_total"], st["n_live"], st["n_total"],
-                 ("\uff1a" + "\uff1b".join(parts)) if parts
-                 else "\uff0c\u96f6\u5dee\u5f02"))
+                 ("\u5176\u4e2d " + "\uff1b".join(parts)) if parts
+                 else "\u96f6\u5dee\u5f02"))
         else:
             a("<div class=\"note\"><b>\u5b9e\u6d4b\u590d\u6838</b>\uff1a%d / %d \u65cf\u5df2\u6309"
               "\u843d\u5730\u8bfb\u6570\u5728\u540e\u7eed\u7a97\u53e3\u91cd\u8dd1\u6bd4\u5bf9%s\u3002"
