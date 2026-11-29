@@ -628,6 +628,7 @@ def parse_family(key, prefix, guards, rc, out):
         resp["crit_mismatch"] = 0
         resp["crit_unchecked"] = 0
         resp["crit_unchecked_seen"] = 0
+        resp["mismatch_names"] = []
         resp["elapsed_s"] = 0.0
         resp["registry_suites"] = 0
         resp["registry_criteria"] = 0
@@ -657,6 +658,16 @@ def parse_family(key, prefix, guards, rc, out):
         resp["suites"].append(row)
         if row["rc"] != 0:
             resp["red"].append(row["label"])
+    # R3699: the closing row counts a declared-vs-printed disagreement but the
+    # runner names the units on its own disclosure line. Keeping the names in
+    # the row is what lets the page name the debt instead of printing a bare
+    # count, and the names are still derived from the leg rather than typed in.
+    names = []
+    for line in out.splitlines():
+        line = line.strip()
+        if line.startswith("SHARD disclosure crit_mismatch="):
+            names.extend([x for x in line.split("=", 1)[1].split(",") if x])
+    resp["mismatch_names"] = names
     return resp
 
 
@@ -784,6 +795,37 @@ def render_html(p):
          sum(f["executed"] for f in p["families"]),
          t["selected_criteria"], t["crit_mismatch"],
          t["crit_unchecked"], t["crit_unchecked_seen"], t["families"]))
+    # R3699: the closing count above says how many declared-vs-printed
+    # disagreements exist; naming them on the face is what makes the number
+    # auditable rather than a footnote a reader cannot act on.
+    debt = [f for f in p["families"] if f.get("crit_mismatch")]
+    if debt:
+        over = 0
+        named = 0
+        items = []
+        for f in debt:
+            names = f.get("mismatch_names") or []
+            named += len(names)
+            for nm in names:
+                try:
+                    right = nm.split(":", 1)[1]
+                    printed, declared = right.split("!=", 1)
+                    over += int(declared) - int(printed)
+                except (IndexError, ValueError):
+                    pass
+            items.append("<li><code>%s</code> %s\uff1a%s</li>"
+                         % (f["match"], f["key"],
+                            ("\u3001".join("<code>%s</code>" % n for n in names)
+                             if names else
+                             "<i>\u540d\u5355\u672a\u91c7\u96c6</i>")))
+        a("<div class=\"note\"><b>\u58f0\u660e\u53e3\u5f84\u503a</b>\uff1a%d \u65cf\u7684"
+          "\u7533\u62a5\u5224\u636e\u6570\u4e0e\u5957\u4ef6\u5b9e\u6253\u4e0d\u4e00\u81f4%s"
+          "<ul>%s</ul></div>"
+          % (len(debt),
+             ("\uff0c\u5408\u8ba1\u591a\u8ba1 %d \u5224\u636e\uff08\u9875\u9762"
+              "\u5224\u636e\u603b\u6570\u6309\u7533\u62a5\u8ba1\uff09" % over)
+             if named else "",
+             "".join(items)))
     a("<h2>\u65cf\u8bfb\u6570</h2><table><tr><th>\u65cf</th><th>\u6807\u7b7e\u524d\u7f00</th><th>\u5b88\u62a4\u9762</th>"
       "<th>rc</th><th>\u5957\u4ef6</th><th>\u5224\u636e</th><th>\u672a\u6bd4\u8f83</th><th>\u7eff/\u6267\u884c</th><th>\u8017\u65f6</th>"
       "<th>\u7ed3\u8bba</th></tr>")

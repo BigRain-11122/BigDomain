@@ -1,0 +1,253 @@
+=== 1/48 ledger-effects rc=0 wall=0.5s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=2 selected_criteria=14 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected ledger-effects crit=7 path=ledger\test_effects.py
+SHARD selected ledger-effects-persist crit=7 path=ledger\test_effects_persist.py
+SHARD row ledger-effects rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.2s
+SHARD row ledger-effects-persist rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.2s
+SHARD rc=0 scope=SHARD selected=2 executed=2 green=2 criteria=14 crit_mismatch=0 elapsed=0.4s crit_checked=2 crit_unchecked=0
+=== 2/48 os-census rc=0 wall=0.3s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=7 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-census-nul-class crit=7 path=..\os\test_census_nul_class.py
+SHARD row os-census-nul-class rc=0 pass=9 fail=0 detail=yes suite=PASS 9/9 crit=7 0.2s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=7 crit_mismatch=0 elapsed=0.2s crit_checked=1 crit_unchecked=0
+=== 3/48 ledger-civicpersist rc=0 wall=0.4s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=7 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected ledger-civicpersist crit=7 path=ledger\test_civic_persist.py
+SHARD row ledger-civicpersist rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.2s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=7 crit_mismatch=0 elapsed=0.2s crit_checked=1 crit_unchecked=0
+=== 4/48 ledger-civicpoints rc=0 wall=0.4s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=20 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected ledger-civicpoints crit=20 path=ledger\test_civicpoints.py
+SHARD row ledger-civicpoints rc=0 pass=20 fail=0 detail=yes suite=PASS 20/20 crit=20 0.2s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=20 crit_mismatch=0 elapsed=0.2s crit_checked=1 crit_unchecked=0
+=== 5/48 ledger-statsboard rc=0 wall=0.4s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=7 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected ledger-statsboard-persist crit=7 path=ledger\test_stats_board_persist.py
+SHARD row ledger-statsboard-persist rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.3s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=7 crit_mismatch=0 elapsed=0.3s crit_checked=1 crit_unchecked=0
+=== 6/48 os-archive rc=0 wall=0.3s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=6 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-archive-provenance crit=6 path=..\os\test_archive_provenance.py
+SHARD row os-archive-provenance rc=0 pass=0 fail=0 detail=none suite=PASS 6/6 crit=6 0.2s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=6 crit_mismatch=0 elapsed=0.2s crit_checked=1 crit_unchecked=0
+=== 7/48 os-backlog rc=0 wall=0.3s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=6 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-backlog-fold crit=6 path=..\os\test_backlog_fold.py
+SHARD row os-backlog-fold rc=0 pass=0 fail=0 detail=none suite=PASS 6/6 crit=6 0.2s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=6 crit_mismatch=0 elapsed=0.2s crit_checked=1 crit_unchecked=0
+=== 8/48 os-one rc=0 wall=0.3s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=6 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-one-off-round-scripts crit=6 path=..\os\test_one_off_round_scripts.py
+SHARD row os-one-off-round-scripts rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 0.2s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=6 crit_mismatch=0 elapsed=0.2s crit_checked=1 crit_unchecked=0
+=== 9/48 os-row rc=0 wall=0.3s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=6 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-row-key-carrier-scope crit=6 path=..\os\test_row_key_carrier_scope.py
+SHARD row os-row-key-carrier-scope rc=0 pass=20 fail=0 detail=yes suite=PASS 6/6 crit=6 0.1s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=6 crit_mismatch=0 elapsed=0.1s crit_checked=1 crit_unchecked=0
+=== 10/48 os-board rc=0 wall=0.3s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=7 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-board-face-landing crit=7 path=..\os\test_board_face_landing.py
+SHARD row os-board-face-landing rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.2s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=7 crit_mismatch=0 elapsed=0.2s crit_checked=1 crit_unchecked=0
+=== 11/48 os-ceo rc=0 wall=0.3s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=12 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-ceo-blockers crit=12 path=..\os\test_ceo_blockers.py
+SHARD row os-ceo-blockers rc=0 pass=12 fail=0 detail=yes suite=PASS 12/12 crit=12 0.2s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=12 crit_mismatch=0 elapsed=0.2s crit_checked=1 crit_unchecked=0
+=== 12/48 os-live rc=0 wall=0.7s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=13 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-live-proof crit=13 path=..\os\test_live_proof.py
+SHARD row os-live-proof rc=0 pass=55 fail=0 detail=yes suite=PASS 55/55 crit=13 0.5s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=13 crit_mismatch=0 elapsed=0.5s crit_checked=1 crit_unchecked=0
+=== 13/48 os-payment rc=0 wall=0.4s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=17 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-payment-gate-report crit=17 path=..\os\test_payment_gate_report.py
+SHARD row os-payment-gate-report rc=0 pass=19 fail=0 detail=yes suite=PASS 19/19 crit=17 0.3s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=17 crit_mismatch=0 elapsed=0.3s crit_checked=1 crit_unchecked=0
+=== 14/48 os-scan rc=0 wall=0.2s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=8 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-scan-five-still crit=8 path=..\os\test_scan_five_still.py
+SHARD row os-scan-five-still rc=0 pass=16 fail=0 detail=yes suite=PASS 16/16 crit=8 0.1s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=8 crit_mismatch=0 elapsed=0.1s crit_checked=1 crit_unchecked=0
+=== 15/48 os-shard rc=0 wall=0.4s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=12 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-shard-coverage crit=12 path=..\os\test_shard_coverage.py
+SHARD row os-shard-coverage rc=0 pass=12 fail=0 detail=yes suite=PASS 12/12 crit=12 0.2s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=12 crit_mismatch=0 elapsed=0.2s crit_checked=1 crit_unchecked=0
+=== 16/48 os-tree rc=0 wall=0.3s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=6 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-tree-snapshot crit=6 path=..\os\test_tree_snapshot.py
+SHARD row os-tree-snapshot rc=0 pass=9 fail=0 detail=yes suite=PASS 6/6 crit=6 0.1s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=6 crit_mismatch=0 elapsed=0.1s crit_checked=1 crit_unchecked=0
+=== 17/48 benchgate rc=0 wall=0.4s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=12 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected benchgate crit=12 path=benchgate\test_bench_gate.py
+SHARD row benchgate rc=0 pass=12 fail=0 detail=yes suite=PASS 12/12 crit=12 0.3s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=12 crit_mismatch=0 elapsed=0.3s crit_checked=1 crit_unchecked=0
+=== 18/48 claim-census rc=0 wall=0.5s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=10 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected claim-census crit=10 path=test_claim_census.py
+SHARD row claim-census rc=0 pass=10 fail=0 detail=yes suite=PASS 10/10 crit=10 0.3s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=10 crit_mismatch=0 elapsed=0.3s crit_checked=1 crit_unchecked=0
+=== 19/48 citymodel rc=0 wall=0.4s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=10 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected citymodel crit=10 path=citymodel\test_scenario.py
+SHARD row citymodel rc=0 pass=10 fail=0 detail=yes suite=PASS 10/10 crit=10 0.3s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=10 crit_mismatch=0 elapsed=0.3s crit_checked=1 crit_unchecked=0
+=== 20/48 compliance rc=0 wall=0.3s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=15 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected compliance crit=15 path=compliance\test_sku_compliance_map.py
+SHARD row compliance rc=0 pass=15 fail=0 detail=yes suite=PASS 15/15 crit=15 0.1s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=15 crit_mismatch=0 elapsed=0.1s crit_checked=1 crit_unchecked=0
+=== 21/48 runner-profile-daily rc=0 wall=0.3s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=12 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected runner-profile-daily crit=12 path=test_runner_profile_daily.py
+SHARD row runner-profile-daily rc=0 pass=12 fail=0 detail=yes suite=PASS 12/12 crit=12 0.2s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=12 crit_mismatch=0 elapsed=0.2s crit_checked=1 crit_unchecked=0
+=== 22/48 ledger-apimarket-answerrev rc=0 wall=0.4s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=8 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected ledger-apimarket-answerrev crit=8 path=ledger\test_apimarket_answerrev.py
+SHARD row ledger-apimarket-answerrev rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.3s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=8 crit_mismatch=0 elapsed=0.3s crit_checked=1 crit_unchecked=0
+=== 23/48 ledger-apimarket-metadata rc=0 wall=0.4s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=8 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected ledger-apimarket-metadata crit=8 path=ledger\test_apimarket_metadata.py
+SHARD row ledger-apimarket-metadata rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.3s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=8 crit_mismatch=0 elapsed=0.3s crit_checked=1 crit_unchecked=0
+=== 24/48 ledger-apimarket-purchasedossier rc=0 wall=0.4s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=8 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected ledger-apimarket-purchasedossier crit=8 path=ledger\test_apimarket_purchasedossier.py
+SHARD row ledger-apimarket-purchasedossier rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.3s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=8 crit_mismatch=0 elapsed=0.3s crit_checked=1 crit_unchecked=0
+=== 25/48 ledger-apimarket-replyrev rc=0 wall=0.4s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=8 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected ledger-apimarket-replyrev crit=8 path=ledger\test_apimarket_replyrev.py
+SHARD row ledger-apimarket-replyrev rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.3s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=8 crit_mismatch=0 elapsed=0.3s crit_checked=1 crit_unchecked=0
+=== 26/48 ledger-apimarket-revenuemonths rc=0 wall=0.6s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=8 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected ledger-apimarket-revenuemonths crit=8 path=ledger\test_apimarket_revenuemonths.py
+SHARD row ledger-apimarket-revenuemonths rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.5s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=8 crit_mismatch=0 elapsed=0.5s crit_checked=1 crit_unchecked=0
+=== 27/48 ledger-apimarket-settlementcsv rc=0 wall=0.4s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=8 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected ledger-apimarket-settlementcsv crit=8 path=ledger\test_apimarket_settlement_csv.py
+SHARD row ledger-apimarket-settlementcsv rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.3s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=8 crit_mismatch=0 elapsed=0.3s crit_checked=1 crit_unchecked=0
+=== 28/48 os-probe-seam-constant-binding-scope rc=0 wall=0.3s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=6 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-probe-seam-constant-binding-scope crit=6 path=..\os\test_probe_seam_constant_binding_scope.py
+SHARD row os-probe-seam-constant-binding-scope rc=0 pass=34 fail=0 detail=yes suite=PASS 6/6 crit=6 0.2s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=6 crit_mismatch=0 elapsed=0.2s crit_checked=1 crit_unchecked=0
+=== 29/48 os-probe-seam-local-constant-scope rc=0 wall=0.3s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=6 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-probe-seam-local-constant-scope crit=6 path=..\os\test_probe_seam_local_constant_scope.py
+SHARD row os-probe-seam-local-constant-scope rc=0 pass=37 fail=0 detail=yes suite=PASS 6/6 crit=6 0.2s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=6 crit_mismatch=0 elapsed=0.2s crit_checked=1 crit_unchecked=0
+=== 30/48 os-probe-seam-subscript-container-scope rc=0 wall=0.4s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=6 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-probe-seam-subscript-container-scope crit=6 path=..\os\test_probe_seam_subscript_container_scope.py
+SHARD row os-probe-seam-subscript-container-scope rc=0 pass=38 fail=0 detail=yes suite=PASS 6/6 crit=6 0.2s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=6 crit_mismatch=0 elapsed=0.2s crit_checked=1 crit_unchecked=0
+=== 31/48 os-probe-seam-for-container-name rc=0 wall=0.3s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=6 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-probe-seam-for-container-name crit=6 path=..\os\test_probe_seam_for_container_name.py
+SHARD row os-probe-seam-for-container-name rc=0 pass=36 fail=0 detail=yes suite=PASS 6/6 crit=6 0.2s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=6 crit_mismatch=0 elapsed=0.2s crit_checked=1 crit_unchecked=0
+=== 32/48 os-probe-seam-annotated-constant-scope rc=0 wall=0.3s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=6 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-probe-seam-annotated-constant-scope crit=6 path=..\os\test_probe_seam_annotated_constant_scope.py
+SHARD row os-probe-seam-annotated-constant-scope rc=0 pass=43 fail=0 detail=yes suite=PASS 6/6 crit=6 0.2s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=6 crit_mismatch=0 elapsed=0.2s crit_checked=1 crit_unchecked=0
+=== 33/48 os-probe-seam-constant-alias-scope rc=0 wall=0.4s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=6 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-probe-seam-constant-alias-scope crit=6 path=..\os\test_probe_seam_constant_alias_scope.py
+SHARD row os-probe-seam-constant-alias-scope rc=0 pass=39 fail=0 detail=yes suite=PASS 6/6 crit=6 0.2s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=6 crit_mismatch=0 elapsed=0.2s crit_checked=1 crit_unchecked=0
+=== 34/48 os-probe-seam-nested-subscript-scope rc=0 wall=0.4s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=6 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-probe-seam-nested-subscript-scope crit=6 path=..\os\test_probe_seam_nested_subscript_scope.py
+SHARD row os-probe-seam-nested-subscript-scope rc=0 pass=37 fail=0 detail=yes suite=PASS 6/6 crit=6 0.2s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=6 crit_mismatch=0 elapsed=0.2s crit_checked=1 crit_unchecked=0
+=== 35/48 os-probe-seam-nested-key-binding-scope rc=0 wall=0.4s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=6 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-probe-seam-nested-key-binding-scope crit=6 path=..\os\test_probe_seam_nested_key_binding_scope.py
+SHARD row os-probe-seam-nested-key-binding-scope rc=0 pass=36 fail=0 detail=yes suite=PASS 6/6 crit=6 0.3s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=6 crit_mismatch=0 elapsed=0.3s crit_checked=1 crit_unchecked=0
+=== 36/48 os-probe-seam-name-binding-scope-awareness rc=0 wall=0.3s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=6 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-probe-seam-name-binding-scope-awareness crit=6 path=..\os\test_probe_seam_name_binding_scope_awareness.py
+SHARD row os-probe-seam-name-binding-scope-awareness rc=0 pass=32 fail=0 detail=yes suite=PASS 6/6 crit=6 0.2s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=6 crit_mismatch=0 elapsed=0.2s crit_checked=1 crit_unchecked=0
+=== 37/48 os-probe-seam-name-binding-position-scope rc=0 wall=0.3s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=6 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-probe-seam-name-binding-position-scope crit=6 path=..\os\test_probe_seam_name_binding_position_scope.py
+SHARD row os-probe-seam-name-binding-position-scope rc=0 pass=38 fail=0 detail=yes suite=PASS 6/6 crit=6 0.2s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=6 crit_mismatch=0 elapsed=0.2s crit_checked=1 crit_unchecked=0
+=== 38/48 os-probe-seam-name-binding-control-flow-scope rc=0 wall=0.3s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=6 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-probe-seam-name-binding-control-flow-scope crit=6 path=..\os\test_probe_seam_name_binding_control_flow_scope.py
+SHARD row os-probe-seam-name-binding-control-flow-scope rc=0 pass=33 fail=0 detail=yes suite=PASS 6/6 crit=6 0.2s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=6 crit_mismatch=0 elapsed=0.2s crit_checked=1 crit_unchecked=0
+=== 39/48 os-probe-seam-name-binding-control-flow-guard-scope rc=0 wall=0.4s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=6 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-probe-seam-name-binding-control-flow-guard-scope crit=6 path=..\os\test_probe_seam_name_binding_control_flow_guard_scope.py
+SHARD row os-probe-seam-name-binding-control-flow-guard-scope rc=0 pass=41 fail=0 detail=yes suite=PASS 6/6 crit=6 0.3s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=6 crit_mismatch=0 elapsed=0.3s crit_checked=1 crit_unchecked=0
+=== 40/48 os-probe-seam-name-binding-control-flow-guard-exhaustive rc=0 wall=0.4s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=6 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-probe-seam-name-binding-control-flow-guard-exhaustive crit=6 path=..\os\test_probe_seam_name_binding_control_flow_guard_exhaustive.py
+SHARD row os-probe-seam-name-binding-control-flow-guard-exhaustive rc=0 pass=55 fail=0 detail=yes suite=PASS 6/6 crit=6 0.2s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=6 crit_mismatch=0 elapsed=0.2s crit_checked=1 crit_unchecked=0
+=== 41/48 os-probe-seam-name-binding-nested-exhaustive-path rc=0 wall=0.4s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=6 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-probe-seam-name-binding-nested-exhaustive-path crit=6 path=..\os\test_probe_seam_name_binding_nested_exhaustive_path.py
+SHARD row os-probe-seam-name-binding-nested-exhaustive-path rc=0 pass=45 fail=0 detail=yes suite=PASS 6/6 crit=6 0.2s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=6 crit_mismatch=0 elapsed=0.2s crit_checked=1 crit_unchecked=0
+=== 42/48 os-probe-seam-name-binding-nested-arm-mixed-scope rc=0 wall=0.4s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=6 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-probe-seam-name-binding-nested-arm-mixed-scope crit=6 path=..\os\test_probe_seam_name_binding_nested_arm_mixed_scope.py
+SHARD row os-probe-seam-name-binding-nested-arm-mixed-scope rc=0 pass=55 fail=0 detail=yes suite=PASS 6/6 crit=6 0.2s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=6 crit_mismatch=0 elapsed=0.2s crit_checked=1 crit_unchecked=0
+=== 43/48 os-probe-seam-name-binding-arm-mixed-residual-naming rc=0 wall=0.4s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=6 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-probe-seam-name-binding-arm-mixed-residual-naming crit=6 path=..\os\test_probe_seam_name_binding_arm_mixed_residual_naming.py
+SHARD row os-probe-seam-name-binding-arm-mixed-residual-naming rc=0 pass=54 fail=0 detail=yes suite=PASS 6/6 crit=6 0.2s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=6 crit_mismatch=0 elapsed=0.2s crit_checked=1 crit_unchecked=0
+=== 44/48 os-probe-seam-name-binding-arm-mixed-residual-alias-chain rc=0 wall=0.3s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=6 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-probe-seam-name-binding-arm-mixed-residual-alias-chain crit=6 path=..\os\test_probe_seam_name_binding_arm_mixed_residual_alias_chain.py
+SHARD row os-probe-seam-name-binding-arm-mixed-residual-alias-chain rc=0 pass=31 fail=0 detail=yes suite=PASS 6/6 crit=6 0.2s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=6 crit_mismatch=0 elapsed=0.2s crit_checked=1 crit_unchecked=0
+=== 45/48 os-probe-seam-name-binding-arm-mixed-residual-alias-position rc=0 wall=0.5s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=6 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-probe-seam-name-binding-arm-mixed-residual-alias-position crit=6 path=..\os\test_probe_seam_name_binding_arm_mixed_residual_alias_position.py
+SHARD row os-probe-seam-name-binding-arm-mixed-residual-alias-position rc=0 pass=31 fail=0 detail=yes suite=PASS 6/6 crit=6 0.3s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=6 crit_mismatch=0 elapsed=0.3s crit_checked=1 crit_unchecked=0
+=== 46/48 os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-base rc=0 wall=0.4s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=6 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-base crit=6 path=..\os\test_probe_seam_name_binding_arm_mixed_residual_alias_attribute_base.py
+SHARD row os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-base rc=0 pass=29 fail=0 detail=yes suite=PASS 6/6 crit=6 0.2s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=6 crit_mismatch=0 elapsed=0.2s crit_checked=1 crit_unchecked=0
+=== 47/48 os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-predicate rc=0 wall=0.4s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=6 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-predicate crit=6 path=..\os\test_probe_seam_name_binding_arm_mixed_residual_alias_attribute_predicate_scope.py
+SHARD row os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-predicate rc=0 pass=30 fail=0 detail=yes suite=PASS 6/6 crit=6 0.2s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=6 crit_mismatch=0 elapsed=0.2s crit_checked=1 crit_unchecked=0
+=== 48/48 os-logs rc=0 wall=34.5s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=6 selected_criteria=383 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-logs-inventory crit=31 path=..\os\test_logs_inventory.py
+SHARD selected os-logs-toolkit crit=274 path=..\os\test_logs_toolkit.py
+SHARD selected os-logs-append crit=20 path=..\os\test_logs_append.py
+SHARD selected os-logs-append-check crit=23 path=..\os\test_logs_append_check.py
+SHARD selected os-logs-append-round-main crit=18 path=..\os\test_logs_append_round_main.py
+SHARD selected os-logs-append-round-orphan crit=17 path=..\os\test_logs_append_round_orphan.py
+SHARD row os-logs-inventory rc=0 pass=31 fail=0 detail=yes suite=PASS 31/31 crit=31 1.8s
+SHARD row os-logs-toolkit rc=0 pass=274 fail=0 detail=yes suite=PASS 274/274 crit=274 23.5s
+SHARD row os-logs-append rc=0 pass=20 fail=0 detail=yes suite=PASS 20/20 crit=20 2.8s
+SHARD row os-logs-append-check rc=0 pass=23 fail=0 detail=yes suite=PASS 23/23 crit=23 3.1s
+SHARD row os-logs-append-round-main rc=0 pass=18 fail=0 detail=yes suite=PASS 18/18 crit=18 1.5s
+SHARD row os-logs-append-round-orphan rc=0 pass=17 fail=0 detail=yes suite=PASS 17/17 crit=17 1.7s
+SHARD rc=0 scope=SHARD selected=6 executed=6 green=6 criteria=383 crit_mismatch=4 elapsed=34.3s crit_checked=6 crit_unchecked=0
+SHARD disclosure crit_mismatch=os-logs-append:8!=20,os-logs-append-check:6!=23,os-logs-append-round-main:6!=18,os-logs-append-round-orphan:6!=17
