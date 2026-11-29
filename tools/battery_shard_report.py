@@ -746,6 +746,25 @@ def build_payload(fams, round_label=None):
     return payload
 
 
+def live_state(p):
+    """AC-FULL1 (R3712): how much of this page was re-run against THIS tree.
+
+    Derived only from the family rows, so the page and the gate cannot describe
+    the same payload differently. `full` means every row carries a live record;
+    `bad` are live rows that disagree and were not repaired, `fixed` are live
+    rows that went red and came back. The rows themselves are returned (never
+    serialized) so render_html can name what the gate counted.
+    """
+    rows = p["families"]
+    live = [f for f in rows if f.get("live")]
+    bad = [f for f in live
+           if not f["live"].get("equal") and not f["live"].get("repaired")]
+    fixed = [f for f in live if f["live"].get("repaired")]
+    return {"n_live": len(live), "n_total": len(rows),
+            "bad": bad, "fixed": fixed,
+            "full": len(rows) > 0 and len(live) == len(rows)}
+
+
 def measure(round_label=None):
     fams = []
     for prefix, key, guards in FAMILIES:
@@ -799,11 +818,14 @@ def render_html(p):
     # family can go red between landings -- os-heartbeat did exactly that for
     # nine rounds. The rows re-run live carry that fact, so the face says how
     # many were re-checked and names any that disagreed or had to be cured.
-    live = [f for f in p["families"] if f.get("live")]
-    if live:
-        bad = [f for f in live
-               if not f["live"].get("equal") and not f["live"].get("repaired")]
-        fixed = [f for f in live if f["live"].get("repaired")]
+    #
+    # AC-FULL1 (R3712): once EVERY row carries a live record the face can say
+    # the stronger fact instead of leaving "N / M" for a reader to interpret,
+    # so it says it in a block whose two counts are re-read by check_payload.
+    st = live_state(p)
+    if st["n_live"]:
+        bad = st["bad"]
+        fixed = st["fixed"]
         parts = []
         if bad:
             parts.append("\u4e0d\u4e00\u81f4 " + "".join(
@@ -815,11 +837,22 @@ def render_html(p):
                 "<code>%s</code>\uff08%s\uff09" % (f["key"],
                                                   f["live"].get("found") or "?")
                 for f in fixed))
-        a("<div class=\"note\"><b>\u5b9e\u6d4b\u590d\u6838</b>\uff1a%d / %d \u65cf\u5df2\u6309"
-          "\u843d\u5730\u8bfb\u6570\u5728\u540e\u7eed\u7a97\u53e3\u91cd\u8dd1\u6bd4\u5bf9%s\u3002"
-          "\u672a\u590d\u6838\u7684\u65cf\u4ecd\u6301\u843d\u5730\u8bfb\u6570\u3002</div>"
-          % (len(live), len(p["families"]),
-             ("\uff1a" + "\uff1b".join(parts)) if parts else "\uff0c\u5168\u90e8\u4e00\u81f4"))
+        if st["full"]:
+            a("<div class=\"note\" id=\"live-full\" data-live=\"%d\" "
+              "data-total=\"%d\"><b>\u5168\u91cf\u5b9e\u6d4b</b>\uff1a"
+              "\u5168\u90e8 %d \u65cf\uff08\u672c\u9875\u5171 %d \u65cf\uff09"
+              "\u5747\u5df2\u6309\u843d\u5730\u8bfb\u6570\u5728\u672c\u6811\u91cd"
+              "\u8dd1\u6bd4\u5bf9%s\u3002</div>"
+              % (st["n_live"], st["n_total"], st["n_live"], st["n_total"],
+                 ("\uff1a" + "\uff1b".join(parts)) if parts
+                 else "\uff0c\u96f6\u5dee\u5f02"))
+        else:
+            a("<div class=\"note\"><b>\u5b9e\u6d4b\u590d\u6838</b>\uff1a%d / %d \u65cf\u5df2\u6309"
+              "\u843d\u5730\u8bfb\u6570\u5728\u540e\u7eed\u7a97\u53e3\u91cd\u8dd1\u6bd4\u5bf9%s\u3002"
+              "\u672a\u590d\u6838\u7684\u65cf\u4ecd\u6301\u843d\u5730\u8bfb\u6570\u3002</div>"
+              % (st["n_live"], st["n_total"],
+                 ("\uff1a" + "\uff1b".join(parts)) if parts
+                 else "\uff0c\u5168\u90e8\u4e00\u81f4"))
     # R3699: the closing count above says how many declared-vs-printed
     # disagreements exist; naming them on the face is what makes the number
     # auditable rather than a footnote a reader cannot act on.
@@ -984,6 +1017,23 @@ def check_payload(payload, html_text, json_text, reg_suites, reg_criteria, exp):
     if t.get("crit_unchecked_seen") != sum(f.get("crit_unchecked_seen", 0)
                                            for f in payload["families"]):
         fails.append("E_TOTALS_UNCHECKED_SEEN")
+    # AC-FULL2/AC-FULL3 (R3712): the "every family re-run against this tree"
+    # claim is graded in BOTH directions and from the rows, never from the
+    # sentence. A page that owns a live record for every row MUST wear the
+    # marker with the same two counts this gate derives (AC-FULL2); a page with
+    # even one row still carrying its landing-time reading must NOT wear it
+    # (AC-FULL3), so the stronger fact can neither be faked nor hidden.
+    st_live = live_state(payload)
+    m_full = re.search(r'id="live-full" data-live="(\d+)" '
+                       r'data-total="(\d+)"', html_text)
+    if st_live["full"]:
+        if m_full is None:
+            fails.append("E_LIVE_CLAIM")
+        elif (int(m_full.group(1)), int(m_full.group(2))) != (
+                st_live["n_live"], st_live["n_total"]):
+            fails.append("E_LIVE_CLAIM_COUNT")
+    elif m_full is not None:
+        fails.append("E_LIVE_OVERCLAIM")
     if ("\u672a\u6bd4\u8f83\u5224\u636e %d" % t.get("crit_unchecked", 0)) \
             not in html_text:
         fails.append("E_PAGE_UNCHECKED")
@@ -1032,7 +1082,9 @@ def do_check():
     # R3354: the check line announces the pair's bytes in the shape the
     # deliverable index reads from a producer (`html=NNNB`), so a row that
     # quotes this pair is verifiable by running the command it prints.
-    print("BSR-CHECK name=battery-shard-report checks=8 html=%dB json=%dB "
+    # R3712: two judgements joined this gate (AC-FULL2/AC-FULL3), so the
+    # announced count is 10 rather than the 8 printed for ~900 rounds.
+    print("BSR-CHECK name=battery-shard-report checks=10 html=%dB json=%dB "
           "bytes_html=%d bytes_json=%d verdict=%s read_only=True"
           % (stats[OUT_HTML][0], stats[OUT_JSON][0],
              stats[OUT_HTML][0], stats[OUT_JSON][0], payload["verdict"]))

@@ -1,0 +1,6 @@
+ARM-A landed full=True live=241/241 marker=True live_fails=- verdict=PASS
+ARM-B partial marker_absent=True gate_quiet=True overclaim_named=True
+ARM-C old_wording_named=True fails=['E_LIVE_CLAIM']
+ARM-D count_tamper_named=True fails=['E_LIVE_CLAIM_COUNT']
+ARM-E delete_one want=data-live="240" data-total="240" present=True
+CTL-R3712 PASS arms=5/5
