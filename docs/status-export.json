@@ -1,23 +1,23 @@
 {
   "ceo_face": {
-    "board_pages_skipped": ["preview/preview-pair-census.html (8611B)", "preview/face-sweep.html (8877B)"],
-    "current": "2026-11-29 R3699 PRODUCT: the CEO battery page now names the declared-vs-printed debt instead of printing a bare count - the face reads 1 family / 4 suites over-declared, 52 criteria more than the suites actually run, and lists each unit by label (os-logs-append:8!=20, os-logs-append-check:6!=23, os-logs-append-round-main:6!=18, os-logs-append-round-orphan:6!=17). One file moved (tools/battery_shard_report.py): the parser keeps the runner's own disclosure names in the row and the renderer prints them, git diff 42 insertions and 0 deletions, the edited source scans 84018 bytes with max byte 126 and zero bytes above 127, and the working copy keeps 1235 CRLF endings with no bare LF. Page totals did not move: families=241 selected=846 criteria=7526 uncovered=3 cover=99.6.",
+    "board_pages_skipped": ["preview/battery-shard-report.html (269487B)", "preview/preview-pair-census.html (8611B)", "preview/face-sweep.html (8877B)"],
+    "current": "2026-11-29 R3700 REMEASURED: 99 of 99 picked families ran live through the shipped runner in 112.8s (tmp/remeasure_R3700.py, one subprocess per family, 300s cap, qa/round-R3700-remeasure.{json,log}) and 98 matched their page rows field by field; the one disagreement was real and had been hidden for nine rounds - os-heartbeat read rc=2 SUITE FAIL 7/8 with AC-HB1 arm e failing at heartbeat=3690 state=3699 lag=9, so the landing-time row said green=1 while the live suite was red. 147 of 241 families are now live-verified (48 at R3699 plus these 99) and 94 still carry landing-time readings.",
     "do": "2026-11-25 R3456 PRODUCT: the answer-revision question now has a door - api_answer_history (live with AC-AMAW1..8 and its own suite on disk) had zero readers across tools/, preview/ and src/os, so 'which answer was rewritten, what did it say before, what does it say now and how often did it change' could only be read by calling the sandbox from a shell - while api_seller_answers and api_listing_qna publish only the CURRENT wording.",
     "last_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]",
     "latest_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]",
     "latest_artifact_abs": "C:\\Users\\sjs20\\Desktop\\FluxGroup\\domain\\BigDomain\\preview\\first-yuan-chain.html",
-    "latest_artifact_note": "",
-    "latest_evidence": "qa/round-R3699-remeasure.log (27384B, 2026-11-29, sha256 d218a1987d25)",
+    "latest_artifact_note": "newest artifact this window is EVIDENCE, not a product page: qa/round-R3700-remeasure.log (70756B, 2026-11-29, sha256 9fe26938684b)",
+    "latest_evidence": "qa/round-R3700-remeasure.log (70756B, 2026-11-29, sha256 9fe26938684b)",
     "newest_pair_on_disk_is_board": true,
-    "next_milestone": "[R3699] next window (<=48h): (0) **carrier 首动作**：`state_fold_run.py --check` + `logs_toolkit append --check`（本窗写后读 67039/78500，余 11461——**下窗追加多行前必须先折一轮**）。(1) **重测继续但按成本批量**：余 **193 族**仍是落板读数；本窗实测 48 族 52.1s（轻族 0.2-0.7s/族），正法=下窗吃 `elapsed<=3s` 桶（99 族里的剩余部分）与 `<=30s` 桶（65 族），每窗按 `qa/round-R3699-remeasure.json` 的对照格式续写，读数不符即真实缺陷。(2) **52 判据多计已点名未治**：要治须改注册表申报值（20/23/18/17→实打 8/6/6/6），会移动 `registry_criteria`（7568）并强制整页 241 族重测；先决=确认注册表是「申报律」还是「实打量」的唯一正身，再决定修或不修——**禁止为让页好看而改数**。(3) **`os-suite-closing-row-census` 已定价不入族**（≥285s 未收口，R3692+R3697 双证）。(4) 裸标签 `ledger`(11)/`ledger-apimarket`(7) 前缀嵌套律永不入族。(5) **benchmarks refresh due 2026-12-01**（`benchmarks_refreshed=2026-11-24`）：12-01 起第一窗以刷新轮开局。(6) **S4U 仍未落地**：`BigDomain-OSLoop` `LogonType=Interactive`；正法=提权会话跑 `src/os/register_loop_task.ps1`。(7) 照旧挂账：全量 battery 未跑、reconcile 证据腿仍 `qa/reconcile-all-R2739.log`、`state/qa_replacements.jsonl` broken=5、三个 `qa/crawl-*` 非本窗所写。(8) **R3699 三条新判例**：①页面的债块可对 payload 的**内存副本**做 armed/bare 对照，无需先写页（负控可完全离盘）；②控制判据要按「不同名单是否存在」而非「出现次数」——同一名单在逐套件明细表也会出现，8≠4；③`--relabel` 是出厂闸判定（`same=False` 才写），轮标变更不必手改 payload。(9) **顺序律**：state/板面先写、环最后跑、提交后再跑 `python src/os/export_round.py` 落 `commit` 括号并只提交导出件，禁手改导出件。",
-    "next_milestone_due": "2026-12-01T18:52:35+08:00",
-    "updated_at": "2026-11-29T18:52:35+08:00",
+    "next_milestone": "[R3700] next window (<=48h): (0) **carrier 首动作=先折**：本窗写后 74082/78500，余 **4418B**，已容不下两条长行；两次折行被谓词拒（1..87 读 live-floor<30 行；1..14 读 round-split+live-dirty+carry-gap），下窗须找满足五谓词的窗口（末行落在 tokens 行、深度介于 14..87 之间）或在折前把本轮行写短。(1) **复核续批次**：147/241 已实测复核，余 **94 族**仍是落地读数；下批=elapsed<=30s 桶（65 族，落地合计 ~774s，按窗拆 2-3 段），逐族比 selected/selected_criteria/green/executed/crit_mismatch，写入 qa/round-R<nnn>-remeasure.json 同格式，读数不符即点名不改页面。(2) **52 判据多计未愈**：os-logs 四套件申报 20/23/18/17 实打 8/6/6/6，修注册表会移动 registry_criteria=7568 并强制整页 241 族重测，先决=确认注册表是「申报律」还是「实打量」的正身。(3) os-suite-closing-row-census 已定价不入族（>=285s 未收口，R3692+R3697 双证）。(4) 裸标签 ledger(11)/ledger-apimarket(7) 前缀嵌套律永不入族。(5) benchmarks refresh due 2026-12-01。(6) S4U 仍未落地（LogonType=Interactive）。(7) 照旧挂账：全量 battery 未跑、reconcile 证据腿仍 qa/reconcile-all-R2739.log、state/qa_replacements.jsonl broken=5、三个 qa/crawl-* 非本窗所写。",
+    "next_milestone_due": "2026-12-01T19:08:50+08:00",
+    "updated_at": "2026-11-29T19:08:50+08:00",
     "heartbeat": {
-      "tick": 3690,
-      "state_tick": 3699,
-      "lag": 9,
-      "verdict": "FLAG",
-      "reason": "heartbeat_row_debt"
+      "tick": 3700,
+      "state_tick": 3700,
+      "lag": 0,
+      "verdict": "PASS",
+      "reason": "fresh"
     },
     "outs_age": {
       "rows": 85,
@@ -35,14 +35,14 @@
       "criteria_claims": 0
     },
     "corpus": {
-      "files": 5164,
-      "bytes": 512381246,
-      "mb": 512.4,
-      "readable": 5164
+      "files": 5165,
+      "bytes": 512452002,
+      "mb": 512.5,
+      "readable": 5165
     }
   },
-  "current": "2026-11-29 R3699 PRODUCT: the CEO battery page now names the declared-vs-printed debt instead of printing a bare count - the face reads 1 family / 4 suites over-declared, 52 criteria more than the suites actually run, and lists each unit by label (os-logs-append:8!=20, os-logs-append-check:6!=23, os-logs-append-round-main:6!=18, os-logs-append-round-orphan:6!=17). One file moved (tools/battery_shard_report.py): the parser keeps the runner's own disclosure names in the row and the renderer prints them, git diff 42 insertions and 0 deletions, the edited source scans 84018 bytes with max byte 126 and zero bytes above 127, and the working copy keeps 1235 CRLF endings with no bare LF. Page totals did not move: families=241 selected=846 criteria=7526 uncovered=3 cover=99.6.",
-  "claims": {"claimed": 19, "captured": 1, "contradicted": 1, "uncaptured": 17, "historic": 1, "rows": 146, "present": true, "census_ts": "2026-11-29T18:52:35+08:00"},
+  "current": "2026-11-29 R3700 REMEASURED: 99 of 99 picked families ran live through the shipped runner in 112.8s (tmp/remeasure_R3700.py, one subprocess per family, 300s cap, qa/round-R3700-remeasure.{json,log}) and 98 matched their page rows field by field; the one disagreement was real and had been hidden for nine rounds - os-heartbeat read rc=2 SUITE FAIL 7/8 with AC-HB1 arm e failing at heartbeat=3690 state=3699 lag=9, so the landing-time row said green=1 while the live suite was red. 147 of 241 families are now live-verified (48 at R3699 plus these 99) and 94 still carry landing-time readings.",
+  "claims": {"claimed": 19, "captured": 1, "contradicted": 1, "uncaptured": 17, "historic": 1, "rows": 146, "present": true, "census_ts": "2026-11-29T19:08:50+08:00"},
   "chain": {"present": true, "rows": 146, "broken": 5, "path": "state/qa_replacements.jsonl", "partial": 5, "declared": 1, "unexplained": 0, "adjudication": "OK", "landed_ok": 6, "landed_missing": 0, "rewritten": 0, "excused": 1},
   "depts": [
     {
@@ -71,11 +71,11 @@
       "t": "复用 docs/research/ 调研面正名扩权（X068·零新编制零新循环零新台账）；席位=宿主 OSLoop 常驻执行体兼任（一人多岗·L0 承载）；台账=docs/research/ R-件编目 12 件（README=编目面）；节律=周轮前沿扫描寄宿 OSLoop 认领步+scan_five_still 条件项；职能三件套=即 hot 即报 24h+统计面板复用 status-export/global-benchmarks（M5 直读）+P-65 应用表挂承接；首件接产=U231 块面件（R318·总规 v1.1 收口 ≤09-28 12:00）"
     }
   ],
-  "do": "2026-11-29 R3699 PRODUCT: the CEO battery page now names the declared-vs-printed debt instead of printing a bare count - the face reads 1 family / 4 suites over-declared, 52 criteria more than the suites actually run, and lists each unit by label (os-logs-append:8!=20, os-logs-append-check:6!=23, os-logs-append-round-main:6!=18, os-logs-append-round-orphan:6!=17). One file moved (tools/battery_shard_report.py): the parser keeps the runner's own disclosure names in the row and the renderer prints them, git diff 42 insertions and 0 deletions, the edited source scans 84018 bytes with max byte 126 and zero bytes above 127, and the working copy keeps 1235 CRLF endings with no bare LF. Page totals did not move: families=241 selected=846 criteria=7526 uncovered=3 cover=99.6.",
-  "export_ts": "2026-11-29T18:52:35+08:00",
+  "do": "2026-11-29 R3700 REMEASURED: 99 of 99 picked families ran live through the shipped runner in 112.8s (tmp/remeasure_R3700.py, one subprocess per family, 300s cap, qa/round-R3700-remeasure.{json,log}) and 98 matched their page rows field by field; the one disagreement was real and had been hidden for nine rounds - os-heartbeat read rc=2 SUITE FAIL 7/8 with AC-HB1 arm e failing at heartbeat=3690 state=3699 lag=9, so the landing-time row said green=1 while the live suite was red. 147 of 241 families are now live-verified (48 at R3699 plus these 99) and 94 still carry landing-time readings.",
+  "export_ts": "2026-11-29T19:08:50+08:00",
   "latest_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]",
-  "latest_evidence": "qa/round-R3699-remeasure.log (27384B, 2026-11-29, sha256 d218a1987d25)",
-  "next_milestone": "[R3699] next window (<=48h): (0) **carrier 首动作**：`state_fold_run.py --check` + `logs_toolkit append --check`（本窗写后读 67039/78500，余 11461——**下窗追加多行前必须先折一轮**）。(1) **重测继续但按成本批量**：余 **193 族**仍是落板读数；本窗实测 48 族 52.1s（轻族 0.2-0.7s/族），正法=下窗吃 `elapsed<=3s` 桶（99 族里的剩余部分）与 `<=30s` 桶（65 族），每窗按 `qa/round-R3699-remeasure.json` 的对照格式续写，读数不符即真实缺陷。(2) **52 判据多计已点名未治**：要治须改注册表申报值（20/23/18/17→实打 8/6/6/6），会移动 `registry_criteria`（7568）并强制整页 241 族重测；先决=确认注册表是「申报律」还是「实打量」的唯一正身，再决定修或不修——**禁止为让页好看而改数**。(3) **`os-suite-closing-row-census` 已定价不入族**（≥285s 未收口，R3692+R3697 双证）。(4) 裸标签 `ledger`(11)/`ledger-apimarket`(7) 前缀嵌套律永不入族。(5) **benchmarks refresh due 2026-12-01**（`benchmarks_refreshed=2026-11-24`）：12-01 起第一窗以刷新轮开局。(6) **S4U 仍未落地**：`BigDomain-OSLoop` `LogonType=Interactive`；正法=提权会话跑 `src/os/register_loop_task.ps1`。(7) 照旧挂账：全量 battery 未跑、reconcile 证据腿仍 `qa/reconcile-all-R2739.log`、`state/qa_replacements.jsonl` broken=5、三个 `qa/crawl-*` 非本窗所写。(8) **R3699 三条新判例**：①页面的债块可对 payload 的**内存副本**做 armed/bare 对照，无需先写页（负控可完全离盘）；②控制判据要按「不同名单是否存在」而非「出现次数」——同一名单在逐套件明细表也会出现，8≠4；③`--relabel` 是出厂闸判定（`same=False` 才写），轮标变更不必手改 payload。(9) **顺序律**：state/板面先写、环最后跑、提交后再跑 `python src/os/export_round.py` 落 `commit` 括号并只提交导出件，禁手改导出件。",
+  "latest_evidence": "qa/round-R3700-remeasure.log (70756B, 2026-11-29, sha256 9fe26938684b)",
+  "next_milestone": "[R3700] next window (<=48h): (0) **carrier 首动作=先折**：本窗写后 74082/78500，余 **4418B**，已容不下两条长行；两次折行被谓词拒（1..87 读 live-floor<30 行；1..14 读 round-split+live-dirty+carry-gap），下窗须找满足五谓词的窗口（末行落在 tokens 行、深度介于 14..87 之间）或在折前把本轮行写短。(1) **复核续批次**：147/241 已实测复核，余 **94 族**仍是落地读数；下批=elapsed<=30s 桶（65 族，落地合计 ~774s，按窗拆 2-3 段），逐族比 selected/selected_criteria/green/executed/crit_mismatch，写入 qa/round-R<nnn>-remeasure.json 同格式，读数不符即点名不改页面。(2) **52 判据多计未愈**：os-logs 四套件申报 20/23/18/17 实打 8/6/6/6，修注册表会移动 registry_criteria=7568 并强制整页 241 族重测，先决=确认注册表是「申报律」还是「实打量」的正身。(3) os-suite-closing-row-census 已定价不入族（>=285s 未收口，R3692+R3697 双证）。(4) 裸标签 ledger(11)/ledger-apimarket(7) 前缀嵌套律永不入族。(5) benchmarks refresh due 2026-12-01。(6) S4U 仍未落地（LogonType=Interactive）。(7) 照旧挂账：全量 battery 未跑、reconcile 证据腿仍 qa/reconcile-all-R2739.log、state/qa_replacements.jsonl broken=5、三个 qa/crawl-* 非本窗所写。",
   "outs": [
     "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]",
     "preview/journey-19.9.html (12907B) + preview/journey-19.9.json (8012B) [2026-11-29 commit]",
@@ -218,22 +218,22 @@
     "shortfall_total": 15,
     "verdict": "FLOOR-DEBT"
   },
-  "results": [["3699", "OSLoop 执行 tick"]],
+  "results": [["3700", "OSLoop 执行 tick"]],
   "results_archive": {
     "bytes": 336680,
     "count": 179,
     "path": "logs/status-export-legacy-2026-11.json",
     "sha256": "f69438b333bfdcbfdfdb15a0416cd84cae18fb5f4b7d5b1f4048e7489b62f8e7"
   },
-  "self_drive": {"window": "2026-11-23..2026-11-29", "window_days": 7, "log_lines_in_window": 87, "idle_fast_mention_lines": 0, "no_pullable_mention_lines": 0, "substantive_non_idle_mention_lines": 76, "proposals_total": 11, "proposals_open": 9, "queue_main_open": 6, "queue_tech_open": 5, "queue_explore_open": 1},
-  "state_bytes": 67039,
-  "next_milestone_due": "2026-12-01T18:52:35+08:00",
+  "self_drive": {"window": "2026-11-23..2026-11-29", "window_days": 7, "log_lines_in_window": 96, "idle_fast_mention_lines": 0, "no_pullable_mention_lines": 0, "substantive_non_idle_mention_lines": 84, "proposals_total": 11, "proposals_open": 9, "queue_main_open": 6, "queue_tech_open": 5, "queue_explore_open": 1},
+  "state_bytes": 74082,
+  "next_milestone_due": "2026-12-01T19:08:50+08:00",
   "heartbeat": {
-    "tick": 3690,
-    "state_tick": 3699,
-    "lag": 9,
-    "verdict": "FLAG",
-    "reason": "heartbeat_row_debt"
+    "tick": 3700,
+    "state_tick": 3700,
+    "lag": 0,
+    "verdict": "PASS",
+    "reason": "fresh"
   },
   "outs_age": {
     "rows": 85,
@@ -251,9 +251,9 @@
     "criteria_claims": 0
   },
   "corpus": {
-    "files": 5164,
-    "bytes": 512381246,
-    "mb": 512.4,
-    "readable": 5164
+    "files": 5165,
+    "bytes": 512452002,
+    "mb": 512.5,
+    "readable": 5165
   }
 }

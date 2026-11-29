@@ -2599,6 +2599,12 @@
       "green": 7,
       "guards": "票券板、上限、会话与板持久化",
       "key": "活动票券面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "ledger-eventtickets",
       "parse": "ok",
       "rc": 0,
@@ -2689,6 +2695,12 @@
       "green": 8,
       "guards": "策展合并、注册持久化、月度边界",
       "key": "策展面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "ledger-curation",
       "parse": "ok",
       "rc": 0,
@@ -2979,6 +2991,12 @@
       "green": 5,
       "guards": "行为分布、月窗、月度比赛与持久化",
       "key": "公民面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "civic",
       "parse": "ok",
       "rc": 0,
@@ -3099,6 +3117,12 @@
       "green": 3,
       "guards": "直播间、持久化、未成年人护栏持久化",
       "key": "直播间面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "liveroom",
       "parse": "ok",
       "rc": 0,
@@ -4179,6 +4203,12 @@
       "green": 8,
       "guards": "提案、进度、闸与签名边界持久化",
       "key": "提案面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "ledger-proposal",
       "parse": "ok",
       "rc": 0,
@@ -4279,6 +4309,12 @@
       "green": 7,
       "guards": "提交、覆盖双读、月度滚动与闸持久化",
       "key": "数据提交面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "ledger-datasub",
       "parse": "ok",
       "rc": 0,
@@ -4899,6 +4935,12 @@
       "green": 2,
       "guards": "结算批次、净额、批量落账",
       "key": "结算面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "ledger-settlement",
       "parse": "ok",
       "rc": 0,
@@ -4939,6 +4981,12 @@
       "green": 2,
       "guards": "追索、冲销、月度边界",
       "key": "追索面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "ledger-clawback",
       "parse": "ok",
       "rc": 0,
@@ -4979,6 +5027,12 @@
       "green": 2,
       "guards": "效果账、幂等与持久化",
       "key": "效果面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3699"
+        ]
+      },
       "match": "ledger-effects",
       "parse": "ok",
       "rc": 0,
@@ -5019,6 +5073,12 @@
       "green": 2,
       "guards": "报表、导出面与持久化",
       "key": "报表面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "ledger-reports",
       "parse": "ok",
       "rc": 0,
@@ -5059,6 +5119,12 @@
       "green": 2,
       "guards": "覆盖看板、聚合与持久化",
       "key": "覆盖看板面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "ledger-coverageboard",
       "parse": "ok",
       "rc": 0,
@@ -5099,6 +5165,12 @@
       "green": 2,
       "guards": "陪伴积分、日窗与持久化",
       "key": "陪伴面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "ledger-companion",
       "parse": "ok",
       "rc": 0,
@@ -5139,6 +5211,12 @@
       "green": 2,
       "guards": "分成、比例与月度滚动",
       "key": "开发者分成面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "ledger-devshare",
       "parse": "ok",
       "rc": 0,
@@ -5179,6 +5257,12 @@
       "green": 2,
       "guards": "身份账、绑定与持久化",
       "key": "身份面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "ledger-identity",
       "parse": "ok",
       "rc": 0,
@@ -5219,6 +5303,12 @@
       "green": 2,
       "guards": "激励账、上限与持久化",
       "key": "激励面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "ledger-incentive",
       "parse": "ok",
       "rc": 0,
@@ -5259,6 +5349,12 @@
       "green": 2,
       "guards": "计量账、读数与持久化",
       "key": "计量面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "ledger-metered",
       "parse": "ok",
       "rc": 0,
@@ -5299,6 +5395,12 @@
       "green": 2,
       "guards": "场地账、预约与持久化",
       "key": "场地面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "ledger-venue",
       "parse": "ok",
       "rc": 0,
@@ -5339,6 +5441,12 @@
       "green": 2,
       "guards": "道具账、库存与持久化",
       "key": "道具面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "ledger-props",
       "parse": "ok",
       "rc": 0,
@@ -5419,6 +5527,12 @@
       "green": 2,
       "guards": "申报写器空转对齐与方言保全",
       "key": "申报面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "os-declaration",
       "parse": "ok",
       "rc": 0,
@@ -5459,6 +5573,12 @@
       "green": 2,
       "guards": "明文导入别名与逗号绑定闸",
       "key": "平文面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "os-plain",
       "parse": "ok",
       "rc": 0,
@@ -5579,6 +5699,16 @@
       "green": 1,
       "guards": "心跳行",
       "key": "心跳面",
+      "live": {
+        "after": "PASS 8/8",
+        "cure": "heartbeat.txt written to tick 3699 through the shipped src/os/heartbeat.py writer; no test edited, no threshold moved",
+        "equal": false,
+        "found": "rc=2 green=0",
+        "repaired": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "os-heartbeat",
       "parse": "ok",
       "rc": 0,
@@ -5609,6 +5739,12 @@
       "green": 1,
       "guards": "NUL 类与普查分类",
       "key": "普查面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3699"
+        ]
+      },
       "match": "os-census",
       "parse": "ok",
       "rc": 0,
@@ -5639,6 +5775,12 @@
       "green": 2,
       "guards": "收藏品账与持久化",
       "key": "收藏品面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "ledger-collectibles",
       "parse": "ok",
       "rc": 0,
@@ -5679,6 +5821,12 @@
       "green": 2,
       "guards": "加急账与持久化",
       "key": "加急面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "ledger-expedite",
       "parse": "ok",
       "rc": 0,
@@ -5719,6 +5867,12 @@
       "green": 2,
       "guards": "广告账与持久化",
       "key": "广告面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "ledger-ads",
       "parse": "ok",
       "rc": 0,
@@ -5759,6 +5913,12 @@
       "green": 2,
       "guards": "观测账与持久化",
       "key": "观测面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "ledger-observation",
       "parse": "ok",
       "rc": 0,
@@ -5799,6 +5959,12 @@
       "green": 2,
       "guards": "工作室账与持久化",
       "key": "工作室面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "ledger-studio",
       "parse": "ok",
       "rc": 0,
@@ -5839,6 +6005,12 @@
       "green": 2,
       "guards": "增长归档账与持久化",
       "key": "增长面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "ledger-growth",
       "parse": "ok",
       "rc": 0,
@@ -5879,6 +6051,12 @@
       "green": 2,
       "guards": "票市场账与持久化",
       "key": "票市场面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "ledger-tmarket",
       "parse": "ok",
       "rc": 0,
@@ -5919,6 +6097,12 @@
       "green": 2,
       "guards": "节庆账与持久化",
       "key": "节庆面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "ledger-festival",
       "parse": "ok",
       "rc": 0,
@@ -5959,6 +6143,12 @@
       "green": 2,
       "guards": "展销账与持久化",
       "key": "展销面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "ledger-showroom",
       "parse": "ok",
       "rc": 0,
@@ -5999,6 +6189,12 @@
       "green": 2,
       "guards": "友城账与持久化",
       "key": "友城面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "ledger-sistercity",
       "parse": "ok",
       "rc": 0,
@@ -6039,6 +6235,12 @@
       "green": 1,
       "guards": "公民存续账与持久化",
       "key": "公民存续面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3699"
+        ]
+      },
       "match": "ledger-civicpersist",
       "parse": "ok",
       "rc": 0,
@@ -6069,6 +6271,12 @@
       "green": 1,
       "guards": "公民积分账与持久化",
       "key": "公民积分面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3699"
+        ]
+      },
       "match": "ledger-civicpoints",
       "parse": "ok",
       "rc": 0,
@@ -6129,6 +6337,12 @@
       "green": 1,
       "guards": "统计看板账与汇总口径",
       "key": "统计看板面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3699"
+        ]
+      },
       "match": "ledger-statsboard",
       "parse": "ok",
       "rc": 0,
@@ -6159,6 +6373,12 @@
       "green": 1,
       "guards": "临时账与清理口径",
       "key": "临时面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "ledger-tmp",
       "parse": "ok",
       "rc": 0,
@@ -6309,6 +6529,12 @@
       "green": 6,
       "guards": "日志清单、工具包、追加与轮次孤儿面",
       "key": "OS 日志面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3699"
+        ]
+      },
       "match": "os-logs",
       "mismatch_names": [
         "os-logs-append:8!=20",
@@ -6395,6 +6621,12 @@
       "green": 1,
       "guards": "content gate console",
       "key": "OS 内容面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "os-content",
       "parse": "ok",
       "rc": 0,
@@ -6425,6 +6657,12 @@
       "green": 1,
       "guards": "archive provenance",
       "key": "OS 归档面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3699"
+        ]
+      },
       "match": "os-archive",
       "parse": "ok",
       "rc": 0,
@@ -6455,6 +6693,12 @@
       "green": 1,
       "guards": "backlog fold",
       "key": "OS 认领面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3699"
+        ]
+      },
       "match": "os-backlog",
       "parse": "ok",
       "rc": 0,
@@ -6485,6 +6729,12 @@
       "green": 1,
       "guards": "one off round scripts",
       "key": "OS 一次性面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3699"
+        ]
+      },
       "match": "os-one",
       "parse": "ok",
       "rc": 0,
@@ -6545,6 +6795,12 @@
       "green": 1,
       "guards": "machine gate",
       "key": "OS 机器面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "os-machine",
       "parse": "ok",
       "rc": 0,
@@ -6575,6 +6831,12 @@
       "green": 1,
       "guards": "exempt review",
       "key": "OS 豁免面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "os-exempt",
       "parse": "ok",
       "rc": 0,
@@ -6605,6 +6867,12 @@
       "green": 1,
       "guards": "append face",
       "key": "OS 追加面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "os-append",
       "parse": "ok",
       "rc": 0,
@@ -6635,6 +6903,12 @@
       "green": 1,
       "guards": "refusal face",
       "key": "OS 拒绝面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "os-refused",
       "parse": "ok",
       "rc": 0,
@@ -6665,6 +6939,12 @@
       "green": 1,
       "guards": "publish face",
       "key": "OS 发布面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "os-publish",
       "parse": "ok",
       "rc": 0,
@@ -6835,6 +7115,12 @@
       "green": 1,
       "guards": "contract face",
       "key": "OS 契约面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "os-contract",
       "parse": "ok",
       "rc": 0,
@@ -6865,6 +7151,12 @@
       "green": 1,
       "guards": "single face",
       "key": "OS 单件面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "os-single",
       "parse": "ok",
       "rc": 0,
@@ -6895,6 +7187,12 @@
       "green": 1,
       "guards": "row face",
       "key": "OS 行面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3699"
+        ]
+      },
       "match": "os-row",
       "parse": "ok",
       "rc": 0,
@@ -6925,6 +7223,12 @@
       "green": 1,
       "guards": "money face",
       "key": "OS 钱面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "os-money",
       "parse": "ok",
       "rc": 0,
@@ -6955,6 +7259,12 @@
       "green": 1,
       "guards": "答复修订板、版本保留、持久化",
       "key": "答复修订面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "os-answer",
       "parse": "ok",
       "rc": 0,
@@ -6985,6 +7295,12 @@
       "green": 1,
       "guards": "落板页、面派生、幂等",
       "key": "落板面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3699"
+        ]
+      },
       "match": "os-board",
       "parse": "ok",
       "rc": 0,
@@ -7015,6 +7331,12 @@
       "green": 1,
       "guards": "CEO 卡点清单、五件物理件、只读",
       "key": "CEO 卡点面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3699"
+        ]
+      },
       "match": "os-ceo",
       "parse": "ok",
       "rc": 0,
@@ -7105,6 +7427,12 @@
       "green": 1,
       "guards": "实况证明、时间戳、可复核",
       "key": "实证面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3699"
+        ]
+      },
       "match": "os-live",
       "parse": "ok",
       "rc": 0,
@@ -7135,6 +7463,12 @@
       "green": 1,
       "guards": "会员面、到期、横幅",
       "key": "会员面报告",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "os-membership",
       "parse": "ok",
       "rc": 0,
@@ -7165,6 +7499,12 @@
       "green": 1,
       "guards": "支付闸报告、零能力、只读",
       "key": "支付面报告",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3699"
+        ]
+      },
       "match": "os-payment",
       "parse": "ok",
       "rc": 0,
@@ -7195,6 +7535,12 @@
       "green": 1,
       "guards": "价格反应板、区间、持久化",
       "key": "价格反应面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "os-price",
       "parse": "ok",
       "rc": 0,
@@ -7225,6 +7571,12 @@
       "green": 1,
       "guards": "提供方身份板、编号、只读",
       "key": "提供方面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "os-provider",
       "parse": "ok",
       "rc": 0,
@@ -7255,6 +7607,12 @@
       "green": 1,
       "guards": "公开挂牌板、条目、派生",
       "key": "公开挂牌面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "os-public",
       "parse": "ok",
       "rc": 0,
@@ -7285,6 +7643,12 @@
       "green": 1,
       "guards": "购买档案板、条目、持久化",
       "key": "购买档案面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "os-purchase",
       "parse": "ok",
       "rc": 0,
@@ -7345,6 +7709,12 @@
       "green": 1,
       "guards": "重复购买板、判据、只读",
       "key": "重复购买面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "os-repeat",
       "parse": "ok",
       "rc": 0,
@@ -7375,6 +7745,12 @@
       "green": 1,
       "guards": "回复时延板、分位、持久化",
       "key": "回复时延面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "os-reply",
       "parse": "ok",
       "rc": 0,
@@ -7405,6 +7781,12 @@
       "green": 1,
       "guards": "重试命名、命名律、只读",
       "key": "重试命名面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "os-retry",
       "parse": "ok",
       "rc": 0,
@@ -7435,6 +7817,12 @@
       "green": 1,
       "guards": "五静扫描、检出、只读",
       "key": "五静扫描面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3699"
+        ]
+      },
       "match": "os-scan",
       "parse": "ok",
       "rc": 0,
@@ -7465,6 +7853,12 @@
       "green": 1,
       "guards": "搜索板、口径、只读",
       "key": "搜索面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "os-search",
       "parse": "ok",
       "rc": 0,
@@ -7495,6 +7889,12 @@
       "green": 1,
       "guards": "切片覆盖、族行、算术",
       "key": "切片覆盖面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3699"
+        ]
+      },
       "match": "os-shard",
       "parse": "ok",
       "rc": 0,
@@ -7555,6 +7955,12 @@
       "green": 1,
       "guards": "相似挂牌板、判据、只读",
       "key": "相似挂牌面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "os-similar",
       "parse": "ok",
       "rc": 0,
@@ -7585,6 +7991,12 @@
       "green": 1,
       "guards": "工单规模板、分档、持久化",
       "key": "工单规模面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "os-ticket",
       "parse": "ok",
       "rc": 0,
@@ -7615,6 +8027,12 @@
       "green": 1,
       "guards": "树快照、行数、只读",
       "key": "树快照面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3699"
+        ]
+      },
       "match": "os-tree",
       "parse": "ok",
       "rc": 0,
@@ -7645,6 +8063,12 @@
       "green": 3,
       "guards": "腿审计、腿守望、头行检查",
       "key": "腿面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "os-leg",
       "parse": "ok",
       "rc": 0,
@@ -7795,6 +8219,12 @@
       "green": 3,
       "guards": "类别混合板、转化板、告警板",
       "key": "守望面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "os-watch",
       "parse": "ok",
       "rc": 0,
@@ -7845,6 +8275,12 @@
       "green": 4,
       "guards": "理由板、敞口板、倾向板、时延板",
       "key": "退款面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "os-refund",
       "parse": "ok",
       "rc": 0,
@@ -8025,6 +8461,12 @@
       "green": 3,
       "guards": "首元路径、首元链、记录链",
       "key": "首元面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "os-first",
       "parse": "ok",
       "rc": 0,
@@ -8225,6 +8667,12 @@
       "green": 5,
       "guards": "位次板、速度板、浏览板、价史板、元数据史板",
       "key": "挂牌面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "os-listing",
       "parse": "ok",
       "rc": 0,
@@ -8295,6 +8743,12 @@
       "green": 5,
       "guards": "小时热图、价格分位、日报板、重挂月板、提供方月板",
       "key": "市场面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "os-market",
       "parse": "ok",
       "rc": 0,
@@ -8435,6 +8889,12 @@
       "green": 2,
       "guards": "普查负例、基线追加",
       "key": "台账普查面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "ledger-census",
       "parse": "ok",
       "rc": 0,
@@ -8475,6 +8935,12 @@
       "green": 3,
       "guards": "哨兵、画像、普查",
       "key": "每日对账面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "reconcile-daily",
       "parse": "ok",
       "rc": 0,
@@ -8525,6 +8991,12 @@
       "green": 1,
       "guards": "价格比对、权益、档位、唯一格式器",
       "key": "价值域面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "os-value",
       "parse": "ok",
       "rc": 0,
@@ -8875,6 +9347,12 @@
       "green": 1,
       "guards": "标杆对照、闸判据、分数口径",
       "key": "标杆闸面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3699"
+        ]
+      },
       "match": "benchgate",
       "parse": "ok",
       "rc": 0,
@@ -8905,6 +9383,12 @@
       "green": 1,
       "guards": "宣称计数、捕获面、破口点名",
       "key": "宣称普查面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3699"
+        ]
+      },
       "match": "claim-census",
       "parse": "ok",
       "rc": 0,
@@ -8935,6 +9419,12 @@
       "green": 1,
       "guards": "城市状态、居民面、一致性",
       "key": "城市模型面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3699"
+        ]
+      },
       "match": "citymodel",
       "parse": "ok",
       "rc": 0,
@@ -8965,6 +9455,12 @@
       "green": 1,
       "guards": "合规清单、红线项、留痕",
       "key": "合规面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3699"
+        ]
+      },
       "match": "compliance",
       "parse": "ok",
       "rc": 0,
@@ -9025,6 +9521,12 @@
       "green": 1,
       "guards": "地板行、扫描面、只读",
       "key": "日志地板面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "os-log-floor",
       "parse": "ok",
       "rc": 0,
@@ -9175,6 +9677,12 @@
       "green": 1,
       "guards": "评审项、巡检口径、留痕",
       "key": "运维评审面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "opsreview",
       "parse": "ok",
       "rc": 0,
@@ -9205,6 +9713,12 @@
       "green": 2,
       "guards": "状态持久、恢复面、双选一致",
       "key": "巡游状态面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "tourstate",
       "parse": "ok",
       "rc": 0,
@@ -9275,6 +9789,12 @@
       "green": 1,
       "guards": "画像派生、日面刷新、一致",
       "key": "跑者画像日面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3699"
+        ]
+      },
       "match": "runner-profile-daily",
       "parse": "ok",
       "rc": 0,
@@ -9365,6 +9885,12 @@
       "green": 1,
       "guards": "轮标、tick、同一轮宇宙",
       "key": "轮次身份面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "os-run-identity",
       "parse": "ok",
       "rc": 0,
@@ -9425,6 +9951,12 @@
       "green": 1,
       "guards": "双轨件、对照面、一致",
       "key": "双轨面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "dual-track",
       "parse": "ok",
       "rc": 0,
@@ -9455,6 +9987,12 @@
       "green": 1,
       "guards": "宣称数、视图面、等值",
       "key": "宣称视图一致面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "claims-view-parity",
       "parse": "ok",
       "rc": 0,
@@ -9485,6 +10023,12 @@
       "green": 1,
       "guards": "盘面文本可读性、渲染拒绝、零字节写入",
       "key": "OS 产物面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "os-artifact",
       "parse": "ok",
       "rc": 0,
@@ -9515,6 +10059,12 @@
       "green": 3,
       "guards": "标签与非标签文本、渲染消费者、可读性拒绝",
       "key": "OS 图案面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "os-patterns",
       "parse": "ok",
       "rc": 0,
@@ -9715,6 +10265,12 @@
       "green": 4,
       "guards": "检索、分页、排序、库存过滤",
       "key": "商品检索面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "ledger-apimarket-search",
       "parse": "ok",
       "rc": 0,
@@ -9775,6 +10331,12 @@
       "green": 7,
       "guards": "看板、月聚合、边界与门控持久化",
       "key": "开发者看板面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "ledger-apimarket-devboard",
       "parse": "ok",
       "rc": 0,
@@ -9865,6 +10427,12 @@
       "green": 6,
       "guards": "诉求、处理、撤回、备注与等待",
       "key": "维权面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "ledger-apimarket-claim",
       "parse": "ok",
       "rc": 0,
@@ -10025,6 +10593,12 @@
       "green": 4,
       "guards": "关注转化、提醒、预算",
       "key": "关注面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "ledger-apimarket-watch",
       "parse": "ok",
       "rc": 0,
@@ -10975,6 +11549,12 @@
       "green": 4,
       "guards": "价格分位、改价、价梯、价波动四条看板",
       "key": "价格四看面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "ledger-apimarket-price",
       "parse": "ok",
       "rc": 0,
@@ -11035,6 +11615,12 @@
       "green": 4,
       "guards": "评分聚合、评分月、评分回复时延、评分修订",
       "key": "评分四看面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "ledger-apimarket-rating",
       "parse": "ok",
       "rc": 0,
@@ -11095,6 +11681,12 @@
       "green": 3,
       "guards": "信息流开发、挂牌、月三条看板",
       "key": "信息流三月面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "ledger-apimarket-feed",
       "parse": "ok",
       "rc": 0,
@@ -11145,6 +11737,12 @@
       "green": 3,
       "guards": "挂牌需求、位置、速度三条看板",
       "key": "挂牌三看面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "ledger-apimarket-listing",
       "parse": "ok",
       "rc": 0,
@@ -11195,6 +11793,12 @@
       "green": 2,
       "guards": "供给方身份与供给方修订",
       "key": "供给方两面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "ledger-apimarket-provider",
       "parse": "ok",
       "rc": 0,
@@ -11235,6 +11839,12 @@
       "green": 2,
       "guards": "重挂与重挂缺口",
       "key": "重挂两面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "ledger-apimarket-relist",
       "parse": "ok",
       "rc": 0,
@@ -11305,6 +11915,12 @@
       "green": 1,
       "guards": "卖家答复修订轨迹",
       "key": "答复修订轨迹面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3699"
+        ]
+      },
       "match": "ledger-apimarket-answerrev",
       "parse": "ok",
       "rc": 0,
@@ -11335,6 +11951,12 @@
       "green": 1,
       "guards": "挂牌关注度",
       "key": "关注度面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "ledger-apimarket-attention",
       "parse": "ok",
       "rc": 0,
@@ -11365,6 +11987,12 @@
       "green": 1,
       "guards": "积压按月分布",
       "key": "积压月面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "ledger-apimarket-backlogmonths",
       "parse": "ok",
       "rc": 0,
@@ -11395,6 +12023,12 @@
       "green": 1,
       "guards": "卖家集中度",
       "key": "集中度面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "ledger-apimarket-concentration",
       "parse": "ok",
       "rc": 0,
@@ -11425,6 +12059,12 @@
       "green": 1,
       "guards": "下架行为",
       "key": "下架面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "ledger-apimarket-delist",
       "parse": "ok",
       "rc": 0,
@@ -11455,6 +12095,12 @@
       "green": 1,
       "guards": "开发者档案",
       "key": "开发档案面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "ledger-apimarket-devprofile",
       "parse": "ok",
       "rc": 0,
@@ -11485,6 +12131,12 @@
       "green": 1,
       "guards": "开发成交持久化",
       "key": "开发成交持久面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "ledger-apimarket-devsalespersist",
       "parse": "ok",
       "rc": 0,
@@ -11515,6 +12167,12 @@
       "green": 1,
       "guards": "折扣按月分布",
       "key": "折扣月面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "ledger-apimarket-discountmonths",
       "parse": "ok",
       "rc": 0,
@@ -11545,6 +12203,12 @@
       "green": 1,
       "guards": "成交时段热力",
       "key": "时段热力面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "ledger-apimarket-hourheatmap",
       "parse": "ok",
       "rc": 0,
@@ -11575,6 +12239,12 @@
       "green": 1,
       "guards": "挂牌元数据",
       "key": "元数据面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3699"
+        ]
+      },
       "match": "ledger-apimarket-metadata",
       "parse": "ok",
       "rc": 0,
@@ -11605,6 +12275,12 @@
       "green": 1,
       "guards": "市场持久化",
       "key": "持久化面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "ledger-apimarket-persist",
       "parse": "ok",
       "rc": 0,
@@ -11635,6 +12311,12 @@
       "green": 1,
       "guards": "买家购买卷宗",
       "key": "购买卷宗面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3699"
+        ]
+      },
       "match": "ledger-apimarket-purchasedossier",
       "parse": "ok",
       "rc": 0,
@@ -11665,6 +12347,12 @@
       "green": 1,
       "guards": "市场问答",
       "key": "问答面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "ledger-apimarket-qna",
       "parse": "ok",
       "rc": 0,
@@ -11695,6 +12383,12 @@
       "green": 1,
       "guards": "提问按月分布",
       "key": "提问月面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "ledger-apimarket-questionmonths",
       "parse": "ok",
       "rc": 0,
@@ -11725,6 +12419,12 @@
       "green": 1,
       "guards": "评分答复",
       "key": "评分答复面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "ledger-apimarket-ratreply",
       "parse": "ok",
       "rc": 0,
@@ -11755,6 +12455,12 @@
       "green": 1,
       "guards": "复购行为",
       "key": "复购面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "ledger-apimarket-repeatpurchase",
       "parse": "ok",
       "rc": 0,
@@ -11785,6 +12491,12 @@
       "green": 1,
       "guards": "回复修订",
       "key": "回复修订面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3699"
+        ]
+      },
       "match": "ledger-apimarket-replyrev",
       "parse": "ok",
       "rc": 0,
@@ -11815,6 +12527,12 @@
       "green": 1,
       "guards": "补货行为",
       "key": "补货面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "ledger-apimarket-restock",
       "parse": "ok",
       "rc": 0,
@@ -11845,6 +12563,12 @@
       "green": 1,
       "guards": "营收按月分布",
       "key": "营收月面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3699"
+        ]
+      },
       "match": "ledger-apimarket-revenuemonths",
       "parse": "ok",
       "rc": 0,
@@ -11875,6 +12599,12 @@
       "green": 1,
       "guards": "评价周期",
       "key": "评价周期面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "ledger-apimarket-reviewcycle",
       "parse": "ok",
       "rc": 0,
@@ -11905,6 +12635,12 @@
       "green": 1,
       "guards": "结算 CSV 导出",
       "key": "结算导出面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3699"
+        ]
+      },
       "match": "ledger-apimarket-settlementcsv",
       "parse": "ok",
       "rc": 0,
@@ -11935,6 +12671,12 @@
       "green": 1,
       "guards": "相似挂牌匹配",
       "key": "相似挂牌匹配面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "ledger-apimarket-similar",
       "parse": "ok",
       "rc": 0,
@@ -11965,6 +12707,12 @@
       "green": 1,
       "guards": "开发供给",
       "key": "供给面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "ledger-apimarket-supply",
       "parse": "ok",
       "rc": 0,
@@ -11995,6 +12743,12 @@
       "green": 1,
       "guards": "客单价分布",
       "key": "客单面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "ledger-apimarket-ticketsize",
       "parse": "ok",
       "rc": 0,
@@ -12025,6 +12779,12 @@
       "green": 1,
       "guards": "探针注册表与幅面、判据数一致",
       "key": "探针注册表面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "os-probe-seam-registry",
       "parse": "ok",
       "rc": 0,
@@ -12175,6 +12935,12 @@
       "green": 1,
       "guards": "常量绑定的作用域判定",
       "key": "探针常量绑定作用域面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3699"
+        ]
+      },
       "match": "os-probe-seam-constant-binding-scope",
       "parse": "ok",
       "rc": 0,
@@ -12205,6 +12971,12 @@
       "green": 1,
       "guards": "套件输出格式与审计闸",
       "key": "套件输出审计面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3700"
+        ]
+      },
       "match": "os-suite-output-audit",
       "parse": "ok",
       "rc": 0,
@@ -12235,6 +13007,12 @@
       "green": 1,
       "guards": "局部常量绑定的作用域判定",
       "key": "局部常量作用域面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3699"
+        ]
+      },
       "match": "os-probe-seam-local-constant-scope",
       "parse": "ok",
       "rc": 0,
@@ -12265,6 +13043,12 @@
       "green": 1,
       "guards": "下标容器的名字绑定",
       "key": "下标容器作用域面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3699"
+        ]
+      },
       "match": "os-probe-seam-subscript-container-scope",
       "parse": "ok",
       "rc": 0,
@@ -12295,6 +13079,12 @@
       "green": 1,
       "guards": "for 容器名绑定",
       "key": "循环容器名面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3699"
+        ]
+      },
       "match": "os-probe-seam-for-container-name",
       "parse": "ok",
       "rc": 0,
@@ -12325,6 +13115,12 @@
       "green": 1,
       "guards": "注解常量的作用域判定",
       "key": "注解常量作用域面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3699"
+        ]
+      },
       "match": "os-probe-seam-annotated-constant-scope",
       "parse": "ok",
       "rc": 0,
@@ -12355,6 +13151,12 @@
       "green": 1,
       "guards": "常量别名链的作用域",
       "key": "常量别名作用域面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3699"
+        ]
+      },
       "match": "os-probe-seam-constant-alias-scope",
       "parse": "ok",
       "rc": 0,
@@ -12385,6 +13187,12 @@
       "green": 1,
       "guards": "嵌套下标的作用域",
       "key": "嵌套下标作用域面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3699"
+        ]
+      },
       "match": "os-probe-seam-nested-subscript-scope",
       "parse": "ok",
       "rc": 0,
@@ -12415,6 +13223,12 @@
       "green": 1,
       "guards": "嵌套键绑定的作用域",
       "key": "嵌套键绑定作用域面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3699"
+        ]
+      },
       "match": "os-probe-seam-nested-key-binding-scope",
       "parse": "ok",
       "rc": 0,
@@ -12445,6 +13259,12 @@
       "green": 1,
       "guards": "名绑定与作用域识别",
       "key": "名绑定作用域意识面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3699"
+        ]
+      },
       "match": "os-probe-seam-name-binding-scope-awareness",
       "parse": "ok",
       "rc": 0,
@@ -12475,6 +13295,12 @@
       "green": 1,
       "guards": "名绑定的位置作用域",
       "key": "名绑定位置作用域面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3699"
+        ]
+      },
       "match": "os-probe-seam-name-binding-position-scope",
       "parse": "ok",
       "rc": 0,
@@ -12505,6 +13331,12 @@
       "green": 1,
       "guards": "控制流中的名绑定",
       "key": "控制流作用域面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3699"
+        ]
+      },
       "match": "os-probe-seam-name-binding-control-flow-scope",
       "parse": "ok",
       "rc": 0,
@@ -12535,6 +13367,12 @@
       "green": 1,
       "guards": "控制流守卫的作用域",
       "key": "控制流守卫作用域面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3699"
+        ]
+      },
       "match": "os-probe-seam-name-binding-control-flow-guard-scope",
       "parse": "ok",
       "rc": 0,
@@ -12565,6 +13403,12 @@
       "green": 1,
       "guards": "控制流守卫的穷尽判定",
       "key": "守卫穷尽面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3699"
+        ]
+      },
       "match": "os-probe-seam-name-binding-control-flow-guard-exhaustive",
       "parse": "ok",
       "rc": 0,
@@ -12595,6 +13439,12 @@
       "green": 1,
       "guards": "嵌套穷尽路径判定",
       "key": "嵌套穷尽路径面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3699"
+        ]
+      },
       "match": "os-probe-seam-name-binding-nested-exhaustive-path",
       "parse": "ok",
       "rc": 0,
@@ -12625,6 +13475,12 @@
       "green": 1,
       "guards": "嵌套混合臂的作用域",
       "key": "嵌套混合臂作用域面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3699"
+        ]
+      },
       "match": "os-probe-seam-name-binding-nested-arm-mixed-scope",
       "parse": "ok",
       "rc": 0,
@@ -12655,6 +13511,12 @@
       "green": 1,
       "guards": "混合臂的残余命名",
       "key": "混合臂余名面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3699"
+        ]
+      },
       "match": "os-probe-seam-name-binding-arm-mixed-residual-naming",
       "parse": "ok",
       "rc": 0,
@@ -12685,6 +13547,12 @@
       "green": 1,
       "guards": "残余别名链",
       "key": "残余别名链面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3699"
+        ]
+      },
       "match": "os-probe-seam-name-binding-arm-mixed-residual-alias-chain",
       "parse": "ok",
       "rc": 0,
@@ -12715,6 +13583,12 @@
       "green": 1,
       "guards": "残余别名的位置",
       "key": "残余别名位置面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3699"
+        ]
+      },
       "match": "os-probe-seam-name-binding-arm-mixed-residual-alias-position",
       "parse": "ok",
       "rc": 0,
@@ -12745,6 +13619,12 @@
       "green": 1,
       "guards": "别名属性基判定",
       "key": "别名属性基面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3699"
+        ]
+      },
       "match": "os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-base",
       "parse": "ok",
       "rc": 0,
@@ -12775,6 +13655,12 @@
       "green": 1,
       "guards": "别名属性谓词判定",
       "key": "别名属性谓词面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3699"
+        ]
+      },
       "match": "os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-predicate",
       "parse": "ok",
       "rc": 0,
@@ -13287,13 +14173,13 @@
       ]
     }
   ],
-  "generated_at": "2026-11-29T18:39:06",
+  "generated_at": "2026-11-29T19:04:53",
   "not_the_battery": "本页是分片，不是全量电池：它只跑下列族，未覆盖的 3 套件仍是欠账。",
   "registry": {
     "criteria": 7568,
     "suites": 849
   },
-  "round": "R3699",
+  "round": "R3700",
   "totals": {
     "cover_pct": 99.6,
     "crit_mismatch": 4,

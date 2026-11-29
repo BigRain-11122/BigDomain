@@ -1,0 +1,710 @@
+=== 1/99 ledger-eventtickets rc=0 wall=1.5s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=7 selected_criteria=55 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected ledger-eventtickets crit=14 path=ledger\test_eventtickets.py
+SHARD selected ledger-eventtickets-boardwin crit=7 path=ledger\test_eventtickets_boardwin.py
+SHARD selected ledger-eventtickets-boardlimit crit=7 path=ledger\test_eventtickets_boardlimit.py
+SHARD selected ledger-eventtickets-roll crit=7 path=ledger\test_eventtickets_roll.py
+SHARD selected ledger-eventtickets-telescope crit=6 path=ledger\test_eventtickets_telescope.py
+SHARD selected ledger-eventtickets-boardpersist crit=7 path=ledger\test_eventtickets_boardpersist.py
+SHARD selected ledger-eventtickets-sessionpersist crit=7 path=ledger\test_eventtickets_sessionpersist.py
+SHARD row ledger-eventtickets rc=0 pass=14 fail=0 detail=yes suite=PASS 14/14 crit=14 0.2s
+SHARD row ledger-eventtickets-boardwin rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.2s
+SHARD row ledger-eventtickets-boardlimit rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.2s
+SHARD row ledger-eventtickets-roll rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.2s
+SHARD row ledger-eventtickets-telescope rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 0.2s
+SHARD row ledger-eventtickets-boardpersist rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.2s
+SHARD row ledger-eventtickets-sessionpersist rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.2s
+SHARD rc=0 scope=SHARD selected=7 executed=7 green=7 criteria=55 crit_mismatch=0 elapsed=1.4s crit_checked=7 crit_unchecked=0
+=== 2/99 ledger-curation rc=0 wall=2.5s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=8 selected_criteria=69 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected ledger-curation crit=24 path=ledger\test_curation.py
+SHARD selected ledger-curation-hotpersist crit=6 path=ledger\test_curation_hotpersist.py
+SHARD selected ledger-curation-coldpersist crit=6 path=ledger\test_curation_coldpersist.py
+SHARD selected ledger-curation-combined crit=7 path=ledger\test_curation_combined.py
+SHARD selected ledger-curation-combinedpersist crit=6 path=ledger\test_curation_combinedpersist.py
+SHARD selected ledger-curation-combinedboundary crit=6 path=ledger\test_curation_combinedboundary.py
+SHARD selected ledger-curation-combinedmonth crit=7 path=ledger\test_curation_combinedmonth.py
+SHARD selected ledger-curation-regpersist crit=7 path=ledger\test_curation_regpersist.py
+SHARD row ledger-curation rc=0 pass=24 fail=0 detail=yes suite=PASS 24/24 crit=24 0.5s
+SHARD row ledger-curation-hotpersist rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 0.2s
+SHARD row ledger-curation-coldpersist rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 0.2s
+SHARD row ledger-curation-combined rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.4s
+SHARD row ledger-curation-combinedpersist rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 0.2s
+SHARD row ledger-curation-combinedboundary rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 0.2s
+SHARD row ledger-curation-combinedmonth rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.2s
+SHARD row ledger-curation-regpersist rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.4s
+SHARD rc=0 scope=SHARD selected=8 executed=8 green=8 criteria=69 crit_mismatch=0 elapsed=2.4s crit_checked=8 crit_unchecked=0
+=== 3/99 civic rc=0 wall=1.3s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=5 selected_criteria=34 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected civic-behavior-distribution crit=6 path=ledger\test_civic_distribution.py
+SHARD selected civic-behavior-monthwindow crit=7 path=ledger\test_civic_monthwindow.py
+SHARD selected civic-behavior-monthwindow-persist crit=7 path=ledger\test_civic_monthwindow_persist.py
+SHARD selected civic-competition-monthwindow crit=7 path=ledger\test_civic_competition_monthwindow.py
+SHARD selected civic-competition-monthwindow-persist crit=7 path=ledger\test_civic_competition_monthwindowpersist.py
+SHARD row civic-behavior-distribution rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 0.2s
+SHARD row civic-behavior-monthwindow rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.2s
+SHARD row civic-behavior-monthwindow-persist rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.3s
+SHARD row civic-competition-monthwindow rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.2s
+SHARD row civic-competition-monthwindow-persist rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.2s
+SHARD rc=0 scope=SHARD selected=5 executed=5 green=5 criteria=34 crit_mismatch=0 elapsed=1.1s crit_checked=5 crit_unchecked=0
+=== 4/99 liveroom rc=0 wall=0.8s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=3 selected_criteria=25 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected liveroom crit=10 path=liveroom\test_liveroom.py
+SHARD selected liveroom-persist crit=7 path=liveroom\test_liveroom_persist.py
+SHARD selected liveroom-minorguard-persist crit=8 path=liveroom\test_liveroom_minorguard_persist.py
+SHARD row liveroom rc=0 pass=10 fail=0 detail=yes suite=PASS 10/10 crit=10 0.2s
+SHARD row liveroom-persist rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.2s
+SHARD row liveroom-minorguard-persist rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.2s
+SHARD rc=0 scope=SHARD selected=3 executed=3 green=3 criteria=25 crit_mismatch=0 elapsed=0.6s crit_checked=3 crit_unchecked=0
+=== 5/99 ledger-proposal rc=0 wall=2.4s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=8 selected_criteria=61 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected ledger-proposal crit=12 path=ledger\test_proposal.py
+SHARD selected ledger-proposal-persist crit=7 path=ledger\test_proposal_persist.py
+SHARD selected ledger-proposal-progresspersist crit=7 path=ledger\test_proposal_progresspersist.py
+SHARD selected ledger-proposal-progressboundary-persist crit=7 path=ledger\test_proposal_progressboundarypersist.py
+SHARD selected ledger-proposal-gatepersist crit=7 path=ledger\test_proposal_gatepersist.py
+SHARD selected ledger-proposal-gateboundary-persist crit=7 path=ledger\test_proposal_gateboundarypersist.py
+SHARD selected ledger-proposal-signbadargs-persist crit=7 path=ledger\test_proposal_signbadargspersist.py
+SHARD selected ledger-proposal-signbadargs-loadedpersist crit=7 path=ledger\test_proposal_signbadargspersist_loaded.py
+SHARD row ledger-proposal rc=0 pass=12 fail=0 detail=yes suite=PASS 12/12 crit=12 0.3s
+SHARD row ledger-proposal-persist rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.2s
+SHARD row ledger-proposal-progresspersist rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.3s
+SHARD row ledger-proposal-progressboundary-persist rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.8s
+SHARD row ledger-proposal-gatepersist rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.2s
+SHARD row ledger-proposal-gateboundary-persist rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.2s
+SHARD row ledger-proposal-signbadargs-persist rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.2s
+SHARD row ledger-proposal-signbadargs-loadedpersist rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.2s
+SHARD rc=0 scope=SHARD selected=8 executed=8 green=8 criteria=61 crit_mismatch=0 elapsed=2.3s crit_checked=8 crit_unchecked=0
+=== 6/99 ledger-datasub rc=0 wall=1.9s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=7 selected_criteria=50 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected ledger-datasub crit=7 path=ledger\test_datasub.py
+SHARD selected ledger-datasub-persist crit=7 path=ledger\test_datasub_persist.py
+SHARD selected ledger-datasub-coverage crit=7 path=ledger\test_datasub_coverage.py
+SHARD selected ledger-datasub-coveragedual crit=7 path=ledger\test_datasub_coveragedual.py
+SHARD selected ledger-datasub-coveragedualpersist crit=7 path=ledger\test_datasub_coveragedualpersist.py
+SHARD selected ledger-datasub-coveragemonthroll crit=7 path=ledger\test_datasub_coveragemonthroll.py
+SHARD selected ledger-datasub-coveragegatepersist crit=8 path=ledger\test_datasub_coveragegatepersist.py
+SHARD row ledger-datasub rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.2s
+SHARD row ledger-datasub-persist rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.2s
+SHARD row ledger-datasub-coverage rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.3s
+SHARD row ledger-datasub-coveragedual rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.3s
+SHARD row ledger-datasub-coveragedualpersist rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.3s
+SHARD row ledger-datasub-coveragemonthroll rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.3s
+SHARD row ledger-datasub-coveragegatepersist rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.2s
+SHARD rc=0 scope=SHARD selected=7 executed=7 green=7 criteria=50 crit_mismatch=0 elapsed=1.8s crit_checked=7 crit_unchecked=0
+=== 7/99 ledger-settlement rc=0 wall=0.5s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=2 selected_criteria=14 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected ledger-settlement crit=7 path=ledger\test_settlement.py
+SHARD selected ledger-settlement-persist crit=7 path=ledger\test_settlement_persist.py
+SHARD row ledger-settlement rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.1s
+SHARD row ledger-settlement-persist rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.3s
+SHARD rc=0 scope=SHARD selected=2 executed=2 green=2 criteria=14 crit_mismatch=0 elapsed=0.4s crit_checked=2 crit_unchecked=0
+=== 8/99 ledger-clawback rc=0 wall=2.3s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=2 selected_criteria=15 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected ledger-clawback crit=8 path=pay\test_clawback_wiring.py
+SHARD selected ledger-clawback-persist crit=7 path=pay\test_clawback_persist.py
+SHARD row ledger-clawback rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 1.9s
+SHARD row ledger-clawback-persist rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.3s
+SHARD rc=0 scope=SHARD selected=2 executed=2 green=2 criteria=15 crit_mismatch=0 elapsed=2.1s crit_checked=2 crit_unchecked=0
+=== 9/99 ledger-reports rc=0 wall=0.6s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=2 selected_criteria=14 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected ledger-reports crit=7 path=ledger\test_reports.py
+SHARD selected ledger-reports-persist crit=7 path=ledger\test_reports_persist.py
+SHARD row ledger-reports rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.2s
+SHARD row ledger-reports-persist rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.2s
+SHARD rc=0 scope=SHARD selected=2 executed=2 green=2 criteria=14 crit_mismatch=0 elapsed=0.4s crit_checked=2 crit_unchecked=0
+=== 10/99 ledger-coverageboard rc=0 wall=0.6s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=2 selected_criteria=14 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected ledger-coverageboard-persist crit=7 path=ledger\test_coverage_board_persist.py
+SHARD selected ledger-coverageboard-window crit=7 path=ledger\test_coverage_board_window.py
+SHARD row ledger-coverageboard-persist rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.2s
+SHARD row ledger-coverageboard-window rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.2s
+SHARD rc=0 scope=SHARD selected=2 executed=2 green=2 criteria=14 crit_mismatch=0 elapsed=0.4s crit_checked=2 crit_unchecked=0
+=== 11/99 ledger-companion rc=0 wall=0.6s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=2 selected_criteria=14 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected ledger-companion crit=7 path=ledger\test_companion.py
+SHARD selected ledger-companion-persist crit=7 path=ledger\test_companion_persist.py
+SHARD row ledger-companion rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.2s
+SHARD row ledger-companion-persist rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.3s
+SHARD rc=0 scope=SHARD selected=2 executed=2 green=2 criteria=14 crit_mismatch=0 elapsed=0.4s crit_checked=2 crit_unchecked=0
+=== 12/99 ledger-devshare rc=0 wall=0.7s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=2 selected_criteria=14 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected ledger-devshare crit=7 path=ledger\test_devshare.py
+SHARD selected ledger-devshare-persist crit=7 path=ledger\test_devshare_persist.py
+SHARD row ledger-devshare rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.3s
+SHARD row ledger-devshare-persist rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.3s
+SHARD rc=0 scope=SHARD selected=2 executed=2 green=2 criteria=14 crit_mismatch=0 elapsed=0.6s crit_checked=2 crit_unchecked=0
+=== 13/99 ledger-identity rc=0 wall=0.6s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=2 selected_criteria=14 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected ledger-identity-persist crit=7 path=ledger\test_identity_persist.py
+SHARD selected ledger-identity crit=7 path=ledger\test_identity.py
+SHARD row ledger-identity-persist rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.3s
+SHARD row ledger-identity rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.2s
+SHARD rc=0 scope=SHARD selected=2 executed=2 green=2 criteria=14 crit_mismatch=0 elapsed=0.4s crit_checked=2 crit_unchecked=0
+=== 14/99 ledger-incentive rc=0 wall=0.5s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=2 selected_criteria=14 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected ledger-incentive crit=7 path=ledger\test_incentive.py
+SHARD selected ledger-incentive-persist crit=7 path=ledger\test_incentive_persist.py
+SHARD row ledger-incentive rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.1s
+SHARD row ledger-incentive-persist rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.2s
+SHARD rc=0 scope=SHARD selected=2 executed=2 green=2 criteria=14 crit_mismatch=0 elapsed=0.4s crit_checked=2 crit_unchecked=0
+=== 15/99 ledger-metered rc=0 wall=0.5s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=2 selected_criteria=14 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected ledger-metered crit=7 path=ledger\test_metered.py
+SHARD selected ledger-metered-persist crit=7 path=ledger\test_metered_persist.py
+SHARD row ledger-metered rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.2s
+SHARD row ledger-metered-persist rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.2s
+SHARD rc=0 scope=SHARD selected=2 executed=2 green=2 criteria=14 crit_mismatch=0 elapsed=0.4s crit_checked=2 crit_unchecked=0
+=== 16/99 ledger-venue rc=0 wall=1.0s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=2 selected_criteria=14 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected ledger-venue crit=7 path=ledger\test_venue.py
+SHARD selected ledger-venue-persist crit=7 path=ledger\test_venue_persist.py
+SHARD row ledger-venue rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.2s
+SHARD row ledger-venue-persist rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.7s
+SHARD rc=0 scope=SHARD selected=2 executed=2 green=2 criteria=14 crit_mismatch=0 elapsed=0.9s crit_checked=2 crit_unchecked=0
+=== 17/99 ledger-props rc=0 wall=0.5s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=2 selected_criteria=14 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected ledger-props crit=7 path=ledger\test_props.py
+SHARD selected ledger-props-persist crit=7 path=ledger\test_props_persist.py
+SHARD row ledger-props rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.2s
+SHARD row ledger-props-persist rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.2s
+SHARD rc=0 scope=SHARD selected=2 executed=2 green=2 criteria=14 crit_mismatch=0 elapsed=0.4s crit_checked=2 crit_unchecked=0
+=== 18/99 os-declaration rc=0 wall=2.3s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=2 selected_criteria=12 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-declaration-writer-noop-parity crit=6 path=..\os\test_declaration_writer_noop_parity.py
+SHARD selected os-declaration-writer-dialect-preservation crit=6 path=..\os\test_declaration_writer_dialect_preservation.py
+SHARD row os-declaration-writer-noop-parity rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 0.6s
+SHARD row os-declaration-writer-dialect-preservation rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 1.6s
+SHARD rc=0 scope=SHARD selected=2 executed=2 green=2 criteria=12 crit_mismatch=0 elapsed=2.2s crit_checked=2 crit_unchecked=0
+=== 19/99 os-plain rc=0 wall=2.3s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=2 selected_criteria=12 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-plain-import-alias-gate crit=6 path=..\os\test_plain_import_alias_gate.py
+SHARD selected os-plain-import-comma-binding crit=6 path=..\os\test_plain_import_comma_binding.py
+SHARD row os-plain-import-alias-gate rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 1.1s
+SHARD row os-plain-import-comma-binding rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 1.0s
+SHARD rc=0 scope=SHARD selected=2 executed=2 green=2 criteria=12 crit_mismatch=0 elapsed=2.2s crit_checked=2 crit_unchecked=0
+=== 20/99 os-heartbeat rc=2 wall=0.8s equal=False diffs=LIVE_RC_2,green:0!=1
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=1 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-heartbeat crit=1 path=..\os\test_heartbeat.py
+SHARD row os-heartbeat rc=2 pass=7 fail=1 detail=yes suite=FAIL 7/8 crit=1 0.6s
+SHARD rc=2 scope=SHARD selected=1 executed=1 green=0 criteria=1 crit_mismatch=0 elapsed=0.6s crit_checked=1 crit_unchecked=0
+SHARD red os-heartbeat:rc=2
+=== 21/99 ledger-collectibles rc=0 wall=0.5s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=2 selected_criteria=14 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected ledger-collectibles crit=7 path=ledger\test_collectibles.py
+SHARD selected ledger-collectibles-persist crit=7 path=ledger\test_collectibles_persist.py
+SHARD row ledger-collectibles rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.2s
+SHARD row ledger-collectibles-persist rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.2s
+SHARD rc=0 scope=SHARD selected=2 executed=2 green=2 criteria=14 crit_mismatch=0 elapsed=0.3s crit_checked=2 crit_unchecked=0
+=== 22/99 ledger-expedite rc=0 wall=0.6s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=2 selected_criteria=14 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected ledger-expedite crit=7 path=ledger\test_expedite.py
+SHARD selected ledger-expedite-persist crit=7 path=ledger\test_expedite_persist.py
+SHARD row ledger-expedite rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.3s
+SHARD row ledger-expedite-persist rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.2s
+SHARD rc=0 scope=SHARD selected=2 executed=2 green=2 criteria=14 crit_mismatch=0 elapsed=0.5s crit_checked=2 crit_unchecked=0
+=== 23/99 ledger-ads rc=0 wall=0.5s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=2 selected_criteria=14 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected ledger-ads crit=7 path=ledger\test_ads.py
+SHARD selected ledger-ads-persist crit=7 path=ledger\test_ads_persist.py
+SHARD row ledger-ads rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.2s
+SHARD row ledger-ads-persist rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.2s
+SHARD rc=0 scope=SHARD selected=2 executed=2 green=2 criteria=14 crit_mismatch=0 elapsed=0.4s crit_checked=2 crit_unchecked=0
+=== 24/99 ledger-observation rc=0 wall=0.5s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=2 selected_criteria=14 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected ledger-observation crit=7 path=ledger\test_observation.py
+SHARD selected ledger-observation-persist crit=7 path=ledger\test_observation_persist.py
+SHARD row ledger-observation rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.2s
+SHARD row ledger-observation-persist rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.2s
+SHARD rc=0 scope=SHARD selected=2 executed=2 green=2 criteria=14 crit_mismatch=0 elapsed=0.4s crit_checked=2 crit_unchecked=0
+=== 25/99 ledger-studio rc=0 wall=0.5s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=2 selected_criteria=14 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected ledger-studio crit=7 path=ledger\test_studio.py
+SHARD selected ledger-studio-persist crit=7 path=ledger\test_studio_persist.py
+SHARD row ledger-studio rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.2s
+SHARD row ledger-studio-persist rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.2s
+SHARD rc=0 scope=SHARD selected=2 executed=2 green=2 criteria=14 crit_mismatch=0 elapsed=0.4s crit_checked=2 crit_unchecked=0
+=== 26/99 ledger-growth rc=0 wall=0.5s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=2 selected_criteria=14 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected ledger-growth-archive crit=7 path=ledger\test_growth_archive.py
+SHARD selected ledger-growth-archive-persist crit=7 path=ledger\test_growth_archive_persist.py
+SHARD row ledger-growth-archive rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.2s
+SHARD row ledger-growth-archive-persist rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.2s
+SHARD rc=0 scope=SHARD selected=2 executed=2 green=2 criteria=14 crit_mismatch=0 elapsed=0.4s crit_checked=2 crit_unchecked=0
+=== 27/99 ledger-tmarket rc=0 wall=0.6s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=2 selected_criteria=14 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected ledger-tmarket crit=7 path=ledger\test_tmarket.py
+SHARD selected ledger-tmarket-persist crit=7 path=ledger\test_tmarket_persist.py
+SHARD row ledger-tmarket rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.3s
+SHARD row ledger-tmarket-persist rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.2s
+SHARD rc=0 scope=SHARD selected=2 executed=2 green=2 criteria=14 crit_mismatch=0 elapsed=0.5s crit_checked=2 crit_unchecked=0
+=== 28/99 ledger-festival rc=0 wall=0.6s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=2 selected_criteria=14 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected ledger-festival crit=7 path=ledger\test_festival.py
+SHARD selected ledger-festival-persist crit=7 path=ledger\test_festival_persist.py
+SHARD row ledger-festival rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.2s
+SHARD row ledger-festival-persist rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.2s
+SHARD rc=0 scope=SHARD selected=2 executed=2 green=2 criteria=14 crit_mismatch=0 elapsed=0.4s crit_checked=2 crit_unchecked=0
+=== 29/99 ledger-showroom rc=0 wall=1.1s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=2 selected_criteria=14 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected ledger-showroom crit=7 path=ledger\test_showroom.py
+SHARD selected ledger-showroom-persist crit=7 path=ledger\test_showroom_persist.py
+SHARD row ledger-showroom rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.2s
+SHARD row ledger-showroom-persist rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.8s
+SHARD rc=0 scope=SHARD selected=2 executed=2 green=2 criteria=14 crit_mismatch=0 elapsed=1.0s crit_checked=2 crit_unchecked=0
+=== 30/99 ledger-sistercity rc=0 wall=0.5s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=2 selected_criteria=14 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected ledger-sistercity crit=7 path=ledger\test_sistercity.py
+SHARD selected ledger-sistercity-persist crit=7 path=ledger\test_sistercity_persist.py
+SHARD row ledger-sistercity rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.2s
+SHARD row ledger-sistercity-persist rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.2s
+SHARD rc=0 scope=SHARD selected=2 executed=2 green=2 criteria=14 crit_mismatch=0 elapsed=0.4s crit_checked=2 crit_unchecked=0
+=== 31/99 ledger-tmp rc=0 wall=0.5s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=18 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected ledger-tmp-sweep crit=18 path=..\os\test_tmp_sweep.py
+SHARD row ledger-tmp-sweep rc=0 pass=18 fail=0 detail=yes suite=PASS 18/18 crit=18 0.4s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=18 crit_mismatch=0 elapsed=0.4s crit_checked=1 crit_unchecked=0
+=== 32/99 os-content rc=0 wall=0.8s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=6 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-content-gate-console crit=6 path=lobby\test_gate_console.py
+SHARD row os-content-gate-console rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 0.6s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=6 crit_mismatch=0 elapsed=0.6s crit_checked=1 crit_unchecked=0
+=== 33/99 os-machine rc=0 wall=1.2s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=6 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-machine-gate crit=6 path=..\os\test_machine_gate.py
+SHARD row os-machine-gate rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 1.1s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=6 crit_mismatch=0 elapsed=1.1s crit_checked=1 crit_unchecked=0
+=== 34/99 os-exempt rc=0 wall=2.2s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=6 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-exempt-review crit=6 path=..\os\test_exempt_review.py
+SHARD row os-exempt-review rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 2.0s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=6 crit_mismatch=0 elapsed=2.0s crit_checked=1 crit_unchecked=0
+=== 35/99 os-append rc=0 wall=1.7s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=6 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-append-check-status-precedence crit=6 path=..\os\test_append_check_status_precedence.py
+SHARD row os-append-check-status-precedence rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 1.6s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=6 crit_mismatch=0 elapsed=1.6s crit_checked=1 crit_unchecked=0
+=== 36/99 os-refused rc=0 wall=1.9s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=6 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-refused-check-declaration-face crit=6 path=..\os\test_refused_check_declaration_face.py
+SHARD row os-refused-check-declaration-face rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 1.8s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=6 crit_mismatch=0 elapsed=1.8s crit_checked=1 crit_unchecked=0
+=== 37/99 os-publish rc=0 wall=1.8s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=6 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-publish-relative-package-identity crit=6 path=..\os\test_publish_relative_package_identity.py
+SHARD row os-publish-relative-package-identity rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 1.7s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=6 crit_mismatch=0 elapsed=1.7s crit_checked=1 crit_unchecked=0
+=== 38/99 os-contract rc=0 wall=1.6s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=6 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-contract-usage-renderer crit=6 path=..\os\test_contract_usage_renderer.py
+SHARD row os-contract-usage-renderer rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 1.4s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=6 crit_mismatch=0 elapsed=1.4s crit_checked=1 crit_unchecked=0
+=== 39/99 os-single rc=0 wall=2.5s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=6 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-single-append-status-face crit=6 path=..\os\test_single_append_status_face.py
+SHARD row os-single-append-status-face rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 2.3s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=6 crit_mismatch=0 elapsed=2.3s crit_checked=1 crit_unchecked=0
+=== 40/99 os-money rc=0 wall=1.1s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=6 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-money-path-demo crit=6 path=..\os\test_money_path_demo.py
+SHARD row os-money-path-demo rc=0 pass=18 fail=0 detail=yes suite=PASS 18/18 crit=6 1.0s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=6 crit_mismatch=0 elapsed=1.0s crit_checked=1 crit_unchecked=0
+=== 41/99 os-answer rc=0 wall=0.7s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=6 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-answer-revision-board crit=6 path=..\os\test_answer_revision_board.py
+SHARD row os-answer-revision-board rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 0.6s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=6 crit_mismatch=0 elapsed=0.6s crit_checked=1 crit_unchecked=0
+=== 42/99 os-membership rc=0 wall=0.7s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=10 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-membership-face crit=10 path=..\os\test_membership_face.py
+SHARD row os-membership-face rc=0 pass=28 fail=0 detail=yes suite=PASS 28/28 crit=10 0.5s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=10 crit_mismatch=0 elapsed=0.5s crit_checked=1 crit_unchecked=0
+=== 43/99 os-price rc=0 wall=0.6s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=6 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-price-reaction-board crit=6 path=..\os\test_price_reaction_board.py
+SHARD row os-price-reaction-board rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 0.5s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=6 crit_mismatch=0 elapsed=0.5s crit_checked=1 crit_unchecked=0
+=== 44/99 os-provider rc=0 wall=0.9s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=6 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-provider-identity-board crit=6 path=..\os\test_provider_identity_board.py
+SHARD row os-provider-identity-board rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 0.7s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=6 crit_mismatch=0 elapsed=0.7s crit_checked=1 crit_unchecked=0
+=== 45/99 os-public rc=0 wall=0.6s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=6 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-public-listings-board crit=6 path=..\os\test_public_listings_board.py
+SHARD row os-public-listings-board rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 0.5s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=6 crit_mismatch=0 elapsed=0.5s crit_checked=1 crit_unchecked=0
+=== 46/99 os-purchase rc=0 wall=0.6s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=6 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-purchase-dossier-board crit=6 path=..\os\test_purchase_dossier_board.py
+SHARD row os-purchase-dossier-board rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 0.5s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=6 crit_mismatch=0 elapsed=0.5s crit_checked=1 crit_unchecked=0
+=== 47/99 os-repeat rc=0 wall=0.6s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=6 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-repeat-purchase-board crit=6 path=..\os\test_repeat_purchase_board.py
+SHARD row os-repeat-purchase-board rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 0.4s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=6 crit_mismatch=0 elapsed=0.4s crit_checked=1 crit_unchecked=0
+=== 48/99 os-reply rc=0 wall=0.6s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=6 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-reply-latency-board crit=6 path=..\os\test_reply_latency_board.py
+SHARD row os-reply-latency-board rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 0.4s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=6 crit_mismatch=0 elapsed=0.4s crit_checked=1 crit_unchecked=0
+=== 49/99 os-retry rc=0 wall=0.9s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=9 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-retry-naming crit=9 path=..\os\test_os_retry_naming.py
+SHARD row os-retry-naming rc=0 pass=9 fail=0 detail=yes suite=PASS 9/9 crit=9 0.7s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=9 crit_mismatch=0 elapsed=0.7s crit_checked=1 crit_unchecked=0
+=== 50/99 os-search rc=0 wall=0.6s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=6 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-search-board crit=6 path=..\os\test_search_board.py
+SHARD row os-search-board rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 0.4s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=6 crit_mismatch=0 elapsed=0.4s crit_checked=1 crit_unchecked=0
+=== 51/99 os-similar rc=0 wall=0.8s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=6 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-similar-listing-board crit=6 path=..\os\test_similar_listing_board.py
+SHARD row os-similar-listing-board rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 0.4s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=6 crit_mismatch=0 elapsed=0.4s crit_checked=1 crit_unchecked=0
+=== 52/99 os-ticket rc=0 wall=0.7s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=6 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-ticket-size-board crit=6 path=..\os\test_ticket_size_board.py
+SHARD row os-ticket-size-board rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 0.5s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=6 crit_mismatch=0 elapsed=0.5s crit_checked=1 crit_unchecked=0
+=== 53/99 os-leg rc=0 wall=0.5s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=3 selected_criteria=24 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-leg-audit crit=12 path=..\os\test_leg_audit.py
+SHARD selected os-leg-watch crit=6 path=..\os\test_leg_watch.py
+SHARD selected os-leg-header-check crit=6 path=..\os\test_leg_header_check.py
+SHARD row os-leg-audit rc=0 pass=12 fail=0 detail=yes suite=PASS 12/12 crit=12 0.1s
+SHARD row os-leg-watch rc=0 pass=0 fail=0 detail=none suite=PASS 14/14 crit=6 0.1s
+SHARD row os-leg-header-check rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 0.1s
+SHARD rc=0 scope=SHARD selected=3 executed=3 green=3 criteria=24 crit_mismatch=0 elapsed=0.4s crit_checked=3 crit_unchecked=0
+=== 54/99 os-watch rc=0 wall=1.6s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=3 selected_criteria=18 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-watch-category-mix-board crit=6 path=..\os\test_watch_category_mix_board.py
+SHARD selected os-watch-conversion-board crit=6 path=..\os\test_watch_conversion_board.py
+SHARD selected os-watch-alerts-board crit=6 path=..\os\test_watch_alerts_board.py
+SHARD row os-watch-category-mix-board rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 0.6s
+SHARD row os-watch-conversion-board rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 0.4s
+SHARD row os-watch-alerts-board rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 0.4s
+SHARD rc=0 scope=SHARD selected=3 executed=3 green=3 criteria=18 crit_mismatch=0 elapsed=1.4s crit_checked=3 crit_unchecked=0
+=== 55/99 os-refund rc=0 wall=1.9s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=4 selected_criteria=24 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-refund-reasons-board crit=6 path=..\os\test_refund_reasons_board.py
+SHARD selected os-refund-exposure-board crit=6 path=..\os\test_refund_exposure_board.py
+SHARD selected os-refund-propensity-board crit=6 path=..\os\test_refund_propensity_board.py
+SHARD selected os-refund-latency-board crit=6 path=..\os\test_refund_latency_board.py
+SHARD row os-refund-reasons-board rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 0.4s
+SHARD row os-refund-exposure-board rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 0.4s
+SHARD row os-refund-propensity-board rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 0.5s
+SHARD row os-refund-latency-board rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 0.4s
+SHARD rc=0 scope=SHARD selected=4 executed=4 green=4 criteria=24 crit_mismatch=0 elapsed=1.7s crit_checked=4 crit_unchecked=0
+=== 56/99 os-first rc=0 wall=2.6s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=3 selected_criteria=25 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-first-yuan-path crit=7 path=..\os\test_first_yuan_path.py
+SHARD selected os-first-yuan-chain crit=13 path=..\os\test_first_yuan_chain.py
+SHARD selected os-first-yuan-record-chain crit=5 path=..\os\test_first_yuan_chain_record_chain.py
+SHARD row os-first-yuan-path rc=0 pass=14 fail=0 detail=yes suite=PASS 14/14 crit=7 0.4s
+SHARD row os-first-yuan-chain rc=0 pass=13 fail=0 detail=yes suite=PASS 13/13 crit=13 1.6s
+SHARD row os-first-yuan-record-chain rc=0 pass=5 fail=0 detail=yes suite=PASS 5/5 crit=5 0.5s
+SHARD rc=0 scope=SHARD selected=3 executed=3 green=3 criteria=25 crit_mismatch=0 elapsed=2.5s crit_checked=3 crit_unchecked=0
+=== 57/99 os-listing rc=0 wall=1.9s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=5 selected_criteria=30 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-listing-position-board crit=6 path=..\os\test_listing_position_board.py
+SHARD selected os-listing-velocity-board crit=6 path=..\os\test_listing_velocity_board.py
+SHARD selected os-listing-view-board crit=6 path=..\os\test_listing_view_board.py
+SHARD selected os-listing-price-history-board crit=6 path=..\os\test_listing_price_history_board.py
+SHARD selected os-listing-metadata-history-board crit=6 path=..\os\test_listing_metadata_history_board.py
+SHARD row os-listing-position-board rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 0.4s
+SHARD row os-listing-velocity-board rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 0.4s
+SHARD row os-listing-view-board rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 0.4s
+SHARD row os-listing-price-history-board rc=0 pass=0 fail=0 detail=none suite=PASS 6/6 crit=6 0.3s
+SHARD row os-listing-metadata-history-board rc=0 pass=0 fail=0 detail=none suite=PASS 6/6 crit=6 0.2s
+SHARD rc=0 scope=SHARD selected=5 executed=5 green=5 criteria=30 crit_mismatch=0 elapsed=1.7s crit_checked=5 crit_unchecked=0
+=== 58/99 os-market rc=0 wall=2.7s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=5 selected_criteria=30 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-market-hour-heatmap crit=6 path=..\os\test_market_hour_heatmap.py
+SHARD selected os-market-price-percentiles crit=6 path=..\os\test_market_price_percentiles.py
+SHARD selected os-market-daily-board crit=6 path=..\os\test_market_daily_board.py
+SHARD selected os-market-relist-months-board crit=6 path=..\os\test_market_relist_months_board.py
+SHARD selected os-market-provider-months-board crit=6 path=..\os\test_market_provider_months_board.py
+SHARD row os-market-hour-heatmap rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 0.7s
+SHARD row os-market-price-percentiles rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 0.4s
+SHARD row os-market-daily-board rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 0.4s
+SHARD row os-market-relist-months-board rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 0.6s
+SHARD row os-market-provider-months-board rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 0.5s
+SHARD rc=0 scope=SHARD selected=5 executed=5 green=5 criteria=30 crit_mismatch=0 elapsed=2.6s crit_checked=5 crit_unchecked=0
+=== 59/99 ledger-census rc=0 wall=0.6s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=2 selected_criteria=19 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected ledger-census-negative crit=13 path=..\os\test_census_negative.py
+SHARD selected ledger-census-baseline-add crit=6 path=..\os\test_census_baseline_add.py
+SHARD row ledger-census-negative rc=0 pass=13 fail=0 detail=yes suite=PASS 13/13 crit=13 0.3s
+SHARD row ledger-census-baseline-add rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 0.2s
+SHARD rc=0 scope=SHARD selected=2 executed=2 green=2 criteria=19 crit_mismatch=0 elapsed=0.5s crit_checked=2 crit_unchecked=0
+=== 60/99 reconcile-daily rc=0 wall=3.0s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=3 selected_criteria=23 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected reconcile-daily-sentinel crit=8 path=test_reconcile_daily_sentinel.py
+SHARD selected reconcile-daily-profile crit=7 path=test_reconcile_daily_profile.py
+SHARD selected reconcile-daily-census crit=8 path=test_reconcile_daily_census.py
+SHARD row reconcile-daily-sentinel rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.5s
+SHARD row reconcile-daily-profile rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.4s
+SHARD row reconcile-daily-census rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 2.0s
+SHARD rc=0 scope=SHARD selected=3 executed=3 green=3 criteria=23 crit_mismatch=0 elapsed=2.9s crit_checked=3 crit_unchecked=0
+=== 61/99 os-value rc=0 wall=0.9s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=12 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-value-domain crit=12 path=..\os\test_value_domain.py
+SHARD row os-value-domain rc=0 pass=12 fail=0 detail=yes suite=PASS 12/12 crit=12 0.8s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=12 crit_mismatch=0 elapsed=0.8s crit_checked=1 crit_unchecked=0
+=== 62/99 os-log-floor rc=0 wall=1.2s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=6 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-log-floor crit=6 path=..\os\test_log_floor.py
+SHARD row os-log-floor rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 1.1s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=6 crit_mismatch=0 elapsed=1.1s crit_checked=1 crit_unchecked=0
+=== 63/99 opsreview rc=0 wall=1.1s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=7 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected opsreview crit=7 path=opsreview\test_opsreview.py
+SHARD row opsreview rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.9s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=7 crit_mismatch=0 elapsed=0.9s crit_checked=1 crit_unchecked=0
+=== 64/99 tourstate rc=0 wall=1.4s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=2 selected_criteria=14 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected tourstate crit=7 path=tourstate\test_tourstate.py
+SHARD selected tourstate-persist crit=7 path=tourstate\test_tourstate_persist.py
+SHARD row tourstate rc=0 pass=37 fail=0 detail=yes suite=PASS 7/7 crit=7 0.1s
+SHARD row tourstate-persist rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 1.1s
+SHARD rc=0 scope=SHARD selected=2 executed=2 green=2 criteria=14 crit_mismatch=0 elapsed=1.2s crit_checked=2 crit_unchecked=0
+=== 65/99 os-run-identity rc=0 wall=1.0s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=8 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-run-identity crit=8 path=..\os\test_run_identity.py
+SHARD row os-run-identity rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.8s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=8 crit_mismatch=0 elapsed=0.8s crit_checked=1 crit_unchecked=0
+=== 66/99 dual-track rc=0 wall=1.3s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=7 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected dual-track crit=7 path=watermark\test_dual_track.py
+SHARD row dual-track rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 1.1s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=7 crit_mismatch=0 elapsed=1.1s crit_checked=1 crit_unchecked=0
+=== 67/99 claims-view-parity rc=0 wall=1.6s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=3 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected claims-view-parity crit=3 path=test_claims_view_parity.py
+SHARD row claims-view-parity rc=0 pass=3 fail=0 detail=yes suite=PASS 3/3 crit=3 1.5s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=3 crit_mismatch=0 elapsed=1.5s crit_checked=1 crit_unchecked=0
+=== 68/99 os-artifact rc=0 wall=0.6s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=6 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-artifact-disk-text-readability crit=6 path=..\os\test_artifact_disk_text_readability.py
+SHARD row os-artifact-disk-text-readability rc=0 pass=33 fail=0 detail=yes suite=PASS 6/6 crit=6 0.5s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=6 crit_mismatch=0 elapsed=0.5s crit_checked=1 crit_unchecked=0
+=== 69/99 os-patterns rc=0 wall=2.0s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=3 selected_criteria=18 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-patterns-label-readability crit=6 path=..\os\test_patterns_label_readability.py
+SHARD selected os-patterns-label-readability-render-consumer crit=6 path=..\os\test_patterns_label_readability_render_consumer.py
+SHARD selected os-patterns-non-label-text-readability crit=6 path=..\os\test_patterns_non_label_text_readability.py
+SHARD row os-patterns-label-readability rc=0 pass=32 fail=0 detail=yes suite=PASS 6/6 crit=6 1.1s
+SHARD row os-patterns-label-readability-render-consumer rc=0 pass=34 fail=0 detail=yes suite=PASS 6/6 crit=6 0.3s
+SHARD row os-patterns-non-label-text-readability rc=0 pass=56 fail=0 detail=yes suite=PASS 6/6 crit=6 0.5s
+SHARD rc=0 scope=SHARD selected=3 executed=3 green=3 criteria=18 crit_mismatch=0 elapsed=1.9s crit_checked=3 crit_unchecked=0
+=== 70/99 ledger-apimarket-search rc=0 wall=1.7s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=4 selected_criteria=32 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected ledger-apimarket-search crit=8 path=ledger\test_apimarket_search.py
+SHARD selected ledger-apimarket-searchpaging crit=8 path=ledger\test_apimarket_searchpage.py
+SHARD selected ledger-apimarket-searchsort crit=8 path=ledger\test_apimarket_searchsort.py
+SHARD selected ledger-apimarket-searchstock crit=8 path=ledger\test_apimarket_searchstock.py
+SHARD row ledger-apimarket-search rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.4s
+SHARD row ledger-apimarket-searchpaging rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.3s
+SHARD row ledger-apimarket-searchsort rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.4s
+SHARD row ledger-apimarket-searchstock rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.4s
+SHARD rc=0 scope=SHARD selected=4 executed=4 green=4 criteria=32 crit_mismatch=0 elapsed=1.6s crit_checked=4 crit_unchecked=0
+=== 71/99 ledger-apimarket-devboard rc=0 wall=3.1s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=7 selected_criteria=50 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected ledger-apimarket-devboard crit=7 path=ledger\test_apimarket_devboard.py
+SHARD selected ledger-apimarket-devboardwindow crit=7 path=ledger\test_apimarket_devboardwindow.py
+SHARD selected ledger-apimarket-devboardmonthpersist crit=7 path=ledger\test_apimarket_devboardmonthpersist.py
+SHARD selected ledger-apimarket-devboardboundary crit=7 path=ledger\test_apimarket_devboardboundarypersist.py
+SHARD selected ledger-apimarket-devboardgatepersist crit=8 path=ledger\test_apimarket_devboardgatepersist.py
+SHARD selected ledger-apimarket-devboardmonthboundary crit=7 path=ledger\test_apimarket_devboardmonthboundarypersist.py
+SHARD selected ledger-apimarket-devboardmonthstraddle crit=7 path=ledger\test_apimarket_devboardmonth_straddlepersist.py
+SHARD row ledger-apimarket-devboard rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.5s
+SHARD row ledger-apimarket-devboardwindow rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.4s
+SHARD row ledger-apimarket-devboardmonthpersist rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.4s
+SHARD row ledger-apimarket-devboardboundary rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.3s
+SHARD row ledger-apimarket-devboardgatepersist rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.3s
+SHARD row ledger-apimarket-devboardmonthboundary rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.8s
+SHARD row ledger-apimarket-devboardmonthstraddle rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.3s
+SHARD rc=0 scope=SHARD selected=7 executed=7 green=7 criteria=50 crit_mismatch=0 elapsed=3.0s crit_checked=7 crit_unchecked=0
+=== 72/99 ledger-apimarket-claim rc=0 wall=2.1s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=6 selected_criteria=48 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected ledger-apimarket-claimlatency crit=8 path=ledger\test_apimarket_claimlatency.py
+SHARD selected ledger-apimarket-claimmonths crit=8 path=ledger\test_apimarket_claimmonths.py
+SHARD selected ledger-apimarket-claims crit=8 path=ledger\test_apimarket_claims.py
+SHARD selected ledger-apimarket-claims-respond crit=8 path=ledger\test_apimarket_claims_respond.py
+SHARD selected ledger-apimarket-claims-withdraw crit=8 path=ledger\test_apimarket_claims_withdraw.py
+SHARD selected ledger-apimarket-claimnote crit=8 path=ledger\test_apimarket_claimnote.py
+SHARD row ledger-apimarket-claimlatency rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.4s
+SHARD row ledger-apimarket-claimmonths rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.4s
+SHARD row ledger-apimarket-claims rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.3s
+SHARD row ledger-apimarket-claims-respond rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.3s
+SHARD row ledger-apimarket-claims-withdraw rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.3s
+SHARD row ledger-apimarket-claimnote rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.3s
+SHARD rc=0 scope=SHARD selected=6 executed=6 green=6 criteria=48 crit_mismatch=0 elapsed=2.0s crit_checked=6 crit_unchecked=0
+=== 73/99 ledger-apimarket-watch rc=0 wall=1.4s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=4 selected_criteria=32 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected ledger-apimarket-watchlist crit=8 path=ledger\test_apimarket_watchlist.py
+SHARD selected ledger-apimarket-watchconversion crit=8 path=ledger\test_apimarket_watchconversion.py
+SHARD selected ledger-apimarket-watchalerts crit=8 path=ledger\test_apimarket_watchalerts.py
+SHARD selected ledger-apimarket-watchbudget crit=8 path=ledger\test_apimarket_watchbudget.py
+SHARD row ledger-apimarket-watchlist rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.3s
+SHARD row ledger-apimarket-watchconversion rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.4s
+SHARD row ledger-apimarket-watchalerts rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.3s
+SHARD row ledger-apimarket-watchbudget rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.3s
+SHARD rc=0 scope=SHARD selected=4 executed=4 green=4 criteria=32 crit_mismatch=0 elapsed=1.3s crit_checked=4 crit_unchecked=0
+=== 74/99 ledger-apimarket-price rc=0 wall=2.5s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=4 selected_criteria=32 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected ledger-apimarket-pricerev crit=8 path=ledger\test_apimarket_pricerev.py
+SHARD selected ledger-apimarket-pricevolatility crit=8 path=ledger\test_apimarket_pricevolatility.py
+SHARD selected ledger-apimarket-pricesteps crit=8 path=ledger\test_apimarket_pricesteps.py
+SHARD selected ledger-apimarket-pricepercentiles crit=8 path=ledger\test_apimarket_pricepercentiles.py
+SHARD row ledger-apimarket-pricerev rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.3s
+SHARD row ledger-apimarket-pricevolatility rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.4s
+SHARD row ledger-apimarket-pricesteps rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.4s
+SHARD row ledger-apimarket-pricepercentiles rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 1.3s
+SHARD rc=0 scope=SHARD selected=4 executed=4 green=4 criteria=32 crit_mismatch=0 elapsed=2.3s crit_checked=4 crit_unchecked=0
+=== 75/99 ledger-apimarket-rating rc=0 wall=1.6s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=4 selected_criteria=32 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected ledger-apimarket-ratingagg crit=8 path=ledger\test_apimarket_ratingagg.py
+SHARD selected ledger-apimarket-ratingmonths crit=8 path=ledger\test_apimarket_ratingmonths.py
+SHARD selected ledger-apimarket-ratingreplylatency crit=8 path=ledger\test_apimarket_ratingreplylatency.py
+SHARD selected ledger-apimarket-ratingrev crit=8 path=ledger\test_apimarket_ratingrev.py
+SHARD row ledger-apimarket-ratingagg rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.3s
+SHARD row ledger-apimarket-ratingmonths rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.5s
+SHARD row ledger-apimarket-ratingreplylatency rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.3s
+SHARD row ledger-apimarket-ratingrev rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.3s
+SHARD rc=0 scope=SHARD selected=4 executed=4 green=4 criteria=32 crit_mismatch=0 elapsed=1.4s crit_checked=4 crit_unchecked=0
+=== 76/99 ledger-apimarket-feed rc=0 wall=1.1s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=3 selected_criteria=24 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected ledger-apimarket-feedmonths crit=8 path=ledger\test_apimarket_feedmonths.py
+SHARD selected ledger-apimarket-feedlisting crit=8 path=ledger\test_apimarket_marketfeed_listing.py
+SHARD selected ledger-apimarket-feeddev crit=8 path=ledger\test_apimarket_feeddev.py
+SHARD row ledger-apimarket-feedmonths rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.4s
+SHARD row ledger-apimarket-feedlisting rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.3s
+SHARD row ledger-apimarket-feeddev rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.3s
+SHARD rc=0 scope=SHARD selected=3 executed=3 green=3 criteria=24 crit_mismatch=0 elapsed=1.0s crit_checked=3 crit_unchecked=0
+=== 77/99 ledger-apimarket-listing rc=0 wall=1.3s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=3 selected_criteria=24 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected ledger-apimarket-listingposition crit=8 path=ledger\test_apimarket_listingposition.py
+SHARD selected ledger-apimarket-listingvelocity crit=8 path=ledger\test_apimarket_listingvelocity.py
+SHARD selected ledger-apimarket-listingdemand crit=8 path=ledger\test_apimarket_listingdemand.py
+SHARD row ledger-apimarket-listingposition rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.3s
+SHARD row ledger-apimarket-listingvelocity rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.5s
+SHARD row ledger-apimarket-listingdemand rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.4s
+SHARD rc=0 scope=SHARD selected=3 executed=3 green=3 criteria=24 crit_mismatch=0 elapsed=1.2s crit_checked=3 crit_unchecked=0
+=== 78/99 ledger-apimarket-provider rc=0 wall=1.0s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=2 selected_criteria=16 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected ledger-apimarket-providerrev crit=8 path=ledger\test_apimarket_providerrev.py
+SHARD selected ledger-apimarket-provideridentity crit=8 path=ledger\test_apimarket_provideridentity.py
+SHARD row ledger-apimarket-providerrev rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.3s
+SHARD row ledger-apimarket-provideridentity rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.6s
+SHARD rc=0 scope=SHARD selected=2 executed=2 green=2 criteria=16 crit_mismatch=0 elapsed=0.9s crit_checked=2 crit_unchecked=0
+=== 79/99 ledger-apimarket-relist rc=0 wall=1.0s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=2 selected_criteria=16 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected ledger-apimarket-relist crit=8 path=ledger\test_apimarket_relist.py
+SHARD selected ledger-apimarket-relistgap crit=8 path=ledger\test_apimarket_relistgap.py
+SHARD row ledger-apimarket-relist rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.5s
+SHARD row ledger-apimarket-relistgap rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.4s
+SHARD rc=0 scope=SHARD selected=2 executed=2 green=2 criteria=16 crit_mismatch=0 elapsed=0.9s crit_checked=2 crit_unchecked=0
+=== 80/99 ledger-apimarket-attention rc=0 wall=1.0s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=9 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected ledger-apimarket-attention crit=9 path=ledger\test_apimarket_report_attention.py
+SHARD row ledger-apimarket-attention rc=0 pass=9 fail=0 detail=yes suite=PASS 9/9 crit=9 0.9s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=9 crit_mismatch=0 elapsed=0.9s crit_checked=1 crit_unchecked=0
+=== 81/99 ledger-apimarket-backlogmonths rc=0 wall=0.5s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=8 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected ledger-apimarket-backlogmonths crit=8 path=ledger\test_apimarket_backlogmonths.py
+SHARD row ledger-apimarket-backlogmonths rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.4s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=8 crit_mismatch=0 elapsed=0.4s crit_checked=1 crit_unchecked=0
+=== 82/99 ledger-apimarket-concentration rc=0 wall=0.9s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=8 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected ledger-apimarket-concentration crit=8 path=ledger\test_apimarket_concentration.py
+SHARD row ledger-apimarket-concentration rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.8s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=8 crit_mismatch=0 elapsed=0.8s crit_checked=1 crit_unchecked=0
+=== 83/99 ledger-apimarket-delist rc=0 wall=0.4s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=8 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected ledger-apimarket-delist crit=8 path=ledger\test_apimarket_delist.py
+SHARD row ledger-apimarket-delist rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.3s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=8 crit_mismatch=0 elapsed=0.3s crit_checked=1 crit_unchecked=0
+=== 84/99 ledger-apimarket-devprofile rc=0 wall=0.5s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=8 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected ledger-apimarket-devprofile crit=8 path=ledger\test_apimarket_devprofile.py
+SHARD row ledger-apimarket-devprofile rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.4s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=8 crit_mismatch=0 elapsed=0.4s crit_checked=1 crit_unchecked=0
+=== 85/99 ledger-apimarket-devsalespersist rc=0 wall=0.4s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=7 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected ledger-apimarket-devsalespersist crit=7 path=ledger\test_apimarket_devsalespersist.py
+SHARD row ledger-apimarket-devsalespersist rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.3s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=7 crit_mismatch=0 elapsed=0.3s crit_checked=1 crit_unchecked=0
+=== 86/99 ledger-apimarket-discountmonths rc=0 wall=0.7s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=8 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected ledger-apimarket-discountmonths crit=8 path=ledger\test_apimarket_discountmonths.py
+SHARD row ledger-apimarket-discountmonths rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.6s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=8 crit_mismatch=0 elapsed=0.6s crit_checked=1 crit_unchecked=0
+=== 87/99 ledger-apimarket-hourheatmap rc=0 wall=0.7s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=8 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected ledger-apimarket-hourheatmap crit=8 path=ledger\test_apimarket_hourheatmap.py
+SHARD row ledger-apimarket-hourheatmap rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.6s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=8 crit_mismatch=0 elapsed=0.6s crit_checked=1 crit_unchecked=0
+=== 88/99 ledger-apimarket-persist rc=0 wall=0.5s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=7 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected ledger-apimarket-persist crit=7 path=ledger\test_apimarket_persist.py
+SHARD row ledger-apimarket-persist rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.3s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=7 crit_mismatch=0 elapsed=0.3s crit_checked=1 crit_unchecked=0
+=== 89/99 ledger-apimarket-qna rc=0 wall=0.4s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=8 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected ledger-apimarket-qna crit=8 path=ledger\test_apimarket_qna.py
+SHARD row ledger-apimarket-qna rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.3s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=8 crit_mismatch=0 elapsed=0.3s crit_checked=1 crit_unchecked=0
+=== 90/99 ledger-apimarket-questionmonths rc=0 wall=0.5s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=8 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected ledger-apimarket-questionmonths crit=8 path=ledger\test_apimarket_questionmonths.py
+SHARD row ledger-apimarket-questionmonths rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.4s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=8 crit_mismatch=0 elapsed=0.4s crit_checked=1 crit_unchecked=0
+=== 91/99 ledger-apimarket-ratreply rc=0 wall=0.4s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=8 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected ledger-apimarket-ratreply crit=8 path=ledger\test_apimarket_ratingreply.py
+SHARD row ledger-apimarket-ratreply rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.3s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=8 crit_mismatch=0 elapsed=0.3s crit_checked=1 crit_unchecked=0
+=== 92/99 ledger-apimarket-repeatpurchase rc=0 wall=0.5s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=8 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected ledger-apimarket-repeatpurchase crit=8 path=ledger\test_apimarket_repeatpurchase.py
+SHARD row ledger-apimarket-repeatpurchase rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.4s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=8 crit_mismatch=0 elapsed=0.4s crit_checked=1 crit_unchecked=0
+=== 93/99 ledger-apimarket-restock rc=0 wall=0.6s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=8 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected ledger-apimarket-restock crit=8 path=ledger\test_apimarket_restock.py
+SHARD row ledger-apimarket-restock rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.4s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=8 crit_mismatch=0 elapsed=0.4s crit_checked=1 crit_unchecked=0
+=== 94/99 ledger-apimarket-reviewcycle rc=0 wall=0.7s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=8 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected ledger-apimarket-reviewcycle crit=8 path=ledger\test_apimarket_reviewcycle.py
+SHARD row ledger-apimarket-reviewcycle rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.5s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=8 crit_mismatch=0 elapsed=0.5s crit_checked=1 crit_unchecked=0
+=== 95/99 ledger-apimarket-similar rc=0 wall=0.9s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=8 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected ledger-apimarket-similar crit=8 path=ledger\test_apimarket_similar.py
+SHARD row ledger-apimarket-similar rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.7s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=8 crit_mismatch=0 elapsed=0.7s crit_checked=1 crit_unchecked=0
+=== 96/99 ledger-apimarket-supply rc=0 wall=0.7s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=8 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected ledger-apimarket-supply crit=8 path=ledger\test_apimarket_supply.py
+SHARD row ledger-apimarket-supply rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.5s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=8 crit_mismatch=0 elapsed=0.5s crit_checked=1 crit_unchecked=0
+=== 97/99 ledger-apimarket-ticketsize rc=0 wall=1.1s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=8 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected ledger-apimarket-ticketsize crit=8 path=ledger\test_apimarket_ticketsize.py
+SHARD row ledger-apimarket-ticketsize rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 1.0s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=8 crit_mismatch=0 elapsed=1.0s crit_checked=1 crit_unchecked=0
+=== 98/99 os-probe-seam-registry rc=0 wall=2.3s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=6 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-probe-seam-registry crit=6 path=..\os\test_probe_seam_registry.py
+SHARD row os-probe-seam-registry rc=0 pass=28 fail=0 detail=yes suite=PASS 6/6 crit=6 2.1s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=6 crit_mismatch=0 elapsed=2.1s crit_checked=1 crit_unchecked=0
+=== 99/99 os-suite-output-audit rc=0 wall=3.0s equal=True diffs=-
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=6 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-suite-output-audit crit=6 path=..\os\test_suite_output_audit.py
+SHARD row os-suite-output-audit rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 2.8s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=6 crit_mismatch=0 elapsed=2.8s crit_checked=1 crit_unchecked=0

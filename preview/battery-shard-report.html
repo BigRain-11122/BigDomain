@@ -1,11 +1,12 @@
 <!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
-<title>BigDomain 分片电池面 R3699</title>
+<title>BigDomain 分片电池面 R3700</title>
 <style>body{font-family:system-ui,'Microsoft YaHei',sans-serif;margin:28px;max-width:1000px;line-height:1.6;color:#222}h1{font-size:22px;margin:0 0 6px}h2{font-size:16px;margin:22px 0 8px;border-bottom:1px solid #ddd;padding-bottom:4px}table{border-collapse:collapse;width:100%;font-size:13px}th,td{border:1px solid #ddd;padding:5px 7px;text-align:left}th{background:#f4f4f4}td.n{text-align:right;font-variant-numeric:tabular-nums}.pass{color:#0a6b28;font-weight:600}.red{color:#a11;font-weight:600}.note{background:#fbf7e6;border-left:4px solid #d9b74a;padding:9px 12px;margin:12px 0;font-size:13px}code{background:#f2f2f2;padding:1px 4px}</style></head><body>
-<h1>BigDomain 分片电池面 · R3699</h1>
-<div>渲染自 <code>tools/battery_shard_report.py</code>（跑 <code>tools/battery_shard.py</code> 的真实 stdout）· 2026-11-29T18:39:06</div>
+<h1>BigDomain 分片电池面 · R3700</h1>
+<div>渲染自 <code>tools/battery_shard_report.py</code>（跑 <code>tools/battery_shard.py</code> 的真实 stdout）· 2026-11-29T19:04:53</div>
 <div class="note"><b>本页是分片，不是全量电池：它只跑下列族，未覆盖的 3 套件仍是欠账。</b><br>全表册 849 套件 / 7568 判据；本页覆盖 846 套件 / 7526 判据（99.6%），未覆盖 3 套件。<br>分片不构成电池覆盖——<code>battery_shard.py</code> 自己拒绝 <code>--claim full</code>。</div>
 <h2>结论</h2>
 <p>VERDICT <span class="pass">PASS</span> · 绿族 241 / 241 · 族内套件 846 / 846 执行绿 · 判据 7526 · 判据数不一致 4 · 未比较判据 0（241/241 族已申报）</p>
+<div class="note"><b>实测复核</b>：147 / 241 族已按落地读数在后续窗口重跑比对：现测曾红已修复 <code>心跳面</code>（rc=2 green=0）。未复核的族仍持落地读数。</div>
 <div class="note"><b>声明口径债</b>：1 族的申报判据数与套件实打不一致，合计多计 52 判据（页面判据总数按申报计）<ul><li><code>os-logs</code> OS 日志面：<code>os-logs-append:8!=20</code>、<code>os-logs-append-check:6!=23</code>、<code>os-logs-append-round-main:6!=18</code>、<code>os-logs-append-round-orphan:6!=17</code></li></ul></div>
 <h2>族读数</h2><table><tr><th>族</th><th>标签前缀</th><th>守护面</th><th>rc</th><th>套件</th><th>判据</th><th>未比较</th><th>绿/执行</th><th>耗时</th><th>结论</th></tr>
 <tr><td>大厅实时层</td><td><code>lobby</code></td><td>会话、房间、限流、UGC 闸、持久化</td><td class="n">0</td><td class="n">7</td><td class="n">118</td><td class="n">0</td><td class="n">7 / 7</td><td class="n">193.5s</td><td class="pass">GREEN</td></tr>

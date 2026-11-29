@@ -795,6 +795,31 @@ def render_html(p):
          sum(f["executed"] for f in p["families"]),
          t["selected_criteria"], t["crit_mismatch"],
          t["crit_unchecked"], t["crit_unchecked_seen"], t["families"]))
+    # R3700: a landed row is a reading taken when the family last ran, and a
+    # family can go red between landings -- os-heartbeat did exactly that for
+    # nine rounds. The rows re-run live carry that fact, so the face says how
+    # many were re-checked and names any that disagreed or had to be cured.
+    live = [f for f in p["families"] if f.get("live")]
+    if live:
+        bad = [f for f in live
+               if not f["live"].get("equal") and not f["live"].get("repaired")]
+        fixed = [f for f in live if f["live"].get("repaired")]
+        parts = []
+        if bad:
+            parts.append("\u4e0d\u4e00\u81f4 " + "".join(
+                "<code>%s</code>\uff08%s\uff09" % (f["key"],
+                                                  f["live"].get("found") or "?")
+                for f in bad))
+        if fixed:
+            parts.append("\u73b0\u6d4b\u66fe\u7ea2\u5df2\u4fee\u590d " + "".join(
+                "<code>%s</code>\uff08%s\uff09" % (f["key"],
+                                                  f["live"].get("found") or "?")
+                for f in fixed))
+        a("<div class=\"note\"><b>\u5b9e\u6d4b\u590d\u6838</b>\uff1a%d / %d \u65cf\u5df2\u6309"
+          "\u843d\u5730\u8bfb\u6570\u5728\u540e\u7eed\u7a97\u53e3\u91cd\u8dd1\u6bd4\u5bf9%s\u3002"
+          "\u672a\u590d\u6838\u7684\u65cf\u4ecd\u6301\u843d\u5730\u8bfb\u6570\u3002</div>"
+          % (len(live), len(p["families"]),
+             ("\uff1a" + "\uff1b".join(parts)) if parts else "\uff0c\u5168\u90e8\u4e00\u81f4"))
     # R3699: the closing count above says how many declared-vs-printed
     # disagreements exist; naming them on the face is what makes the number
     # auditable rather than a footnote a reader cannot act on.
