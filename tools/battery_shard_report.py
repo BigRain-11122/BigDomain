@@ -457,6 +457,18 @@ FAMILIES = (
     # overlaps no other family prefix.
     ("ledger-apimarket-search", "\u5546\u54c1\u68c0\u7d22\u9762", "\u68c0\u7d22\u3001\u5206\u9875\u3001\u6392\u5e8f\u3001\u5e93\u5b58\u8fc7\u6ee4"),
     ("ledger-apimarket-devboard", "\u5f00\u53d1\u8005\u770b\u677f\u9762", "\u770b\u677f\u3001\u6708\u805a\u5408\u3001\u8fb9\u754c\u4e0e\u95e8\u63a7\u6301\u4e45\u5316"),
+    # R3689: the rest of the apimarket wall is cut the same measured way. All
+    # four legs were graded green standalone BEFORE their rows existed: claim
+    # 6 suites / 48 criteria in 2.0s, watch 4/32 in 1.7s, seller 23/185 in
+    # 11.3s, refund 6/48 in 77.4s (one suite owns 74.6s of that). These are
+    # the seller console and the after-sale faces - the claims a buyer files,
+    # the refunds that follow, the watch list that brings them back and the
+    # seller's own todo/quality/answer view. Each prefix overlaps no other
+    # family prefix.
+    ("ledger-apimarket-claim", "\u7ef4\u6743\u9762", "\u8bc9\u6c42\u3001\u5904\u7406\u3001\u64a4\u56de\u3001\u5907\u6ce8\u4e0e\u7b49\u5f85"),
+    ("ledger-apimarket-refund", "\u5e02\u573a\u9000\u6b3e\u9762", "\u9000\u6b3e\u539f\u56e0\u3001\u655e\u53e3\u3001\u767b\u8bb0\u518c"),
+    ("ledger-apimarket-watch", "\u5173\u6ce8\u9762", "\u5173\u6ce8\u8f6c\u5316\u3001\u63d0\u9192\u3001\u9884\u7b97"),
+    ("ledger-apimarket-seller", "\u5356\u5bb6\u53f0\u9762", "\u5356\u5bb6\u5f85\u529e\u3001\u8d28\u91cf\u3001\u4f5c\u7b54\u3001\u6708\u805a\u5408"),
 )
 LINKS = ("index.html", "lobby-session-trace.html", "ledger-reconcile-face.html")
 

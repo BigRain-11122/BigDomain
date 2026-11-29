@@ -9849,26 +9849,496 @@
           "suite": "PASS 7/7"
         }
       ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 1.9,
+      "executed": 6,
+      "green": 6,
+      "guards": "诉求、处理、撤回、备注与等待",
+      "key": "维权面",
+      "match": "ledger-apimarket-claim",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7568,
+      "registry_suites": 849,
+      "selected": 6,
+      "selected_criteria": 48,
+      "suites": [
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 0.4,
+          "fail": 0,
+          "label": "ledger-apimarket-claimlatency",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        },
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 0.3,
+          "fail": 0,
+          "label": "ledger-apimarket-claimmonths",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        },
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 0.3,
+          "fail": 0,
+          "label": "ledger-apimarket-claims",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        },
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 0.3,
+          "fail": 0,
+          "label": "ledger-apimarket-claims-respond",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        },
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 0.3,
+          "fail": 0,
+          "label": "ledger-apimarket-claims-withdraw",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        },
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 0.3,
+          "fail": 0,
+          "label": "ledger-apimarket-claimnote",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 76.6,
+      "executed": 6,
+      "green": 6,
+      "guards": "退款原因、敞口、登记册",
+      "key": "市场退款面",
+      "match": "ledger-apimarket-refund",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7568,
+      "registry_suites": 849,
+      "selected": 6,
+      "selected_criteria": 48,
+      "suites": [
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 1.2,
+          "fail": 0,
+          "label": "ledger-apimarket-refund",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        },
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 0.7,
+          "fail": 0,
+          "label": "ledger-apimarket-refundpropensity",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        },
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 0.4,
+          "fail": 0,
+          "label": "ledger-apimarket-refundlatency",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        },
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 0.4,
+          "fail": 0,
+          "label": "ledger-apimarket-refundreasons",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        },
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 0.4,
+          "fail": 0,
+          "label": "ledger-apimarket-refundexposure",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        },
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 73.5,
+          "fail": 0,
+          "label": "ledger-apimarket-refundregister",
+          "pass": 13,
+          "rc": 0,
+          "suite": "PASS 13/13"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 1.3,
+      "executed": 4,
+      "green": 4,
+      "guards": "关注转化、提醒、预算",
+      "key": "关注面",
+      "match": "ledger-apimarket-watch",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7568,
+      "registry_suites": 849,
+      "selected": 4,
+      "selected_criteria": 32,
+      "suites": [
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 0.3,
+          "fail": 0,
+          "label": "ledger-apimarket-watchlist",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        },
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 0.4,
+          "fail": 0,
+          "label": "ledger-apimarket-watchconversion",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        },
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 0.3,
+          "fail": 0,
+          "label": "ledger-apimarket-watchalerts",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        },
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 0.3,
+          "fail": 0,
+          "label": "ledger-apimarket-watchbudget",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 10.3,
+      "executed": 23,
+      "green": 23,
+      "guards": "卖家待办、质量、作答、月聚合",
+      "key": "卖家台面",
+      "match": "ledger-apimarket-seller",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7568,
+      "registry_suites": 849,
+      "selected": 23,
+      "selected_criteria": 185,
+      "suites": [
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 0.5,
+          "fail": 0,
+          "label": "ledger-apimarket-sellercohort",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        },
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 0.4,
+          "fail": 0,
+          "label": "ledger-apimarket-sellercategorymix",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        },
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 0.4,
+          "fail": 0,
+          "label": "ledger-apimarket-sellersupply",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        },
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 1.0,
+          "fail": 0,
+          "label": "ledger-apimarket-sellerrefundreasons",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        },
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 0.4,
+          "fail": 0,
+          "label": "ledger-apimarket-sellerwatchmonths",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        },
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 0.4,
+          "fail": 0,
+          "label": "ledger-apimarket-sellerwatchconversionmonths",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        },
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 0.4,
+          "fail": 0,
+          "label": "ledger-apimarket-sellerratingmonths",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        },
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 0.4,
+          "fail": 0,
+          "label": "ledger-apimarket-sellermonths",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        },
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 0.5,
+          "fail": 0,
+          "label": "ledger-apimarket-sellerquestionmonths",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        },
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 0.4,
+          "fail": 0,
+          "label": "ledger-apimarket-sellerpricecadencemonths",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        },
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 0.4,
+          "fail": 0,
+          "label": "ledger-apimarket-sellerpricedemandmonths",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        },
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 0.4,
+          "fail": 0,
+          "label": "ledger-apimarket-sellerrefundmonths",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        },
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 0.4,
+          "fail": 0,
+          "label": "ledger-apimarket-sellerclaimmonths",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        },
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 0.9,
+          "fail": 0,
+          "label": "ledger-apimarket-sellerdelistmonths",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        },
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 0.6,
+          "fail": 0,
+          "label": "ledger-apimarket-sellerchurnmonths",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        },
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 0.4,
+          "fail": 0,
+          "label": "ledger-apimarket-sellerreplymonths",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        },
+        {
+          "crit": 9,
+          "detail": "yes",
+          "elapsed_s": 0.5,
+          "fail": 0,
+          "label": "ledger-apimarket-sellerrestockmonths",
+          "pass": 9,
+          "rc": 0,
+          "suite": "PASS 9/9"
+        },
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 0.4,
+          "fail": 0,
+          "label": "ledger-apimarket-sellerrepeatmonths",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        },
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 0.3,
+          "fail": 0,
+          "label": "ledger-apimarket-sellerinbox",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        },
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 0.3,
+          "fail": 0,
+          "label": "ledger-apimarket-sellerledger",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        },
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 0.3,
+          "fail": 0,
+          "label": "ledger-apimarket-sellertodo",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        },
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 0.3,
+          "fail": 0,
+          "label": "ledger-apimarket-sellerquality",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        },
+        {
+          "crit": 8,
+          "detail": "yes",
+          "elapsed_s": 0.4,
+          "fail": 0,
+          "label": "ledger-apimarket-selleranswers",
+          "pass": 8,
+          "rc": 0,
+          "suite": "PASS 8/8"
+        }
+      ]
     }
   ],
-  "generated_at": "2026-11-29T14:32:58",
-  "not_the_battery": "本页是分片，不是全量电池：它只跑下列族，未覆盖的 206 套件仍是欠账。",
+  "generated_at": "2026-11-29T14:49:53",
+  "not_the_battery": "本页是分片，不是全量电池：它只跑下列族，未覆盖的 167 套件仍是欠账。",
   "registry": {
     "criteria": 7568,
     "suites": 849
   },
-  "round": "R3688",
+  "round": "R3689",
   "totals": {
-    "cover_pct": 75.7,
+    "cover_pct": 80.3,
     "crit_mismatch": 4,
     "crit_unchecked": 0,
-    "crit_unchecked_seen": 171,
-    "families": 171,
-    "green_families": 171,
+    "crit_unchecked_seen": 175,
+    "families": 175,
+    "green_families": 175,
     "red_families": 0,
-    "selected": 643,
-    "selected_criteria": 6016,
-    "uncovered_suites": 206
+    "selected": 682,
+    "selected_criteria": 6329,
+    "uncovered_suites": 167
   },
   "verdict": "PASS"
 }
