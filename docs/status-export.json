@@ -1,21 +1,21 @@
 {
   "ceo_face": {
     "board_pages_skipped": [],
-    "current": "2026-11-29 R3696 PRODUCT: the CEO battery page now grades the five dialect guard probes that close the deep probe wall - one file moved (tools/battery_shard_report.py): one FAMILIES row plus a four-line comment, git diff 7 inserted and 0 removed, the edited source scans 81870 bytes with max byte 126, zero bytes above 127 and 1193 CRLF endings with no bare LF, and the key reads Probe dialect guard tail face.",
+    "current": "2026-11-29 R3698 HONEST (tail of the census-pricing round, landed on its own tick because one append names one round): (a) one repeat-defect was made and named - the first census timing piped Tee-Object into Select-Object -Last, exactly the prior judgement shape, and the five-minute silence guard killed it with zero output; (b) the second attempt used a heartbeat driver and produced a real lower bound rather than a guess; (c) 240 landed families still carry landing-time numbers and this window re-measured one, so no full re-measure is claimed; (d) no product row and no FAMILIES row moved, so the page is byte-unchanged and no battery re-derive was owed; (e) the increment is a priced exclusion (census is at least 285s and was never seen to close, so it stays off the page by measured cost) plus the first of 241 live re-measurements matching its landing numbers exactly; (f) not claimed: full battery, Docker, S4U (still an Interactive logon), the reconcile evidence leg (still qa/reconcile-all-R2739.log), the three qa/crawl-* files are not this window own, zero payment capability and no network beyond loopback; (g) this window is over the 25 minute budget.",
     "do": "2026-11-25 R3456 PRODUCT: the answer-revision question now has a door - api_answer_history (live with AC-AMAW1..8 and its own suite on disk) had zero readers across tools/, preview/ and src/os, so 'which answer was rewritten, what did it say before, what does it say now and how often did it change' could only be read by calling the sandbox from a shell - while api_seller_answers and api_listing_qna publish only the CURRENT wording.",
-    "last_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]",
-    "latest_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]",
+    "last_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 mtime]",
+    "latest_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 mtime]",
     "latest_artifact_abs": "C:\\Users\\sjs20\\Desktop\\FluxGroup\\domain\\BigDomain\\preview\\first-yuan-chain.html",
     "latest_artifact_note": "",
-    "latest_evidence": "qa/round-R3696-widen.log (2135B, 2026-11-29, sha256 820090742aa8)",
+    "latest_evidence": "qa/round-R3697-remeasure-buyer.log (4924B, 2026-11-29, sha256 9e4c8a4f4332)",
     "newest_pair_on_disk_is_board": false,
-    "next_milestone": "[R3696] next window (<=48h): (0) **carrier**：`state_fold_run.py --check` + `logs_toolkit append --check` 首动作（本窗读 49911/78500、写后 56166，余 22334——下窗先看余量再决定折）。(1) **唯一还剩的可测件=`os-suite-closing-row-census`**（24 判据）：R3692 在 240s 腿帽下 rc=124，成本从未量清；正法=先用流式单腿计时（`python -u tools/battery_shard.py --match os-suite-closing-row-census`，逐行回显+心跳，墙帽 2100s）拿到真实耗时，再决定申报与否；装成则覆盖 848/849=99.9%，只剩两个裸标签。(2) **扩面已耗尽**：页上余量只有 1 块看板 + 2 个永不入族的裸标签——后续窗的正事从「扩面」转为**复用行重测**（本线多窗记「既有多行复用未重量」，是真实质量缺口）与 census 定价。(3) **benchmarks refresh due 2026-12-01**（`benchmarks_refreshed=2026-11-24`）：12-01 起第一窗以刷新轮开局（P-2026-09-24-56）。(4) **S4U 仍未落地**：`BigDomain-OSLoop` `LogonType=Interactive`；正法=提权会话跑 `src/os/register_loop_task.ps1`，读回必须 S4U。(5) **照旧挂账**：全量 battery 未跑、reconcile 证据腿仍 `qa/reconcile-all-R2739.log`、`state/qa_replacements.jsonl` broken=5、三个 `qa/crawl-*` 非本窗所写。(6) **R3696 三条新判例**：①**`Tee-Object` 之后禁接任何聚合器**（`Select-Object -Last/-First`、`Measure-Command` 同理）——聚合器会把每个对象攒到流末尾才吐，5 分钟静默窗照杀，且被杀时页面零写；流式驱动的正法=裸 `| Tee-Object -FilePath <log>`，事后读日志文件取尾。②**被杀轮必须用真实产出的 sha256 前后对照证明「未写」**，不能只凭「驱动有守卫」推断。③**扩面的终点是「2 个不可入族的裸标签」**——到达后不得再造新族凑数，应转重测与定价（自驱律防造活凑数）。(7) **顺序律**：state/板面先写、环最后跑、提交后再跑 `python src/os/export_round.py` 落 (truncated)",
-    "next_milestone_due": "2026-12-01T18:15:52+08:00",
-    "updated_at": "2026-11-29T18:15:52+08:00",
+    "next_milestone": "[R3698] next window (<=48h): (0) **carrier 首动作**：`state_fold_run.py --check` + `logs_toolkit append --check`（本窗读 56166→60169/78500，余 18331——**下窗若追加多行应先折**）。(1) **正事已从扩面转为「复用行重测」**：241 族中仅 buyer 一条被实时重测（R3697），**余 240 条仍是落板时读数**——正法=每窗按成本挑 1-2 个中成本族（`--match <族前缀>`）实时重跑并与 `preview/battery-shard-report.json` 的该行逐项比（selected/criteria/green/mismatch），读数不符即真实缺陷；长族（如 buyerhistory 34.1s/条）留单独窗。(2) **`os-suite-closing-row-census` 已定价不入族**（≥285s 未收口，R3692+R3697 双证）；若将来要装，须先证明它能在 ≤120s 收口，否则页面判官成本不可接受。(3) **裸标签 `ledger`(11)/`ledger-apimarket`(7)**：前缀嵌套律永不入族，页上点名即可。(4) **benchmarks refresh due 2026-12-01**（`benchmarks_refreshed=2026-11-24`）：12-01 起第一窗以刷新轮开局（P-2026-09-24-56）。(5) **S4U 仍未落地**：`BigDomain-OSLoop` `LogonType=Interactive`；正法=提权会话跑 `src/os/register_loop_task.ps1`，读回必须 S4U。(6) **照旧挂账**：全量 battery 未跑、reconcile 证据腿仍 `qa/reconcile-all-R2739.log`、`state/qa_replacements.jsonl` broken=5、三个 `qa/crawl-*` 非本窗所写。(7) **R3697 两条新判例**：①`logs_toolkit append` 一轮只能锚一个 round 且 tick 必须递增——同轮补行不可能，正法=**一次 append 给全所有行**，否则尾部行只能落到下一 tick 的 round（本窗即如此：R3698 承载 R3697 的 HONEST/tokens 尾行）；②round 标签只接受 `R<digits>`，`R3697b` 之类被 `E_LAP_ROUND` 拒绝。(8) **顺序律**：state/板面先写、环最后跑、提交后再跑 `python (truncated)",
+    "next_milestone_due": "2026-12-01T18:29:51+08:00",
+    "updated_at": "2026-11-29T18:29:51+08:00",
     "heartbeat": {
       "tick": 3690,
-      "state_tick": 3696,
-      "lag": 6,
+      "state_tick": 3698,
+      "lag": 8,
       "verdict": "FLAG",
       "reason": "heartbeat_row_debt"
     },
@@ -35,14 +35,14 @@
       "criteria_claims": 0
     },
     "corpus": {
-      "files": 5158,
-      "bytes": 512344130,
+      "files": 5160,
+      "bytes": 512349544,
       "mb": 512.3,
-      "readable": 5158
+      "readable": 5160
     }
   },
-  "current": "2026-11-29 R3696 PRODUCT: the CEO battery page now grades the five dialect guard probes that close the deep probe wall - one file moved (tools/battery_shard_report.py): one FAMILIES row plus a four-line comment, git diff 7 inserted and 0 removed, the edited source scans 81870 bytes with max byte 126, zero bytes above 127 and 1193 CRLF endings with no bare LF, and the key reads Probe dialect guard tail face.",
-  "claims": {"claimed": 19, "captured": 1, "contradicted": 1, "uncaptured": 17, "historic": 1, "rows": 142, "present": true, "census_ts": "2026-11-29T18:15:52+08:00"},
+  "current": "2026-11-29 R3698 HONEST (tail of the census-pricing round, landed on its own tick because one append names one round): (a) one repeat-defect was made and named - the first census timing piped Tee-Object into Select-Object -Last, exactly the prior judgement shape, and the five-minute silence guard killed it with zero output; (b) the second attempt used a heartbeat driver and produced a real lower bound rather than a guess; (c) 240 landed families still carry landing-time numbers and this window re-measured one, so no full re-measure is claimed; (d) no product row and no FAMILIES row moved, so the page is byte-unchanged and no battery re-derive was owed; (e) the increment is a priced exclusion (census is at least 285s and was never seen to close, so it stays off the page by measured cost) plus the first of 241 live re-measurements matching its landing numbers exactly; (f) not claimed: full battery, Docker, S4U (still an Interactive logon), the reconcile evidence leg (still qa/reconcile-all-R2739.log), the three qa/crawl-* files are not this window own, zero payment capability and no network beyond loopback; (g) this window is over the 25 minute budget.",
+  "claims": {"claimed": 19, "captured": 1, "contradicted": 1, "uncaptured": 17, "historic": 1, "rows": 142, "present": true, "census_ts": "2026-11-29T18:29:51+08:00"},
   "chain": {"present": true, "rows": 142, "broken": 5, "path": "state/qa_replacements.jsonl", "partial": 5, "declared": 1, "unexplained": 0, "adjudication": "OK", "landed_ok": 6, "landed_missing": 0, "rewritten": 0, "excused": 1},
   "depts": [
     {
@@ -71,13 +71,13 @@
       "t": "复用 docs/research/ 调研面正名扩权（X068·零新编制零新循环零新台账）；席位=宿主 OSLoop 常驻执行体兼任（一人多岗·L0 承载）；台账=docs/research/ R-件编目 12 件（README=编目面）；节律=周轮前沿扫描寄宿 OSLoop 认领步+scan_five_still 条件项；职能三件套=即 hot 即报 24h+统计面板复用 status-export/global-benchmarks（M5 直读）+P-65 应用表挂承接；首件接产=U231 块面件（R318·总规 v1.1 收口 ≤09-28 12:00）"
     }
   ],
-  "do": "2026-11-29 R3696 PRODUCT: the CEO battery page now grades the five dialect guard probes that close the deep probe wall - one file moved (tools/battery_shard_report.py): one FAMILIES row plus a four-line comment, git diff 7 inserted and 0 removed, the edited source scans 81870 bytes with max byte 126, zero bytes above 127 and 1193 CRLF endings with no bare LF, and the key reads Probe dialect guard tail face.",
-  "export_ts": "2026-11-29T18:15:52+08:00",
-  "latest_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]",
-  "latest_evidence": "qa/round-R3696-widen.log (2135B, 2026-11-29, sha256 820090742aa8)",
-  "next_milestone": "[R3696] next window (<=48h): (0) **carrier**：`state_fold_run.py --check` + `logs_toolkit append --check` 首动作（本窗读 49911/78500、写后 56166，余 22334——下窗先看余量再决定折）。(1) **唯一还剩的可测件=`os-suite-closing-row-census`**（24 判据）：R3692 在 240s 腿帽下 rc=124，成本从未量清；正法=先用流式单腿计时（`python -u tools/battery_shard.py --match os-suite-closing-row-census`，逐行回显+心跳，墙帽 2100s）拿到真实耗时，再决定申报与否；装成则覆盖 848/849=99.9%，只剩两个裸标签。(2) **扩面已耗尽**：页上余量只有 1 块看板 + 2 个永不入族的裸标签——后续窗的正事从「扩面」转为**复用行重测**（本线多窗记「既有多行复用未重量」，是真实质量缺口）与 census 定价。(3) **benchmarks refresh due 2026-12-01**（`benchmarks_refreshed=2026-11-24`）：12-01 起第一窗以刷新轮开局（P-2026-09-24-56）。(4) **S4U 仍未落地**：`BigDomain-OSLoop` `LogonType=Interactive`；正法=提权会话跑 `src/os/register_loop_task.ps1`，读回必须 S4U。(5) **照旧挂账**：全量 battery 未跑、reconcile 证据腿仍 `qa/reconcile-all-R2739.log`、`state/qa_replacements.jsonl` broken=5、三个 `qa/crawl-*` 非本窗所写。(6) **R3696 三条新判例**：①**`Tee-Object` 之后禁接任何聚合器**（`Select-Object -Last/-First`、`Measure-Command` 同理）——聚合器会把每个对象攒到流末尾才吐，5 分钟静默窗照杀，且被杀时页面零写；流式驱动的正法=裸 `| Tee-Object -FilePath <log>`，事后读日志文件取尾。②**被杀轮必须用真实产出的 sha256 前后对照证明「未写」**，不能只凭「驱动有守卫」推断。③**扩面的终点是「2 个不可入族的裸标签」**——到达后不得再造新族凑数，应转重测与定价（自驱律防造活凑数）。(7) **顺序律**：state/板面先写、环最后跑、提交后再跑 `python src/os/export_round.py` 落 (truncated)",
+  "do": "2026-11-29 R3698 HONEST (tail of the census-pricing round, landed on its own tick because one append names one round): (a) one repeat-defect was made and named - the first census timing piped Tee-Object into Select-Object -Last, exactly the prior judgement shape, and the five-minute silence guard killed it with zero output; (b) the second attempt used a heartbeat driver and produced a real lower bound rather than a guess; (c) 240 landed families still carry landing-time numbers and this window re-measured one, so no full re-measure is claimed; (d) no product row and no FAMILIES row moved, so the page is byte-unchanged and no battery re-derive was owed; (e) the increment is a priced exclusion (census is at least 285s and was never seen to close, so it stays off the page by measured cost) plus the first of 241 live re-measurements matching its landing numbers exactly; (f) not claimed: full battery, Docker, S4U (still an Interactive logon), the reconcile evidence leg (still qa/reconcile-all-R2739.log), the three qa/crawl-* files are not this window own, zero payment capability and no network beyond loopback; (g) this window is over the 25 minute budget.",
+  "export_ts": "2026-11-29T18:29:51+08:00",
+  "latest_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 mtime]",
+  "latest_evidence": "qa/round-R3697-remeasure-buyer.log (4924B, 2026-11-29, sha256 9e4c8a4f4332)",
+  "next_milestone": "[R3698] next window (<=48h): (0) **carrier 首动作**：`state_fold_run.py --check` + `logs_toolkit append --check`（本窗读 56166→60169/78500，余 18331——**下窗若追加多行应先折**）。(1) **正事已从扩面转为「复用行重测」**：241 族中仅 buyer 一条被实时重测（R3697），**余 240 条仍是落板时读数**——正法=每窗按成本挑 1-2 个中成本族（`--match <族前缀>`）实时重跑并与 `preview/battery-shard-report.json` 的该行逐项比（selected/criteria/green/mismatch），读数不符即真实缺陷；长族（如 buyerhistory 34.1s/条）留单独窗。(2) **`os-suite-closing-row-census` 已定价不入族**（≥285s 未收口，R3692+R3697 双证）；若将来要装，须先证明它能在 ≤120s 收口，否则页面判官成本不可接受。(3) **裸标签 `ledger`(11)/`ledger-apimarket`(7)**：前缀嵌套律永不入族，页上点名即可。(4) **benchmarks refresh due 2026-12-01**（`benchmarks_refreshed=2026-11-24`）：12-01 起第一窗以刷新轮开局（P-2026-09-24-56）。(5) **S4U 仍未落地**：`BigDomain-OSLoop` `LogonType=Interactive`；正法=提权会话跑 `src/os/register_loop_task.ps1`，读回必须 S4U。(6) **照旧挂账**：全量 battery 未跑、reconcile 证据腿仍 `qa/reconcile-all-R2739.log`、`state/qa_replacements.jsonl` broken=5、三个 `qa/crawl-*` 非本窗所写。(7) **R3697 两条新判例**：①`logs_toolkit append` 一轮只能锚一个 round 且 tick 必须递增——同轮补行不可能，正法=**一次 append 给全所有行**，否则尾部行只能落到下一 tick 的 round（本窗即如此：R3698 承载 R3697 的 HONEST/tokens 尾行）；②round 标签只接受 `R<digits>`，`R3697b` 之类被 `E_LAP_ROUND` 拒绝。(8) **顺序律**：state/板面先写、环最后跑、提交后再跑 `python (truncated)",
   "outs": [
-    "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]",
+    "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 mtime]",
     "preview/journey-19.9.html (12907B) + preview/journey-19.9.json (8012B) [2026-11-29 commit]",
     "preview/money-path-demo.html (13359B) + preview/money-path-demo.json (6141B) [2026-11-29 mtime]",
     "preview/payment-gate-report.html (7729B) + preview/payment-gate-report.json (7032B) [2026-11-29 commit]",
@@ -218,20 +218,20 @@
     "shortfall_total": 15,
     "verdict": "FLOOR-DEBT"
   },
-  "results": [["3696", "OSLoop 执行 tick"]],
+  "results": [["3698", "OSLoop 执行 tick"]],
   "results_archive": {
     "bytes": 336680,
     "count": 179,
     "path": "logs/status-export-legacy-2026-11.json",
     "sha256": "f69438b333bfdcbfdfdb15a0416cd84cae18fb5f4b7d5b1f4048e7489b62f8e7"
   },
-  "self_drive": {"window": "2026-11-23..2026-11-29", "window_days": 7, "log_lines_in_window": 73, "idle_fast_mention_lines": 0, "no_pullable_mention_lines": 0, "substantive_non_idle_mention_lines": 64, "proposals_total": 11, "proposals_open": 9, "queue_main_open": 6, "queue_tech_open": 5, "queue_explore_open": 1},
-  "state_bytes": 56166,
-  "next_milestone_due": "2026-12-01T18:15:52+08:00",
+  "self_drive": {"window": "2026-11-23..2026-11-29", "window_days": 7, "log_lines_in_window": 78, "idle_fast_mention_lines": 0, "no_pullable_mention_lines": 0, "substantive_non_idle_mention_lines": 68, "proposals_total": 11, "proposals_open": 9, "queue_main_open": 6, "queue_tech_open": 5, "queue_explore_open": 1},
+  "state_bytes": 60169,
+  "next_milestone_due": "2026-12-01T18:29:51+08:00",
   "heartbeat": {
     "tick": 3690,
-    "state_tick": 3696,
-    "lag": 6,
+    "state_tick": 3698,
+    "lag": 8,
     "verdict": "FLAG",
     "reason": "heartbeat_row_debt"
   },
@@ -251,9 +251,9 @@
     "criteria_claims": 0
   },
   "corpus": {
-    "files": 5158,
-    "bytes": 512344130,
+    "files": 5160,
+    "bytes": 512349544,
     "mb": 512.3,
-    "readable": 5158
+    "readable": 5160
   }
 }

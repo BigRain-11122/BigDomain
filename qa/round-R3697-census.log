@@ -1,0 +1,21 @@
+LEG      0s SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=24 cap=600s leg_cap=600s overrides=1 exact=0 state=RUNNING
+LEG      0s SHARD selected os-suite-closing-row-census crit=24 path=..\os\test_suite_closing_row_census.py
+BEAT t=15s
+BEAT t=30s
+BEAT t=45s
+BEAT t=60s
+BEAT t=75s
+BEAT t=90s
+BEAT t=105s
+BEAT t=120s
+BEAT t=135s
+BEAT t=150s
+BEAT t=165s
+BEAT t=180s
+BEAT t=195s
+BEAT t=210s
+BEAT t=225s
+BEAT t=240s
+BEAT t=255s
+BEAT t=270s
+BEAT t=285s

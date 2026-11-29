@@ -1,0 +1,48 @@
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=23 selected_criteria=184 cap=600s leg_cap=600s overrides=1 exact=0 state=RUNNING
+SHARD selected ledger-apimarket-buyerlibrary crit=8 path=ledger\test_apimarket_library.py
+SHARD selected ledger-apimarket-buyercategoryspend crit=8 path=ledger\test_apimarket_buyercategoryspend.py
+SHARD selected ledger-apimarket-buyersellerspend crit=8 path=ledger\test_apimarket_buyersellerspend.py
+SHARD selected ledger-apimarket-buyerratingpattern crit=8 path=ledger\test_apimarket_buyerratingpattern.py
+SHARD selected ledger-apimarket-buyerconcentration crit=8 path=ledger\test_apimarket_buyerconcentration.py
+SHARD selected ledger-apimarket-buyercohort crit=8 path=ledger\test_apimarket_buyercohort.py
+SHARD selected ledger-apimarket-buyerretention crit=8 path=ledger\test_apimarket_buyerretention.py
+SHARD selected ledger-apimarket-buyerwatchcategorymix crit=8 path=ledger\test_apimarket_buyerwatchcategorymix.py
+SHARD selected ledger-apimarket-buyerwatchmonths crit=8 path=ledger\test_apimarket_buyerwatchmonths.py
+SHARD selected ledger-apimarket-buyeranswerwait crit=8 path=ledger\test_apimarket_buyeranswerwait.py
+SHARD selected ledger-apimarket-buyerrefundmonths crit=8 path=ledger\test_apimarket_buyerrefundmonths.py
+SHARD selected ledger-apimarket-buyerclaimoutcomemonths crit=8 path=ledger\test_apimarket_buyerclaimoutcomemonths.py
+SHARD selected ledger-apimarket-buyerquestionmonths crit=8 path=ledger\test_apimarket_buyerquestionmonths.py
+SHARD selected ledger-apimarket-buyerclaimmonths crit=8 path=ledger\test_apimarket_buyerclaimmonths.py
+SHARD selected ledger-apimarket-buyerpricereaction crit=8 path=ledger\test_apimarket_buyerpricereaction.py
+SHARD selected ledger-apimarket-buyergapmonths crit=8 path=ledger\test_apimarket_buyergapmonths.py
+SHARD selected ledger-apimarket-buyerprofile crit=8 path=ledger\test_apimarket_buyerprofile.py
+SHARD selected ledger-apimarket-buyerledger crit=8 path=ledger\test_apimarket_buyerledger.py
+SHARD selected ledger-apimarket-buyermonths crit=8 path=ledger\test_apimarket_buyermonths.py
+SHARD selected ledger-apimarket-buyerhistory crit=8 path=ledger\test_apimarket_report_buyerhistory.py
+SHARD selected ledger-apimarket-buyertodo crit=8 path=ledger\test_apimarket_buyertodo.py
+SHARD selected ledger-apimarket-buyerclaimtodo crit=8 path=ledger\test_apimarket_buyerclaimtodo.py
+SHARD selected ledger-apimarket-buyerquestions crit=8 path=ledger\test_apimarket_buyerquestions.py
+SHARD row ledger-apimarket-buyerlibrary rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.3s
+SHARD row ledger-apimarket-buyercategoryspend rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.5s
+SHARD row ledger-apimarket-buyersellerspend rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.4s
+SHARD row ledger-apimarket-buyerratingpattern rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.5s
+SHARD row ledger-apimarket-buyerconcentration rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.5s
+SHARD row ledger-apimarket-buyercohort rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.6s
+SHARD row ledger-apimarket-buyerretention rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.6s
+SHARD row ledger-apimarket-buyerwatchcategorymix rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 1.0s
+SHARD row ledger-apimarket-buyerwatchmonths rc=0 pass=9 fail=0 detail=yes suite=PASS 8/8 crit=8 0.4s
+SHARD row ledger-apimarket-buyeranswerwait rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.3s
+SHARD row ledger-apimarket-buyerrefundmonths rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.4s
+SHARD row ledger-apimarket-buyerclaimoutcomemonths rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.4s
+SHARD row ledger-apimarket-buyerquestionmonths rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.4s
+SHARD row ledger-apimarket-buyerclaimmonths rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.4s
+SHARD row ledger-apimarket-buyerpricereaction rc=0 pass=9 fail=0 detail=yes suite=PASS 8/8 crit=8 0.4s
+SHARD row ledger-apimarket-buyergapmonths rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.3s
+SHARD row ledger-apimarket-buyerprofile rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.3s
+SHARD row ledger-apimarket-buyerledger rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.3s
+SHARD row ledger-apimarket-buyermonths rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.3s
+SHARD row ledger-apimarket-buyerhistory rc=0 pass=10 fail=0 detail=yes suite=PASS 10/10 crit=8 34.1s
+SHARD row ledger-apimarket-buyertodo rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.6s
+SHARD row ledger-apimarket-buyerclaimtodo rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.4s
+SHARD row ledger-apimarket-buyerquestions rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.3s
+SHARD rc=0 scope=SHARD selected=23 executed=23 green=23 criteria=184 crit_mismatch=0 elapsed=43.7s crit_checked=23 crit_unchecked=0
