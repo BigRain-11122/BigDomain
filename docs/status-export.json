@@ -9,9 +9,9 @@
     "latest_artifact_note": "newest artifact this window is EVIDENCE, not a product page: qa/round-R3705-remeasure.log (15505B, 2026-11-29, sha256 bffc49b50ddf)",
     "latest_evidence": "qa/round-R3705-remeasure.log (15505B, 2026-11-29, sha256 bffc49b50ddf)",
     "newest_pair_on_disk_is_board": true,
-    "next_milestone": "[R3704] next window (<=48h): (0) **重测续批次**：219/241 已实测（本窗 +7 族），余 **22 族**=`elapsed<=120s` 桶里尚未测的 16 族（前门卡面 100.6s、逐面配对回执面 83.6、位点扫描面 83.0、水位面 76.6、市场退款面 76.6、启动全检面 74.2、别名表达式面 68.4、配对普查面 63.7、OS 导出面 58.5、提交前闸面 52.1、大厅接线面 49.9、买家行为面 49.2、面板面 44.8、OS 导出新鲜度面 44.0、不可命名尾面 118.0、探针方言守卫尾面 295.6 视窗拆段）+ `>120s` 六族（别名属性导入链面 1461.6、大厅实时层 193.5、收口面 171.8、OS 交付面 142.9、OS 电池面 134.0——长族单独窗）；格式同 `qa/round-R3704-remeasure.json`，日志须经 `tools/qa_log.py` 原生重写。 (1) **声明口径债**：`os-logs` 四套件现读 `8!=20 / 6!=23 / 6!=18 / 12!=17`（本窗实测重读 4 处不符，与落板一致，属注册表申报口径，不改数）。 (2) `os-suite-closing-row-census` 已定价不入族（≥285s 未收口）。 (3) 裸标签 `ledger`(11)/`ledger-apimarket`(7) 永不入族。 (4) **benchmarks refresh due 2026-12-01**（`benchmarks_refreshed=2026-11-24`）：12-01 起首个窗以刷新轮开局。 (5) **S4U 仍未落地**（`LogonType=Interactive`）。 (6) 照旧挂账：全量 battery 未跑、reconcile 证据腿仍 `qa/reconcile-all-R2739.log`、`state/qa_replacements.jsonl` broken=5、三个 `qa/crawl-*` 非本窗所写。 (7) **R3704 两条判例**：① **比对键必须用 `match` 串而非中文标签**——本窗首版只读探针按 `key`（中文标签）比对 artefact 与页面，得出「已实测 66、剩 173」的错误结论，改用 `match` 后复测为 212/241、剩 29；同一份数据换个键就换个世界，只读探针也要有对照。② **「已实测」计数来自行内 `live` 记录的存在性**（渲染器 `live = [f for f in families if f.get(\"live\")]`），所以落板驱动必须把测量记录挂回行；把数字写进任何别处（例如页脚汇总）都会与重渲染脱钩。",
-    "next_milestone_due": "2026-12-01T21:04:34+08:00",
-    "updated_at": "2026-11-29T21:04:34+08:00",
+    "next_milestone": "[R3705] next window (<=48h): (0) **重测续批次**：227/241 已实测，余 **14 族**仍未复核=`elapsed<=120s` 桶剩 8 族（别名表达式面 68.4、启动全检面 74.2、水位面 76.6、市场退款面 76.6、位点扫描面 83.0、逐面配对回执面 83.6、前门卡面 100.6、不可命名尾面 118.0）+ `>120s` 六族（OS 电池面 134.0、OS 交付面 142.9、收口面 171.8、大厅实时层 193.5、探针方言守卫尾面 295.6、别名属性导入链面 1461.6——长族单独窗）。格式同 `qa/round-R3705-remeasure.json`，日志须经 `tools/qa_log.py --from` 原生重写。 (1) **普查配对必须每窗重推**（本窗实证）：`preview/preview-pair-census.*` 覆盖 `preview/` 全部配对且按提交历史分类，所以任何一次 preview 写入或提交都会让它过期，AC-PPC4 随即读红——正法=**preview 落板 → 提交 → 重推普查 → 再提交**，把普查放在窗口最后一件。 (2) **`tools/preview_pair_census.py` 没有 `--help` 分支**：不带旗即落盘（本窗误触即写），探针要用 `--check`。 (3) 声明口径债：`os-logs` 四套件现读 `8!=20 / 6!=23 / 6!=18 / 12!=17`，注册表申报口径，不改数。 (4) `os-suite-closing-row-census` 已定价不入族（≥285s 未收口）。 (5) 裸标签 `ledger`(11)/`ledger-apimarket`(7) 永不入族。 (6) **benchmarks refresh due 2026-12-01**（`benchmarks_refreshed=2026-11-24`）。 (7) **S4U 仍未落地**（`LogonType=Interactive`）。 (8) 照旧挂账：全量 battery 未跑、reconcile 证据腿仍 `qa/reconcile-all-R2739.log`、`state/qa_replacements.jsonl` broken=5、三个 `qa/crawl-*` 非本窗所写。",
+    "next_milestone_due": "2026-12-01T21:06:32+08:00",
+    "updated_at": "2026-11-29T21:06:32+08:00",
     "heartbeat": {
       "tick": 3705,
       "state_tick": 3705,
@@ -42,7 +42,7 @@
     }
   },
   "current": "2026-11-29 R3705 REMEASURED: the eight cheapest of the 22 unverified families were derived from the page rows by live-record absence rather than by Chinese label (R3704 lesson 1) and ran live through the shipped runner in 387.0s total (tmp/remeasure_R3705.py, 300s per-family cap, qa/round-R3705-remeasure.json plus its raw .log): os-comma, os-status-export, panel, ledger-apimarket-buyer, os-lobby, os-pre-commit-gate, os-export matched their landed rows field by field, and preview-pair-census did not - landed green=1 against a live green=0 with the suite reading FAIL 15/16 on AC-PPC4.",
-  "claims": {"claimed": 19, "captured": 1, "contradicted": 1, "uncaptured": 17, "historic": 1, "rows": 151, "present": true, "census_ts": "2026-11-29T21:04:34+08:00"},
+  "claims": {"claimed": 19, "captured": 1, "contradicted": 1, "uncaptured": 17, "historic": 1, "rows": 151, "present": true, "census_ts": "2026-11-29T21:06:32+08:00"},
   "chain": {"present": true, "rows": 151, "broken": 5, "path": "state/qa_replacements.jsonl", "partial": 5, "declared": 1, "unexplained": 0, "adjudication": "OK", "landed_ok": 6, "landed_missing": 0, "rewritten": 0, "excused": 1},
   "depts": [
     {
@@ -72,10 +72,10 @@
     }
   ],
   "do": "2026-11-29 R3705 REMEASURED: the eight cheapest of the 22 unverified families were derived from the page rows by live-record absence rather than by Chinese label (R3704 lesson 1) and ran live through the shipped runner in 387.0s total (tmp/remeasure_R3705.py, 300s per-family cap, qa/round-R3705-remeasure.json plus its raw .log): os-comma, os-status-export, panel, ledger-apimarket-buyer, os-lobby, os-pre-commit-gate, os-export matched their landed rows field by field, and preview-pair-census did not - landed green=1 against a live green=0 with the suite reading FAIL 15/16 on AC-PPC4.",
-  "export_ts": "2026-11-29T21:04:34+08:00",
+  "export_ts": "2026-11-29T21:06:32+08:00",
   "latest_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]",
   "latest_evidence": "qa/round-R3705-remeasure.log (15505B, 2026-11-29, sha256 bffc49b50ddf)",
-  "next_milestone": "[R3704] next window (<=48h): (0) **重测续批次**：219/241 已实测（本窗 +7 族），余 **22 族**=`elapsed<=120s` 桶里尚未测的 16 族（前门卡面 100.6s、逐面配对回执面 83.6、位点扫描面 83.0、水位面 76.6、市场退款面 76.6、启动全检面 74.2、别名表达式面 68.4、配对普查面 63.7、OS 导出面 58.5、提交前闸面 52.1、大厅接线面 49.9、买家行为面 49.2、面板面 44.8、OS 导出新鲜度面 44.0、不可命名尾面 118.0、探针方言守卫尾面 295.6 视窗拆段）+ `>120s` 六族（别名属性导入链面 1461.6、大厅实时层 193.5、收口面 171.8、OS 交付面 142.9、OS 电池面 134.0——长族单独窗）；格式同 `qa/round-R3704-remeasure.json`，日志须经 `tools/qa_log.py` 原生重写。 (1) **声明口径债**：`os-logs` 四套件现读 `8!=20 / 6!=23 / 6!=18 / 12!=17`（本窗实测重读 4 处不符，与落板一致，属注册表申报口径，不改数）。 (2) `os-suite-closing-row-census` 已定价不入族（≥285s 未收口）。 (3) 裸标签 `ledger`(11)/`ledger-apimarket`(7) 永不入族。 (4) **benchmarks refresh due 2026-12-01**（`benchmarks_refreshed=2026-11-24`）：12-01 起首个窗以刷新轮开局。 (5) **S4U 仍未落地**（`LogonType=Interactive`）。 (6) 照旧挂账：全量 battery 未跑、reconcile 证据腿仍 `qa/reconcile-all-R2739.log`、`state/qa_replacements.jsonl` broken=5、三个 `qa/crawl-*` 非本窗所写。 (7) **R3704 两条判例**：① **比对键必须用 `match` 串而非中文标签**——本窗首版只读探针按 `key`（中文标签）比对 artefact 与页面，得出「已实测 66、剩 173」的错误结论，改用 `match` 后复测为 212/241、剩 29；同一份数据换个键就换个世界，只读探针也要有对照。② **「已实测」计数来自行内 `live` 记录的存在性**（渲染器 `live = [f for f in families if f.get(\"live\")]`），所以落板驱动必须把测量记录挂回行；把数字写进任何别处（例如页脚汇总）都会与重渲染脱钩。",
+  "next_milestone": "[R3705] next window (<=48h): (0) **重测续批次**：227/241 已实测，余 **14 族**仍未复核=`elapsed<=120s` 桶剩 8 族（别名表达式面 68.4、启动全检面 74.2、水位面 76.6、市场退款面 76.6、位点扫描面 83.0、逐面配对回执面 83.6、前门卡面 100.6、不可命名尾面 118.0）+ `>120s` 六族（OS 电池面 134.0、OS 交付面 142.9、收口面 171.8、大厅实时层 193.5、探针方言守卫尾面 295.6、别名属性导入链面 1461.6——长族单独窗）。格式同 `qa/round-R3705-remeasure.json`，日志须经 `tools/qa_log.py --from` 原生重写。 (1) **普查配对必须每窗重推**（本窗实证）：`preview/preview-pair-census.*` 覆盖 `preview/` 全部配对且按提交历史分类，所以任何一次 preview 写入或提交都会让它过期，AC-PPC4 随即读红——正法=**preview 落板 → 提交 → 重推普查 → 再提交**，把普查放在窗口最后一件。 (2) **`tools/preview_pair_census.py` 没有 `--help` 分支**：不带旗即落盘（本窗误触即写），探针要用 `--check`。 (3) 声明口径债：`os-logs` 四套件现读 `8!=20 / 6!=23 / 6!=18 / 12!=17`，注册表申报口径，不改数。 (4) `os-suite-closing-row-census` 已定价不入族（≥285s 未收口）。 (5) 裸标签 `ledger`(11)/`ledger-apimarket`(7) 永不入族。 (6) **benchmarks refresh due 2026-12-01**（`benchmarks_refreshed=2026-11-24`）。 (7) **S4U 仍未落地**（`LogonType=Interactive`）。 (8) 照旧挂账：全量 battery 未跑、reconcile 证据腿仍 `qa/reconcile-all-R2739.log`、`state/qa_replacements.jsonl` broken=5、三个 `qa/crawl-*` 非本窗所写。",
   "outs": [
     "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]",
     "preview/journey-19.9.html (12907B) + preview/journey-19.9.json (8012B) [2026-11-29 commit]",
@@ -227,7 +227,7 @@
   },
   "self_drive": {"window": "2026-11-23..2026-11-29", "window_days": 7, "log_lines_in_window": 74, "idle_fast_mention_lines": 0, "no_pullable_mention_lines": 0, "substantive_non_idle_mention_lines": 65, "proposals_total": 11, "proposals_open": 9, "queue_main_open": 6, "queue_tech_open": 5, "queue_explore_open": 1},
   "state_bytes": 54625,
-  "next_milestone_due": "2026-12-01T21:04:34+08:00",
+  "next_milestone_due": "2026-12-01T21:06:32+08:00",
   "heartbeat": {
     "tick": 3705,
     "state_tick": 3705,
