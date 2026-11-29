@@ -730,6 +730,12 @@
       "green": 4,
       "guards": "分片器、全量电池口径、自测试",
       "key": "OS 电池面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3708"
+        ]
+      },
       "match": "os-battery",
       "parse": "ok",
       "rc": 0,
@@ -790,6 +796,12 @@
       "green": 1,
       "guards": "入口页生成器、链接覆盖",
       "key": "OS 交付面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3708"
+        ]
+      },
       "match": "os-deliverable",
       "parse": "ok",
       "rc": 0,
@@ -14714,13 +14726,13 @@
       ]
     }
   ],
-  "generated_at": "2026-11-29T21:49:04",
+  "generated_at": "2026-11-29T22:05:54",
   "not_the_battery": "本页是分片，不是全量电池：它只跑下列族，未覆盖的 3 套件仍是欠账。",
   "registry": {
     "criteria": 7568,
     "suites": 849
   },
-  "round": "R3707",
+  "round": "R3708",
   "totals": {
     "cover_pct": 99.6,
     "crit_mismatch": 4,

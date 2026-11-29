@@ -1,0 +1,17 @@
+# os-battery rc=0
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=4 selected_criteria=77 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-battery-followup crit=7 path=..\os\test_battery_followup.py
+SHARD selected os-battery-followup-help-wire crit=6 path=..\os\test_battery_followup_help_wire.py
+SHARD selected os-battery-shard crit=32 path=..\os\test_battery_shard.py
+SHARD selected os-battery-shard-report crit=32 path=..\os\test_battery_shard_report.py
+SHARD row os-battery-followup rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 9.5s
+SHARD row os-battery-followup-help-wire rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 5.4s
+SHARD row os-battery-shard rc=0 pass=32 fail=0 detail=yes suite=PASS 32/32 crit=32 91.4s
+SHARD row os-battery-shard-report rc=0 pass=32 fail=0 detail=yes suite=PASS 32/32 crit=32 34.8s
+SHARD rc=0 scope=SHARD selected=4 executed=4 green=4 criteria=77 crit_mismatch=0 elapsed=141.1s crit_checked=4 crit_unchecked=0
+
+# os-deliverable rc=0
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=28 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-deliverable-index crit=28 path=..\os\test_deliverable_index.py
+SHARD row os-deliverable-index rc=0 pass=28 fail=0 detail=yes suite=PASS 28/28 crit=28 153.0s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=28 crit_mismatch=0 elapsed=153.0s crit_checked=1 crit_unchecked=0

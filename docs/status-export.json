@@ -1,17 +1,17 @@
 {
   "ceo_face": {
-    "board_pages_skipped": ["preview/preview-pair-census.html (8611B)", "preview/battery-shard-report.html (269955B)"],
-    "current": "2026-11-29 R3707 PRODUCT: the CEO battery page now reads 235 / 241 families re-run and compared instead of 233, and names that the unverified families still carry landing-time readings - two files moved (preview/battery-shard-report.json 341472B and .html 269955B), zero source files moved, and the totals are byte-for-byte the same arithmetic (families=241 selected=846 criteria=7526 uncovered=3 cover=99.6 crit_mismatch=4).",
+    "board_pages_skipped": [],
+    "current": "2026-11-29 R3708 PRODUCT: the CEO battery page now reads 237 / 241 families re-run and compared instead of 235, and still names that the unverified families carry landing-time readings - two files moved (preview/battery-shard-report.json 341664B and .html 269955B), zero source files moved, and the totals are byte-for-byte the same arithmetic (families=241 selected=846 criteria=7526 uncovered=3 cover=99.6 crit_mismatch=4).",
     "do": "2026-11-25 R3456 PRODUCT: the answer-revision question now has a door - api_answer_history (live with AC-AMAW1..8 and its own suite on disk) had zero readers across tools/, preview/ and src/os, so 'which answer was rewritten, what did it say before, what does it say now and how often did it change' could only be read by calling the sandbox from a shell - while api_seller_answers and api_listing_qna publish only the CURRENT wording.",
-    "last_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]",
-    "latest_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]",
+    "last_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 mtime]",
+    "latest_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 mtime]",
     "latest_artifact_abs": "C:\\Users\\sjs20\\Desktop\\FluxGroup\\domain\\BigDomain\\preview\\first-yuan-chain.html",
-    "latest_artifact_note": "newest artifact this window is EVIDENCE, not a product page: qa/round-R3707-remeasure.log (2297B, 2026-11-29, sha256 8ed673f6e560)",
-    "latest_evidence": "qa/round-R3707-remeasure.log (2297B, 2026-11-29, sha256 8ed673f6e560)",
-    "newest_pair_on_disk_is_board": true,
-    "next_milestone": "[R3707] next window (<=48h): (0) **重测续批剩 6 族，全部 >120s、按成本分窗**：先 os-probe-seam-dialect- 295.6（单族一窗，480s 帽足够）；再 os-battery 134.0 + os-deliverable 142.9 同批（~280s）；再 os-closeout 171.8 + lobby 193.5 同批（~370s）；最后别名属性导入链 1461.6 独占窗（>=1800s 帽，出厂 runner 无流式，须走流式驱动）。格式同 qa/round-R3707-remeasure.json，日志必须经 tools/qa_log.py --from 重写。 (1) **顺序律**：任何会重渲染 preview 面的步骤（first_yuan_chain、deliverable_index、face_sweep、battery 页落板）必须跑在普查之前；落板+提交之后再重推普查，否则 AC-PPC4 必红。 (2) **导出面 refresh_export_face() 也要在页提交前跑**：它把 do/current 指向本轮、并把 next_milestone 取自板面最新一行，所以板面下窗行要先写、再推面、再提交。 (3) **benchmarks refresh due 2026-12-01**（benchmarks_refreshed=2026-11-24）。 (4) **S4U 仍未落地**（LogonType=Interactive），合法修法=提权会话跑 src/os/register_loop_task.ps1。 (5) 照旧挂账：全量 battery 未跑、reconcile 证据腿仍 qa/reconcile-all-R2739.log、state/qa_replacements.jsonl broken=5、三个 qa/crawl-* 非本窗所写。 (6) 声明口径债不改数：os-logs 四套件 8!=20 / 6!=23 / 6!=18 / 12!=17；裸标签 ledger(11)/ledger-apimarket(7) 永不入族。",
-    "next_milestone_due": "2026-12-01T21:54:40+08:00",
-    "updated_at": "2026-11-29T21:54:40+08:00",
+    "latest_artifact_note": "",
+    "latest_evidence": "qa/round-R3708-remeasure.log (1471B, 2026-11-29, sha256 b4ff83102ddd)",
+    "newest_pair_on_disk_is_board": false,
+    "next_milestone": "[R3708] next window (≤48h): (0) **重测续批剩 4 族，全部 >120s、按成本分窗**：`os-closeout` 171.8 + `lobby` 193.5 同批（~370s，两腿均低于 285s 静默守卫）；`os-probe-seam-dialect-` 295.6 必须配**流式驱动**（出厂 runner 无流式，单腿超过已实测 285s 守卫）；别名属性导入链 1461.6 独占窗（>=1800s 帽 + 流式驱动）。格式同 `qa/round-R3708-remeasure.json`，日志必须经 `tools/qa_log.py --from` 重写。 (1) **顺序律**：任何会重渲染 preview 面的步骤（first_yuan_chain、deliverable_index、face_sweep、battery 页落板）必须跑在普查之前；落板+提交之后再重推普查，否则 AC-PPC4 必红。 (2) **导出面 `status_export_fresh.py --apply` 在页提交前跑**（它把 next_milestone 取自板面最新一行，所以本行要先写）。 (3) **benchmarks refresh due 2026-12-01**（`benchmarks_refreshed=2026-11-24`）。 (4) **S4U 仍未落地**（`LogonType=Interactive`），合法修法=提权会话跑 `src/os/register_loop_task.ps1`。 (5) **心跳债**：本窗结清一处 lag=1（R3700、R3708 两次实锤），收口环必须每窗写 `heartbeat.py --write <本轮 tick>`。 (6) 照旧挂账：全量 battery 未跑、reconcile 证据腿仍 `qa/reconcile-all-R2739.log`、`state/qa_replacements.jsonl` broken=5、三个 `qa/crawl-*` 非本窗所写。 (7) **声明口径债不改数**：`os-logs` 四套件 `8!=20 / 6!=23 / 6!=18 / 12!=17`；裸标签 `ledger`(11) / `ledger-apimarket`(7) 永不入族。",
+    "next_milestone_due": "2026-12-01T22:10:26+08:00",
+    "updated_at": "2026-11-29T22:10:26+08:00",
     "heartbeat": {
       "tick": 3706,
       "state_tick": 3707,
@@ -28,22 +28,22 @@
       "dup_rows": 0,
       "distinct": 85,
       "collapsed": 0,
-      "labels_refreshed": 1,
+      "labels_refreshed": 0,
       "notes_stale": 0,
       "note_claims": 0,
       "criteria_stale": 0,
       "criteria_claims": 0
     },
     "corpus": {
-      "files": 5173,
-      "bytes": 512594675,
+      "files": 5174,
+      "bytes": 512596146,
       "mb": 512.6,
-      "readable": 5173
+      "readable": 5174
     }
   },
-  "current": "2026-11-29 R3707 PRODUCT: the CEO battery page now reads 235 / 241 families re-run and compared instead of 233, and names that the unverified families still carry landing-time readings - two files moved (preview/battery-shard-report.json 341472B and .html 269955B), zero source files moved, and the totals are byte-for-byte the same arithmetic (families=241 selected=846 criteria=7526 uncovered=3 cover=99.6 crit_mismatch=4).",
-  "claims": {"claimed": 19, "captured": 1, "contradicted": 1, "uncaptured": 17, "historic": 1, "rows": 153, "present": true, "census_ts": "2026-11-29T21:54:40+08:00"},
-  "chain": {"present": true, "rows": 153, "broken": 5, "path": "state/qa_replacements.jsonl", "partial": 5, "declared": 1, "unexplained": 0, "adjudication": "OK", "landed_ok": 6, "landed_missing": 0, "rewritten": 0, "excused": 1},
+  "current": "2026-11-29 R3708 PRODUCT: the CEO battery page now reads 237 / 241 families re-run and compared instead of 235, and still names that the unverified families carry landing-time readings - two files moved (preview/battery-shard-report.json 341664B and .html 269955B), zero source files moved, and the totals are byte-for-byte the same arithmetic (families=241 selected=846 criteria=7526 uncovered=3 cover=99.6 crit_mismatch=4).",
+  "claims": {"claimed": 19, "captured": 1, "contradicted": 1, "uncaptured": 17, "historic": 1, "rows": 154, "present": true, "census_ts": "2026-11-29T22:10:26+08:00"},
+  "chain": {"present": true, "rows": 154, "broken": 5, "path": "state/qa_replacements.jsonl", "partial": 5, "declared": 1, "unexplained": 0, "adjudication": "OK", "landed_ok": 6, "landed_missing": 0, "rewritten": 0, "excused": 1},
   "depts": [
     {
       "n": "OSLoop 自领池（L0·唯一执行面）",
@@ -71,13 +71,13 @@
       "t": "复用 docs/research/ 调研面正名扩权（X068·零新编制零新循环零新台账）；席位=宿主 OSLoop 常驻执行体兼任（一人多岗·L0 承载）；台账=docs/research/ R-件编目 12 件（README=编目面）；节律=周轮前沿扫描寄宿 OSLoop 认领步+scan_five_still 条件项；职能三件套=即 hot 即报 24h+统计面板复用 status-export/global-benchmarks（M5 直读）+P-65 应用表挂承接；首件接产=U231 块面件（R318·总规 v1.1 收口 ≤09-28 12:00）"
     }
   ],
-  "do": "2026-11-29 R3707 PRODUCT: the CEO battery page now reads 235 / 241 families re-run and compared instead of 233, and names that the unverified families still carry landing-time readings - two files moved (preview/battery-shard-report.json 341472B and .html 269955B), zero source files moved, and the totals are byte-for-byte the same arithmetic (families=241 selected=846 criteria=7526 uncovered=3 cover=99.6 crit_mismatch=4).",
-  "export_ts": "2026-11-29T21:54:40+08:00",
-  "latest_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]",
-  "latest_evidence": "qa/round-R3707-remeasure.log (2297B, 2026-11-29, sha256 8ed673f6e560)",
-  "next_milestone": "[R3707] next window (<=48h): (0) **重测续批剩 6 族，全部 >120s、按成本分窗**：先 os-probe-seam-dialect- 295.6（单族一窗，480s 帽足够）；再 os-battery 134.0 + os-deliverable 142.9 同批（~280s）；再 os-closeout 171.8 + lobby 193.5 同批（~370s）；最后别名属性导入链 1461.6 独占窗（>=1800s 帽，出厂 runner 无流式，须走流式驱动）。格式同 qa/round-R3707-remeasure.json，日志必须经 tools/qa_log.py --from 重写。 (1) **顺序律**：任何会重渲染 preview 面的步骤（first_yuan_chain、deliverable_index、face_sweep、battery 页落板）必须跑在普查之前；落板+提交之后再重推普查，否则 AC-PPC4 必红。 (2) **导出面 refresh_export_face() 也要在页提交前跑**：它把 do/current 指向本轮、并把 next_milestone 取自板面最新一行，所以板面下窗行要先写、再推面、再提交。 (3) **benchmarks refresh due 2026-12-01**（benchmarks_refreshed=2026-11-24）。 (4) **S4U 仍未落地**（LogonType=Interactive），合法修法=提权会话跑 src/os/register_loop_task.ps1。 (5) 照旧挂账：全量 battery 未跑、reconcile 证据腿仍 qa/reconcile-all-R2739.log、state/qa_replacements.jsonl broken=5、三个 qa/crawl-* 非本窗所写。 (6) 声明口径债不改数：os-logs 四套件 8!=20 / 6!=23 / 6!=18 / 12!=17；裸标签 ledger(11)/ledger-apimarket(7) 永不入族。",
+  "do": "2026-11-29 R3708 PRODUCT: the CEO battery page now reads 237 / 241 families re-run and compared instead of 235, and still names that the unverified families carry landing-time readings - two files moved (preview/battery-shard-report.json 341664B and .html 269955B), zero source files moved, and the totals are byte-for-byte the same arithmetic (families=241 selected=846 criteria=7526 uncovered=3 cover=99.6 crit_mismatch=4).",
+  "export_ts": "2026-11-29T22:10:26+08:00",
+  "latest_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 mtime]",
+  "latest_evidence": "qa/round-R3708-remeasure.log (1471B, 2026-11-29, sha256 b4ff83102ddd)",
+  "next_milestone": "[R3708] next window (≤48h): (0) **重测续批剩 4 族，全部 >120s、按成本分窗**：`os-closeout` 171.8 + `lobby` 193.5 同批（~370s，两腿均低于 285s 静默守卫）；`os-probe-seam-dialect-` 295.6 必须配**流式驱动**（出厂 runner 无流式，单腿超过已实测 285s 守卫）；别名属性导入链 1461.6 独占窗（>=1800s 帽 + 流式驱动）。格式同 `qa/round-R3708-remeasure.json`，日志必须经 `tools/qa_log.py --from` 重写。 (1) **顺序律**：任何会重渲染 preview 面的步骤（first_yuan_chain、deliverable_index、face_sweep、battery 页落板）必须跑在普查之前；落板+提交之后再重推普查，否则 AC-PPC4 必红。 (2) **导出面 `status_export_fresh.py --apply` 在页提交前跑**（它把 next_milestone 取自板面最新一行，所以本行要先写）。 (3) **benchmarks refresh due 2026-12-01**（`benchmarks_refreshed=2026-11-24`）。 (4) **S4U 仍未落地**（`LogonType=Interactive`），合法修法=提权会话跑 `src/os/register_loop_task.ps1`。 (5) **心跳债**：本窗结清一处 lag=1（R3700、R3708 两次实锤），收口环必须每窗写 `heartbeat.py --write <本轮 tick>`。 (6) 照旧挂账：全量 battery 未跑、reconcile 证据腿仍 `qa/reconcile-all-R2739.log`、`state/qa_replacements.jsonl` broken=5、三个 `qa/crawl-*` 非本窗所写。 (7) **声明口径债不改数**：`os-logs` 四套件 `8!=20 / 6!=23 / 6!=18 / 12!=17`；裸标签 `ledger`(11) / `ledger-apimarket`(7) 永不入族。",
   "outs": [
-    "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]",
+    "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 mtime]",
     "preview/journey-19.9.html (12907B) + preview/journey-19.9.json (8012B) [2026-11-29 commit]",
     "preview/money-path-demo.html (13359B) + preview/money-path-demo.json (6141B) [2026-11-29 mtime]",
     "preview/payment-gate-report.html (7729B) + preview/payment-gate-report.json (7032B) [2026-11-29 commit]",
@@ -218,16 +218,16 @@
     "shortfall_total": 15,
     "verdict": "FLOOR-DEBT"
   },
-  "results": [["3707", "OSLoop 执行 tick"]],
+  "results": [["3708", "OSLoop 执行 tick"]],
   "results_archive": {
     "bytes": 336680,
     "count": 179,
     "path": "logs/status-export-legacy-2026-11.json",
     "sha256": "f69438b333bfdcbfdfdb15a0416cd84cae18fb5f4b7d5b1f4048e7489b62f8e7"
   },
-  "self_drive": {"window": "2026-11-23..2026-11-29", "window_days": 7, "log_lines_in_window": 91, "idle_fast_mention_lines": 0, "no_pullable_mention_lines": 0, "substantive_non_idle_mention_lines": 80, "proposals_total": 11, "proposals_open": 9, "queue_main_open": 6, "queue_tech_open": 5, "queue_explore_open": 1},
-  "state_bytes": 65672,
-  "next_milestone_due": "2026-12-01T21:54:40+08:00",
+  "self_drive": {"window": "2026-11-23..2026-11-29", "window_days": 7, "log_lines_in_window": 100, "idle_fast_mention_lines": 0, "no_pullable_mention_lines": 0, "substantive_non_idle_mention_lines": 88, "proposals_total": 11, "proposals_open": 9, "queue_main_open": 6, "queue_tech_open": 5, "queue_explore_open": 1},
+  "state_bytes": 72030,
+  "next_milestone_due": "2026-12-01T22:10:26+08:00",
   "heartbeat": {
     "tick": 3706,
     "state_tick": 3707,
@@ -244,16 +244,16 @@
     "dup_rows": 0,
     "distinct": 85,
     "collapsed": 0,
-    "labels_refreshed": 1,
+    "labels_refreshed": 0,
     "notes_stale": 0,
     "note_claims": 0,
     "criteria_stale": 0,
     "criteria_claims": 0
   },
   "corpus": {
-    "files": 5173,
-    "bytes": 512594675,
+    "files": 5174,
+    "bytes": 512596146,
     "mb": 512.6,
-    "readable": 5173
+    "readable": 5174
   }
 }

@@ -1,0 +1,70 @@
+{
+  "round": "R3708",
+  "families": [
+    {
+      "match": "os-battery",
+      "rc": 0,
+      "timed_out": false,
+      "wall_s": 141.2,
+      "raw_tail": [
+        "SHARD row os-battery-shard rc=0 pass=32 fail=0 detail=yes suite=PASS 32/32 crit=32 91.4s",
+        "SHARD row os-battery-shard-report rc=0 pass=32 fail=0 detail=yes suite=PASS 32/32 crit=32 34.8s",
+        "SHARD rc=0 scope=SHARD selected=4 executed=4 green=4 criteria=77 crit_mismatch=0 elapsed=141.1s crit_checked=4 crit_unchecked=0"
+      ],
+      "live": {
+        "rc": 0,
+        "selected": 4,
+        "executed": 4,
+        "green": 4,
+        "selected_criteria": 77,
+        "crit_mismatch": 0,
+        "elapsed_s": 141.1
+      },
+      "key": "OS 电池面",
+      "landed": {
+        "selected": 4,
+        "selected_criteria": 77,
+        "green": 4,
+        "executed": 4,
+        "crit_mismatch": 0
+      },
+      "diffs": [],
+      "equal": true
+    },
+    {
+      "match": "os-deliverable",
+      "rc": 0,
+      "timed_out": false,
+      "wall_s": 153.1,
+      "raw_tail": [
+        "SHARD selected os-deliverable-index crit=28 path=..\\os\\test_deliverable_index.py",
+        "SHARD row os-deliverable-index rc=0 pass=28 fail=0 detail=yes suite=PASS 28/28 crit=28 153.0s",
+        "SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=28 crit_mismatch=0 elapsed=153.0s crit_checked=1 crit_unchecked=0"
+      ],
+      "live": {
+        "rc": 0,
+        "selected": 1,
+        "executed": 1,
+        "green": 1,
+        "selected_criteria": 28,
+        "crit_mismatch": 0,
+        "elapsed_s": 153.0
+      },
+      "key": "OS 交付面",
+      "landed": {
+        "selected": 1,
+        "selected_criteria": 28,
+        "green": 1,
+        "executed": 1,
+        "crit_mismatch": 0
+      },
+      "diffs": [],
+      "equal": true
+    }
+  ],
+  "picked": 2,
+  "equal": 2,
+  "differing": 0,
+  "differing_names": [],
+  "elapsed_s": 294.3
+}
