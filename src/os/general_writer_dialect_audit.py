@@ -114,6 +114,73 @@ def _assignments(tree):
     return out
 
 
+def _local_assignments(func):
+    """name -> every value expression bound inside one function's own body."""
+    out = {}
+    for node in ast.walk(func):
+        pairs = ()
+        if isinstance(node, ast.Assign):
+            pairs = ((target, node.value) for target in node.targets)
+        elif isinstance(node, ast.AnnAssign) and node.value is not None:
+            pairs = ((node.target, node.value),)
+        for target, value in pairs:
+            if isinstance(target, ast.Name):
+                out.setdefault(target.id, []).append(value)
+    return out
+
+
+def _enclosing_function(tree, node):
+    """The innermost function whose body contains this node, or None."""
+    best = None
+    for candidate in ast.walk(tree):
+        if not isinstance(candidate, (ast.FunctionDef, ast.AsyncFunctionDef)):
+            continue
+        for inner in ast.walk(candidate):
+            if inner is node:
+                if best is None or candidate.lineno >= best.lineno:
+                    best = candidate
+                break
+    return best
+
+
+def _scoped_assignments(tree, node, assigns):
+    """The flat map with the enclosing function's own bindings winning.
+
+    A name bound inside a function shadows a module-level name of the same
+    spelling. heartbeat.py binds `target` twice - once to the file it REPLACES
+    (heartbeat.txt) and once to the file it only READS (src/os/state.json) -
+    and a flat map made the reading a write destination, so the audit named a
+    reader as a KEEPS writer for months (measured R3685). Scope, not a
+    whitelist: the shadowing law is the language's own.
+    """
+    func = _enclosing_function(tree, node)
+    if func is None:
+        return assigns
+    scoped = dict(assigns)
+    for name, values in _local_assignments(func).items():
+        scoped[name] = values
+    return scoped
+
+
+def _resolve_destination(tree, node, destination, assigns, funcs, imports,
+                         base_dir):
+    """Two-level resolution: the call's own scope first, the module second.
+
+    The enclosing scope must win where it answers, because that is the binding
+    the call really reaches. It must not be the ONLY level: residue_triage_append
+    computes its destination in plan() and hands it to apply() through a dict,
+    so inside apply() the local name carries no path and the module-level read
+    is the honest one. Falling back keeps that writer named (measured R3685:
+    a scope-only law dropped two true destinations and was refused by the
+    window's own negative clause).
+    """
+    found = _resolve_node(destination, _scoped_assignments(tree, node, assigns),
+                          funcs, imports, base_dir)
+    if found:
+        return found
+    return _resolve_node(destination, assigns, funcs, imports, base_dir)
+
+
 def _functions(tree):
     out = {}
     for node in ast.walk(tree):
@@ -252,13 +319,14 @@ def replace_targets(source):
             for keyword in node.keywords:
                 if keyword.arg in ("dst", "dest", "destination"):
                     destination = keyword.value
-        found = _resolve_node(destination, assigns, funcs, imports, base_dir)
+        found = _resolve_destination(tree, node, destination, assigns, funcs,
+                                     imports, base_dir)
         if not found:
             if param_cache is None:
                 param_cache = PDR.by_call_site(
                     source,
-                    lambda expr: _resolve_node(expr, assigns, funcs, imports,
-                                               base_dir))
+                    lambda expr, _n=node: _resolve_destination(
+                        tree, _n, expr, assigns, funcs, imports, base_dir))
             line = getattr(node, "lineno", 0)
             found = param_cache["calls"].get(line, [])
         if not found:

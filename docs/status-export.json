@@ -1,20 +1,20 @@
 {
   "ceo_face": {
     "board_pages_skipped": ["preview/preview-pair-census.html (8609B)", "preview/face-sweep.html (8877B)"],
-    "current": "2026-11-29 R3684 PRODUCT: the page-pair census is now a DECLARED ring face and the ring converges with it in ONE pass - the CEO front door no longer needs the manual census --write that R3683 recorded as a standing manual step. One file moved: tools/closeout_order.py. STEPS gained census (tools/preview_pair_census.py --write) between sweep and export, CHECKS gained its --check in the same place, EDGES gained census <- sweep bytes on the token os.path.join(PREVIEW, \"*.html\"), and a new AC-COO14 block grades seven arms read from the declarations and from the producer's own source: in-steps, after-sweep, before-export, in-checks, producer-writes-the-pair (JSON_OUT, HTML_OUT, refresh_face(), --write all present), edge-declared, and no-page-carries-it. The place is a measured claim, not a preference: the census digests EVERY preview half page so it must follow the last preview writer (the sweep), and its --write re-derives the CEO export document through refresh_face() so it must precede the export step, the last writer of that document.",
+    "current": "2026-11-29 R3685 PRODUCT: the suite that has been red for months was reading a READER as a WRITER, and the cure is a scope law in the audit rather than a new exemption. Read-only first: general_writer_dialect_audit --check read AUDIT-DEBT keeps=12 routed=11 unrouted=1 with exactly one DEBT row, heartbeat.py target=src/os/state.json asks=no, and the suite read SUITE FAIL 4/6 at AC-SEWD5. heartbeat.py's only write face is write_tick -> os.replace(temp, target) -> path_for(root) = heartbeat.txt; src/os/state.json appears in that module only inside _state_tick, a READ-ONLY join. The root was then read at the birth site: _assignments() builds ONE flat name->value map for the whole module, so write_tick's `target` (the replaced file) and _state_tick's `target` (the read) merged into a single destination set and structured_hit picked the structured member. The repair is three helpers plus one law in src/os/general_writer_dialect_audit.py: _local_assignments(func), _enclosing_function(tree, node), _scoped_assignments(tree, node, assigns), and _resolve_destination() asking the call's own scope FIRST and falling back to the module-wide map second.",
     "do": "2026-11-25 R3456 PRODUCT: the answer-revision question now has a door - api_answer_history (live with AC-AMAW1..8 and its own suite on disk) had zero readers across tools/, preview/ and src/os, so 'which answer was rewritten, what did it say before, what does it say now and how often did it change' could only be read by calling the sandbox from a shell - while api_seller_answers and api_listing_qna publish only the CURRENT wording.",
-    "last_artifact": "preview/payment-gate-report.html (7729B) + preview/payment-gate-report.json (7032B) [2026-11-29 commit]",
-    "latest_artifact": "preview/payment-gate-report.html (7729B) + preview/payment-gate-report.json (7032B) [2026-11-29 commit]",
-    "latest_artifact_abs": "C:\\Users\\sjs20\\Desktop\\FluxGroup\\domain\\BigDomain\\preview\\payment-gate-report.html",
-    "latest_artifact_note": "newest artifact this window is EVIDENCE, not a product page: qa/round-R3684-census-suite.log (2662B, 2026-11-29, sha256 66f93359880c)",
-    "latest_evidence": "qa/round-R3684-census-suite.log (2662B, 2026-11-29, sha256 66f93359880c)",
+    "last_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 mtime]",
+    "latest_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 mtime]",
+    "latest_artifact_abs": "C:\\Users\\sjs20\\Desktop\\FluxGroup\\domain\\BigDomain\\preview\\first-yuan-chain.html",
+    "latest_artifact_note": "",
+    "latest_evidence": "qa/round-R3684-check-final.log (456B, 2026-11-29, sha256 a0b57c47b419)",
     "newest_pair_on_disk_is_board": true,
-    "next_milestone": "[R3683] next window (<=48h): (0) **第五面入环的序障碍已清除，只剩声明与一次整跑**：按实测把 `census` 加进 `tools/closeout_order.py` 的 STEPS（**sweep 之后、export 之前**——census 每写一次都重派生 CEO 导出面，故必须早于 export；它不改任何预览页字节，故不搬 index 与 backhop 的字节数嵌入），CHECKS 加其 `--check`，EDGES 加 `index<-census`（token `preview-pair-census`）与其读者边，并给 AC-COO14 的七臂按新事实重述；`--plan` 读 PASS 后**只整跑一次** `--write`，定点成立才宣称落地，不成则按 PIN 回退 HEAD 并如实记红臂名。(1) **carrier**：本窗 append 后 bytes=54588（未含 state 折叠），下窗首动作照旧 `state_fold_run.py --check` + `logs_toolkit.py append --check`；已接近 78500 闸，**触闸前先做整轮 fold**。(2) **benchmarks refresh due 2026-12-01**（`benchmarks_refreshed=2026-11-24`）：12-01 起的第一个窗以刷新轮开局（P-2026-09-24-56）。(3) **S4U 仍未落地**：BigDomain-OSLoop `Principal.LogonType=Interactive`；正法=提权会话跑 `src/os/register_loop_task.ps1`，读回必须是 S4U。(4) **沿用两条结构律**：backhop 的块嵌入回跳目标（capture-all=index.html）字节数，故改 index.html 尺寸的步骤必须排在它之前；census 记每个预览半页 sha，故它必须排在一切会重写预览页的步骤之后——本窗修复后 census 不改预览页，两条律可同时满足。(5) **两份 BOARD_PAGES 名单仍不同**（index 缺 `battery-shard-report`/`index`）：AC-DIX22 以 `law=diff` 如实公布，若要合并须先证两份律同源，别为对齐而对齐。(6) **照旧挂账**：`os-status-export-writer-dialect-wire` rc=1 5/6 AC-SEWD5、电池页 payment 族未重量、三条成本墙（os-probe 53/318、os-suite 13/111 522.4s、ledger-apimarket (truncated)",
-    "next_milestone_due": "2026-12-01T11:31:39+08:00",
-    "updated_at": "2026-11-29T11:31:39+08:00",
+    "next_milestone": "[R3685] next window (<=48h): (0) **环放最后**：本窗实测 `export_round` 会把 claims/chain/里程碑一并重派生，所以任何在环之后再写 state/board 的窗都会让 CEO 正门滞后一轮；正法=记账与落板全做完**再**跑 `python -u tools/closeout_order.py --write` 然后 `--check`。(1) **carrier 只剩 9035 字节余量（69465/78500，76 行）**：下窗首动作必须 `state_fold_run.py --check`，触闸前先做整轮 fold（R3685 已 7 行一窗，再来一轮即满）。(2) **qa 日志截断风险**：用 `>` 重跑套件会截断已冻结的证据件（R3684 实证 2662B→1313B，令 `AC-EXPE1b` 读假）；正法=证据件 create-new 或 append，不住旧名上重写。(3) **benchmarks refresh due 2026-12-01**（`benchmarks_refreshed=2026-11-24`）：12-01 起第一个窗以刷新轮开局（P-2026-09-24-56）。(4) **S4U 仍未落地**：`BigDomain-OSLoop` `LogonType=Interactive`；正法=提权会话跑 `src/os/register_loop_task.ps1`，读回必须是 S4U。(5) **照旧挂账**：电池页 payment 族未重量（仍是 R3675 数字 165 族/625/5755/224/73.6%）、三条成本墙（os-probe 53/318、os-suite 13/111 522.4s、ledger-apimarket 150/1194）、shipped `--widen` 欠 AC-WID1..3、AC-DIX22 仍 `law=diff`。(6) **本窗纪律**：PIN 落于源改动之前（连续欠账已清）；预算超时如实记。",
+    "next_milestone_due": "2026-12-01T11:52:40+08:00",
+    "updated_at": "2026-11-29T11:52:40+08:00",
     "heartbeat": {
-      "tick": 3684,
-      "state_tick": 3684,
+      "tick": 3685,
+      "state_tick": 3685,
       "lag": 0,
       "verdict": "PASS",
       "reason": "fresh"
@@ -35,15 +35,15 @@
       "criteria_claims": 0
     },
     "corpus": {
-      "files": 5115,
-      "bytes": 512216090,
+      "files": 5116,
+      "bytes": 512213151,
       "mb": 512.2,
-      "readable": 5115
+      "readable": 5116
     }
   },
-  "current": "2026-11-29 R3684 PRODUCT: the page-pair census is now a DECLARED ring face and the ring converges with it in ONE pass - the CEO front door no longer needs the manual census --write that R3683 recorded as a standing manual step. One file moved: tools/closeout_order.py. STEPS gained census (tools/preview_pair_census.py --write) between sweep and export, CHECKS gained its --check in the same place, EDGES gained census <- sweep bytes on the token os.path.join(PREVIEW, \"*.html\"), and a new AC-COO14 block grades seven arms read from the declarations and from the producer's own source: in-steps, after-sweep, before-export, in-checks, producer-writes-the-pair (JSON_OUT, HTML_OUT, refresh_face(), --write all present), edge-declared, and no-page-carries-it. The place is a measured claim, not a preference: the census digests EVERY preview half page so it must follow the last preview writer (the sweep), and its --write re-derives the CEO export document through refresh_face() so it must precede the export step, the last writer of that document.",
-  "claims": {"claimed": 21, "captured": 2, "contradicted": 0, "uncaptured": 19, "historic": 0, "rows": 106, "present": true, "census_ts": "2026-11-29T11:31:39+08:00"},
-  "chain": {"present": true, "rows": 106, "broken": 5, "path": "state/qa_replacements.jsonl", "partial": 5, "declared": 1, "unexplained": 0, "adjudication": "OK", "landed_ok": 6, "landed_missing": 0, "rewritten": 0, "excused": 1},
+  "current": "2026-11-29 R3685 PRODUCT: the suite that has been red for months was reading a READER as a WRITER, and the cure is a scope law in the audit rather than a new exemption. Read-only first: general_writer_dialect_audit --check read AUDIT-DEBT keeps=12 routed=11 unrouted=1 with exactly one DEBT row, heartbeat.py target=src/os/state.json asks=no, and the suite read SUITE FAIL 4/6 at AC-SEWD5. heartbeat.py's only write face is write_tick -> os.replace(temp, target) -> path_for(root) = heartbeat.txt; src/os/state.json appears in that module only inside _state_tick, a READ-ONLY join. The root was then read at the birth site: _assignments() builds ONE flat name->value map for the whole module, so write_tick's `target` (the replaced file) and _state_tick's `target` (the read) merged into a single destination set and structured_hit picked the structured member. The repair is three helpers plus one law in src/os/general_writer_dialect_audit.py: _local_assignments(func), _enclosing_function(tree, node), _scoped_assignments(tree, node, assigns), and _resolve_destination() asking the call's own scope FIRST and falling back to the module-wide map second.",
+  "claims": {"claimed": 22, "captured": 1, "contradicted": 1, "uncaptured": 20, "historic": 1, "rows": 111, "present": true, "census_ts": "2026-11-29T11:52:40+08:00"},
+  "chain": {"present": true, "rows": 111, "broken": 5, "path": "state/qa_replacements.jsonl", "partial": 5, "declared": 1, "unexplained": 0, "adjudication": "OK", "landed_ok": 6, "landed_missing": 0, "rewritten": 0, "excused": 1},
   "depts": [
     {
       "n": "OSLoop 自领池（L0·唯一执行面）",
@@ -71,15 +71,15 @@
       "t": "复用 docs/research/ 调研面正名扩权（X068·零新编制零新循环零新台账）；席位=宿主 OSLoop 常驻执行体兼任（一人多岗·L0 承载）；台账=docs/research/ R-件编目 12 件（README=编目面）；节律=周轮前沿扫描寄宿 OSLoop 认领步+scan_five_still 条件项；职能三件套=即 hot 即报 24h+统计面板复用 status-export/global-benchmarks（M5 直读）+P-65 应用表挂承接；首件接产=U231 块面件（R318·总规 v1.1 收口 ≤09-28 12:00）"
     }
   ],
-  "do": "2026-11-29 R3684 PRODUCT: the page-pair census is now a DECLARED ring face and the ring converges with it in ONE pass - the CEO front door no longer needs the manual census --write that R3683 recorded as a standing manual step. One file moved: tools/closeout_order.py. STEPS gained census (tools/preview_pair_census.py --write) between sweep and export, CHECKS gained its --check in the same place, EDGES gained census <- sweep bytes on the token os.path.join(PREVIEW, \"*.html\"), and a new AC-COO14 block grades seven arms read from the declarations and from the producer's own source: in-steps, after-sweep, before-export, in-checks, producer-writes-the-pair (JSON_OUT, HTML_OUT, refresh_face(), --write all present), edge-declared, and no-page-carries-it. The place is a measured claim, not a preference: the census digests EVERY preview half page so it must follow the last preview writer (the sweep), and its --write re-derives the CEO export document through refresh_face() so it must precede the export step, the last writer of that document.",
-  "export_ts": "2026-11-29T11:31:39+08:00",
-  "latest_artifact": "preview/payment-gate-report.html (7729B) + preview/payment-gate-report.json (7032B) [2026-11-29 commit]",
-  "latest_evidence": "qa/round-R3684-census-suite.log (2662B, 2026-11-29, sha256 66f93359880c)",
-  "next_milestone": "[R3683] next window (<=48h): (0) **第五面入环的序障碍已清除，只剩声明与一次整跑**：按实测把 `census` 加进 `tools/closeout_order.py` 的 STEPS（**sweep 之后、export 之前**——census 每写一次都重派生 CEO 导出面，故必须早于 export；它不改任何预览页字节，故不搬 index 与 backhop 的字节数嵌入），CHECKS 加其 `--check`，EDGES 加 `index<-census`（token `preview-pair-census`）与其读者边，并给 AC-COO14 的七臂按新事实重述；`--plan` 读 PASS 后**只整跑一次** `--write`，定点成立才宣称落地，不成则按 PIN 回退 HEAD 并如实记红臂名。(1) **carrier**：本窗 append 后 bytes=54588（未含 state 折叠），下窗首动作照旧 `state_fold_run.py --check` + `logs_toolkit.py append --check`；已接近 78500 闸，**触闸前先做整轮 fold**。(2) **benchmarks refresh due 2026-12-01**（`benchmarks_refreshed=2026-11-24`）：12-01 起的第一个窗以刷新轮开局（P-2026-09-24-56）。(3) **S4U 仍未落地**：BigDomain-OSLoop `Principal.LogonType=Interactive`；正法=提权会话跑 `src/os/register_loop_task.ps1`，读回必须是 S4U。(4) **沿用两条结构律**：backhop 的块嵌入回跳目标（capture-all=index.html）字节数，故改 index.html 尺寸的步骤必须排在它之前；census 记每个预览半页 sha，故它必须排在一切会重写预览页的步骤之后——本窗修复后 census 不改预览页，两条律可同时满足。(5) **两份 BOARD_PAGES 名单仍不同**（index 缺 `battery-shard-report`/`index`）：AC-DIX22 以 `law=diff` 如实公布，若要合并须先证两份律同源，别为对齐而对齐。(6) **照旧挂账**：`os-status-export-writer-dialect-wire` rc=1 5/6 AC-SEWD5、电池页 payment 族未重量、三条成本墙（os-probe 53/318、os-suite 13/111 522.4s、ledger-apimarket (truncated)",
+  "do": "2026-11-29 R3685 PRODUCT: the suite that has been red for months was reading a READER as a WRITER, and the cure is a scope law in the audit rather than a new exemption. Read-only first: general_writer_dialect_audit --check read AUDIT-DEBT keeps=12 routed=11 unrouted=1 with exactly one DEBT row, heartbeat.py target=src/os/state.json asks=no, and the suite read SUITE FAIL 4/6 at AC-SEWD5. heartbeat.py's only write face is write_tick -> os.replace(temp, target) -> path_for(root) = heartbeat.txt; src/os/state.json appears in that module only inside _state_tick, a READ-ONLY join. The root was then read at the birth site: _assignments() builds ONE flat name->value map for the whole module, so write_tick's `target` (the replaced file) and _state_tick's `target` (the read) merged into a single destination set and structured_hit picked the structured member. The repair is three helpers plus one law in src/os/general_writer_dialect_audit.py: _local_assignments(func), _enclosing_function(tree, node), _scoped_assignments(tree, node, assigns), and _resolve_destination() asking the call's own scope FIRST and falling back to the module-wide map second.",
+  "export_ts": "2026-11-29T11:52:40+08:00",
+  "latest_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 mtime]",
+  "latest_evidence": "qa/round-R3684-check-final.log (456B, 2026-11-29, sha256 a0b57c47b419)",
+  "next_milestone": "[R3685] next window (<=48h): (0) **环放最后**：本窗实测 `export_round` 会把 claims/chain/里程碑一并重派生，所以任何在环之后再写 state/board 的窗都会让 CEO 正门滞后一轮；正法=记账与落板全做完**再**跑 `python -u tools/closeout_order.py --write` 然后 `--check`。(1) **carrier 只剩 9035 字节余量（69465/78500，76 行）**：下窗首动作必须 `state_fold_run.py --check`，触闸前先做整轮 fold（R3685 已 7 行一窗，再来一轮即满）。(2) **qa 日志截断风险**：用 `>` 重跑套件会截断已冻结的证据件（R3684 实证 2662B→1313B，令 `AC-EXPE1b` 读假）；正法=证据件 create-new 或 append，不住旧名上重写。(3) **benchmarks refresh due 2026-12-01**（`benchmarks_refreshed=2026-11-24`）：12-01 起第一个窗以刷新轮开局（P-2026-09-24-56）。(4) **S4U 仍未落地**：`BigDomain-OSLoop` `LogonType=Interactive`；正法=提权会话跑 `src/os/register_loop_task.ps1`，读回必须是 S4U。(5) **照旧挂账**：电池页 payment 族未重量（仍是 R3675 数字 165 族/625/5755/224/73.6%）、三条成本墙（os-probe 53/318、os-suite 13/111 522.4s、ledger-apimarket 150/1194）、shipped `--widen` 欠 AC-WID1..3、AC-DIX22 仍 `law=diff`。(6) **本窗纪律**：PIN 落于源改动之前（连续欠账已清）；预算超时如实记。",
   "outs": [
+    "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 mtime]",
     "preview/payment-gate-report.html (7729B) + preview/payment-gate-report.json (7032B) [2026-11-29 commit]",
     "preview/preview-pair-census.html (8609B) + preview/preview-pair-census.json (54297B) [2026-11-29 commit]",
-    "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 mtime] (halves differ: html [2026-11-29 mtime] + json [2026-11-28 commit]; later=html)",
     "preview/ugc-gate-report.html (28799B) + preview/ugc-gate-report.json (20170B) [2026-11-29 mtime] (halves differ: html [2026-11-29 mtime] + json [2026-11-27 commit]; later=html)",
     "preview/membership-face.html (10881B) + preview/membership-face.json (7051B) [2026-11-29 mtime]",
     "preview/face-pair-receipt.html (16044B) + preview/face-pair-receipt.json (29064B) [2026-11-29 mtime]",
@@ -218,19 +218,19 @@
     "shortfall_total": 15,
     "verdict": "FLOOR-DEBT"
   },
-  "results": [["3684", "OSLoop 执行 tick"]],
+  "results": [["3685", "OSLoop 执行 tick"]],
   "results_archive": {
     "bytes": 336680,
     "count": 179,
     "path": "logs/status-export-legacy-2026-11.json",
     "sha256": "f69438b333bfdcbfdfdb15a0416cd84cae18fb5f4b7d5b1f4048e7489b62f8e7"
   },
-  "self_drive": {"window": "2026-11-23..2026-11-29", "window_days": 7, "log_lines_in_window": 61, "idle_fast_mention_lines": 0, "no_pullable_mention_lines": 0, "substantive_non_idle_mention_lines": 51, "proposals_total": 11, "proposals_open": 9, "queue_main_open": 6, "queue_tech_open": 5, "queue_explore_open": 1},
-  "state_bytes": 61704,
-  "next_milestone_due": "2026-12-01T11:31:39+08:00",
+  "self_drive": {"window": "2026-11-23..2026-11-29", "window_days": 7, "log_lines_in_window": 68, "idle_fast_mention_lines": 0, "no_pullable_mention_lines": 0, "substantive_non_idle_mention_lines": 57, "proposals_total": 11, "proposals_open": 9, "queue_main_open": 6, "queue_tech_open": 5, "queue_explore_open": 1},
+  "state_bytes": 69465,
+  "next_milestone_due": "2026-12-01T11:52:40+08:00",
   "heartbeat": {
-    "tick": 3684,
-    "state_tick": 3684,
+    "tick": 3685,
+    "state_tick": 3685,
     "lag": 0,
     "verdict": "PASS",
     "reason": "fresh"
@@ -251,9 +251,9 @@
     "criteria_claims": 0
   },
   "corpus": {
-    "files": 5115,
-    "bytes": 512216090,
+    "files": 5116,
+    "bytes": 512213151,
     "mb": 512.2,
-    "readable": 5115
+    "readable": 5116
   }
 }
