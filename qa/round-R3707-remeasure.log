@@ -1,0 +1,25 @@
+# frontdoor rc=0
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=7 selected_criteria=45 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected frontdoor-heartbeat-card crit=1 path=test_frontdoor_heartbeat_card.py
+SHARD selected frontdoor-preview-pages crit=24 path=test_frontdoor_preview_pages.py
+SHARD selected frontdoor-face-age crit=1 path=test_frontdoor_face_age.py
+SHARD selected frontdoor-corpus-card crit=6 path=test_frontdoor_corpus_card.py
+SHARD selected frontdoor-outs-age-card crit=4 path=test_frontdoor_outs_age_card.py
+SHARD selected frontdoor-chain-card crit=4 path=test_frontdoor_chain_card.py
+SHARD selected frontdoor-claims-card crit=5 path=test_frontdoor_claims_card.py
+SHARD row frontdoor-heartbeat-card rc=0 pass=1 fail=0 detail=yes suite=PASS 1/1 crit=1 3.6s
+SHARD row frontdoor-preview-pages rc=0 pass=24 fail=0 detail=yes suite=PASS 24/24 crit=24 75.5s
+SHARD row frontdoor-face-age rc=0 pass=1 fail=0 detail=yes suite=PASS 1/1 crit=1 2.9s
+SHARD row frontdoor-corpus-card rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 3.2s
+SHARD row frontdoor-outs-age-card rc=0 pass=4 fail=0 detail=yes suite=PASS 4/4 crit=4 2.8s
+SHARD row frontdoor-chain-card rc=0 pass=4 fail=0 detail=yes suite=PASS 4/4 crit=4 4.4s
+SHARD row frontdoor-claims-card rc=0 pass=5 fail=0 detail=yes suite=PASS 5/5 crit=5 7.1s
+SHARD rc=0 scope=SHARD selected=7 executed=7 green=7 criteria=45 crit_mismatch=0 elapsed=99.6s crit_checked=7 crit_unchecked=0
+
+# os-probe-seam-unnameable- rc=0
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=2 selected_criteria=12 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-probe-seam-unnameable-part-joiner-escaped-scope crit=6 path=..\os\test_probe_seam_unnameable_part_joiner_escaped_scope.py
+SHARD selected os-probe-seam-unnameable-dialect-marker-scope crit=6 path=..\os\test_probe_seam_unnameable_dialect_marker_scope.py
+SHARD row os-probe-seam-unnameable-part-joiner-escaped-scope rc=0 pass=45 fail=0 detail=yes suite=PASS 6/6 crit=6 82.0s
+SHARD row os-probe-seam-unnameable-dialect-marker-scope rc=0 pass=104 fail=0 detail=yes suite=PASS 6/6 crit=6 32.7s
+SHARD rc=0 scope=SHARD selected=2 executed=2 green=2 criteria=12 crit_mismatch=0 elapsed=114.7s crit_checked=2 crit_unchecked=0

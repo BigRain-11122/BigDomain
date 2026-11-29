@@ -1,0 +1,70 @@
+{
+  "round": "R3707",
+  "families": [
+    {
+      "match": "frontdoor",
+      "rc": 0,
+      "timed_out": false,
+      "wall_s": 99.8,
+      "raw_tail": [
+        "SHARD row frontdoor-chain-card rc=0 pass=4 fail=0 detail=yes suite=PASS 4/4 crit=4 4.4s",
+        "SHARD row frontdoor-claims-card rc=0 pass=5 fail=0 detail=yes suite=PASS 5/5 crit=5 7.1s",
+        "SHARD rc=0 scope=SHARD selected=7 executed=7 green=7 criteria=45 crit_mismatch=0 elapsed=99.6s crit_checked=7 crit_unchecked=0"
+      ],
+      "live": {
+        "rc": 0,
+        "selected": 7,
+        "executed": 7,
+        "green": 7,
+        "selected_criteria": 45,
+        "crit_mismatch": 0,
+        "elapsed_s": 99.6
+      },
+      "key": "前门卡面",
+      "landed": {
+        "selected": 7,
+        "selected_criteria": 45,
+        "green": 7,
+        "executed": 7,
+        "crit_mismatch": 0
+      },
+      "diffs": [],
+      "equal": true
+    },
+    {
+      "match": "os-probe-seam-unnameable-",
+      "rc": 0,
+      "timed_out": false,
+      "wall_s": 114.9,
+      "raw_tail": [
+        "SHARD row os-probe-seam-unnameable-part-joiner-escaped-scope rc=0 pass=45 fail=0 detail=yes suite=PASS 6/6 crit=6 82.0s",
+        "SHARD row os-probe-seam-unnameable-dialect-marker-scope rc=0 pass=104 fail=0 detail=yes suite=PASS 6/6 crit=6 32.7s",
+        "SHARD rc=0 scope=SHARD selected=2 executed=2 green=2 criteria=12 crit_mismatch=0 elapsed=114.7s crit_checked=2 crit_unchecked=0"
+      ],
+      "live": {
+        "rc": 0,
+        "selected": 2,
+        "executed": 2,
+        "green": 2,
+        "selected_criteria": 12,
+        "crit_mismatch": 0,
+        "elapsed_s": 114.7
+      },
+      "key": "不可命名尾面",
+      "landed": {
+        "selected": 2,
+        "selected_criteria": 12,
+        "green": 2,
+        "executed": 2,
+        "crit_mismatch": 0
+      },
+      "diffs": [],
+      "equal": true
+    }
+  ],
+  "picked": 2,
+  "equal": 2,
+  "differing": 0,
+  "differing_names": [],
+  "elapsed_s": 214.7
+}
