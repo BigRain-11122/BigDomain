@@ -3,15 +3,15 @@
     "board_pages_skipped": ["preview/preview-pair-census.html (8611B)", "preview/face-sweep.html (8877B)"],
     "current": "2026-11-29 R3699 PRODUCT: the CEO battery page now names the declared-vs-printed debt instead of printing a bare count - the face reads 1 family / 4 suites over-declared, 52 criteria more than the suites actually run, and lists each unit by label (os-logs-append:8!=20, os-logs-append-check:6!=23, os-logs-append-round-main:6!=18, os-logs-append-round-orphan:6!=17). One file moved (tools/battery_shard_report.py): the parser keeps the runner's own disclosure names in the row and the renderer prints them, git diff 42 insertions and 0 deletions, the edited source scans 84018 bytes with max byte 126 and zero bytes above 127, and the working copy keeps 1235 CRLF endings with no bare LF. Page totals did not move: families=241 selected=846 criteria=7526 uncovered=3 cover=99.6.",
     "do": "2026-11-25 R3456 PRODUCT: the answer-revision question now has a door - api_answer_history (live with AC-AMAW1..8 and its own suite on disk) had zero readers across tools/, preview/ and src/os, so 'which answer was rewritten, what did it say before, what does it say now and how often did it change' could only be read by calling the sandbox from a shell - while api_seller_answers and api_listing_qna publish only the CURRENT wording.",
-    "last_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 mtime]",
-    "latest_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 mtime]",
+    "last_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]",
+    "latest_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]",
     "latest_artifact_abs": "C:\\Users\\sjs20\\Desktop\\FluxGroup\\domain\\BigDomain\\preview\\first-yuan-chain.html",
     "latest_artifact_note": "",
     "latest_evidence": "qa/round-R3699-remeasure.log (27384B, 2026-11-29, sha256 d218a1987d25)",
     "newest_pair_on_disk_is_board": true,
     "next_milestone": "[R3699] next window (<=48h): (0) **carrier 首动作**：`state_fold_run.py --check` + `logs_toolkit append --check`（本窗写后读 67039/78500，余 11461——**下窗追加多行前必须先折一轮**）。(1) **重测继续但按成本批量**：余 **193 族**仍是落板读数；本窗实测 48 族 52.1s（轻族 0.2-0.7s/族），正法=下窗吃 `elapsed<=3s` 桶（99 族里的剩余部分）与 `<=30s` 桶（65 族），每窗按 `qa/round-R3699-remeasure.json` 的对照格式续写，读数不符即真实缺陷。(2) **52 判据多计已点名未治**：要治须改注册表申报值（20/23/18/17→实打 8/6/6/6），会移动 `registry_criteria`（7568）并强制整页 241 族重测；先决=确认注册表是「申报律」还是「实打量」的唯一正身，再决定修或不修——**禁止为让页好看而改数**。(3) **`os-suite-closing-row-census` 已定价不入族**（≥285s 未收口，R3692+R3697 双证）。(4) 裸标签 `ledger`(11)/`ledger-apimarket`(7) 前缀嵌套律永不入族。(5) **benchmarks refresh due 2026-12-01**（`benchmarks_refreshed=2026-11-24`）：12-01 起第一窗以刷新轮开局。(6) **S4U 仍未落地**：`BigDomain-OSLoop` `LogonType=Interactive`；正法=提权会话跑 `src/os/register_loop_task.ps1`。(7) 照旧挂账：全量 battery 未跑、reconcile 证据腿仍 `qa/reconcile-all-R2739.log`、`state/qa_replacements.jsonl` broken=5、三个 `qa/crawl-*` 非本窗所写。(8) **R3699 三条新判例**：①页面的债块可对 payload 的**内存副本**做 armed/bare 对照，无需先写页（负控可完全离盘）；②控制判据要按「不同名单是否存在」而非「出现次数」——同一名单在逐套件明细表也会出现，8≠4；③`--relabel` 是出厂闸判定（`same=False` 才写），轮标变更不必手改 payload。(9) **顺序律**：state/板面先写、环最后跑、提交后再跑 `python src/os/export_round.py` 落 `commit` 括号并只提交导出件，禁手改导出件。",
-    "next_milestone_due": "2026-12-01T18:47:57+08:00",
-    "updated_at": "2026-11-29T18:47:57+08:00",
+    "next_milestone_due": "2026-12-01T18:52:35+08:00",
+    "updated_at": "2026-11-29T18:52:35+08:00",
     "heartbeat": {
       "tick": 3690,
       "state_tick": 3699,
@@ -42,7 +42,7 @@
     }
   },
   "current": "2026-11-29 R3699 PRODUCT: the CEO battery page now names the declared-vs-printed debt instead of printing a bare count - the face reads 1 family / 4 suites over-declared, 52 criteria more than the suites actually run, and lists each unit by label (os-logs-append:8!=20, os-logs-append-check:6!=23, os-logs-append-round-main:6!=18, os-logs-append-round-orphan:6!=17). One file moved (tools/battery_shard_report.py): the parser keeps the runner's own disclosure names in the row and the renderer prints them, git diff 42 insertions and 0 deletions, the edited source scans 84018 bytes with max byte 126 and zero bytes above 127, and the working copy keeps 1235 CRLF endings with no bare LF. Page totals did not move: families=241 selected=846 criteria=7526 uncovered=3 cover=99.6.",
-  "claims": {"claimed": 19, "captured": 1, "contradicted": 1, "uncaptured": 17, "historic": 1, "rows": 146, "present": true, "census_ts": "2026-11-29T18:47:57+08:00"},
+  "claims": {"claimed": 19, "captured": 1, "contradicted": 1, "uncaptured": 17, "historic": 1, "rows": 146, "present": true, "census_ts": "2026-11-29T18:52:35+08:00"},
   "chain": {"present": true, "rows": 146, "broken": 5, "path": "state/qa_replacements.jsonl", "partial": 5, "declared": 1, "unexplained": 0, "adjudication": "OK", "landed_ok": 6, "landed_missing": 0, "rewritten": 0, "excused": 1},
   "depts": [
     {
@@ -72,12 +72,12 @@
     }
   ],
   "do": "2026-11-29 R3699 PRODUCT: the CEO battery page now names the declared-vs-printed debt instead of printing a bare count - the face reads 1 family / 4 suites over-declared, 52 criteria more than the suites actually run, and lists each unit by label (os-logs-append:8!=20, os-logs-append-check:6!=23, os-logs-append-round-main:6!=18, os-logs-append-round-orphan:6!=17). One file moved (tools/battery_shard_report.py): the parser keeps the runner's own disclosure names in the row and the renderer prints them, git diff 42 insertions and 0 deletions, the edited source scans 84018 bytes with max byte 126 and zero bytes above 127, and the working copy keeps 1235 CRLF endings with no bare LF. Page totals did not move: families=241 selected=846 criteria=7526 uncovered=3 cover=99.6.",
-  "export_ts": "2026-11-29T18:47:57+08:00",
-  "latest_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 mtime]",
+  "export_ts": "2026-11-29T18:52:35+08:00",
+  "latest_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]",
   "latest_evidence": "qa/round-R3699-remeasure.log (27384B, 2026-11-29, sha256 d218a1987d25)",
   "next_milestone": "[R3699] next window (<=48h): (0) **carrier 首动作**：`state_fold_run.py --check` + `logs_toolkit append --check`（本窗写后读 67039/78500，余 11461——**下窗追加多行前必须先折一轮**）。(1) **重测继续但按成本批量**：余 **193 族**仍是落板读数；本窗实测 48 族 52.1s（轻族 0.2-0.7s/族），正法=下窗吃 `elapsed<=3s` 桶（99 族里的剩余部分）与 `<=30s` 桶（65 族），每窗按 `qa/round-R3699-remeasure.json` 的对照格式续写，读数不符即真实缺陷。(2) **52 判据多计已点名未治**：要治须改注册表申报值（20/23/18/17→实打 8/6/6/6），会移动 `registry_criteria`（7568）并强制整页 241 族重测；先决=确认注册表是「申报律」还是「实打量」的唯一正身，再决定修或不修——**禁止为让页好看而改数**。(3) **`os-suite-closing-row-census` 已定价不入族**（≥285s 未收口，R3692+R3697 双证）。(4) 裸标签 `ledger`(11)/`ledger-apimarket`(7) 前缀嵌套律永不入族。(5) **benchmarks refresh due 2026-12-01**（`benchmarks_refreshed=2026-11-24`）：12-01 起第一窗以刷新轮开局。(6) **S4U 仍未落地**：`BigDomain-OSLoop` `LogonType=Interactive`；正法=提权会话跑 `src/os/register_loop_task.ps1`。(7) 照旧挂账：全量 battery 未跑、reconcile 证据腿仍 `qa/reconcile-all-R2739.log`、`state/qa_replacements.jsonl` broken=5、三个 `qa/crawl-*` 非本窗所写。(8) **R3699 三条新判例**：①页面的债块可对 payload 的**内存副本**做 armed/bare 对照，无需先写页（负控可完全离盘）；②控制判据要按「不同名单是否存在」而非「出现次数」——同一名单在逐套件明细表也会出现，8≠4；③`--relabel` 是出厂闸判定（`same=False` 才写），轮标变更不必手改 payload。(9) **顺序律**：state/板面先写、环最后跑、提交后再跑 `python src/os/export_round.py` 落 `commit` 括号并只提交导出件，禁手改导出件。",
   "outs": [
-    "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 mtime]",
+    "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]",
     "preview/journey-19.9.html (12907B) + preview/journey-19.9.json (8012B) [2026-11-29 commit]",
     "preview/money-path-demo.html (13359B) + preview/money-path-demo.json (6141B) [2026-11-29 mtime]",
     "preview/payment-gate-report.html (7729B) + preview/payment-gate-report.json (7032B) [2026-11-29 commit]",
@@ -227,7 +227,7 @@
   },
   "self_drive": {"window": "2026-11-23..2026-11-29", "window_days": 7, "log_lines_in_window": 87, "idle_fast_mention_lines": 0, "no_pullable_mention_lines": 0, "substantive_non_idle_mention_lines": 76, "proposals_total": 11, "proposals_open": 9, "queue_main_open": 6, "queue_tech_open": 5, "queue_explore_open": 1},
   "state_bytes": 67039,
-  "next_milestone_due": "2026-12-01T18:47:57+08:00",
+  "next_milestone_due": "2026-12-01T18:52:35+08:00",
   "heartbeat": {
     "tick": 3690,
     "state_tick": 3699,
