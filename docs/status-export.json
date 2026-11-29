@@ -10,8 +10,8 @@
     "latest_evidence": "qa/round-R3684-check-final.log (456B, 2026-11-29, sha256 a0b57c47b419)",
     "newest_pair_on_disk_is_board": true,
     "next_milestone": "[R3688] next window (<=48h): (0) **carrier**: `state_fold_run.py --check` + `logs_toolkit append --check` first（本窗 append 6 行；折叠余量约 34K，暂不欠折叠）。(1) **三面成本墙是唯一剩余质量**：`os-probe` 53、`os-suite` 13（R3647 实测 522.4s）、`ledger-apimarket` 150（本窗已切走 11）；每窗只切一个子前缀，**先 `--match` 单族实测再申报**（R3687 教训：红族要在上页前跑穿），落板用 `tmp/drive_R3688_widen.py` 同形驱动（含未申报前缀拒写律）。(2) `ledger` 单件按前缀嵌套律**永不入族**：在页上点名而不是硬塞。(3) **benchmarks refresh due 2026-12-01**（`benchmarks_refreshed=2026-11-24`）：12-01 起的第一个窗以刷新轮开局（P-2026-09-24-56）。(4) **S4U 仍未落地**：`BigDomain-OSLoop` `LogonType=Interactive`；正法=提权会话跑 `src/os/register_loop_task.ps1`，读回必须是 S4U。(5) **照旧挂账**：全量 battery 未跑、reconcile 证据腿仍 `qa/reconcile-all-R2739.log`、`state/qa_replacements.jsonl` broken=5（R3647 已证明是分类前缀不是损坏）、三个 `qa/crawl-*` 非本窗所写。(6) **顺序律**：state/板面先写，环最后跑，环后再 `status_export_fresh --check` 复验。",
-    "next_milestone_due": "2026-12-01T14:36:06+08:00",
-    "updated_at": "2026-11-29T14:36:06+08:00",
+    "next_milestone_due": "2026-12-01T14:39:45+08:00",
+    "updated_at": "2026-11-29T14:39:45+08:00",
     "heartbeat": {
       "tick": 3687,
       "state_tick": 3688,
@@ -42,7 +42,7 @@
     }
   },
   "current": "2026-11-29 R3688 PRODUCT: the CEO battery page grades the two marketplace faces a buyer actually touches, and the widening was chosen by measurement rather than by appetite. tmp/probe_R3688_uncovered.py read registry=849 covered=632 uncovered=217 families=169, so the uncovered mass is three cost walls (os-probe 53/318, os-suite 13/111, ledger-apimarket 150/1194) plus ONE ledger suite (11 criteria) that the prefix-nesting law forbids declaring at all - 36 landed ledger-* families would nest inside it. The only lawful widening left is a ledger-apimarket sub-prefix, and both legs were graded green BEFORE their rows existed: --match ledger-apimarket-search 4/32 in 1.2s and --match ledger-apimarket-devboard 7/50 in 2.7s, rc=0 with crit_mismatch=0 and crit_unchecked=0.",
-  "claims": {"claimed": 20, "captured": 1, "contradicted": 1, "uncaptured": 18, "historic": 1, "rows": 111, "present": true, "census_ts": "2026-11-29T14:36:06+08:00"},
+  "claims": {"claimed": 20, "captured": 1, "contradicted": 1, "uncaptured": 18, "historic": 1, "rows": 111, "present": true, "census_ts": "2026-11-29T14:39:45+08:00"},
   "chain": {"present": true, "rows": 111, "broken": 5, "path": "state/qa_replacements.jsonl", "partial": 5, "declared": 1, "unexplained": 0, "adjudication": "OK", "landed_ok": 6, "landed_missing": 0, "rewritten": 0, "excused": 1},
   "depts": [
     {
@@ -72,7 +72,7 @@
     }
   ],
   "do": "2026-11-29 R3688 PRODUCT: the CEO battery page grades the two marketplace faces a buyer actually touches, and the widening was chosen by measurement rather than by appetite. tmp/probe_R3688_uncovered.py read registry=849 covered=632 uncovered=217 families=169, so the uncovered mass is three cost walls (os-probe 53/318, os-suite 13/111, ledger-apimarket 150/1194) plus ONE ledger suite (11 criteria) that the prefix-nesting law forbids declaring at all - 36 landed ledger-* families would nest inside it. The only lawful widening left is a ledger-apimarket sub-prefix, and both legs were graded green BEFORE their rows existed: --match ledger-apimarket-search 4/32 in 1.2s and --match ledger-apimarket-devboard 7/50 in 2.7s, rc=0 with crit_mismatch=0 and crit_unchecked=0.",
-  "export_ts": "2026-11-29T14:36:06+08:00",
+  "export_ts": "2026-11-29T14:39:45+08:00",
   "latest_artifact": "preview/journey-19.9.html (12907B) + preview/journey-19.9.json (8012B) [2026-11-29 commit]",
   "latest_evidence": "qa/round-R3684-check-final.log (456B, 2026-11-29, sha256 a0b57c47b419)",
   "next_milestone": "[R3688] next window (<=48h): (0) **carrier**: `state_fold_run.py --check` + `logs_toolkit append --check` first（本窗 append 6 行；折叠余量约 34K，暂不欠折叠）。(1) **三面成本墙是唯一剩余质量**：`os-probe` 53、`os-suite` 13（R3647 实测 522.4s）、`ledger-apimarket` 150（本窗已切走 11）；每窗只切一个子前缀，**先 `--match` 单族实测再申报**（R3687 教训：红族要在上页前跑穿），落板用 `tmp/drive_R3688_widen.py` 同形驱动（含未申报前缀拒写律）。(2) `ledger` 单件按前缀嵌套律**永不入族**：在页上点名而不是硬塞。(3) **benchmarks refresh due 2026-12-01**（`benchmarks_refreshed=2026-11-24`）：12-01 起的第一个窗以刷新轮开局（P-2026-09-24-56）。(4) **S4U 仍未落地**：`BigDomain-OSLoop` `LogonType=Interactive`；正法=提权会话跑 `src/os/register_loop_task.ps1`，读回必须是 S4U。(5) **照旧挂账**：全量 battery 未跑、reconcile 证据腿仍 `qa/reconcile-all-R2739.log`、`state/qa_replacements.jsonl` broken=5（R3647 已证明是分类前缀不是损坏）、三个 `qa/crawl-*` 非本窗所写。(6) **顺序律**：state/板面先写，环最后跑，环后再 `status_export_fresh --check` 复验。",
@@ -227,7 +227,7 @@
   },
   "self_drive": {"window": "2026-11-23..2026-11-29", "window_days": 7, "log_lines_in_window": 50, "idle_fast_mention_lines": 0, "no_pullable_mention_lines": 0, "substantive_non_idle_mention_lines": 43, "proposals_total": 11, "proposals_open": 9, "queue_main_open": 6, "queue_tech_open": 5, "queue_explore_open": 1},
   "state_bytes": 43591,
-  "next_milestone_due": "2026-12-01T14:36:06+08:00",
+  "next_milestone_due": "2026-12-01T14:39:45+08:00",
   "heartbeat": {
     "tick": 3687,
     "state_tick": 3688,
