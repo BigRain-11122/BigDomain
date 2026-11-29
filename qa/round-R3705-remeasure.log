@@ -1,0 +1,164 @@
+# os-comma rc=0
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=5 selected_criteria=30 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-comma-binding-wire crit=6 path=..\os\test_comma_binding_wire.py
+SHARD selected os-comma-binding-consumer-wire crit=6 path=..\os\test_comma_binding_consumer_wire.py
+SHARD selected os-comma-binding-sibling-faces crit=6 path=..\os\test_comma_binding_sibling_faces.py
+SHARD selected os-comma-binding-identity-face-compare crit=6 path=..\os\test_comma_binding_identity_face_compare.py
+SHARD selected os-comma-binding-face-row-drift crit=6 path=..\os\test_comma_binding_face_row_drift.py
+SHARD row os-comma-binding-wire rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 9.5s
+SHARD row os-comma-binding-consumer-wire rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 16.6s
+SHARD row os-comma-binding-sibling-faces rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 7.1s
+SHARD row os-comma-binding-identity-face-compare rc=0 pass=14 fail=0 detail=yes suite=PASS 6/6 crit=6 0.1s
+SHARD row os-comma-binding-face-row-drift rc=0 pass=16 fail=0 detail=yes suite=PASS 6/6 crit=6 0.4s
+SHARD rc=0 scope=SHARD selected=5 executed=5 green=5 criteria=30 crit_mismatch=0 elapsed=33.7s crit_checked=5 crit_unchecked=0
+
+# os-status-export rc=0
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=3 selected_criteria=58 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-status-export-fresh crit=46 path=..\os\test_status_export_fresh.py
+SHARD selected os-status-export-writer-dialect-wire crit=6 path=..\os\test_status_export_writer_dialect_wire.py
+SHARD selected os-status-export-writer-transport-scope crit=6 path=..\os\test_status_export_writer_transport_scope.py
+SHARD row os-status-export-fresh rc=0 pass=47 fail=0 detail=yes suite=PASS 47/47 crit=46 7.3s
+SHARD row os-status-export-writer-dialect-wire rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 12.0s
+SHARD row os-status-export-writer-transport-scope rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 25.8s
+SHARD rc=0 scope=SHARD selected=3 executed=3 green=3 criteria=58 crit_mismatch=0 elapsed=45.1s crit_checked=3 crit_unchecked=0
+
+# panel rc=0
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=3 selected_criteria=46 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected panel crit=33 path=test_panel.py
+SHARD selected panel-log-ns crit=7 path=test_panel_log_ns_scan.py
+SHARD selected panel-lobby crit=6 path=test_panel_lobby.py
+SHARD row panel rc=0 pass=33 fail=0 detail=yes suite=PASS 33/33 crit=33 29.2s
+SHARD row panel-log-ns rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 6.3s
+SHARD row panel-lobby rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 8.4s
+SHARD rc=0 scope=SHARD selected=3 executed=3 green=3 criteria=46 crit_mismatch=0 elapsed=43.9s crit_checked=3 crit_unchecked=0
+
+# ledger-apimarket-buyer rc=0
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=23 selected_criteria=184 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected ledger-apimarket-buyerlibrary crit=8 path=ledger\test_apimarket_library.py
+SHARD selected ledger-apimarket-buyercategoryspend crit=8 path=ledger\test_apimarket_buyercategoryspend.py
+SHARD selected ledger-apimarket-buyersellerspend crit=8 path=ledger\test_apimarket_buyersellerspend.py
+SHARD selected ledger-apimarket-buyerratingpattern crit=8 path=ledger\test_apimarket_buyerratingpattern.py
+SHARD selected ledger-apimarket-buyerconcentration crit=8 path=ledger\test_apimarket_buyerconcentration.py
+SHARD selected ledger-apimarket-buyercohort crit=8 path=ledger\test_apimarket_buyercohort.py
+SHARD selected ledger-apimarket-buyerretention crit=8 path=ledger\test_apimarket_buyerretention.py
+SHARD selected ledger-apimarket-buyerwatchcategorymix crit=8 path=ledger\test_apimarket_buyerwatchcategorymix.py
+SHARD selected ledger-apimarket-buyerwatchmonths crit=8 path=ledger\test_apimarket_buyerwatchmonths.py
+SHARD selected ledger-apimarket-buyeranswerwait crit=8 path=ledger\test_apimarket_buyeranswerwait.py
+SHARD selected ledger-apimarket-buyerrefundmonths crit=8 path=ledger\test_apimarket_buyerrefundmonths.py
+SHARD selected ledger-apimarket-buyerclaimoutcomemonths crit=8 path=ledger\test_apimarket_buyerclaimoutcomemonths.py
+SHARD selected ledger-apimarket-buyerquestionmonths crit=8 path=ledger\test_apimarket_buyerquestionmonths.py
+SHARD selected ledger-apimarket-buyerclaimmonths crit=8 path=ledger\test_apimarket_buyerclaimmonths.py
+SHARD selected ledger-apimarket-buyerpricereaction crit=8 path=ledger\test_apimarket_buyerpricereaction.py
+SHARD selected ledger-apimarket-buyergapmonths crit=8 path=ledger\test_apimarket_buyergapmonths.py
+SHARD selected ledger-apimarket-buyerprofile crit=8 path=ledger\test_apimarket_buyerprofile.py
+SHARD selected ledger-apimarket-buyerledger crit=8 path=ledger\test_apimarket_buyerledger.py
+SHARD selected ledger-apimarket-buyermonths crit=8 path=ledger\test_apimarket_buyermonths.py
+SHARD selected ledger-apimarket-buyerhistory crit=8 path=ledger\test_apimarket_report_buyerhistory.py
+SHARD selected ledger-apimarket-buyertodo crit=8 path=ledger\test_apimarket_buyertodo.py
+SHARD selected ledger-apimarket-buyerclaimtodo crit=8 path=ledger\test_apimarket_buyerclaimtodo.py
+SHARD selected ledger-apimarket-buyerquestions crit=8 path=ledger\test_apimarket_buyerquestions.py
+SHARD row ledger-apimarket-buyerlibrary rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.3s
+SHARD row ledger-apimarket-buyercategoryspend rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.4s
+SHARD row ledger-apimarket-buyersellerspend rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.4s
+SHARD row ledger-apimarket-buyerratingpattern rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.4s
+SHARD row ledger-apimarket-buyerconcentration rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.5s
+SHARD row ledger-apimarket-buyercohort rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.5s
+SHARD row ledger-apimarket-buyerretention rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.6s
+SHARD row ledger-apimarket-buyerwatchcategorymix rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.4s
+SHARD row ledger-apimarket-buyerwatchmonths rc=0 pass=9 fail=0 detail=yes suite=PASS 8/8 crit=8 0.4s
+SHARD row ledger-apimarket-buyeranswerwait rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.3s
+SHARD row ledger-apimarket-buyerrefundmonths rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.8s
+SHARD row ledger-apimarket-buyerclaimoutcomemonths rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.4s
+SHARD row ledger-apimarket-buyerquestionmonths rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.5s
+SHARD row ledger-apimarket-buyerclaimmonths rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.4s
+SHARD row ledger-apimarket-buyerpricereaction rc=0 pass=9 fail=0 detail=yes suite=PASS 8/8 crit=8 0.4s
+SHARD row ledger-apimarket-buyergapmonths rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.3s
+SHARD row ledger-apimarket-buyerprofile rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.4s
+SHARD row ledger-apimarket-buyerledger rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.4s
+SHARD row ledger-apimarket-buyermonths rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.3s
+SHARD row ledger-apimarket-buyerhistory rc=0 pass=10 fail=0 detail=yes suite=PASS 10/10 crit=8 32.7s
+SHARD row ledger-apimarket-buyertodo rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.3s
+SHARD row ledger-apimarket-buyerclaimtodo rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.3s
+SHARD row ledger-apimarket-buyerquestions rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.3s
+SHARD rc=0 scope=SHARD selected=23 executed=23 green=23 criteria=184 crit_mismatch=0 elapsed=41.7s crit_checked=23 crit_unchecked=0
+
+# os-lobby rc=0
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=7 selected_criteria=48 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-lobby-city-view crit=6 path=lobby\test_city_view.py
+SHARD selected os-lobby-checkout-demo crit=6 path=lobby\test_checkout_demo.py
+SHARD selected os-lobby-lobby-page crit=6 path=lobby\test_lobby_page.py
+SHARD selected os-lobby-room-picker crit=8 path=lobby\test_lobby_rooms.py
+SHARD selected os-lobby-session-trace crit=9 path=..\os\test_lobby_session_trace.py
+SHARD selected os-lobby-protocol-map crit=6 path=..\os\test_lobby_protocol_map.py
+SHARD selected os-lobby-ws-report-face crit=7 path=..\os\test_lobby_ws_report.py
+SHARD row os-lobby-city-view rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 1.4s
+SHARD row os-lobby-checkout-demo rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 0.7s
+SHARD row os-lobby-lobby-page rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 0.6s
+SHARD row os-lobby-room-picker rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 43.6s
+SHARD row os-lobby-session-trace rc=0 pass=9 fail=0 detail=yes suite=PASS 9/9 crit=9 0.1s
+SHARD row os-lobby-protocol-map rc=0 pass=17 fail=0 detail=yes suite=PASS 17/17 crit=6 1.7s
+SHARD row os-lobby-ws-report-face rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 1.5s
+SHARD rc=0 scope=SHARD selected=7 executed=7 green=7 criteria=48 crit_mismatch=0 elapsed=49.7s crit_checked=7 crit_unchecked=0
+
+# os-pre-commit-gate rc=0
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=22 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-pre-commit-gate crit=22 path=..\os\test_pre_commit_gate.py
+SHARD row os-pre-commit-gate rc=0 pass=33 fail=0 detail=yes suite=PASS 33/33 crit=22 52.5s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=22 crit_mismatch=0 elapsed=52.5s crit_checked=1 crit_unchecked=0
+
+# os-export rc=0
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=23 selected_criteria=195 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-export-freshness crit=6 path=..\os\test_export_freshness.py
+SHARD selected os-export-composed-landed-face crit=6 path=..\os\test_export_composed_landed_face.py
+SHARD selected os-export-composed-landed-wordspace crit=6 path=..\os\test_export_composed_landed_wordspace.py
+SHARD selected os-export-composed-landed-bom-precedence crit=6 path=..\os\test_export_composed_landed_bom_precedence.py
+SHARD selected os-export-composed-landed-bom-precedence-second-wave crit=6 path=..\os\test_export_composed_landed_bom_precedence_second_wave.py
+SHARD selected os-export-composed-landed-bom-precedence-third-wave crit=6 path=..\os\test_export_composed_landed_bom_precedence_third_wave.py
+SHARD selected os-export-composed-landed-bom-precedence-fourth-wave crit=6 path=..\os\test_export_composed_landed_bom_precedence_fourth_wave.py
+SHARD selected os-export-composed-landed-bom-precedence-fifth-wave crit=6 path=..\os\test_export_composed_landed_bom_precedence_fifth_wave.py
+SHARD selected os-export-composed-landed-bom-precedence-sixth-wave crit=6 path=..\os\test_export_composed_landed_bom_precedence_sixth_wave.py
+SHARD selected os-export-composed-landed-bom-precedence-seventh-wave crit=6 path=..\os\test_export_composed_landed_bom_precedence_seventh_wave.py
+SHARD selected os-export-publish-wire-identity crit=6 path=..\os\test_export_publish_wire_identity.py
+SHARD selected os-export-publish-from-import-law crit=6 path=..\os\test_export_publish_from_import_law.py
+SHARD selected os-export-driver-queue-face crit=6 path=..\os\test_export_driver_queue_face.py
+SHARD selected os-export-consistency-queue-face crit=7 path=..\os\test_export_consistency_queue_face.py
+SHARD selected os-export-closeout-gate-parity crit=6 path=..\os\test_export_closeout_gate_parity.py
+SHARD selected os-export-publish-path-guard crit=6 path=..\os\test_export_publish_path_guard.py
+SHARD selected os-export-driver-self-drive-health crit=6 path=..\os\test_export_driver_self_drive_health.py
+SHARD selected os-export-driver-health-verdict crit=6 path=..\os\test_export_R2431_health_verdict.py
+SHARD selected os-export-parity-difference-order-field crit=6 path=..\os\test_export_parity_difference_order_field.py
+SHARD selected os-export-round crit=55 path=..\os\test_export_round.py
+SHARD selected os-export-chain-adjudication crit=5 path=..\os\test_export_chain_adjudication.py
+SHARD selected os-export-chain-excused crit=5 path=..\os\test_export_chain_excused.py
+SHARD selected os-export-pair-clock crit=15 path=..\os\test_export_pair_clock.py
+SHARD row os-export-freshness rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 0.9s
+SHARD row os-export-composed-landed-face rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 0.2s
+SHARD row os-export-composed-landed-wordspace rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 0.1s
+SHARD row os-export-composed-landed-bom-precedence rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 0.2s
+SHARD row os-export-composed-landed-bom-precedence-second-wave rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 0.2s
+SHARD row os-export-composed-landed-bom-precedence-third-wave rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 0.2s
+SHARD row os-export-composed-landed-bom-precedence-fourth-wave rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 0.2s
+SHARD row os-export-composed-landed-bom-precedence-fifth-wave rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 0.2s
+SHARD row os-export-composed-landed-bom-precedence-sixth-wave rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 0.2s
+SHARD row os-export-composed-landed-bom-precedence-seventh-wave rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 0.2s
+SHARD row os-export-publish-wire-identity rc=0 pass=9 fail=0 detail=yes suite=PASS 6/6 crit=6 1.2s
+SHARD row os-export-publish-from-import-law rc=0 pass=8 fail=0 detail=yes suite=PASS 8/6 crit=6 1.2s
+SHARD row os-export-driver-queue-face rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 0.4s
+SHARD row os-export-consistency-queue-face rc=0 pass=19 fail=0 detail=yes suite=PASS 7/7 crit=7 1.0s
+SHARD row os-export-closeout-gate-parity rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 1.0s
+SHARD row os-export-publish-path-guard rc=0 pass=8 fail=0 detail=yes suite=PASS 6/6 crit=6 1.0s
+SHARD row os-export-driver-self-drive-health rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 0.4s
+SHARD row os-export-driver-health-verdict rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 0.1s
+SHARD row os-export-parity-difference-order-field rc=0 pass=55 fail=0 detail=yes suite=PASS 6/6 crit=6 0.4s
+SHARD row os-export-round rc=0 pass=187 fail=0 detail=yes suite=PASS 187/187 crit=55 44.9s
+SHARD row os-export-chain-adjudication rc=0 pass=5 fail=0 detail=yes suite=PASS 5/5 crit=5 0.3s
+SHARD row os-export-chain-excused rc=0 pass=5 fail=0 detail=yes suite=PASS 5/5 crit=5 1.8s
+SHARD row os-export-pair-clock rc=0 pass=15 fail=0 detail=yes suite=PASS 15/15 crit=15 1.3s
+SHARD rc=0 scope=SHARD selected=23 executed=23 green=23 criteria=195 crit_mismatch=0 elapsed=57.3s crit_checked=23 crit_unchecked=0
+
+# preview-pair-census rc=2
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=16 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected preview-pair-census crit=16 path=..\os\test_preview_pair_census.py
+SHARD row preview-pair-census rc=1 pass=15 fail=1 detail=yes suite=FAIL 15/16 crit=16 62.1s
+SHARD rc=2 scope=SHARD selected=1 executed=1 green=0 criteria=16 crit_mismatch=0 elapsed=62.1s crit_checked=1 crit_unchecked=0
+SHARD red preview-pair-census:rc=1

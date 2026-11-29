@@ -99,6 +99,12 @@
       "green": 23,
       "guards": "导出新鲜度、发布路径、一致性",
       "key": "OS 导出面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3705"
+        ]
+      },
       "match": "os-export",
       "parse": "ok",
       "rc": 0,
@@ -3130,6 +3136,12 @@
       "green": 3,
       "guards": "面板生成、日志命名空间、大厅面板",
       "key": "面板面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3705"
+        ]
+      },
       "match": "panel",
       "parse": "ok",
       "rc": 0,
@@ -4108,6 +4120,12 @@
       "green": 7,
       "guards": "城市视图、房间选择器、会话轨迹与协议图",
       "key": "大厅接线面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3705"
+        ]
+      },
       "match": "os-lobby",
       "parse": "ok",
       "rc": 0,
@@ -8875,6 +8893,12 @@
       "green": 5,
       "guards": "绑线、消费线、兄弟面、身份面比对、行漂移",
       "key": "逗号绑定面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3705"
+        ]
+      },
       "match": "os-comma",
       "parse": "ok",
       "rc": 0,
@@ -10124,6 +10148,12 @@
       "green": 1,
       "guards": "暂存面、闸判据、拒绝命名",
       "key": "提交前闸面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3705"
+        ]
+      },
       "match": "os-pre-commit-gate",
       "parse": "ok",
       "rc": 0,
@@ -10538,6 +10568,12 @@
       "green": 3,
       "guards": "导出新鲜度判决、陈旧证据点名、CEO 门面当前性",
       "key": "OS 导出新鲜度面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3705"
+        ]
+      },
       "match": "os-status-export",
       "parse": "ok",
       "rc": 0,
@@ -10588,6 +10624,14 @@
       "green": 1,
       "guards": "配对普查、同轮与同提交、历史劈分",
       "key": "配对普查面",
+      "live": {
+        "equal": false,
+        "found": "landed sel=1 green=1 vs live sel=1 green=0: AC-PPC4 landed_pair=False (the census pair was older than the tree it describes); re-derived with tools/preview_pair_census.py and re-read SUITE PASS 16/16",
+        "repaired": true,
+        "rounds": [
+          "R3705"
+        ]
+      },
       "match": "preview-pair-census",
       "parse": "ok",
       "rc": 0,
@@ -11298,6 +11342,12 @@
       "green": 23,
       "guards": "买家画像、复购、留存、关注与提问月聚合",
       "key": "买家行为面",
+      "live": {
+        "equal": true,
+        "rounds": [
+          "R3705"
+        ]
+      },
       "match": "ledger-apimarket-buyer",
       "parse": "ok",
       "rc": 0,
@@ -14616,13 +14666,13 @@
       ]
     }
   ],
-  "generated_at": "2026-11-29T20:42:35",
+  "generated_at": "2026-11-29T21:00:58",
   "not_the_battery": "本页是分片，不是全量电池：它只跑下列族，未覆盖的 3 套件仍是欠账。",
   "registry": {
     "criteria": 7568,
     "suites": 849
   },
-  "round": "R3704",
+  "round": "R3705",
   "totals": {
     "cover_pct": 99.6,
     "crit_mismatch": 4,

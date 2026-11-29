@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T20:29:23+08:00",
+  "generated_at": "2026-11-29T20:58:55+08:00",
   "law": "a split is claimed only when the two halves' last commits differ; an mtime gap alone is published as a bucket, never as a split",
   "oldest_split": {
     "delta_hours": 856.2,
@@ -832,20 +832,20 @@
       "verdict": "same-run"
     },
     {
-      "delta_seconds": 17,
+      "delta_seconds": 0,
       "html": {
         "bytes": 5397,
-        "commit": "c9e2f3c0",
-        "mtime": "2026-11-29T20:27:57+08:00",
-        "mtime_epoch": 1795955277,
-        "sha": "15EA103B"
+        "commit": "01a0cef9",
+        "mtime": "2026-11-29T20:46:18+08:00",
+        "mtime_epoch": 1795956378,
+        "sha": "E4455C07"
       },
       "json": {
         "bytes": 5180,
-        "commit": "c9e2f3c0",
-        "mtime": "2026-11-29T20:27:40+08:00",
-        "mtime_epoch": 1795955260,
-        "sha": "EFEE9F6B"
+        "commit": "01a0cef9",
+        "mtime": "2026-11-29T20:46:18+08:00",
+        "mtime_epoch": 1795956378,
+        "sha": "2F00C6DA"
       },
       "name": "first-yuan-chain",
       "verdict": "same-run"
@@ -2044,7 +2044,7 @@
       "verdict": "same-run"
     }
   ],
-  "round": 3703,
+  "round": 3704,
   "same_run_seconds": 120,
   "self_excluded": "preview-pair-census",
   "source": "tools/preview_pair_census.py",
