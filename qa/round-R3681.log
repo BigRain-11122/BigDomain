@@ -1,0 +1,46 @@
+PASS1 chain   rc=0 VERDICT R3680 PASS: do, ceo_face.current and current all name R3680
+PASS1 census  rc=0 VERDICT R3680 PASS: do, ceo_face.current and current all name R3680
+PASS1 index   rc=0 VERDICT R3680 PASS: do, ceo_face.current and current all name R3680
+PASS1 backhop rc=0 backhop report written: C:\Users\sjs20\Desktop\FluxGroup\domain\BigDomain\state\backhop-report.json (9787 bytes, faces=32, sizes patched=0)
+PASS1 sweep   rc=2 VERDICT FAIL 12/13 fingerprint=dcc1dca866c1d141
+PASS1 export  rc=0 VERDICT R3680 PASS: do, ceo_face.current and current all name R3680
+PASS1 TRANSIENT red-steps=sweep (landed anyway; judged at pass end)
+PASS1 CHECK chain  PASS VERDICT PASS legs=2 entries=2 tx=1 reconcile_rc=0 html=5397B read_only=True
+PASS1 CHECK census FAIL PPC-CHECK VERDICT FAIL read_only=True
+PASS1 CHECK index  FAIL VERDICT FAIL 22/23 fingerprint=b31ce6ef1cdc4360
+PASS1 CHECK sweep  PASS VERDICT PASS 21/21
+PASS1 CHECK export PASS VERDICT PASS tick=2026-11-29 R3680 PRODUCT: th
+REDGE pass=1 index <- chain bytes tools/deliverable_index.py
+REDGE pass=1 index <- export bytes tools/deliverable_index.py
+REDGE pass=1 index <- census bytes tools/deliverable_index.py
+PASS2 chain   rc=0 VERDICT R3680 PASS: do, ceo_face.current and current all name R3680
+PASS2 census  rc=0 VERDICT R3680 PASS: do, ceo_face.current and current all name R3680
+PASS2 index   rc=0 VERDICT R3680 PASS: do, ceo_face.current and current all name R3680
+PASS2 backhop rc=0 backhop report written: C:\Users\sjs20\Desktop\FluxGroup\domain\BigDomain\state\backhop-report.json (9787 bytes, faces=32, sizes patched=0)
+PASS2 sweep   rc=2 VERDICT FAIL 12/13 fingerprint=abe2845c9657afd9
+PASS2 export  rc=0 VERDICT R3680 PASS: do, ceo_face.current and current all name R3680
+PASS2 TRANSIENT red-steps=sweep (landed anyway; judged at pass end)
+PASS2 CHECK chain  PASS VERDICT PASS legs=2 entries=2 tx=1 reconcile_rc=0 html=5397B read_only=True
+PASS2 CHECK census FAIL PPC-CHECK VERDICT FAIL read_only=True
+PASS2 CHECK index  FAIL VERDICT FAIL 22/23 fingerprint=15b9db4eaf260479
+PASS2 CHECK sweep  PASS VERDICT PASS 21/21
+PASS2 CHECK export PASS VERDICT PASS tick=2026-11-29 R3680 PRODUCT: th
+REDGE pass=2 index <- chain bytes tools/deliverable_index.py
+REDGE pass=2 index <- export bytes tools/deliverable_index.py
+REDGE pass=2 index <- census bytes tools/deliverable_index.py
+PASS3 chain   rc=0 VERDICT R3680 PASS: do, ceo_face.current and current all name R3680
+PASS3 census  rc=0 VERDICT R3680 PASS: do, ceo_face.current and current all name R3680
+PASS3 index   rc=0 VERDICT R3680 PASS: do, ceo_face.current and current all name R3680
+PASS3 backhop rc=0 backhop report written: C:\Users\sjs20\Desktop\FluxGroup\domain\BigDomain\state\backhop-report.json (9787 bytes, faces=32, sizes patched=0)
+PASS3 sweep   rc=2 VERDICT FAIL 12/13 fingerprint=87d013ea90c81680
+PASS3 export  rc=0 VERDICT R3680 PASS: do, ceo_face.current and current all name R3680
+PASS3 TRANSIENT red-steps=sweep (landed anyway; judged at pass end)
+PASS3 CHECK chain  PASS VERDICT PASS legs=2 entries=2 tx=1 reconcile_rc=0 html=5397B read_only=True
+PASS3 CHECK census FAIL PPC-CHECK VERDICT FAIL read_only=True
+PASS3 CHECK index  FAIL VERDICT FAIL 22/23 fingerprint=e61edfa14bf00cdf
+PASS3 CHECK sweep  PASS VERDICT PASS 21/21
+PASS3 CHECK export PASS VERDICT PASS tick=2026-11-29 R3680 PRODUCT: th
+REDGE pass=3 index <- chain bytes tools/deliverable_index.py
+REDGE pass=3 index <- export bytes tools/deliverable_index.py
+REDGE pass=3 index <- census bytes tools/deliverable_index.py
+VERDICT FAIL no fixed point in 3 passes (AC-COO3)
