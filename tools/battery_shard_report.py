@@ -469,6 +469,15 @@ FAMILIES = (
     ("ledger-apimarket-refund", "\u5e02\u573a\u9000\u6b3e\u9762", "\u9000\u6b3e\u539f\u56e0\u3001\u655e\u53e3\u3001\u767b\u8bb0\u518c"),
     ("ledger-apimarket-watch", "\u5173\u6ce8\u9762", "\u5173\u6ce8\u8f6c\u5316\u3001\u63d0\u9192\u3001\u9884\u7b97"),
     ("ledger-apimarket-seller", "\u5356\u5bb6\u53f0\u9762", "\u5356\u5bb6\u5f85\u529e\u3001\u8d28\u91cf\u3001\u4f5c\u7b54\u3001\u6708\u805a\u5408"),
+    # R3690: one level deeper into the same wall - what a buyer carries between
+    # visits, the report workbench, and the two monthly views (category and
+    # market) that both sides of the marketplace read. Each leg was graded
+    # green standalone BEFORE its row existed: buyer 23/184 in 49.0s, report
+    # 9/73 in 37.4s, category 13/104 in 7.7s, market 11/88 in 6.8s.
+    ("ledger-apimarket-buyer", "\u4e70\u5bb6\u884c\u4e3a\u9762", "\u4e70\u5bb6\u753b\u50cf\u3001\u590d\u8d2d\u3001\u7559\u5b58\u3001\u5173\u6ce8\u4e0e\u63d0\u95ee\u6708\u805a\u5408"),
+    ("ledger-apimarket-report", "\u62a5\u8868\u5de5\u4f5c\u53f0\u9762", "\u62a5\u8868\u3001\u5de5\u4f5c\u53f0\u3001\u53f0\u8d26\u4e0e\u6162\u7b54"),
+    ("ledger-apimarket-category", "\u7c7b\u76ee\u6708\u62a5\u9762", "\u7c7b\u76ee\u9700\u6c42\u3001\u4ef7\u683c\u3001\u4f9b\u7ed9\u4e0e\u5173\u6ce8\u6708\u805a\u5408"),
+    ("ledger-apimarket-market", "\u5e02\u573a\u6708\u62a5\u9762", "\u5e02\u573a\u7edf\u8ba1\u3001\u65e5\u62a5\u3001\u4f9b\u7ed9\u4e0e\u8f6c\u5316\u6708\u805a\u5408"),
 )
 LINKS = ("index.html", "lobby-session-trace.html", "ledger-reconcile-face.html")
 

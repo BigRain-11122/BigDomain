@@ -1,11 +1,11 @@
 <!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
-<title>BigDomain 分片电池面 R3689</title>
+<title>BigDomain 分片电池面 R3690</title>
 <style>body{font-family:system-ui,'Microsoft YaHei',sans-serif;margin:28px;max-width:1000px;line-height:1.6;color:#222}h1{font-size:22px;margin:0 0 6px}h2{font-size:16px;margin:22px 0 8px;border-bottom:1px solid #ddd;padding-bottom:4px}table{border-collapse:collapse;width:100%;font-size:13px}th,td{border:1px solid #ddd;padding:5px 7px;text-align:left}th{background:#f4f4f4}td.n{text-align:right;font-variant-numeric:tabular-nums}.pass{color:#0a6b28;font-weight:600}.red{color:#a11;font-weight:600}.note{background:#fbf7e6;border-left:4px solid #d9b74a;padding:9px 12px;margin:12px 0;font-size:13px}code{background:#f2f2f2;padding:1px 4px}</style></head><body>
-<h1>BigDomain 分片电池面 · R3689</h1>
-<div>渲染自 <code>tools/battery_shard_report.py</code>（跑 <code>tools/battery_shard.py</code> 的真实 stdout）· 2026-11-29T14:49:53</div>
-<div class="note"><b>本页是分片，不是全量电池：它只跑下列族，未覆盖的 167 套件仍是欠账。</b><br>全表册 849 套件 / 7568 判据；本页覆盖 682 套件 / 6329 判据（80.3%），未覆盖 167 套件。<br>分片不构成电池覆盖——<code>battery_shard.py</code> 自己拒绝 <code>--claim full</code>。</div>
+<h1>BigDomain 分片电池面 · R3690</h1>
+<div>渲染自 <code>tools/battery_shard_report.py</code>（跑 <code>tools/battery_shard.py</code> 的真实 stdout）· 2026-11-29T15:05:17</div>
+<div class="note"><b>本页是分片，不是全量电池：它只跑下列族，未覆盖的 111 套件仍是欠账。</b><br>全表册 849 套件 / 7568 判据；本页覆盖 738 套件 / 6778 判据（86.9%），未覆盖 111 套件。<br>分片不构成电池覆盖——<code>battery_shard.py</code> 自己拒绝 <code>--claim full</code>。</div>
 <h2>结论</h2>
-<p>VERDICT <span class="pass">PASS</span> · 绿族 175 / 175 · 族内套件 682 / 682 执行绿 · 判据 6329 · 判据数不一致 4 · 未比较判据 0（175/175 族已申报）</p>
+<p>VERDICT <span class="pass">PASS</span> · 绿族 179 / 179 · 族内套件 738 / 738 执行绿 · 判据 6778 · 判据数不一致 4 · 未比较判据 0（179/179 族已申报）</p>
 <h2>族读数</h2><table><tr><th>族</th><th>标签前缀</th><th>守护面</th><th>rc</th><th>套件</th><th>判据</th><th>未比较</th><th>绿/执行</th><th>耗时</th><th>结论</th></tr>
 <tr><td>大厅实时层</td><td><code>lobby</code></td><td>会话、房间、限流、UGC 闸、持久化</td><td class="n">0</td><td class="n">7</td><td class="n">118</td><td class="n">0</td><td class="n">7 / 7</td><td class="n">193.5s</td><td class="pass">GREEN</td></tr>
 <tr><td>OS 导出面</td><td><code>os-export</code></td><td>导出新鲜度、发布路径、一致性</td><td class="n">0</td><td class="n">23</td><td class="n">195</td><td class="n">0</td><td class="n">23 / 23</td><td class="n">58.5s</td><td class="pass">GREEN</td></tr>
@@ -182,6 +182,10 @@
 <tr><td>市场退款面</td><td><code>ledger-apimarket-refund</code></td><td>退款原因、敞口、登记册</td><td class="n">0</td><td class="n">6</td><td class="n">48</td><td class="n">0</td><td class="n">6 / 6</td><td class="n">76.6s</td><td class="pass">GREEN</td></tr>
 <tr><td>关注面</td><td><code>ledger-apimarket-watch</code></td><td>关注转化、提醒、预算</td><td class="n">0</td><td class="n">4</td><td class="n">32</td><td class="n">0</td><td class="n">4 / 4</td><td class="n">1.3s</td><td class="pass">GREEN</td></tr>
 <tr><td>卖家台面</td><td><code>ledger-apimarket-seller</code></td><td>卖家待办、质量、作答、月聚合</td><td class="n">0</td><td class="n">23</td><td class="n">185</td><td class="n">0</td><td class="n">23 / 23</td><td class="n">10.3s</td><td class="pass">GREEN</td></tr>
+<tr><td>买家行为面</td><td><code>ledger-apimarket-buyer</code></td><td>买家画像、复购、留存、关注与提问月聚合</td><td class="n">0</td><td class="n">23</td><td class="n">184</td><td class="n">0</td><td class="n">23 / 23</td><td class="n">49.2s</td><td class="pass">GREEN</td></tr>
+<tr><td>报表工作台面</td><td><code>ledger-apimarket-report</code></td><td>报表、工作台、台账与慢答</td><td class="n">0</td><td class="n">9</td><td class="n">73</td><td class="n">0</td><td class="n">9 / 9</td><td class="n">43.6s</td><td class="pass">GREEN</td></tr>
+<tr><td>类目月报面</td><td><code>ledger-apimarket-category</code></td><td>类目需求、价格、供给与关注月聚合</td><td class="n">0</td><td class="n">13</td><td class="n">104</td><td class="n">0</td><td class="n">13 / 13</td><td class="n">13.2s</td><td class="pass">GREEN</td></tr>
+<tr><td>市场月报面</td><td><code>ledger-apimarket-market</code></td><td>市场统计、日报、供给与转化月聚合</td><td class="n">0</td><td class="n">11</td><td class="n">88</td><td class="n">0</td><td class="n">11 / 11</td><td class="n">11.9s</td><td class="pass">GREEN</td></tr>
 </table>
 <h2>逐套件行</h2>
 <h3 style="font-size:14px;margin:16px 0 6px">大厅实时层 （7 行）</h3>
@@ -1391,8 +1395,76 @@
 <tr><td><code>ledger-apimarket-sellerquality</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.3</td></tr>
 <tr><td><code>ledger-apimarket-selleranswers</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.4</td></tr>
 </table>
+<h3 style="font-size:14px;margin:16px 0 6px">买家行为面 （23 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>ledger-apimarket-buyerlibrary</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.4</td></tr>
+<tr><td><code>ledger-apimarket-buyercategoryspend</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.5</td></tr>
+<tr><td><code>ledger-apimarket-buyersellerspend</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.5</td></tr>
+<tr><td><code>ledger-apimarket-buyerratingpattern</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.4</td></tr>
+<tr><td><code>ledger-apimarket-buyerconcentration</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">1.3</td></tr>
+<tr><td><code>ledger-apimarket-buyercohort</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.5</td></tr>
+<tr><td><code>ledger-apimarket-buyerretention</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.5</td></tr>
+<tr><td><code>ledger-apimarket-buyerwatchcategorymix</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.4</td></tr>
+<tr><td><code>ledger-apimarket-buyerwatchmonths</code></td><td class="n">0</td><td class="n">9</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.4</td></tr>
+<tr><td><code>ledger-apimarket-buyeranswerwait</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.4</td></tr>
+<tr><td><code>ledger-apimarket-buyerrefundmonths</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.4</td></tr>
+<tr><td><code>ledger-apimarket-buyerclaimoutcomemonths</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.4</td></tr>
+<tr><td><code>ledger-apimarket-buyerquestionmonths</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.5</td></tr>
+<tr><td><code>ledger-apimarket-buyerclaimmonths</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.5</td></tr>
+<tr><td><code>ledger-apimarket-buyerpricereaction</code></td><td class="n">0</td><td class="n">9</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">1.2</td></tr>
+<tr><td><code>ledger-apimarket-buyergapmonths</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.3</td></tr>
+<tr><td><code>ledger-apimarket-buyerprofile</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.4</td></tr>
+<tr><td><code>ledger-apimarket-buyerledger</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.4</td></tr>
+<tr><td><code>ledger-apimarket-buyermonths</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.3</td></tr>
+<tr><td><code>ledger-apimarket-buyerhistory</code></td><td class="n">0</td><td class="n">10</td><td class="n">0</td><td>PASS 10/10</td><td class="n">8</td><td class="n">38.7</td></tr>
+<tr><td><code>ledger-apimarket-buyertodo</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.3</td></tr>
+<tr><td><code>ledger-apimarket-buyerclaimtodo</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.3</td></tr>
+<tr><td><code>ledger-apimarket-buyerquestions</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.3</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">报表工作台面 （9 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>ledger-apimarket-report</code></td><td class="n">0</td><td class="n">9</td><td class="n">0</td><td>PASS 9/9</td><td class="n">9</td><td class="n">0.7</td></tr>
+<tr><td><code>ledger-apimarket-reportjson</code></td><td class="n">0</td><td class="n">10</td><td class="n">1</td><td>PASS 10/10</td><td class="n">10</td><td class="n">1.4</td></tr>
+<tr><td><code>ledger-apimarket-reportworkbench</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">4.9</td></tr>
+<tr><td><code>ledger-apimarket-reportdossier</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">17.6</td></tr>
+<tr><td><code>ledger-apimarket-reportdemand</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">4.5</td></tr>
+<tr><td><code>ledger-apimarket-reportduty</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">7.0</td></tr>
+<tr><td><code>ledger-apimarket-reportclaims</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">6.0</td></tr>
+<tr><td><code>ledger-apimarket-reportclaims-nesting</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.2</td></tr>
+<tr><td><code>ledger-apimarket-reportslowanswer</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">1.4</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">类目月报面 （13 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>ledger-apimarket-categorydemand</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">1.1</td></tr>
+<tr><td><code>ledger-apimarket-categorypricemonths</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">1.1</td></tr>
+<tr><td><code>ledger-apimarket-categoryvelocitymonths</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.9</td></tr>
+<tr><td><code>ledger-apimarket-categorysupplymonths</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">1.0</td></tr>
+<tr><td><code>ledger-apimarket-categorywatchmonths</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">1.4</td></tr>
+<tr><td><code>ledger-apimarket-categorywatchconversionmonths</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.9</td></tr>
+<tr><td><code>ledger-apimarket-categoryquestionmonths</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.9</td></tr>
+<tr><td><code>ledger-apimarket-categoryclaimmonths</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.9</td></tr>
+<tr><td><code>ledger-apimarket-categoryratingmonths</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.8</td></tr>
+<tr><td><code>ledger-apimarket-categoryrestockmonths</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">1.5</td></tr>
+<tr><td><code>ledger-apimarket-categoryrefundmonths</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.8</td></tr>
+<tr><td><code>ledger-apimarket-category</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">1.2</td></tr>
+<tr><td><code>ledger-apimarket-categoryrev</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.7</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">市场月报面 （11 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>ledger-apimarket-marketstats</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">1.0</td></tr>
+<tr><td><code>ledger-apimarket-marketdaily</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">1.0</td></tr>
+<tr><td><code>ledger-apimarket-marketwatchmonths</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">2.0</td></tr>
+<tr><td><code>ledger-apimarket-marketsupplymonths</code></td><td class="n">0</td><td class="n">9</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.9</td></tr>
+<tr><td><code>ledger-apimarket-marketrelistmonths</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">1.3</td></tr>
+<tr><td><code>ledger-apimarket-marketticketsizemonths</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">1.1</td></tr>
+<tr><td><code>ledger-apimarket-marketrestockmonths</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">2.0</td></tr>
+<tr><td><code>ledger-apimarket-marketconversionmonths</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.9</td></tr>
+<tr><td><code>ledger-apimarket-marketprovidermonths</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.5</td></tr>
+<tr><td><code>ledger-apimarket-marketmonths</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.8</td></tr>
+<tr><td><code>ledger-apimarket-marketfeed</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">0.5</td></tr>
+</table>
 <h2>诚实注</h2><ul>
-<li>封面上的每个数都解析自分片器本次 stdout，源码不带这些数字的字面量；注册表大小取自本页跑的 175 族各自打印的 <code>SHARD scope=</code> 行，互不一致即拒渲染。</li>
+<li>封面上的每个数都解析自分片器本次 stdout，源码不带这些数字的字面量；注册表大小取自本页跑的 179 族各自打印的 <code>SHARD scope=</code> 行，互不一致即拒渲染。</li>
 <li>耗时逐次不同，所以 <code>--check</code> 不重跑套件；它复算的是json 逐字节重序列化、html 逐字节重渲染、各族判据数与注册表重新选择相等、汇总算术自洽、verdict=各族 rc 最大值映射。</li>
 <li>「未比较」取自每族尾行自报的 <code>crit_unchecked=</code>；该族尾行早于这个字段（R3081 之前）时页面写「未申报」，而不是实测的 0。</li>
 <li>本页不证明未被选中族的状态，也不替代全量电池；未覆盖套件数见首屏。</li>

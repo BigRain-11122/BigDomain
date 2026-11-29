@@ -1,0 +1,7 @@
+WIDEN landed rows=175
+WIDEN family 买家行为面 rc=0 parse=ok selected=23 green=23 criteria=184 mismatch=0 unchecked=0 49.2s
+WIDEN family 报表工作台面 rc=0 parse=ok selected=9 green=9 criteria=73 mismatch=0 unchecked=0 43.6s
+WIDEN family 类目月报面 rc=0 parse=ok selected=13 green=13 criteria=104 mismatch=0 unchecked=0 13.2s
+WIDEN family 市场月报面 rc=0 parse=ok selected=11 green=11 criteria=88 mismatch=0 unchecked=0 11.9s
+WIDEN landed json=258947B html=216333B verdict=PASS families=179 selected=738 criteria=6778 uncovered=111 cover=86.9
+WIDEN check=PASS
