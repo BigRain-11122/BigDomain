@@ -148,3 +148,4 @@
 {"event": "REPLACED", "name": "round-R3702-control.log", "new_bytes": 248, "new_sha16": "ab1a69e64bcd7933", "old_bytes": 250, "old_sha16": "f55d4f6031499ee8", "prev_kind": "evidence", "ts": "2026-11-29T11:58:35Z"}
 {"event": "REPLACED", "name": "round-R3702-remeasure.log", "new_bytes": 5572, "new_sha16": "74b9328c3d6990d7", "old_bytes": 5631, "old_sha16": "5e01118bbf579208", "prev_kind": "evidence", "ts": "2026-11-29T12:03:08Z"}
 {"event": "REPLACED", "name": "round-R3704-remeasure.log", "new_bytes": 12587, "new_sha16": "dea6fd3440ea14ce", "old_bytes": 12721, "old_sha16": "27ed787296ac605c", "prev_kind": "evidence", "ts": "2026-11-29T12:42:31Z"}
+{"event": "REPLACED", "name": "round-R3705-remeasure.log", "new_bytes": 15505, "new_sha16": "bffc49b50ddf1412", "old_bytes": 15655, "old_sha16": "b712127024ac35d4", "prev_kind": "evidence", "ts": "2026-11-29T13:02:54Z"}
