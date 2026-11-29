@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T01:57:49+08:00",
+  "generated_at": "2026-11-30T01:59:46+08:00",
   "law": "a split is claimed only when the two halves' last commits differ; an mtime gap alone is published as a bucket, never as a split",
   "oldest_split": {
     "delta_hours": 857.3,
