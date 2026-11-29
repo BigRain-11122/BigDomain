@@ -1,20 +1,20 @@
 {
   "ceo_face": {
-    "board_pages_skipped": [],
+    "board_pages_skipped": ["preview/preview-pair-census.html (8611B)"],
     "current": "2026-11-29 R3710 MEASURED: the family ran live through the shipped runner and matched its page row field for field - selected 5 / criteria 30 / green 5 / executed 5 / mismatch 0 in 290.4s (wall 290.7s, qa/round-R3710-remeasure.json and its .log rewritten through tools/qa_log.py --from to 1478 bytes utf-8/lf 13 lines, --check OK). Every suite read rc=0 suite=PASS 6/6 at 40.0 / 51.5 / 59.0 / 63.0 / 76.9s, and the child printed 12 lines against a worst quiet stretch of 76.8s.",
     "do": "2026-11-25 R3456 PRODUCT: the answer-revision question now has a door - api_answer_history (live with AC-AMAW1..8 and its own suite on disk) had zero readers across tools/, preview/ and src/os, so 'which answer was rewritten, what did it say before, what does it say now and how often did it change' could only be read by calling the sandbox from a shell - while api_seller_answers and api_listing_qna publish only the CURRENT wording.",
-    "last_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 mtime]",
-    "latest_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 mtime]",
+    "last_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]",
+    "latest_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]",
     "latest_artifact_abs": "C:\\Users\\sjs20\\Desktop\\FluxGroup\\domain\\BigDomain\\preview\\first-yuan-chain.html",
     "latest_artifact_note": "",
     "latest_evidence": "qa/round-R3710-remeasure.log (1478B, 2026-11-29, sha256 0e8e483f7373)",
-    "newest_pair_on_disk_is_board": false,
+    "newest_pair_on_disk_is_board": true,
     "next_milestone": "[R3710] next window (≤48h): (0) **重测收尾只剩 1 族**：`os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope`（sel 20 / crit 120 / 落地 1461.6s）独占一窗，用本窗已证成的**流式驱动**（`tmp/remeasure_R3710.py` 范式：子进程 `-u` 逐行回显 + 5s 心跳 + 硬帽），帽设 1900s；该族落地后 241/241 全量实测，届时可把「实测复核」从计数升级为「全量现测」判据。",
-    "next_milestone_due": "2026-12-01T22:49:03+08:00",
-    "updated_at": "2026-11-29T22:49:03+08:00",
+    "next_milestone_due": "2026-12-01T22:50:43+08:00",
+    "updated_at": "2026-11-29T22:50:43+08:00",
     "heartbeat": {
-      "tick": 3709,
-      "state_tick": 3709,
+      "tick": 3710,
+      "state_tick": 3710,
       "lag": 0,
       "verdict": "PASS",
       "reason": "fresh"
@@ -27,7 +27,7 @@
       "over7": 0,
       "dup_rows": 0,
       "distinct": 85,
-      "collapsed": 0,
+      "collapsed": 1,
       "labels_refreshed": 0,
       "notes_stale": 0,
       "note_claims": 0,
@@ -42,7 +42,7 @@
     }
   },
   "current": "2026-11-29 R3710 MEASURED: the family ran live through the shipped runner and matched its page row field for field - selected 5 / criteria 30 / green 5 / executed 5 / mismatch 0 in 290.4s (wall 290.7s, qa/round-R3710-remeasure.json and its .log rewritten through tools/qa_log.py --from to 1478 bytes utf-8/lf 13 lines, --check OK). Every suite read rc=0 suite=PASS 6/6 at 40.0 / 51.5 / 59.0 / 63.0 / 76.9s, and the child printed 12 lines against a worst quiet stretch of 76.8s.",
-  "claims": {"claimed": 19, "captured": 1, "contradicted": 1, "uncaptured": 17, "historic": 1, "rows": 156, "present": true, "census_ts": "2026-11-29T22:49:03+08:00"},
+  "claims": {"claimed": 19, "captured": 1, "contradicted": 1, "uncaptured": 17, "historic": 1, "rows": 156, "present": true, "census_ts": "2026-11-29T22:50:43+08:00"},
   "chain": {"present": true, "rows": 156, "broken": 5, "path": "state/qa_replacements.jsonl", "partial": 5, "declared": 1, "unexplained": 0, "adjudication": "OK", "landed_ok": 6, "landed_missing": 0, "rewritten": 0, "excused": 1},
   "depts": [
     {
@@ -72,12 +72,12 @@
     }
   ],
   "do": "2026-11-29 R3710 MEASURED: the family ran live through the shipped runner and matched its page row field for field - selected 5 / criteria 30 / green 5 / executed 5 / mismatch 0 in 290.4s (wall 290.7s, qa/round-R3710-remeasure.json and its .log rewritten through tools/qa_log.py --from to 1478 bytes utf-8/lf 13 lines, --check OK). Every suite read rc=0 suite=PASS 6/6 at 40.0 / 51.5 / 59.0 / 63.0 / 76.9s, and the child printed 12 lines against a worst quiet stretch of 76.8s.",
-  "export_ts": "2026-11-29T22:49:03+08:00",
-  "latest_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 mtime]",
+  "export_ts": "2026-11-29T22:50:43+08:00",
+  "latest_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]",
   "latest_evidence": "qa/round-R3710-remeasure.log (1478B, 2026-11-29, sha256 0e8e483f7373)",
   "next_milestone": "[R3710] next window (≤48h): (0) **重测收尾只剩 1 族**：`os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope`（sel 20 / crit 120 / 落地 1461.6s）独占一窗，用本窗已证成的**流式驱动**（`tmp/remeasure_R3710.py` 范式：子进程 `-u` 逐行回显 + 5s 心跳 + 硬帽），帽设 1900s；该族落地后 241/241 全量实测，届时可把「实测复核」从计数升级为「全量现测」判据。",
   "outs": [
-    "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 mtime]",
+    "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]",
     "preview/journey-19.9.html (12907B) + preview/journey-19.9.json (8012B) [2026-11-29 commit]",
     "preview/money-path-demo.html (13359B) + preview/money-path-demo.json (6141B) [2026-11-29 mtime]",
     "preview/payment-gate-report.html (7729B) + preview/payment-gate-report.json (7032B) [2026-11-29 commit]",
@@ -227,10 +227,10 @@
   },
   "self_drive": {"window": "2026-11-23..2026-11-29", "window_days": 7, "log_lines_in_window": 54, "idle_fast_mention_lines": 0, "no_pullable_mention_lines": 0, "substantive_non_idle_mention_lines": 48, "proposals_total": 11, "proposals_open": 9, "queue_main_open": 6, "queue_tech_open": 5, "queue_explore_open": 1},
   "state_bytes": 37910,
-  "next_milestone_due": "2026-12-01T22:49:03+08:00",
+  "next_milestone_due": "2026-12-01T22:50:43+08:00",
   "heartbeat": {
-    "tick": 3709,
-    "state_tick": 3709,
+    "tick": 3710,
+    "state_tick": 3710,
     "lag": 0,
     "verdict": "PASS",
     "reason": "fresh"
@@ -243,7 +243,7 @@
     "over7": 0,
     "dup_rows": 0,
     "distinct": 85,
-    "collapsed": 0,
+    "collapsed": 1,
     "labels_refreshed": 0,
     "notes_stale": 0,
     "note_claims": 0,
