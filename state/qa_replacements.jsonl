@@ -135,3 +135,8 @@
 {"event": "REPLACED", "name": "round-R3695-widen.log", "new_bytes": 8830, "new_sha16": "6c2a52cea4683bf0", "old_bytes": 17912, "old_sha16": "179f07a3f9f24161", "prev_kind": "evidence", "ts": "2026-11-29T09:52:31Z"}
 {"event": "REPLACED", "name": "round-R3695-refuse.log", "new_bytes": 89, "new_sha16": "1a415bfad76e9b2b", "old_bytes": 182, "old_sha16": "d53a4f949346470c", "prev_kind": "evidence", "ts": "2026-11-29T09:52:31Z"}
 {"event": "REPLACED", "name": "round-R3695-ring.log", "new_bytes": 1080, "new_sha16": "d5f2dc098f22784c", "old_bytes": 2186, "old_sha16": "aaac22149cc33d52", "prev_kind": "evidence", "ts": "2026-11-29T09:52:31Z"}
+{"event": "REPLACED", "name": "round-R3696-check.log", "new_bytes": 208, "new_sha16": "5f0cb6bdb5086990", "old_bytes": 424, "old_sha16": "5c61b62b5405a672", "prev_kind": "evidence", "ts": "2026-11-29T10:15:23Z"}
+{"event": "REPLACED", "name": "round-R3696-control.log", "new_bytes": 157, "new_sha16": "4bfcc48ef6c78e14", "old_bytes": 280, "old_sha16": "3f75174991d4ae19", "prev_kind": "evidence", "ts": "2026-11-29T10:15:23Z"}
+{"event": "REPLACED", "name": "round-R3696-refuse.log", "new_bytes": 121, "new_sha16": "9a7efb65e0ddad0d", "old_bytes": 248, "old_sha16": "98ead7edfdfbf5c6", "prev_kind": "evidence", "ts": "2026-11-29T10:15:23Z"}
+{"event": "REPLACED", "name": "round-R3696-suite.log", "new_bytes": 2444, "new_sha16": "3bdef1bbb539791a", "old_bytes": 4956, "old_sha16": "1a60db596df53641", "prev_kind": "evidence", "ts": "2026-11-29T10:15:23Z"}
+{"event": "REPLACED", "name": "round-R3696-widen.log", "new_bytes": 2135, "new_sha16": "820090742aa8fb29", "old_bytes": 4306, "old_sha16": "3b31bb0d1cff189c", "prev_kind": "evidence", "ts": "2026-11-29T10:15:23Z"}
