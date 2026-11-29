@@ -1,23 +1,23 @@
 {
   "ceo_face": {
-    "board_pages_skipped": [],
+    "board_pages_skipped": ["preview/preview-pair-census.html (8611B)"],
     "current": "2026-11-29 R3709 REMEASURED: both families ran live through the shipped runner with a 300s cap and matched their page rows field for field - os-closeout selected 8 / criteria 126 / green 8 / executed 8 / mismatch 0 in 176.0s and lobby 7 / 118 / 7 / 7 / 0 in 193.2s, 369.4s wall against the 344.5s the landed rows cost, zero red (qa/round-R3709-remeasure.json and its .log rewritten through tools/qa_log.py --from to 3211 bytes utf-8/lf 37 lines, --check OK).",
     "do": "2026-11-25 R3456 PRODUCT: the answer-revision question now has a door - api_answer_history (live with AC-AMAW1..8 and its own suite on disk) had zero readers across tools/, preview/ and src/os, so 'which answer was rewritten, what did it say before, what does it say now and how often did it change' could only be read by calling the sandbox from a shell - while api_seller_answers and api_listing_qna publish only the CURRENT wording.",
-    "last_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 mtime]",
-    "latest_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 mtime]",
+    "last_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]",
+    "latest_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]",
     "latest_artifact_abs": "C:\\Users\\sjs20\\Desktop\\FluxGroup\\domain\\BigDomain\\preview\\first-yuan-chain.html",
     "latest_artifact_note": "",
     "latest_evidence": "qa/round-R3709-remeasure.log (3211B, 2026-11-29, sha256 49d919716535)",
-    "newest_pair_on_disk_is_board": false,
+    "newest_pair_on_disk_is_board": true,
     "next_milestone": "[R3709] next window (≤48h): (0) **重测收尾只剩 2 族**：`os-probe-seam-dialect-`（sel 5 / crit 30 / 落地 295.6s）单腿高于已实测 285s 静默守卫，必须配**流式驱动**（`-u` + 逐行 echo，出厂 runner 本身不流式）；别名属性导入链 `os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope`（20/120/1461.6s）独占窗，≥1800s 帽 + 流式驱动。两族落地后 241/241 全量实测，届时可考虑把「实测复核」从计数升级为「全量现测」的判据。格式同 `qa/round-R3709-remeasure.json`，日志必须经 `tools/qa_log.py --from` 重写。 (1) **顺序律**：任何会重渲染 preview 面的步骤（first_yuan_chain、deliverable_index、face_sweep、battery 页落板）必须跑在普查之前；落板+提交之后再重推普查，否则 AC-PPC4 必红。 (2) **导出面 `status_export_fresh.py --apply` 在页提交前跑**。 (3) **benchmarks refresh due 2026-12-01**（`benchmarks_refreshed=2026-11-24`）。 (4) **S4U 仍未落地**（`LogonType=Interactive`），合法修法=提权会话跑 `src/os/register_loop_task.ps1`。 (5) **心跳债**：收口环每窗写 `heartbeat.py --write <本轮 tick>`；注意写入早于 state 追加时读 `lag=-1 ahead`，state 追加后必须复读一次。 (6) 照旧挂账：全量 battery 未跑、reconcile 证据腿仍 `qa/reconcile-all-R2739.log`、`state/qa_replacements.jsonl` broken=5、三个 `qa/crawl-*` 非本窗所写。 (7) **声明口径债不改数**：`os-logs` 四套件 `8!=20 / 6!=23 / 6!=18 / 12!=17`；裸标签 `ledger`(11) / `ledger-apimarket`(7) 永不入族。 (8) **`pytest` 不是本机模块**：套件一律用 `python src/os/test_<name>.py` 直跑（本窗实证，别再写 `-m pytest`）。",
-    "next_milestone_due": "2026-12-01T22:32:38+08:00",
-    "updated_at": "2026-11-29T22:32:38+08:00",
+    "next_milestone_due": "2026-12-01T22:35:27+08:00",
+    "updated_at": "2026-11-29T22:35:27+08:00",
     "heartbeat": {
       "tick": 3709,
-      "state_tick": 3708,
-      "lag": -1,
+      "state_tick": 3709,
+      "lag": 0,
       "verdict": "PASS",
-      "reason": "heartbeat_ahead"
+      "reason": "fresh"
     },
     "outs_age": {
       "rows": 85,
@@ -27,7 +27,7 @@
       "over7": 0,
       "dup_rows": 0,
       "distinct": 85,
-      "collapsed": 0,
+      "collapsed": 1,
       "labels_refreshed": 0,
       "notes_stale": 0,
       "note_claims": 0,
@@ -42,7 +42,7 @@
     }
   },
   "current": "2026-11-29 R3709 REMEASURED: both families ran live through the shipped runner with a 300s cap and matched their page rows field for field - os-closeout selected 8 / criteria 126 / green 8 / executed 8 / mismatch 0 in 176.0s and lobby 7 / 118 / 7 / 7 / 0 in 193.2s, 369.4s wall against the 344.5s the landed rows cost, zero red (qa/round-R3709-remeasure.json and its .log rewritten through tools/qa_log.py --from to 3211 bytes utf-8/lf 37 lines, --check OK).",
-  "claims": {"claimed": 19, "captured": 1, "contradicted": 1, "uncaptured": 17, "historic": 1, "rows": 155, "present": true, "census_ts": "2026-11-29T22:32:38+08:00"},
+  "claims": {"claimed": 19, "captured": 1, "contradicted": 1, "uncaptured": 17, "historic": 1, "rows": 155, "present": true, "census_ts": "2026-11-29T22:35:27+08:00"},
   "chain": {"present": true, "rows": 155, "broken": 5, "path": "state/qa_replacements.jsonl", "partial": 5, "declared": 1, "unexplained": 0, "adjudication": "OK", "landed_ok": 6, "landed_missing": 0, "rewritten": 0, "excused": 1},
   "depts": [
     {
@@ -72,12 +72,12 @@
     }
   ],
   "do": "2026-11-29 R3709 REMEASURED: both families ran live through the shipped runner with a 300s cap and matched their page rows field for field - os-closeout selected 8 / criteria 126 / green 8 / executed 8 / mismatch 0 in 176.0s and lobby 7 / 118 / 7 / 7 / 0 in 193.2s, 369.4s wall against the 344.5s the landed rows cost, zero red (qa/round-R3709-remeasure.json and its .log rewritten through tools/qa_log.py --from to 3211 bytes utf-8/lf 37 lines, --check OK).",
-  "export_ts": "2026-11-29T22:32:38+08:00",
-  "latest_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 mtime]",
+  "export_ts": "2026-11-29T22:35:27+08:00",
+  "latest_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]",
   "latest_evidence": "qa/round-R3709-remeasure.log (3211B, 2026-11-29, sha256 49d919716535)",
   "next_milestone": "[R3709] next window (≤48h): (0) **重测收尾只剩 2 族**：`os-probe-seam-dialect-`（sel 5 / crit 30 / 落地 295.6s）单腿高于已实测 285s 静默守卫，必须配**流式驱动**（`-u` + 逐行 echo，出厂 runner 本身不流式）；别名属性导入链 `os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope`（20/120/1461.6s）独占窗，≥1800s 帽 + 流式驱动。两族落地后 241/241 全量实测，届时可考虑把「实测复核」从计数升级为「全量现测」的判据。格式同 `qa/round-R3709-remeasure.json`，日志必须经 `tools/qa_log.py --from` 重写。 (1) **顺序律**：任何会重渲染 preview 面的步骤（first_yuan_chain、deliverable_index、face_sweep、battery 页落板）必须跑在普查之前；落板+提交之后再重推普查，否则 AC-PPC4 必红。 (2) **导出面 `status_export_fresh.py --apply` 在页提交前跑**。 (3) **benchmarks refresh due 2026-12-01**（`benchmarks_refreshed=2026-11-24`）。 (4) **S4U 仍未落地**（`LogonType=Interactive`），合法修法=提权会话跑 `src/os/register_loop_task.ps1`。 (5) **心跳债**：收口环每窗写 `heartbeat.py --write <本轮 tick>`；注意写入早于 state 追加时读 `lag=-1 ahead`，state 追加后必须复读一次。 (6) 照旧挂账：全量 battery 未跑、reconcile 证据腿仍 `qa/reconcile-all-R2739.log`、`state/qa_replacements.jsonl` broken=5、三个 `qa/crawl-*` 非本窗所写。 (7) **声明口径债不改数**：`os-logs` 四套件 `8!=20 / 6!=23 / 6!=18 / 12!=17`；裸标签 `ledger`(11) / `ledger-apimarket`(7) 永不入族。 (8) **`pytest` 不是本机模块**：套件一律用 `python src/os/test_<name>.py` 直跑（本窗实证，别再写 `-m pytest`）。",
   "outs": [
-    "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 mtime]",
+    "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]",
     "preview/journey-19.9.html (12907B) + preview/journey-19.9.json (8012B) [2026-11-29 commit]",
     "preview/money-path-demo.html (13359B) + preview/money-path-demo.json (6141B) [2026-11-29 mtime]",
     "preview/payment-gate-report.html (7729B) + preview/payment-gate-report.json (7032B) [2026-11-29 commit]",
@@ -227,13 +227,13 @@
   },
   "self_drive": {"window": "2026-11-23..2026-11-29", "window_days": 7, "log_lines_in_window": 43, "idle_fast_mention_lines": 0, "no_pullable_mention_lines": 0, "substantive_non_idle_mention_lines": 38, "proposals_total": 11, "proposals_open": 9, "queue_main_open": 6, "queue_tech_open": 5, "queue_explore_open": 1},
   "state_bytes": 31115,
-  "next_milestone_due": "2026-12-01T22:32:38+08:00",
+  "next_milestone_due": "2026-12-01T22:35:27+08:00",
   "heartbeat": {
     "tick": 3709,
-    "state_tick": 3708,
-    "lag": -1,
+    "state_tick": 3709,
+    "lag": 0,
     "verdict": "PASS",
-    "reason": "heartbeat_ahead"
+    "reason": "fresh"
   },
   "outs_age": {
     "rows": 85,
@@ -243,7 +243,7 @@
     "over7": 0,
     "dup_rows": 0,
     "distinct": 85,
-    "collapsed": 0,
+    "collapsed": 1,
     "labels_refreshed": 0,
     "notes_stale": 0,
     "note_claims": 0,
