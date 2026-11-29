@@ -1,0 +1,37 @@
+# os-closeout rc=0
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=8 selected_criteria=126 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-closeout crit=29 path=..\os\test_closeout.py
+SHARD selected os-closeout-carrier crit=6 path=..\os\test_closeout_carrier.py
+SHARD selected os-closeout-export-parity-text-binding crit=6 path=..\os\test_closeout_export_parity_text_binding.py
+SHARD selected os-closeout-export-parity-wire crit=16 path=..\os\test_closeout_export_parity_wire.py
+SHARD selected os-closeout-export-parity-dialect-wire crit=20 path=..\os\test_closeout_export_parity_dialect_wire.py
+SHARD selected os-closeout-export-parity-wire-binding-consumer crit=6 path=..\os\test_closeout_export_parity_wire_binding_consumer.py
+SHARD selected os-closeout-gate crit=24 path=..\os\test_closeout_gate.py
+SHARD selected os-closeout-carrier-append crit=19 path=..\os\test_closeout_carrier_append.py
+SHARD row os-closeout rc=0 pass=29 fail=0 detail=yes suite=PASS 29/29 crit=29 75.2s
+SHARD row os-closeout-carrier rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 5.1s
+SHARD row os-closeout-export-parity-text-binding rc=0 pass=21 fail=0 detail=yes suite=PASS 6/6 crit=6 0.7s
+SHARD row os-closeout-export-parity-wire rc=0 pass=16 fail=0 detail=yes suite=PASS 16/16 crit=16 0.3s
+SHARD row os-closeout-export-parity-dialect-wire rc=0 pass=20 fail=0 detail=yes suite=PASS 20/20 crit=20 0.3s
+SHARD row os-closeout-export-parity-wire-binding-consumer rc=0 pass=37 fail=0 detail=yes suite=PASS 6/6 crit=6 5.6s
+SHARD row os-closeout-gate rc=0 pass=72 fail=0 detail=yes suite=PASS 72/72 crit=24 43.2s
+SHARD row os-closeout-carrier-append rc=0 pass=19 fail=0 detail=yes suite=PASS 19/19 crit=19 45.5s
+SHARD rc=0 scope=SHARD selected=8 executed=8 green=8 criteria=126 crit_mismatch=0 elapsed=176.0s crit_checked=8 crit_unchecked=0
+
+# lobby rc=0
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=7 selected_criteria=118 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected lobby crit=79 path=lobby\test_client.py
+SHARD selected lobby-hub-ledger crit=6 path=lobby\test_hub_ledger_live.py
+SHARD selected lobby-hub-ugc crit=6 path=lobby\test_hub_ugc.py
+SHARD selected lobby-hub-panel crit=6 path=lobby\test_hub_panel.py
+SHARD selected lobby-hub-member crit=6 path=lobby\test_hub_member.py
+SHARD selected lobby-persist crit=7 path=lobby\test_lobby_persist.py
+SHARD selected lobby-chat-mute-idem crit=8 path=lobby\test_chatmute_idem.py
+SHARD row lobby rc=0 pass=79 fail=0 detail=yes suite=PASS 79/79 crit=79 42.7s
+SHARD row lobby-hub-ledger rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 22.6s
+SHARD row lobby-hub-ugc rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 41.0s
+SHARD row lobby-hub-panel rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 81.5s
+SHARD row lobby-hub-member rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 4.9s
+SHARD row lobby-persist rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.2s
+SHARD row lobby-chat-mute-idem rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.3s
+SHARD rc=0 scope=SHARD selected=7 executed=7 green=7 criteria=118 crit_mismatch=0 elapsed=193.2s crit_checked=7 crit_unchecked=0

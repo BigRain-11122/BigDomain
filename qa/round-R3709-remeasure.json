@@ -1,0 +1,70 @@
+{
+  "round": "R3709",
+  "families": [
+    {
+      "match": "os-closeout",
+      "rc": 0,
+      "timed_out": false,
+      "wall_s": 176.1,
+      "raw_tail": [
+        "SHARD row os-closeout-gate rc=0 pass=72 fail=0 detail=yes suite=PASS 72/72 crit=24 43.2s",
+        "SHARD row os-closeout-carrier-append rc=0 pass=19 fail=0 detail=yes suite=PASS 19/19 crit=19 45.5s",
+        "SHARD rc=0 scope=SHARD selected=8 executed=8 green=8 criteria=126 crit_mismatch=0 elapsed=176.0s crit_checked=8 crit_unchecked=0"
+      ],
+      "live": {
+        "rc": 0,
+        "selected": 8,
+        "executed": 8,
+        "green": 8,
+        "selected_criteria": 126,
+        "crit_mismatch": 0,
+        "elapsed_s": 176.0
+      },
+      "key": "收口面",
+      "landed": {
+        "selected": 8,
+        "selected_criteria": 126,
+        "green": 8,
+        "executed": 8,
+        "crit_mismatch": 0
+      },
+      "diffs": [],
+      "equal": true
+    },
+    {
+      "match": "lobby",
+      "rc": 0,
+      "timed_out": false,
+      "wall_s": 193.3,
+      "raw_tail": [
+        "SHARD row lobby-persist rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.2s",
+        "SHARD row lobby-chat-mute-idem rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.3s",
+        "SHARD rc=0 scope=SHARD selected=7 executed=7 green=7 criteria=118 crit_mismatch=0 elapsed=193.2s crit_checked=7 crit_unchecked=0"
+      ],
+      "live": {
+        "rc": 0,
+        "selected": 7,
+        "executed": 7,
+        "green": 7,
+        "selected_criteria": 118,
+        "crit_mismatch": 0,
+        "elapsed_s": 193.2
+      },
+      "key": "大厅实时层",
+      "landed": {
+        "selected": 7,
+        "selected_criteria": 118,
+        "green": 7,
+        "executed": 7,
+        "crit_mismatch": 0
+      },
+      "diffs": [],
+      "equal": true
+    }
+  ],
+  "picked": 2,
+  "equal": 2,
+  "differing": 0,
+  "differing_names": [],
+  "elapsed_s": 369.4
+}
