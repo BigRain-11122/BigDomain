@@ -1,0 +1,67 @@
+R3680 evidence log (BigDomain OSLoop)
+Date: 2026-11-29
+
+1) FIVE-STILL SCAN (before any work)
+   ledger @BigDomain hits: 0
+   docs/decisions.md: 251006 bytes, mtime 2026-11-19 06:07 (byte-identical, no new ids)
+   group docs/orders.md: 89923 bytes, mtime 2026-11-27 17:49, T0-ORDER-NET-SELFHEAL-20261127 present
+   benchmarks_refreshed=2026-11-24 (due 2026-12-01, not crossed)
+   state_fold_run --check: FOLD-CLEAR bytes=31626 gate=78500 margin=46874 log_lines=34
+   logs_toolkit append --check: PASS tick=3679 log=34 ledger=R3679 api=0
+   git status: only qa/crawl-* (not this window own); no index.lock
+
+2) DEFECT REPRODUCED BEFORE ANY EDIT
+   preview_pair_census.py --check: VERDICT FAIL, "first moved row: face-sweep"
+   -> census --write (62s) ok, json sha 1b1a59e6674f4801
+   -> tools/face_sweep.py alone (80s, re-stamped its bytes 8645B -> 8644B shape)
+   -> census --check: VERDICT FAIL again, "first moved row: face-sweep"
+
+3) BIRTH-SITE CURES (tools/preview_pair_census.py)
+   a. prints_own_run_time() + STAMP_REASON: a pair whose html half prints per-face
+      elapsed figures is a READING (no clocks, no digests). Measured: exactly one
+      preview html carries that shape (face-sweep, 13 figures).
+   b. blank_oldest() shared by normalized() and moved_pair(): the top oldest-split
+      block repeats two half mtimes plus their derived age. Measured drift:
+      html half 08:19:37 -> 08:39:52, 844.1h -> 844.4h after one ring pass.
+   c. html text blanking: the same clocks on the oldest line and in every per-row
+      clock cell (<td class="m">date</td>, <td class="m">N.Nh</td>).
+   d. fold_rows(): the table is ordered by split size, which is a clock, so rows are
+      compared sorted. Measured: ceo-blockers kept history-split in the json half
+      while the html half moved it to another position.
+
+4) SUITE (src/os/test_preview_pair_census.py)
+   Before: SUITE FAIL 15/16 (AC-PPC4 landed_pair=False)
+   After:  SUITE PASS 16/16
+   New: AC-PPC13 (stamp reading: two-way negative control, own reason, no measurement,
+        class compared), AC-PPC14 (oldest-split exclusion in both halves: clock-only
+        silent, crown loud, naming agrees, html clock silent, html name loud, row
+        order silent, row text loud).
+   Re-pointed by name: AC-PPC8 (reading rows = census-naming faces PLUS run-time
+        printing faces), zero arms deleted, zero thresholds widened.
+   ASCII: tools/preview_pair_census.py 45131B, src/os/test_preview_pair_census.py
+        26572B, zero bytes above 127 each.
+
+5) FIXED POINT, MEASURED ON THE SHIPPED GATE
+   post-fix census --write, then sweep re-run, then census --check: VERDICT PASS
+   decisive sequence in one window:
+     census --check                -> VERDICT PASS      (rc=0)
+     closeout_order.py --write     -> VERDICT PASS passes=1 steps=5 checks=4/4
+                                      transient_steps=0 (56s)
+     census --check                -> VERDICT PASS      (rc=0)
+   This is the same ring pass that used to redden the pair.
+
+6) CLOSEOUT STATE
+   census --write -> ring --write -> ring --check -> census --check all PASS
+   suite_matrix_reconcile --check: DOC-CURRENT
+   battery_shard_report --check: VERDICT PASS (snapshot_lag=yes, round R3675)
+   logs_toolkit append --check: PASS tick=3680 log=40
+   state_fold_run --check: FOLD-CLEAR bytes=38020 margin=40480 log_lines=40
+   heartbeat: PASS tick=3680 lag=0
+   commit a49f4389, pushed to origin main
+
+7) NOT CLAIMED
+   full battery pass; S4U (still Interactive); Docker (absent); matrix evidence leg
+   (still qa/reconcile-all-R2739.log); state/qa_replacements.jsonl broken=5; the
+   three qa/crawl-* files are not this window own; os-status-export-writer-dialect-
+   wire not revisited; zero payment capability, no network beyond loopback.
+   This window overran the 25 minute budget and names it.
