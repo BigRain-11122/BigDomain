@@ -1,0 +1,1778 @@
+{
+  "already_verified": 147,
+  "budget_stop": false,
+  "differing": 3,
+  "differing_names": [
+    "os-fold",
+    "os-runner",
+    "os-ledger"
+  ],
+  "elapsed_s": 750.6,
+  "equal": 62,
+  "families": [
+    {
+      "diffs": [],
+      "equal": true,
+      "key": "探针扇出映射面",
+      "landed": {
+        "crit_mismatch": 0,
+        "executed": 1,
+        "green": 1,
+        "selected": 1,
+        "selected_criteria": 6
+      },
+      "live": {
+        "crit_mismatch": 0,
+        "crit_unchecked": 0,
+        "elapsed_s": 3.3,
+        "executed": 1,
+        "green": 1,
+        "parse": "ok",
+        "rc": 0,
+        "selected": 1,
+        "selected_criteria": 6
+      },
+      "live_rc": 0,
+      "match": "os-probe-seam-fanout-map",
+      "mismatch_names": [],
+      "wall_s": 3.4
+    },
+    {
+      "diffs": [],
+      "equal": true,
+      "key": "裸块面",
+      "landed": {
+        "crit_mismatch": 0,
+        "executed": 2,
+        "green": 2,
+        "selected": 2,
+        "selected_criteria": 12
+      },
+      "live": {
+        "crit_mismatch": 0,
+        "crit_unchecked": 0,
+        "elapsed_s": 2.5,
+        "executed": 2,
+        "green": 2,
+        "parse": "ok",
+        "rc": 0,
+        "selected": 2,
+        "selected_criteria": 12
+      },
+      "live_rc": 0,
+      "match": "os-bare",
+      "mismatch_names": [],
+      "wall_s": 2.6
+    },
+    {
+      "diffs": [],
+      "equal": true,
+      "key": "退休面",
+      "landed": {
+        "crit_mismatch": 0,
+        "executed": 3,
+        "green": 3,
+        "selected": 3,
+        "selected_criteria": 18
+      },
+      "live": {
+        "crit_mismatch": 0,
+        "crit_unchecked": 0,
+        "elapsed_s": 3.6,
+        "executed": 3,
+        "green": 3,
+        "parse": "ok",
+        "rc": 0,
+        "selected": 3,
+        "selected_criteria": 18
+      },
+      "live_rc": 0,
+      "match": "os-retire",
+      "mismatch_names": [],
+      "wall_s": 3.7
+    },
+    {
+      "diffs": [
+        "green"
+      ],
+      "equal": false,
+      "key": "折叠面",
+      "landed": {
+        "crit_mismatch": 0,
+        "executed": 3,
+        "green": 3,
+        "selected": 3,
+        "selected_criteria": 16
+      },
+      "live": {
+        "crit_mismatch": 0,
+        "crit_unchecked": 0,
+        "elapsed_s": 3.7,
+        "executed": 3,
+        "green": 2,
+        "parse": "ok",
+        "rc": 2,
+        "selected": 3,
+        "selected_criteria": 16
+      },
+      "live_rc": 2,
+      "match": "os-fold",
+      "mismatch_names": [],
+      "wall_s": 3.9
+    },
+    {
+      "diffs": [],
+      "equal": true,
+      "key": "矩阵发现面",
+      "landed": {
+        "crit_mismatch": 0,
+        "executed": 1,
+        "green": 1,
+        "selected": 1,
+        "selected_criteria": 20
+      },
+      "live": {
+        "crit_mismatch": 0,
+        "crit_unchecked": 0,
+        "elapsed_s": 3.6,
+        "executed": 1,
+        "green": 1,
+        "parse": "ok",
+        "rc": 0,
+        "selected": 1,
+        "selected_criteria": 20
+      },
+      "live_rc": 0,
+      "match": "suite-matrix-discovery",
+      "mismatch_names": [],
+      "wall_s": 3.8
+    },
+    {
+      "diffs": [],
+      "equal": true,
+      "key": "荣誉证书面",
+      "landed": {
+        "crit_mismatch": 0,
+        "executed": 11,
+        "green": 11,
+        "selected": 11,
+        "selected_criteria": 77
+      },
+      "live": {
+        "crit_mismatch": 0,
+        "crit_unchecked": 0,
+        "elapsed_s": 3.8,
+        "executed": 11,
+        "green": 11,
+        "parse": "ok",
+        "rc": 0,
+        "selected": 11,
+        "selected_criteria": 77
+      },
+      "live_rc": 0,
+      "match": "ledger-honorcert",
+      "mismatch_names": [],
+      "wall_s": 3.9
+    },
+    {
+      "diffs": [],
+      "equal": true,
+      "key": "城市面",
+      "landed": {
+        "crit_mismatch": 0,
+        "executed": 1,
+        "green": 1,
+        "selected": 1,
+        "selected_criteria": 7
+      },
+      "live": {
+        "crit_mismatch": 0,
+        "crit_unchecked": 0,
+        "elapsed_s": 4.4,
+        "executed": 1,
+        "green": 1,
+        "parse": "ok",
+        "rc": 0,
+        "selected": 1,
+        "selected_criteria": 7
+      },
+      "live_rc": 0,
+      "match": "os-city",
+      "mismatch_names": [],
+      "wall_s": 4.6
+    },
+    {
+      "diffs": [],
+      "equal": true,
+      "key": "分页面",
+      "landed": {
+        "crit_mismatch": 0,
+        "executed": 6,
+        "green": 6,
+        "selected": 6,
+        "selected_criteria": 36
+      },
+      "live": {
+        "crit_mismatch": 0,
+        "crit_unchecked": 0,
+        "elapsed_s": 5.0,
+        "executed": 6,
+        "green": 6,
+        "parse": "ok",
+        "rc": 0,
+        "selected": 6,
+        "selected_criteria": 36
+      },
+      "live_rc": 0,
+      "match": "os-category",
+      "mismatch_names": [],
+      "wall_s": 5.1
+    },
+    {
+      "diffs": [],
+      "equal": true,
+      "key": "库面",
+      "landed": {
+        "crit_mismatch": 0,
+        "executed": 2,
+        "green": 2,
+        "selected": 2,
+        "selected_criteria": 12
+      },
+      "live": {
+        "crit_mismatch": 0,
+        "crit_unchecked": 0,
+        "elapsed_s": 5.6,
+        "executed": 2,
+        "green": 2,
+        "parse": "ok",
+        "rc": 0,
+        "selected": 2,
+        "selected_criteria": 12
+      },
+      "live_rc": 0,
+      "match": "os-library",
+      "mismatch_names": [],
+      "wall_s": 5.7
+    },
+    {
+      "diffs": [],
+      "equal": true,
+      "key": "买方面",
+      "landed": {
+        "crit_mismatch": 0,
+        "executed": 10,
+        "green": 10,
+        "selected": 10,
+        "selected_criteria": 60
+      },
+      "live": {
+        "crit_mismatch": 0,
+        "crit_unchecked": 0,
+        "elapsed_s": 7.2,
+        "executed": 10,
+        "green": 10,
+        "parse": "ok",
+        "rc": 0,
+        "selected": 10,
+        "selected_criteria": 60
+      },
+      "live_rc": 0,
+      "match": "os-buyer",
+      "mismatch_names": [],
+      "wall_s": 7.4
+    },
+    {
+      "diffs": [],
+      "equal": true,
+      "key": "盖章面",
+      "landed": {
+        "crit_mismatch": 0,
+        "executed": 8,
+        "green": 8,
+        "selected": 8,
+        "selected_criteria": 48
+      },
+      "live": {
+        "crit_mismatch": 0,
+        "crit_unchecked": 0,
+        "elapsed_s": 5.9,
+        "executed": 8,
+        "green": 8,
+        "parse": "ok",
+        "rc": 0,
+        "selected": 8,
+        "selected_criteria": 48
+      },
+      "live_rc": 0,
+      "match": "os-stamp",
+      "mismatch_names": [],
+      "wall_s": 6.1
+    },
+    {
+      "diffs": [],
+      "equal": true,
+      "key": "OS 源面",
+      "landed": {
+        "crit_mismatch": 0,
+        "executed": 1,
+        "green": 1,
+        "selected": 1,
+        "selected_criteria": 6
+      },
+      "live": {
+        "crit_mismatch": 0,
+        "crit_unchecked": 0,
+        "elapsed_s": 4.8,
+        "executed": 1,
+        "green": 1,
+        "parse": "ok",
+        "rc": 0,
+        "selected": 1,
+        "selected_criteria": 6
+      },
+      "live_rc": 0,
+      "match": "os-source",
+      "mismatch_names": [],
+      "wall_s": 5.0
+    },
+    {
+      "diffs": [],
+      "equal": true,
+      "key": "指纹重生面",
+      "landed": {
+        "crit_mismatch": 0,
+        "executed": 1,
+        "green": 1,
+        "selected": 1,
+        "selected_criteria": 16
+      },
+      "live": {
+        "crit_mismatch": 0,
+        "crit_unchecked": 0,
+        "elapsed_s": 4.7,
+        "executed": 1,
+        "green": 1,
+        "parse": "ok",
+        "rc": 0,
+        "selected": 1,
+        "selected_criteria": 16
+      },
+      "live_rc": 0,
+      "match": "fingerprint-regen",
+      "mismatch_names": [],
+      "wall_s": 4.9
+    },
+    {
+      "diffs": [],
+      "equal": true,
+      "key": "展示统计面",
+      "landed": {
+        "crit_mismatch": 0,
+        "executed": 21,
+        "green": 21,
+        "selected": 21,
+        "selected_criteria": 147
+      },
+      "live": {
+        "crit_mismatch": 0,
+        "crit_unchecked": 0,
+        "elapsed_s": 5.6,
+        "executed": 21,
+        "green": 21,
+        "parse": "ok",
+        "rc": 0,
+        "selected": 21,
+        "selected_criteria": 147
+      },
+      "live_rc": 0,
+      "match": "ledger-showcase",
+      "mismatch_names": [],
+      "wall_s": 5.7
+    },
+    {
+      "diffs": [],
+      "equal": true,
+      "key": "债务面",
+      "landed": {
+        "crit_mismatch": 0,
+        "executed": 7,
+        "green": 7,
+        "selected": 7,
+        "selected_criteria": 44
+      },
+      "live": {
+        "crit_mismatch": 0,
+        "crit_unchecked": 0,
+        "elapsed_s": 6.3,
+        "executed": 7,
+        "green": 7,
+        "parse": "ok",
+        "rc": 0,
+        "selected": 7,
+        "selected_criteria": 44
+      },
+      "live_rc": 0,
+      "match": "os-debt",
+      "mismatch_names": [],
+      "wall_s": 6.5
+    },
+    {
+      "diffs": [],
+      "equal": true,
+      "key": "孤儿面",
+      "landed": {
+        "crit_mismatch": 0,
+        "executed": 4,
+        "green": 4,
+        "selected": 4,
+        "selected_criteria": 24
+      },
+      "live": {
+        "crit_mismatch": 0,
+        "crit_unchecked": 0,
+        "elapsed_s": 6.6,
+        "executed": 4,
+        "green": 4,
+        "parse": "ok",
+        "rc": 0,
+        "selected": 4,
+        "selected_criteria": 24
+      },
+      "live_rc": 0,
+      "match": "os-orphan",
+      "mismatch_names": [],
+      "wall_s": 6.8
+    },
+    {
+      "diffs": [],
+      "equal": true,
+      "key": "平台实时面",
+      "landed": {
+        "crit_mismatch": 0,
+        "executed": 1,
+        "green": 1,
+        "selected": 1,
+        "selected_criteria": 8
+      },
+      "live": {
+        "crit_mismatch": 0,
+        "crit_unchecked": 0,
+        "elapsed_s": 6.8,
+        "executed": 1,
+        "green": 1,
+        "parse": "ok",
+        "rc": 0,
+        "selected": 1,
+        "selected_criteria": 8
+      },
+      "live_rc": 0,
+      "match": "os-platform",
+      "mismatch_names": [],
+      "wall_s": 7.0
+    },
+    {
+      "diffs": [],
+      "equal": true,
+      "key": "免费试用面",
+      "landed": {
+        "crit_mismatch": 0,
+        "executed": 17,
+        "green": 17,
+        "selected": 17,
+        "selected_criteria": 125
+      },
+      "live": {
+        "crit_mismatch": 0,
+        "crit_unchecked": 0,
+        "elapsed_s": 4.8,
+        "executed": 17,
+        "green": 17,
+        "parse": "ok",
+        "rc": 0,
+        "selected": 17,
+        "selected_criteria": 125
+      },
+      "live_rc": 0,
+      "match": "ledger-freetrial",
+      "mismatch_names": [],
+      "wall_s": 4.9
+    },
+    {
+      "diffs": [],
+      "equal": true,
+      "key": "相对导入面",
+      "landed": {
+        "crit_mismatch": 0,
+        "executed": 5,
+        "green": 5,
+        "selected": 5,
+        "selected_criteria": 30
+      },
+      "live": {
+        "crit_mismatch": 0,
+        "crit_unchecked": 0,
+        "elapsed_s": 5.8,
+        "executed": 5,
+        "green": 5,
+        "parse": "ok",
+        "rc": 0,
+        "selected": 5,
+        "selected_criteria": 30
+      },
+      "live_rc": 0,
+      "match": "os-relative",
+      "mismatch_names": [],
+      "wall_s": 5.9
+    },
+    {
+      "diffs": [],
+      "equal": true,
+      "key": "API 开发者面",
+      "landed": {
+        "crit_mismatch": 0,
+        "executed": 23,
+        "green": 23,
+        "selected": 23,
+        "selected_criteria": 200
+      },
+      "live": {
+        "crit_mismatch": 0,
+        "crit_unchecked": 0,
+        "elapsed_s": 9.2,
+        "executed": 23,
+        "green": 23,
+        "parse": "ok",
+        "rc": 0,
+        "selected": 23,
+        "selected_criteria": 200
+      },
+      "live_rc": 0,
+      "match": "ledger-apidev",
+      "mismatch_names": [],
+      "wall_s": 9.3
+    },
+    {
+      "diffs": [],
+      "equal": true,
+      "key": "轮证据面",
+      "landed": {
+        "crit_mismatch": 0,
+        "executed": 1,
+        "green": 1,
+        "selected": 1,
+        "selected_criteria": 10
+      },
+      "live": {
+        "crit_mismatch": 0,
+        "crit_unchecked": 0,
+        "elapsed_s": 6.7,
+        "executed": 1,
+        "green": 1,
+        "parse": "ok",
+        "rc": 0,
+        "selected": 1,
+        "selected_criteria": 10
+      },
+      "live_rc": 0,
+      "match": "os-round",
+      "mismatch_names": [],
+      "wall_s": 6.8
+    },
+    {
+      "diffs": [],
+      "equal": true,
+      "key": "模式迁移面",
+      "landed": {
+        "crit_mismatch": 0,
+        "executed": 1,
+        "green": 1,
+        "selected": 1,
+        "selected_criteria": 21
+      },
+      "live": {
+        "crit_mismatch": 0,
+        "crit_unchecked": 0,
+        "elapsed_s": 6.8,
+        "executed": 1,
+        "green": 1,
+        "parse": "ok",
+        "rc": 0,
+        "selected": 1,
+        "selected_criteria": 21
+      },
+      "live_rc": 0,
+      "match": "schema-migrate",
+      "mismatch_names": [],
+      "wall_s": 6.9
+    },
+    {
+      "diffs": [],
+      "equal": true,
+      "key": "重钉面",
+      "landed": {
+        "crit_mismatch": 0,
+        "executed": 3,
+        "green": 3,
+        "selected": 3,
+        "selected_criteria": 18
+      },
+      "live": {
+        "crit_mismatch": 0,
+        "crit_unchecked": 0,
+        "elapsed_s": 6.5,
+        "executed": 3,
+        "green": 3,
+        "parse": "ok",
+        "rc": 0,
+        "selected": 3,
+        "selected_criteria": 18
+      },
+      "live_rc": 0,
+      "match": "os-repin",
+      "mismatch_names": [],
+      "wall_s": 6.6
+    },
+    {
+      "diffs": [],
+      "equal": true,
+      "key": "卖方面",
+      "landed": {
+        "crit_mismatch": 0,
+        "executed": 16,
+        "green": 16,
+        "selected": 16,
+        "selected_criteria": 96
+      },
+      "live": {
+        "crit_mismatch": 0,
+        "crit_unchecked": 0,
+        "elapsed_s": 9.6,
+        "executed": 16,
+        "green": 16,
+        "parse": "ok",
+        "rc": 0,
+        "selected": 16,
+        "selected_criteria": 96
+      },
+      "live_rc": 0,
+      "match": "os-seller",
+      "mismatch_names": [],
+      "wall_s": 9.7
+    },
+    {
+      "diffs": [],
+      "equal": true,
+      "key": "复核窗面",
+      "landed": {
+        "crit_mismatch": 0,
+        "executed": 8,
+        "green": 8,
+        "selected": 8,
+        "selected_criteria": 48
+      },
+      "live": {
+        "crit_mismatch": 0,
+        "crit_unchecked": 0,
+        "elapsed_s": 7.4,
+        "executed": 8,
+        "green": 8,
+        "parse": "ok",
+        "rc": 0,
+        "selected": 8,
+        "selected_criteria": 48
+      },
+      "live_rc": 0,
+      "match": "os-review",
+      "mismatch_names": [],
+      "wall_s": 7.6
+    },
+    {
+      "diffs": [],
+      "equal": true,
+      "key": "启动互斥面",
+      "landed": {
+        "crit_mismatch": 0,
+        "executed": 1,
+        "green": 1,
+        "selected": 1,
+        "selected_criteria": 5
+      },
+      "live": {
+        "crit_mismatch": 0,
+        "crit_unchecked": 0,
+        "elapsed_s": 7.1,
+        "executed": 1,
+        "green": 1,
+        "parse": "ok",
+        "rc": 0,
+        "selected": 1,
+        "selected_criteria": 5
+      },
+      "live_rc": 0,
+      "match": "launcher-mutex",
+      "mismatch_names": [],
+      "wall_s": 7.2
+    },
+    {
+      "diffs": [],
+      "equal": true,
+      "key": "闸门面",
+      "landed": {
+        "crit_mismatch": 0,
+        "executed": 7,
+        "green": 7,
+        "selected": 7,
+        "selected_criteria": 42
+      },
+      "live": {
+        "crit_mismatch": 0,
+        "crit_unchecked": 0,
+        "elapsed_s": 7.1,
+        "executed": 7,
+        "green": 7,
+        "parse": "ok",
+        "rc": 0,
+        "selected": 7,
+        "selected_criteria": 42
+      },
+      "live_rc": 0,
+      "match": "os-gate",
+      "mismatch_names": [],
+      "wall_s": 7.3
+    },
+    {
+      "diffs": [],
+      "equal": true,
+      "key": "OS 自有面",
+      "landed": {
+        "crit_mismatch": 0,
+        "executed": 6,
+        "green": 6,
+        "selected": 6,
+        "selected_criteria": 37
+      },
+      "live": {
+        "crit_mismatch": 0,
+        "crit_unchecked": 0,
+        "elapsed_s": 8.6,
+        "executed": 6,
+        "green": 6,
+        "parse": "ok",
+        "rc": 0,
+        "selected": 6,
+        "selected_criteria": 37
+      },
+      "live_rc": 0,
+      "match": "os-own",
+      "mismatch_names": [],
+      "wall_s": 8.8
+    },
+    {
+      "diffs": [],
+      "equal": true,
+      "key": "19.9 旅程面",
+      "landed": {
+        "crit_mismatch": 0,
+        "executed": 1,
+        "green": 1,
+        "selected": 1,
+        "selected_criteria": 6
+      },
+      "live": {
+        "crit_mismatch": 0,
+        "crit_unchecked": 0,
+        "elapsed_s": 12.5,
+        "executed": 1,
+        "green": 1,
+        "parse": "ok",
+        "rc": 0,
+        "selected": 1,
+        "selected_criteria": 6
+      },
+      "live_rc": 0,
+      "match": "os-journey",
+      "mismatch_names": [],
+      "wall_s": 12.6
+    },
+    {
+      "diffs": [],
+      "equal": true,
+      "key": "出生闸面",
+      "landed": {
+        "crit_mismatch": 0,
+        "executed": 1,
+        "green": 1,
+        "selected": 1,
+        "selected_criteria": 11
+      },
+      "live": {
+        "crit_mismatch": 0,
+        "crit_unchecked": 0,
+        "elapsed_s": 8.1,
+        "executed": 1,
+        "green": 1,
+        "parse": "ok",
+        "rc": 0,
+        "selected": 1,
+        "selected_criteria": 11
+      },
+      "live_rc": 0,
+      "match": "birth-gate",
+      "mismatch_names": [],
+      "wall_s": 8.2
+    },
+    {
+      "diffs": [],
+      "equal": true,
+      "key": "爬取队列面",
+      "landed": {
+        "crit_mismatch": 0,
+        "executed": 2,
+        "green": 2,
+        "selected": 2,
+        "selected_criteria": 87
+      },
+      "live": {
+        "crit_mismatch": 0,
+        "crit_unchecked": 0,
+        "elapsed_s": 9.8,
+        "executed": 2,
+        "green": 2,
+        "parse": "ok",
+        "rc": 0,
+        "selected": 2,
+        "selected_criteria": 87
+      },
+      "live_rc": 0,
+      "match": "os-crawl",
+      "mismatch_names": [],
+      "wall_s": 9.9
+    },
+    {
+      "diffs": [],
+      "equal": true,
+      "key": "状态面",
+      "landed": {
+        "crit_mismatch": 0,
+        "executed": 6,
+        "green": 6,
+        "selected": 6,
+        "selected_criteria": 65
+      },
+      "live": {
+        "crit_mismatch": 0,
+        "crit_unchecked": 0,
+        "elapsed_s": 9.5,
+        "executed": 6,
+        "green": 6,
+        "parse": "ok",
+        "rc": 0,
+        "selected": 6,
+        "selected_criteria": 65
+      },
+      "live_rc": 0,
+      "match": "os-state",
+      "mismatch_names": [],
+      "wall_s": 9.6
+    },
+    {
+      "diffs": [],
+      "equal": true,
+      "key": "发布活性面",
+      "landed": {
+        "crit_mismatch": 0,
+        "executed": 1,
+        "green": 1,
+        "selected": 1,
+        "selected_criteria": 8
+      },
+      "live": {
+        "crit_mismatch": 0,
+        "crit_unchecked": 0,
+        "elapsed_s": 18.6,
+        "executed": 1,
+        "green": 1,
+        "parse": "ok",
+        "rc": 0,
+        "selected": 1,
+        "selected_criteria": 8
+      },
+      "live_rc": 0,
+      "match": "ledger-apimarket-activity",
+      "mismatch_names": [],
+      "wall_s": 18.8
+    },
+    {
+      "diffs": [],
+      "equal": true,
+      "key": "载体方言面",
+      "landed": {
+        "crit_mismatch": 0,
+        "executed": 1,
+        "green": 1,
+        "selected": 1,
+        "selected_criteria": 8
+      },
+      "live": {
+        "crit_mismatch": 0,
+        "crit_unchecked": 0,
+        "elapsed_s": 9.4,
+        "executed": 1,
+        "green": 1,
+        "parse": "ok",
+        "rc": 0,
+        "selected": 1,
+        "selected_criteria": 8
+      },
+      "live_rc": 0,
+      "match": "os-carrier",
+      "mismatch_names": [],
+      "wall_s": 9.6
+    },
+    {
+      "diffs": [],
+      "equal": true,
+      "key": "矩阵面",
+      "landed": {
+        "crit_mismatch": 0,
+        "executed": 4,
+        "green": 4,
+        "selected": 4,
+        "selected_criteria": 27
+      },
+      "live": {
+        "crit_mismatch": 0,
+        "crit_unchecked": 0,
+        "elapsed_s": 10.0,
+        "executed": 4,
+        "green": 4,
+        "parse": "ok",
+        "rc": 0,
+        "selected": 4,
+        "selected_criteria": 27
+      },
+      "live_rc": 0,
+      "match": "os-matrix",
+      "mismatch_names": [],
+      "wall_s": 10.2
+    },
+    {
+      "diffs": [],
+      "equal": true,
+      "key": "QA 面",
+      "landed": {
+        "crit_mismatch": 0,
+        "executed": 2,
+        "green": 2,
+        "selected": 2,
+        "selected_criteria": 46
+      },
+      "live": {
+        "crit_mismatch": 0,
+        "crit_unchecked": 0,
+        "elapsed_s": 11.3,
+        "executed": 2,
+        "green": 2,
+        "parse": "ok",
+        "rc": 0,
+        "selected": 2,
+        "selected_criteria": 46
+      },
+      "live_rc": 0,
+      "match": "os-qa",
+      "mismatch_names": [],
+      "wall_s": 11.4
+    },
+    {
+      "diffs": [],
+      "equal": true,
+      "key": "未成年人面",
+      "landed": {
+        "crit_mismatch": 0,
+        "executed": 3,
+        "green": 3,
+        "selected": 3,
+        "selected_criteria": 96
+      },
+      "live": {
+        "crit_mismatch": 0,
+        "crit_unchecked": 0,
+        "elapsed_s": 20.3,
+        "executed": 3,
+        "green": 3,
+        "parse": "ok",
+        "rc": 0,
+        "selected": 3,
+        "selected_criteria": 96
+      },
+      "live_rc": 0,
+      "match": "minors",
+      "mismatch_names": [],
+      "wall_s": 20.4
+    },
+    {
+      "diffs": [],
+      "equal": true,
+      "key": "OS 参数面",
+      "landed": {
+        "crit_mismatch": 0,
+        "executed": 1,
+        "green": 1,
+        "selected": 1,
+        "selected_criteria": 6
+      },
+      "live": {
+        "crit_mismatch": 0,
+        "crit_unchecked": 0,
+        "elapsed_s": 10.0,
+        "executed": 1,
+        "green": 1,
+        "parse": "ok",
+        "rc": 0,
+        "selected": 1,
+        "selected_criteria": 6
+      },
+      "live_rc": 0,
+      "match": "os-parameter",
+      "mismatch_names": [],
+      "wall_s": 10.1
+    },
+    {
+      "diffs": [],
+      "equal": true,
+      "key": "会员面",
+      "landed": {
+        "crit_mismatch": 0,
+        "executed": 22,
+        "green": 22,
+        "selected": 22,
+        "selected_criteria": 173
+      },
+      "live": {
+        "crit_mismatch": 0,
+        "crit_unchecked": 0,
+        "elapsed_s": 14.0,
+        "executed": 22,
+        "green": 22,
+        "parse": "ok",
+        "rc": 0,
+        "selected": 22,
+        "selected_criteria": 173
+      },
+      "live_rc": 0,
+      "match": "member",
+      "mismatch_names": [],
+      "wall_s": 14.2
+    },
+    {
+      "diffs": [],
+      "equal": true,
+      "key": "卖家台面",
+      "landed": {
+        "crit_mismatch": 0,
+        "executed": 23,
+        "green": 23,
+        "selected": 23,
+        "selected_criteria": 185
+      },
+      "live": {
+        "crit_mismatch": 0,
+        "crit_unchecked": 0,
+        "elapsed_s": 11.1,
+        "executed": 23,
+        "green": 23,
+        "parse": "ok",
+        "rc": 0,
+        "selected": 23,
+        "selected_criteria": 185
+      },
+      "live_rc": 0,
+      "match": "ledger-apimarket-seller",
+      "mismatch_names": [],
+      "wall_s": 11.2
+    },
+    {
+      "diffs": [],
+      "equal": true,
+      "key": "探针转发作用域面",
+      "landed": {
+        "crit_mismatch": 0,
+        "executed": 1,
+        "green": 1,
+        "selected": 1,
+        "selected_criteria": 6
+      },
+      "live": {
+        "crit_mismatch": 0,
+        "crit_unchecked": 0,
+        "elapsed_s": 10.7,
+        "executed": 1,
+        "green": 1,
+        "parse": "ok",
+        "rc": 0,
+        "selected": 1,
+        "selected_criteria": 6
+      },
+      "live_rc": 0,
+      "match": "os-probe-seam-forwarding-scope",
+      "mismatch_names": [],
+      "wall_s": 10.9
+    },
+    {
+      "diffs": [],
+      "equal": true,
+      "key": "残留面",
+      "landed": {
+        "crit_mismatch": 0,
+        "executed": 9,
+        "green": 9,
+        "selected": 9,
+        "selected_criteria": 54
+      },
+      "live": {
+        "crit_mismatch": 0,
+        "crit_unchecked": 0,
+        "elapsed_s": 12.0,
+        "executed": 9,
+        "green": 9,
+        "parse": "ok",
+        "rc": 0,
+        "selected": 9,
+        "selected_criteria": 54
+      },
+      "live_rc": 0,
+      "match": "os-residue",
+      "mismatch_names": [],
+      "wall_s": 12.2
+    },
+    {
+      "diffs": [],
+      "equal": true,
+      "key": "决策水位面",
+      "landed": {
+        "crit_mismatch": 0,
+        "executed": 1,
+        "green": 1,
+        "selected": 1,
+        "selected_criteria": 8
+      },
+      "live": {
+        "crit_mismatch": 0,
+        "crit_unchecked": 0,
+        "elapsed_s": 13.6,
+        "executed": 1,
+        "green": 1,
+        "parse": "ok",
+        "rc": 0,
+        "selected": 1,
+        "selected_criteria": 8
+      },
+      "live_rc": 0,
+      "match": "os-decwatermark",
+      "mismatch_names": [],
+      "wall_s": 13.8
+    },
+    {
+      "diffs": [],
+      "equal": true,
+      "key": "面子扫描面",
+      "landed": {
+        "crit_mismatch": 0,
+        "executed": 4,
+        "green": 4,
+        "selected": 4,
+        "selected_criteria": 58
+      },
+      "live": {
+        "crit_mismatch": 0,
+        "crit_unchecked": 0,
+        "elapsed_s": 10.5,
+        "executed": 4,
+        "green": 4,
+        "parse": "ok",
+        "rc": 0,
+        "selected": 4,
+        "selected_criteria": 58
+      },
+      "live_rc": 0,
+      "match": "os-face",
+      "mismatch_names": [],
+      "wall_s": 10.6
+    },
+    {
+      "diffs": [],
+      "equal": true,
+      "key": "市场月报面",
+      "landed": {
+        "crit_mismatch": 0,
+        "executed": 11,
+        "green": 11,
+        "selected": 11,
+        "selected_criteria": 88
+      },
+      "live": {
+        "crit_mismatch": 0,
+        "crit_unchecked": 0,
+        "elapsed_s": 4.9,
+        "executed": 11,
+        "green": 11,
+        "parse": "ok",
+        "rc": 0,
+        "selected": 11,
+        "selected_criteria": 88
+      },
+      "live_rc": 0,
+      "match": "ledger-apimarket-market",
+      "mismatch_names": [],
+      "wall_s": 5.1
+    },
+    {
+      "diffs": [],
+      "equal": true,
+      "key": "类目月报面",
+      "landed": {
+        "crit_mismatch": 0,
+        "executed": 13,
+        "green": 13,
+        "selected": 13,
+        "selected_criteria": 104
+      },
+      "live": {
+        "crit_mismatch": 0,
+        "crit_unchecked": 0,
+        "elapsed_s": 7.6,
+        "executed": 13,
+        "green": 13,
+        "parse": "ok",
+        "rc": 0,
+        "selected": 13,
+        "selected_criteria": 104
+      },
+      "live_rc": 0,
+      "match": "ledger-apimarket-category",
+      "mismatch_names": [],
+      "wall_s": 7.7
+    },
+    {
+      "diffs": [],
+      "equal": true,
+      "key": "证据面",
+      "landed": {
+        "crit_mismatch": 0,
+        "executed": 16,
+        "green": 16,
+        "selected": 16,
+        "selected_criteria": 99
+      },
+      "live": {
+        "crit_mismatch": 0,
+        "crit_unchecked": 0,
+        "elapsed_s": 14.6,
+        "executed": 16,
+        "green": 16,
+        "parse": "ok",
+        "rc": 0,
+        "selected": 16,
+        "selected_criteria": 99
+      },
+      "live_rc": 0,
+      "match": "os-evidence",
+      "mismatch_names": [],
+      "wall_s": 14.7
+    },
+    {
+      "diffs": [],
+      "equal": true,
+      "key": "启动注册面",
+      "landed": {
+        "crit_mismatch": 0,
+        "executed": 1,
+        "green": 1,
+        "selected": 1,
+        "selected_criteria": 9
+      },
+      "live": {
+        "crit_mismatch": 0,
+        "crit_unchecked": 0,
+        "elapsed_s": 14.6,
+        "executed": 1,
+        "green": 1,
+        "parse": "ok",
+        "rc": 0,
+        "selected": 1,
+        "selected_criteria": 9
+      },
+      "live_rc": 0,
+      "match": "launcher-registry",
+      "mismatch_names": [],
+      "wall_s": 14.7
+    },
+    {
+      "diffs": [
+        "green"
+      ],
+      "equal": false,
+      "key": "跑轮面",
+      "landed": {
+        "crit_mismatch": 0,
+        "executed": 7,
+        "green": 7,
+        "selected": 7,
+        "selected_criteria": 64
+      },
+      "live": {
+        "crit_mismatch": 0,
+        "crit_unchecked": 0,
+        "elapsed_s": 14.9,
+        "executed": 7,
+        "green": 6,
+        "parse": "ok",
+        "rc": 2,
+        "selected": 7,
+        "selected_criteria": 64
+      },
+      "live_rc": 2,
+      "match": "os-runner",
+      "mismatch_names": [],
+      "wall_s": 15.2
+    },
+    {
+      "diffs": [],
+      "equal": true,
+      "key": "OS 种子面",
+      "landed": {
+        "crit_mismatch": 0,
+        "executed": 1,
+        "green": 1,
+        "selected": 1,
+        "selected_criteria": 5
+      },
+      "live": {
+        "crit_mismatch": 0,
+        "crit_unchecked": 0,
+        "elapsed_s": 15.6,
+        "executed": 1,
+        "green": 1,
+        "parse": "ok",
+        "rc": 0,
+        "selected": 1,
+        "selected_criteria": 5
+      },
+      "live_rc": 0,
+      "match": "os-seed",
+      "mismatch_names": [],
+      "wall_s": 15.7
+    },
+    {
+      "diffs": [],
+      "equal": true,
+      "key": "OS 快照面",
+      "landed": {
+        "crit_mismatch": 0,
+        "executed": 1,
+        "green": 1,
+        "selected": 1,
+        "selected_criteria": 7
+      },
+      "live": {
+        "crit_mismatch": 0,
+        "crit_unchecked": 0,
+        "elapsed_s": 15.1,
+        "executed": 1,
+        "green": 1,
+        "parse": "ok",
+        "rc": 0,
+        "selected": 1,
+        "selected_criteria": 7
+      },
+      "live_rc": 0,
+      "match": "os-snapshot",
+      "mismatch_names": [],
+      "wall_s": 15.3
+    },
+    {
+      "diffs": [
+        "green"
+      ],
+      "equal": false,
+      "key": "OS 台账面",
+      "landed": {
+        "crit_mismatch": 0,
+        "executed": 16,
+        "green": 16,
+        "selected": 16,
+        "selected_criteria": 149
+      },
+      "live": {
+        "crit_mismatch": 0,
+        "crit_unchecked": 0,
+        "elapsed_s": 15.9,
+        "executed": 16,
+        "green": 10,
+        "parse": "ok",
+        "rc": 2,
+        "selected": 16,
+        "selected_criteria": 149
+      },
+      "live_rc": 2,
+      "match": "os-ledger",
+      "mismatch_names": [],
+      "wall_s": 16.0
+    },
+    {
+      "diffs": [],
+      "equal": true,
+      "key": "备案清单面",
+      "landed": {
+        "crit_mismatch": 0,
+        "executed": 1,
+        "green": 1,
+        "selected": 1,
+        "selected_criteria": 8
+      },
+      "live": {
+        "crit_mismatch": 0,
+        "crit_unchecked": 0,
+        "elapsed_s": 19.0,
+        "executed": 1,
+        "green": 1,
+        "parse": "ok",
+        "rc": 0,
+        "selected": 1,
+        "selected_criteria": 8
+      },
+      "live_rc": 0,
+      "match": "os-filing",
+      "mismatch_names": [],
+      "wall_s": 19.2
+    },
+    {
+      "diffs": [],
+      "equal": true,
+      "key": "OS 队列面",
+      "landed": {
+        "crit_mismatch": 0,
+        "executed": 16,
+        "green": 16,
+        "selected": 16,
+        "selected_criteria": 98
+      },
+      "live": {
+        "crit_mismatch": 0,
+        "crit_unchecked": 0,
+        "elapsed_s": 15.6,
+        "executed": 16,
+        "green": 16,
+        "parse": "ok",
+        "rc": 0,
+        "selected": 16,
+        "selected_criteria": 98
+      },
+      "live_rc": 0,
+      "match": "os-queue",
+      "mismatch_names": [],
+      "wall_s": 15.8
+    },
+    {
+      "diffs": [],
+      "equal": true,
+      "key": "funnel 面",
+      "landed": {
+        "crit_mismatch": 0,
+        "executed": 19,
+        "green": 19,
+        "selected": 19,
+        "selected_criteria": 151
+      },
+      "live": {
+        "crit_mismatch": 0,
+        "crit_unchecked": 0,
+        "elapsed_s": 18.3,
+        "executed": 19,
+        "green": 19,
+        "parse": "ok",
+        "rc": 0,
+        "selected": 19,
+        "selected_criteria": 151
+      },
+      "live_rc": 0,
+      "match": "funnel",
+      "mismatch_names": [],
+      "wall_s": 18.4
+    },
+    {
+      "diffs": [],
+      "equal": true,
+      "key": "月度面",
+      "landed": {
+        "crit_mismatch": 0,
+        "executed": 1,
+        "green": 1,
+        "selected": 1,
+        "selected_criteria": 39
+      },
+      "live": {
+        "crit_mismatch": 0,
+        "crit_unchecked": 0,
+        "elapsed_s": 14.9,
+        "executed": 1,
+        "green": 1,
+        "parse": "ok",
+        "rc": 0,
+        "selected": 1,
+        "selected_criteria": 39
+      },
+      "live_rc": 0,
+      "match": "ledger-monthly",
+      "mismatch_names": [],
+      "wall_s": 15.1
+    },
+    {
+      "diffs": [],
+      "equal": true,
+      "key": "发布清单面",
+      "landed": {
+        "crit_mismatch": 0,
+        "executed": 1,
+        "green": 1,
+        "selected": 1,
+        "selected_criteria": 8
+      },
+      "live": {
+        "crit_mismatch": 0,
+        "crit_unchecked": 0,
+        "elapsed_s": 16.9,
+        "executed": 1,
+        "green": 1,
+        "parse": "ok",
+        "rc": 0,
+        "selected": 1,
+        "selected_criteria": 8
+      },
+      "live_rc": 0,
+      "match": "os-ship",
+      "mismatch_names": [],
+      "wall_s": 17.0
+    },
+    {
+      "diffs": [],
+      "equal": true,
+      "key": "支付面",
+      "landed": {
+        "crit_mismatch": 0,
+        "executed": 21,
+        "green": 21,
+        "selected": 21,
+        "selected_criteria": 163
+      },
+      "live": {
+        "crit_mismatch": 0,
+        "crit_unchecked": 0,
+        "elapsed_s": 17.4,
+        "executed": 21,
+        "green": 21,
+        "parse": "ok",
+        "rc": 0,
+        "selected": 21,
+        "selected_criteria": 163
+      },
+      "live_rc": 0,
+      "match": "pay",
+      "mismatch_names": [],
+      "wall_s": 17.5
+    },
+    {
+      "diffs": [],
+      "equal": true,
+      "key": "OS 阶段面",
+      "landed": {
+        "crit_mismatch": 0,
+        "executed": 1,
+        "green": 1,
+        "selected": 1,
+        "selected_criteria": 4
+      },
+      "live": {
+        "crit_mismatch": 0,
+        "crit_unchecked": 0,
+        "elapsed_s": 22.0,
+        "executed": 1,
+        "green": 1,
+        "parse": "ok",
+        "rc": 0,
+        "selected": 1,
+        "selected_criteria": 4
+      },
+      "live_rc": 0,
+      "match": "os-stage",
+      "mismatch_names": [],
+      "wall_s": 22.1
+    },
+    {
+      "diffs": [],
+      "equal": true,
+      "key": "关窗击杀面",
+      "landed": {
+        "crit_mismatch": 0,
+        "executed": 1,
+        "green": 1,
+        "selected": 1,
+        "selected_criteria": 12
+      },
+      "live": {
+        "crit_mismatch": 0,
+        "crit_unchecked": 0,
+        "elapsed_s": 23.3,
+        "executed": 1,
+        "green": 1,
+        "parse": "ok",
+        "rc": 0,
+        "selected": 1,
+        "selected_criteria": 12
+      },
+      "live_rc": 0,
+      "match": "kill-on-close",
+      "mismatch_names": [],
+      "wall_s": 23.4
+    },
+    {
+      "diffs": [],
+      "equal": true,
+      "key": "探针惰性作用域面",
+      "landed": {
+        "crit_mismatch": 0,
+        "executed": 1,
+        "green": 1,
+        "selected": 1,
+        "selected_criteria": 6
+      },
+      "live": {
+        "crit_mismatch": 0,
+        "crit_unchecked": 0,
+        "elapsed_s": 25.0,
+        "executed": 1,
+        "green": 1,
+        "parse": "ok",
+        "rc": 0,
+        "selected": 1,
+        "selected_criteria": 6
+      },
+      "live_rc": 0,
+      "match": "os-probe-seam-lazy-scope",
+      "mismatch_names": [],
+      "wall_s": 25.2
+    },
+    {
+      "diffs": [],
+      "equal": true,
+      "key": "UGC 闸报告面",
+      "landed": {
+        "crit_mismatch": 0,
+        "executed": 1,
+        "green": 1,
+        "selected": 1,
+        "selected_criteria": 47
+      },
+      "live": {
+        "crit_mismatch": 0,
+        "crit_unchecked": 0,
+        "elapsed_s": 27.3,
+        "executed": 1,
+        "green": 1,
+        "parse": "ok",
+        "rc": 0,
+        "selected": 1,
+        "selected_criteria": 47
+      },
+      "live_rc": 0,
+      "match": "os-ugc",
+      "mismatch_names": [],
+      "wall_s": 27.5
+    },
+    {
+      "diffs": [],
+      "equal": true,
+      "key": "语料供给面",
+      "landed": {
+        "crit_mismatch": 0,
+        "executed": 2,
+        "green": 2,
+        "selected": 2,
+        "selected_criteria": 8
+      },
+      "live": {
+        "crit_mismatch": 0,
+        "crit_unchecked": 0,
+        "elapsed_s": 29.7,
+        "executed": 2,
+        "green": 2,
+        "parse": "ok",
+        "rc": 0,
+        "selected": 2,
+        "selected_criteria": 8
+      },
+      "live_rc": 0,
+      "match": "os-corpus",
+      "mismatch_names": [],
+      "wall_s": 29.8
+    },
+    {
+      "diffs": [],
+      "equal": true,
+      "key": "矩阵对账面",
+      "landed": {
+        "crit_mismatch": 0,
+        "executed": 11,
+        "green": 11,
+        "selected": 11,
+        "selected_criteria": 81
+      },
+      "live": {
+        "crit_mismatch": 0,
+        "crit_unchecked": 0,
+        "elapsed_s": 26.4,
+        "executed": 11,
+        "green": 11,
+        "parse": "ok",
+        "rc": 0,
+        "selected": 11,
+        "selected_criteria": 81
+      },
+      "live_rc": 0,
+      "match": "os-suite-matrix-reconcile",
+      "mismatch_names": [],
+      "wall_s": 26.6
+    },
+    {
+      "diffs": [],
+      "equal": true,
+      "key": "OS 通用面",
+      "landed": {
+        "crit_mismatch": 0,
+        "executed": 1,
+        "green": 1,
+        "selected": 1,
+        "selected_criteria": 6
+      },
+      "live": {
+        "crit_mismatch": 0,
+        "crit_unchecked": 0,
+        "elapsed_s": 27.5,
+        "executed": 1,
+        "green": 1,
+        "parse": "ok",
+        "rc": 0,
+        "selected": 1,
+        "selected_criteria": 6
+      },
+      "live_rc": 0,
+      "match": "os-general",
+      "mismatch_names": [],
+      "wall_s": 27.7
+    }
+  ],
+  "page_rows": 241,
+  "picked": 65,
+  "round": "R3701"
+}
