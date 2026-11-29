@@ -430,6 +430,11 @@ FAMILIES = (
     # "os-artifact" and "os-patterns" each overlap no other family prefix.
     ("os-artifact", "OS \u4ea7\u7269\u9762", "\u76d8\u9762\u6587\u672c\u53ef\u8bfb\u6027\u3001\u6e32\u67d3\u62d2\u7edd\u3001\u96f6\u5b57\u8282\u5199\u5165"),
     ("os-patterns", "OS \u56fe\u6848\u9762", "\u6807\u7b7e\u4e0e\u975e\u6807\u7b7e\u6587\u672c\u3001\u6e32\u67d3\u6d88\u8d39\u8005\u3001\u53ef\u8bfb\u6027\u62d2\u7edd"),
+    # R3686: one of the four candidate families from the 224 uncovered suites
+    # was measured green; the other three were measured RED by the widen pass
+    # and are therefore NOT declared here (see the board row for their names
+    # and readings). Prefix "os-crawl" nests inside no other family prefix.
+    ("os-crawl", "\u722c\u53d6\u961f\u5217\u9762", "\u722c\u53d6\u8bb0\u5f55\u3001\u722c\u53d6\u6267\u884c\u5668\u3001\u53ea\u8bfb\u8d26"),
 )
 LINKS = ("index.html", "lobby-session-trace.html", "ledger-reconcile-face.html")
 

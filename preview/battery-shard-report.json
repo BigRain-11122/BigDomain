@@ -9549,26 +9549,66 @@
           "suite": "PASS 6/6"
         }
       ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 8.4,
+      "executed": 2,
+      "green": 2,
+      "guards": "爬取记录、爬取执行器、只读账",
+      "key": "爬取队列面",
+      "match": "os-crawl",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7561,
+      "registry_suites": 849,
+      "selected": 2,
+      "selected_criteria": 87,
+      "suites": [
+        {
+          "crit": 4,
+          "detail": "yes",
+          "elapsed_s": 0.1,
+          "fail": 0,
+          "label": "os-crawl-record",
+          "pass": 10,
+          "rc": 0,
+          "suite": "PASS 10/10"
+        },
+        {
+          "crit": 83,
+          "detail": "yes",
+          "elapsed_s": 8.2,
+          "fail": 0,
+          "label": "os-crawl-runner",
+          "pass": 585,
+          "rc": 0,
+          "suite": "PASS 585/585"
+        }
+      ]
     }
   ],
-  "generated_at": "2026-11-29T05:48:59",
-  "not_the_battery": "本页是分片，不是全量电池：它只跑下列族，未覆盖的 224 套件仍是欠账。",
+  "generated_at": "2026-11-29T12:06:14",
+  "not_the_battery": "本页是分片，不是全量电池：它只跑下列族，未覆盖的 222 套件仍是欠账。",
   "registry": {
     "criteria": 7561,
     "suites": 849
   },
-  "round": "R3675",
+  "round": "R3686",
   "totals": {
-    "cover_pct": 73.6,
+    "cover_pct": 73.9,
     "crit_mismatch": 4,
     "crit_unchecked": 0,
-    "crit_unchecked_seen": 165,
-    "families": 165,
-    "green_families": 165,
+    "crit_unchecked_seen": 166,
+    "families": 166,
+    "green_families": 166,
     "red_families": 0,
-    "selected": 625,
-    "selected_criteria": 5755,
-    "uncovered_suites": 224
+    "selected": 627,
+    "selected_criteria": 5842,
+    "uncovered_suites": 222
   },
   "verdict": "PASS"
 }
