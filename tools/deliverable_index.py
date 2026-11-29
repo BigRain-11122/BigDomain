@@ -613,7 +613,13 @@ GATE_PAGES = ("index", "deliverable-index")
 # stealing the band from the artifact the window actually shipped - which reddened this page
 # one render later, and reddened the export face (AC-EXPW1) after that. Boards are CEO-openable
 # and stay in the pairs band; they are simply not "the newest thing the line produced".
-BOARD_PAGES = ("face-sweep", "ceo-blockers")
+# R3683: the preview-pair census is the same kind of page - it reports on the tree
+# (every preview half of every pair) and it re-writes itself on every closeout pass.
+# R3682 measured it stealing the newest-pair band from the product face and reddening
+# AC-DIX21/AC-DIX23 one write later, which is the same failure AC-DIX16 fixed for the
+# sweep board. It stays in the pairs band; it is simply not "the newest thing the line
+# produced".
+BOARD_PAGES = ("face-sweep", "ceo-blockers", "preview-pair-census")
 
 # AC-DIX15 (pinned 2026-11-15 R2804 before this code): the newest band quotes a byte count
 # and an mtime that belong to whatever rendered that face LAST. Re-rendering that face in the

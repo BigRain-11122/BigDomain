@@ -115,7 +115,11 @@ def is_fold_summary(line):
 # the CEO but they are never "the artifact of this window", so they must not
 # occupy the latest-artifact slot (AC-EXPW7). This set is the single definition;
 # every reader derives from it rather than repeating the names.
-BOARD_PAGES = ('ceo-blockers', 'face-sweep', 'battery-shard-report', 'index')
+# R3683: preview-pair-census joins the same exclusion - it is a census of preview
+# pairs, not a product face, and it re-writes itself on every pass (R3682 measured it
+# stealing the latest-artifact line).
+BOARD_PAGES = ('ceo-blockers', 'face-sweep', 'battery-shard-report', 'index',
+               'preview-pair-census')
 
 
 def _read(path):

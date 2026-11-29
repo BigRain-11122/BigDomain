@@ -382,7 +382,7 @@ def main():
         board = tuple(mod.BOARD_PAGES)
         ok('AC-EXPW7 the board set is an explicit constant, not a guess',
            board == ('ceo-blockers', 'face-sweep', 'battery-shard-report',
-                     'index'), 'board=%s' % (board,))
+                     'index', 'preview-pair-census'), 'board=%s' % (board,))
         wp = build_pair_world([('ceo-blockers', 0), ('face-sweep', 10),
                                ('battery-shard-report', 20),
                                ('first-yuan-chain', 100)])
