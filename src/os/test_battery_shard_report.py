@@ -674,8 +674,18 @@ def main():
 
     # AC-BSRU3 - the two shipped flags keep their exact meaning, and the
     # bare invocation still reaches the rollout.
+    # R3714: this arm used to stub ONLY do_check/do_control/measure, so the
+    # bare call reached main()'s pre-apply steps for real and rewrote
+    # docs/status-export.json and preview/index.html against the repo root -
+    # measured by running the suite and watching both mtimes move. A suite
+    # documented read-only must not touch the tracked face, so the three
+    # rollout writers are stubbed here too and counted separately: the arm
+    # still proves the dispatch, and now proves it without writing.
     mark = {"check": 0, "control": 0, "measure": 0}
+    side = {"face": 0, "entry": 0, "matrix": 0}
     real_check, real_control = bsr.do_check, bsr.do_control
+    real_side = (bsr.refresh_export_face, bsr.refresh_entry_pages,
+                 bsr.refresh_matrix_doc)
 
     def fake_check():
         mark["check"] += 1
@@ -689,9 +699,23 @@ def main():
         mark["measure"] += 1
         raise RuntimeError("MEASURE-CALLED")
 
+    def fake_face():
+        side["face"] += 1
+        return (True, "", {"stamp": "S", "latest": "L", "bytes": 1})
+
+    def fake_entry():
+        side["entry"] += 1
+        return (True, "", {})
+
+    def fake_matrix():
+        side["matrix"] += 1
+        return (True, "", {})
+
     def run_marked(argv):
         for key in mark:
             mark[key] = 0
+        for key in side:
+            side[key] = 0
         buf = io.StringIO()
         try:
             with contextlib.redirect_stdout(buf):
@@ -703,21 +727,26 @@ def main():
     try:
         bsr.do_check, bsr.do_control, bsr.measure = (fake_check, fake_control,
                                                      fake_measure)
+        (bsr.refresh_export_face, bsr.refresh_entry_pages,
+         bsr.refresh_matrix_doc) = (fake_face, fake_entry, fake_matrix)
         r_check = run_marked(["x", "--check"])
         r_control = run_marked(["x", "--control"])
         r_both = run_marked(["x", "--check", "--control"])
         r_bare = run_marked(["x"])
+        side_bare = dict(side)
     finally:
         bsr.do_check, bsr.do_control, bsr.measure = (real_check, real_control,
                                                      real_measure)
+        (bsr.refresh_export_face, bsr.refresh_entry_pages,
+         bsr.refresh_matrix_doc) = real_side
     keep_ok = (r_check == (0, {"check": 1, "control": 0, "measure": 0})
                and r_control == (0, {"check": 0, "control": 1, "measure": 0})
                and r_both == (0, {"check": 1, "control": 0, "measure": 0})
                and r_bare == ("MEASURED",
                               {"check": 0, "control": 0, "measure": 1}))
     ok("AC-BSRU3", keep_ok,
-       "check=%s control=%s both=%s bare=%s"
-       % (r_check, r_control, r_both, r_bare))
+       "check=%s control=%s both=%s bare=%s writers=%s"
+       % (r_check, r_control, r_both, r_bare, side_bare))
 
     # AC-BSRW1..AC-BSRW3 (R3651): the face is applied BEFORE the families and
     # once more after the pair lands. Both faces are recorded, so the order is
