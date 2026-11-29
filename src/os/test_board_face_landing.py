@@ -43,6 +43,10 @@ WRITER_ROWS = (
     ("face-sweep", "face_sweep.py", "face-sweep.html"),
     ("battery-shard-report", "battery_shard_report.py", "battery-shard-report.json"),
     ("index", "deliverable_index.py", "index.html"),
+    # R3687: preview-pair-census became a board page at R3683 (export_round
+    # BOARD_PAGES) without a row here, so AC-BFL2 was red on this tree and the
+    # row is added with the declaration the writer now carries.
+    ("preview-pair-census", "preview_pair_census.py", "preview-pair-census.json"),
 )
 
 WRITE_RE = re.compile(r"^\s*(?:fh\.write\(|write_atomic\()")
@@ -341,10 +345,14 @@ def main():
     # is load-bearing: cutting the call, or moving it before the landing writes,
     # must both read absent while the real source reads present; and the shipped
     # --check branch must return before any landing write.
-    census_site = ('    with io.open(JSON_OUT, "wb") as f:\n'
-                   '        f.write(dumps(payload).encode("utf-8"))\n'
-                   '    with io.open(HTML_OUT, "wb") as f:\n'
-                   '        f.write(html_of(payload).encode("utf-8"))\n'
+    # R3687: the site fixture follows the shipped text. The census now writes
+    # through the audited `fh.write(` shape every other board writer uses, so
+    # AC-BFL2 can read this landing at all; the cut/moved controls below keep
+    # their meaning because they are built from THIS string either way.
+    census_site = ('    with io.open(JSON_OUT, "wb") as fh:\n'
+                   '        fh.write(dumps(payload).encode("utf-8"))\n'
+                   '    with io.open(HTML_OUT, "wb") as fh:\n'
+                   '        fh.write(html_of(payload).encode("utf-8"))\n'
                    '    refresh_face()\n')
     site_found = census_site in census_text
     bare = census_site.replace("    refresh_face()\n", "")

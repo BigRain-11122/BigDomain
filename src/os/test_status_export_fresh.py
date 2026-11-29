@@ -1583,8 +1583,18 @@ def main():
     real_after = (snapshot(REAL_EXPORT), snapshot(REAL_STATE))
     record("ISOLATION", real_before == real_after, "real export+state untouched")
     bad = [name for name, ok, _ in results if not ok]
-    print("SUITE %s %d/%d" % ("PASS" if not bad else "FAIL",
-                              len(results) - len(bad), len(results)))
+    # R3687: the pair below counts EVERY recorded arm, and this suite carries one
+    # arm that is not a criterion (ISOLATION, the real-tree guard), so a reader
+    # that took the pair's total as the criteria count read 47 against a registry
+    # row of 46 and graded the whole leg as an undeclared unit disagreement.
+    # Neither number was wrong: the row was being read in the wrong unit. The
+    # criteria count is therefore declared in the same line, derived from the
+    # names actually recorded (never a literal), so adding an arm moves both
+    # numbers and AC-BSGB14 compares criteria with criteria.
+    criteria = len([name for name, _, _ in results if name.startswith("AC-")])
+    print("SUITE %s %d/%d criteria=%d"
+          % ("PASS" if not bad else "FAIL",
+             len(results) - len(bad), len(results), criteria))
     return 0 if not bad else 1
 
 

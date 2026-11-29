@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-29T12:13:35+08:00",
+  "generated_at": "2026-11-29T14:23:14+08:00",
   "law": "a split is claimed only when the two halves' last commits differ; an mtime gap alone is published as a bucket, never as a split",
   "oldest_split": {
-    "delta_hours": 847.9,
+    "delta_hours": 850.1,
     "html_commit": "700dd89a",
-    "html_mtime": "2026-11-29T12:12:16+08:00",
+    "html_mtime": "2026-11-29T14:21:59+08:00",
     "json_commit": "6fb6c40b",
     "json_mtime": "2026-10-25T04:16:26+08:00",
     "name": "apimarket-report-refunds"
@@ -30,12 +30,12 @@
       "verdict": "same-run"
     },
     {
-      "delta_seconds": 434965,
+      "delta_seconds": 442748,
       "html": {
         "bytes": 10589,
         "commit": "89830475",
-        "mtime": "2026-11-29T12:12:16+08:00",
-        "mtime_epoch": 1795925536,
+        "mtime": "2026-11-29T14:21:59+08:00",
+        "mtime_epoch": 1795933319,
         "sha": "CCFA294B"
       },
       "json": {
@@ -49,12 +49,12 @@
       "verdict": "same-commit"
     },
     {
-      "delta_seconds": 3059878,
+      "delta_seconds": 3067661,
       "html": {
         "bytes": 16192,
         "commit": "42bc9ed6",
-        "mtime": "2026-11-29T12:12:16+08:00",
-        "mtime_epoch": 1795925536,
+        "mtime": "2026-11-29T14:21:59+08:00",
+        "mtime_epoch": 1795933319,
         "sha": "C206305B"
       },
       "json": {
@@ -73,8 +73,8 @@
       "html": {
         "bytes": 14102,
         "commit": "42bc9ed6",
-        "mtime": "2026-11-29T12:12:16+08:00",
-        "mtime_epoch": 1795925536,
+        "mtime": "2026-11-29T14:21:59+08:00",
+        "mtime_epoch": 1795933319,
         "sha": "0515CA8A"
       },
       "json": null,
@@ -82,12 +82,12 @@
       "verdict": "no-json"
     },
     {
-      "delta_seconds": 3026451,
+      "delta_seconds": 3034234,
       "html": {
         "bytes": 18840,
         "commit": "700dd89a",
-        "mtime": "2026-11-29T12:12:16+08:00",
-        "mtime_epoch": 1795925536,
+        "mtime": "2026-11-29T14:21:59+08:00",
+        "mtime_epoch": 1795933319,
         "sha": "3813D05C"
       },
       "json": {
@@ -104,12 +104,12 @@
       "verdict": "history-split"
     },
     {
-      "delta_seconds": 3054847,
+      "delta_seconds": 3062630,
       "html": {
         "bytes": 25911,
         "commit": "42bc9ed6",
-        "mtime": "2026-11-29T12:12:16+08:00",
-        "mtime_epoch": 1795925536,
+        "mtime": "2026-11-29T14:21:59+08:00",
+        "mtime_epoch": 1795933319,
         "sha": "8DCF54D2"
       },
       "json": {
@@ -124,12 +124,12 @@
       "verdict": "frozen-excused"
     },
     {
-      "delta_seconds": 2972077,
+      "delta_seconds": 2979860,
       "html": {
         "bytes": 47383,
         "commit": "42bc9ed6",
-        "mtime": "2026-11-29T12:12:16+08:00",
-        "mtime_epoch": 1795925536,
+        "mtime": "2026-11-29T14:21:59+08:00",
+        "mtime_epoch": 1795933319,
         "sha": "314955FA"
       },
       "json": {
@@ -144,12 +144,12 @@
       "verdict": "frozen-excused"
     },
     {
-      "delta_seconds": 2972110,
+      "delta_seconds": 2979893,
       "html": {
         "bytes": 37358,
         "commit": "42bc9ed6",
-        "mtime": "2026-11-29T12:12:16+08:00",
-        "mtime_epoch": 1795925536,
+        "mtime": "2026-11-29T14:21:59+08:00",
+        "mtime_epoch": 1795933319,
         "sha": "3DEA21AD"
       },
       "json": {
@@ -164,12 +164,12 @@
       "verdict": "frozen-excused"
     },
     {
-      "delta_seconds": 3018688,
+      "delta_seconds": 3026471,
       "html": {
         "bytes": 32942,
         "commit": "42bc9ed6",
-        "mtime": "2026-11-29T12:12:16+08:00",
-        "mtime_epoch": 1795925536,
+        "mtime": "2026-11-29T14:21:59+08:00",
+        "mtime_epoch": 1795933319,
         "sha": "264C8269"
       },
       "json": {
@@ -184,12 +184,12 @@
       "verdict": "frozen-excused"
     },
     {
-      "delta_seconds": 3037352,
+      "delta_seconds": 3045135,
       "html": {
         "bytes": 30061,
         "commit": "42bc9ed6",
-        "mtime": "2026-11-29T12:12:16+08:00",
-        "mtime_epoch": 1795925536,
+        "mtime": "2026-11-29T14:21:59+08:00",
+        "mtime_epoch": 1795933319,
         "sha": "0EDB5ED8"
       },
       "json": {
@@ -204,12 +204,12 @@
       "verdict": "frozen-excused"
     },
     {
-      "delta_seconds": 3057130,
+      "delta_seconds": 3064913,
       "html": {
         "bytes": 21589,
         "commit": "42bc9ed6",
-        "mtime": "2026-11-29T12:12:16+08:00",
-        "mtime_epoch": 1795925536,
+        "mtime": "2026-11-29T14:21:59+08:00",
+        "mtime_epoch": 1795933319,
         "sha": "DD40BA05"
       },
       "json": {
@@ -224,12 +224,12 @@
       "verdict": "frozen-excused"
     },
     {
-      "delta_seconds": 3010771,
+      "delta_seconds": 3018554,
       "html": {
         "bytes": 34503,
         "commit": "42bc9ed6",
-        "mtime": "2026-11-29T12:12:16+08:00",
-        "mtime_epoch": 1795925536,
+        "mtime": "2026-11-29T14:21:59+08:00",
+        "mtime_epoch": 1795933319,
         "sha": "41001624"
       },
       "json": {
@@ -248,8 +248,8 @@
       "html": {
         "bytes": 14092,
         "commit": "42bc9ed6",
-        "mtime": "2026-11-29T12:12:16+08:00",
-        "mtime_epoch": 1795925536,
+        "mtime": "2026-11-29T14:21:59+08:00",
+        "mtime_epoch": 1795933319,
         "sha": "0A49EC0A"
       },
       "json": null,
@@ -257,12 +257,12 @@
       "verdict": "no-json"
     },
     {
-      "delta_seconds": 3033433,
+      "delta_seconds": 3041216,
       "html": {
         "bytes": 39890,
         "commit": "42bc9ed6",
-        "mtime": "2026-11-29T12:12:16+08:00",
-        "mtime_epoch": 1795925536,
+        "mtime": "2026-11-29T14:21:59+08:00",
+        "mtime_epoch": 1795933319,
         "sha": "8ADB7F2D"
       },
       "json": {
@@ -277,12 +277,12 @@
       "verdict": "frozen-excused"
     },
     {
-      "delta_seconds": 3031401,
+      "delta_seconds": 3039184,
       "html": {
         "bytes": 32309,
         "commit": "700dd89a",
-        "mtime": "2026-11-29T12:12:16+08:00",
-        "mtime_epoch": 1795925536,
+        "mtime": "2026-11-29T14:21:59+08:00",
+        "mtime_epoch": 1795933319,
         "sha": "1D5138EB"
       },
       "json": {
@@ -299,12 +299,12 @@
       "verdict": "history-split"
     },
     {
-      "delta_seconds": 3052550,
+      "delta_seconds": 3060333,
       "html": {
         "bytes": 25966,
         "commit": "700dd89a",
-        "mtime": "2026-11-29T12:12:16+08:00",
-        "mtime_epoch": 1795925536,
+        "mtime": "2026-11-29T14:21:59+08:00",
+        "mtime_epoch": 1795933319,
         "sha": "7254AD89"
       },
       "json": {
@@ -321,12 +321,12 @@
       "verdict": "history-split"
     },
     {
-      "delta_seconds": 3025717,
+      "delta_seconds": 3033500,
       "html": {
         "bytes": 19612,
         "commit": "700dd89a",
-        "mtime": "2026-11-29T12:12:16+08:00",
-        "mtime_epoch": 1795925536,
+        "mtime": "2026-11-29T14:21:59+08:00",
+        "mtime_epoch": 1795933319,
         "sha": "43D9E645"
       },
       "json": {
@@ -343,12 +343,12 @@
       "verdict": "history-split"
     },
     {
-      "delta_seconds": 3020621,
+      "delta_seconds": 3028404,
       "html": {
         "bytes": 13022,
         "commit": "42bc9ed6",
-        "mtime": "2026-11-29T12:12:16+08:00",
-        "mtime_epoch": 1795925536,
+        "mtime": "2026-11-29T14:21:59+08:00",
+        "mtime_epoch": 1795933319,
         "sha": "CE3E3A7F"
       },
       "json": {
@@ -363,12 +363,12 @@
       "verdict": "frozen-excused"
     },
     {
-      "delta_seconds": 3062222,
+      "delta_seconds": 3070005,
       "html": {
         "bytes": 15665,
         "commit": "42bc9ed6",
-        "mtime": "2026-11-29T12:12:16+08:00",
-        "mtime_epoch": 1795925536,
+        "mtime": "2026-11-29T14:21:59+08:00",
+        "mtime_epoch": 1795933319,
         "sha": "AA76B30F"
       },
       "json": {
@@ -383,12 +383,12 @@
       "verdict": "frozen-excused"
     },
     {
-      "delta_seconds": 353378,
+      "delta_seconds": 361161,
       "html": {
         "bytes": 37201,
         "commit": "897e0f99",
-        "mtime": "2026-11-29T12:12:16+08:00",
-        "mtime_epoch": 1795925536,
+        "mtime": "2026-11-29T14:21:59+08:00",
+        "mtime_epoch": 1795933319,
         "sha": "B52F7217"
       },
       "json": {
@@ -402,21 +402,7 @@
       "verdict": "same-commit"
     },
     {
-      "delta_seconds": 0,
-      "html": {
-        "bytes": 189582,
-        "commit": "16320e52",
-        "mtime": "2026-11-29T12:06:14+08:00",
-        "mtime_epoch": 1795925174,
-        "sha": "F7BD7216"
-      },
-      "json": {
-        "bytes": 225530,
-        "commit": "16320e52",
-        "mtime": "2026-11-29T12:06:14+08:00",
-        "mtime_epoch": 1795925174,
-        "sha": "6394C086"
-      },
+      "mirror": "prints a byte count for every preview half, this page's own included, so its bytes move whenever a listed page is re-derived",
       "name": "battery-shard-report",
       "verdict": "same-run"
     },
@@ -744,12 +730,12 @@
       "verdict": "same-run"
     },
     {
-      "delta_seconds": 141647,
+      "delta_seconds": 149430,
       "html": {
         "bytes": 9138,
         "commit": "e0fc7bd9",
-        "mtime": "2026-11-29T12:12:16+08:00",
-        "mtime_epoch": 1795925536,
+        "mtime": "2026-11-29T14:21:59+08:00",
+        "mtime_epoch": 1795933319,
         "sha": "B07DE0BA"
       },
       "json": {
@@ -763,12 +749,12 @@
       "verdict": "history-split"
     },
     {
-      "delta_seconds": 110163,
+      "delta_seconds": 117946,
       "html": {
         "bytes": 7988,
         "commit": "e0fc7bd9",
-        "mtime": "2026-11-29T12:12:16+08:00",
-        "mtime_epoch": 1795925536,
+        "mtime": "2026-11-29T14:21:59+08:00",
+        "mtime_epoch": 1795933319,
         "sha": "0F3C4922"
       },
       "json": {
@@ -846,31 +832,31 @@
       "verdict": "same-run"
     },
     {
-      "delta_seconds": 15,
+      "delta_seconds": 16,
       "html": {
         "bytes": 5397,
         "commit": "c059254e",
-        "mtime": "2026-11-29T12:12:16+08:00",
-        "mtime_epoch": 1795925536,
+        "mtime": "2026-11-29T14:21:59+08:00",
+        "mtime_epoch": 1795933319,
         "sha": "D85352EB"
       },
       "json": {
         "bytes": 5180,
         "commit": "c059254e",
-        "mtime": "2026-11-29T12:12:01+08:00",
-        "mtime_epoch": 1795925521,
+        "mtime": "2026-11-29T14:21:43+08:00",
+        "mtime_epoch": 1795933303,
         "sha": "55C65F0E"
       },
       "name": "first-yuan-chain",
       "verdict": "same-run"
     },
     {
-      "delta_seconds": 121111,
+      "delta_seconds": 128894,
       "html": {
         "bytes": 4611,
         "commit": "e0fc7bd9",
-        "mtime": "2026-11-29T12:12:16+08:00",
-        "mtime_epoch": 1795925536,
+        "mtime": "2026-11-29T14:21:59+08:00",
+        "mtime_epoch": 1795933319,
         "sha": "602C61E1"
       },
       "json": {
@@ -895,27 +881,27 @@
       "html": {
         "bytes": 12907,
         "commit": "89875826",
-        "mtime": "2026-11-29T04:41:58+08:00",
-        "mtime_epoch": 1795898518,
-        "sha": "1E03D61B"
+        "mtime": "2026-11-29T14:16:40+08:00",
+        "mtime_epoch": 1795933000,
+        "sha": "8EED79A1"
       },
       "json": {
         "bytes": 8012,
         "commit": "89875826",
-        "mtime": "2026-11-29T04:41:58+08:00",
-        "mtime_epoch": 1795898518,
-        "sha": "962C56BC"
+        "mtime": "2026-11-29T14:16:40+08:00",
+        "mtime_epoch": 1795933000,
+        "sha": "22A3AE12"
       },
       "name": "journey-19.9",
       "verdict": "same-run"
     },
     {
-      "delta_seconds": 141647,
+      "delta_seconds": 149430,
       "html": {
         "bytes": 5970,
         "commit": "e0fc7bd9",
-        "mtime": "2026-11-29T12:12:16+08:00",
-        "mtime_epoch": 1795925536,
+        "mtime": "2026-11-29T14:21:59+08:00",
+        "mtime_epoch": 1795933319,
         "sha": "62C291BA"
       },
       "json": {
@@ -931,12 +917,12 @@
       "verdict": "channel-receipt"
     },
     {
-      "delta_seconds": 204524,
+      "delta_seconds": 212307,
       "html": {
         "bytes": 8656,
         "commit": "e0fc7bd9",
-        "mtime": "2026-11-29T12:12:16+08:00",
-        "mtime_epoch": 1795925536,
+        "mtime": "2026-11-29T14:21:59+08:00",
+        "mtime_epoch": 1795933319,
         "sha": "72759A37"
       },
       "json": {
@@ -1064,12 +1050,12 @@
       "verdict": "same-run"
     },
     {
-      "delta_seconds": 133382,
+      "delta_seconds": 141165,
       "html": {
         "bytes": 3998,
         "commit": "e0fc7bd9",
-        "mtime": "2026-11-29T12:12:16+08:00",
-        "mtime_epoch": 1795925536,
+        "mtime": "2026-11-29T14:21:59+08:00",
+        "mtime_epoch": 1795933319,
         "sha": "9C955438"
       },
       "json": {
@@ -1104,12 +1090,12 @@
       "verdict": "same-run"
     },
     {
-      "delta_seconds": 203752,
+      "delta_seconds": 211535,
       "html": {
         "bytes": 9092,
         "commit": "26acf566",
-        "mtime": "2026-11-29T12:12:16+08:00",
-        "mtime_epoch": 1795925536,
+        "mtime": "2026-11-29T14:21:59+08:00",
+        "mtime_epoch": 1795933319,
         "sha": "E7B0E37F"
       },
       "json": {
@@ -1123,12 +1109,12 @@
       "verdict": "same-commit"
     },
     {
-      "delta_seconds": 141647,
+      "delta_seconds": 149430,
       "html": {
         "bytes": 6693,
         "commit": "b96bba82",
-        "mtime": "2026-11-29T12:12:16+08:00",
-        "mtime_epoch": 1795925536,
+        "mtime": "2026-11-29T14:21:59+08:00",
+        "mtime_epoch": 1795933319,
         "sha": "93F7D363"
       },
       "json": {
@@ -1237,12 +1223,12 @@
       "verdict": "same-run"
     },
     {
-      "delta_seconds": 106969,
+      "delta_seconds": 114752,
       "html": {
         "bytes": 10915,
         "commit": "e0fc7bd9",
-        "mtime": "2026-11-29T12:12:16+08:00",
-        "mtime_epoch": 1795925536,
+        "mtime": "2026-11-29T14:21:59+08:00",
+        "mtime_epoch": 1795933319,
         "sha": "D103D45A"
       },
       "json": {
@@ -1298,29 +1284,29 @@
     {
       "delta_seconds": 0,
       "html": {
-        "bytes": 13377,
+        "bytes": 13359,
         "commit": "8a5d4f06",
-        "mtime": "2026-11-29T04:41:17+08:00",
-        "mtime_epoch": 1795898477,
-        "sha": "D8F4BA7F"
+        "mtime": "2026-11-29T13:32:39+08:00",
+        "mtime_epoch": 1795930359,
+        "sha": "4264C6F9"
       },
       "json": {
-        "bytes": 6159,
+        "bytes": 6141,
         "commit": "8a5d4f06",
-        "mtime": "2026-11-29T04:41:17+08:00",
-        "mtime_epoch": 1795898477,
-        "sha": "3DDD190F"
+        "mtime": "2026-11-29T13:32:39+08:00",
+        "mtime_epoch": 1795930359,
+        "sha": "EC52FC69"
       },
       "name": "money-path-demo",
       "verdict": "same-run"
     },
     {
-      "delta_seconds": 20385,
+      "delta_seconds": 28168,
       "html": {
         "bytes": 7729,
         "commit": "ef066677",
-        "mtime": "2026-11-29T12:12:16+08:00",
-        "mtime_epoch": 1795925536,
+        "mtime": "2026-11-29T14:21:59+08:00",
+        "mtime_epoch": 1795933319,
         "sha": "8A5EF365"
       },
       "json": {
@@ -1334,12 +1320,12 @@
       "verdict": "same-commit"
     },
     {
-      "delta_seconds": 141647,
+      "delta_seconds": 149430,
       "html": {
         "bytes": 8621,
         "commit": "e0fc7bd9",
-        "mtime": "2026-11-29T12:12:16+08:00",
-        "mtime_epoch": 1795925536,
+        "mtime": "2026-11-29T14:21:59+08:00",
+        "mtime_epoch": 1795933319,
         "sha": "54545196"
       },
       "json": {
@@ -1982,12 +1968,12 @@
       "verdict": "same-run"
     },
     {
-      "delta_seconds": 141603,
+      "delta_seconds": 149386,
       "html": {
         "bytes": 28799,
         "commit": "e0fc7bd9",
-        "mtime": "2026-11-29T12:12:16+08:00",
-        "mtime_epoch": 1795925536,
+        "mtime": "2026-11-29T14:21:59+08:00",
+        "mtime_epoch": 1795933319,
         "sha": "073BFCA2"
       },
       "json": {
@@ -2058,7 +2044,7 @@
       "verdict": "same-run"
     }
   ],
-  "round": 3686,
+  "round": 3687,
   "same_run_seconds": 120,
   "self_excluded": "preview-pair-census",
   "source": "tools/preview_pair_census.py",

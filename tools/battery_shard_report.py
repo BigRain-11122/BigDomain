@@ -435,6 +435,18 @@ FAMILIES = (
     # and are therefore NOT declared here (see the board row for their names
     # and readings). Prefix "os-crawl" nests inside no other family prefix.
     ("os-crawl", "\u722c\u53d6\u961f\u5217\u9762", "\u722c\u53d6\u8bb0\u5f55\u3001\u722c\u53d6\u6267\u884c\u5668\u3001\u53ea\u8bfb\u8d26"),
+    # R3687: all three families R3686 measured RED are green at their birth
+    # sites (os-status-export 3/3 43.7s, preview-pair-census 1/1 60.7s,
+    # face-pair-receipt 1/1 78.2s) after two registry rows were corrected to the
+    # pin counts their suites actually grade and one suite stopped printing arm
+    # counts where its row counts criteria. Declaring them needs a FULL
+    # re-measure rather than a widen pass, because a page whose rows mix two
+    # registry generations is refused by name (E_REGISTRY_DRIFT).
+    # Prefixes nest inside no other family prefix. No registry total is written
+    # in this comment: AC-BSRB1 reads this file for such a literal.
+    ("os-status-export", "OS \u5bfc\u51fa\u65b0\u9c9c\u5ea6\u9762", "\u5bfc\u51fa\u65b0\u9c9c\u5ea6\u5224\u51b3\u3001\u9648\u65e7\u8bc1\u636e\u70b9\u540d\u3001CEO \u95e8\u9762\u5f53\u524d\u6027"),
+    ("preview-pair-census", "\u914d\u5bf9\u666e\u67e5\u9762", "\u914d\u5bf9\u666e\u67e5\u3001\u540c\u8f6e\u4e0e\u540c\u63d0\u4ea4\u3001\u5386\u53f2\u5288\u5206"),
+    ("face-pair-receipt", "\u9010\u9762\u914d\u5bf9\u56de\u6267\u9762", "\u9010\u9762\u56de\u6267\u3001\u6e32\u67d3\u6bd4\u5bf9\u3001\u53d1\u5e03\u901a\u9053"),
 )
 LINKS = ("index.html", "lobby-session-trace.html", "ledger-reconcile-face.html")
 

@@ -10,7 +10,7 @@
 
 | 套件数 | 判据总数 | 证据全绿 | 证据轮 |
 |---|---|---|---|
-| 849 | 7561 | 675/675 | R2739 |
+| 849 | 7568 | 675/675 | R2739 |
 
 ## 五域可计费/配置面（config.json 单一事实源）
 
@@ -498,8 +498,8 @@
 | 459 | ledger-census-negative | ../os/test_census_negative.py | 13 | green | 0.2 |
 | 460 | ledger-census-baseline-add | ../os/test_census_baseline_add.py | 6 | green | 0.2 |
 | 461 | os-ledger-lines | ../os/test_ledger_lines.py | 8 | green | 9.8 |
-| 462 | preview-pair-census | ../os/test_preview_pair_census.py | 14 | no-evidence | - |
-| 463 | face-pair-receipt | ../os/test_face_pair_receipt.py | 13 | no-evidence | - |
+| 462 | preview-pair-census | ../os/test_preview_pair_census.py | 16 | no-evidence | - |
+| 463 | face-pair-receipt | ../os/test_face_pair_receipt.py | 18 | no-evidence | - |
 | 464 | os-ledger-archive | ../os/test_ledger_archive.py | 16 | green | 1.0 |
 | 465 | os-archive-provenance | ../os/test_archive_provenance.py | 6 | no-evidence | - |
 | 466 | os-ledger-baseline | ../os/test_ledger_baseline.py | 8 | green | 1.7 |
@@ -886,7 +886,7 @@
 | 847 | os-fold-carry-evidence-law | ../os/test_fold_carry_evidence_law.py | 4 | no-evidence | - |
 | 848 | os-fold-carry-single-walk | ../os/test_fold_carry_census_single_walk.py | 6 | no-evidence | - |
 | 849 | os-export-pair-clock | ../os/test_export_pair_clock.py | 15 | no-evidence | - |
-|  | 合计 |  | 7561 | green 675 / FAIL 0 / no-evidence 174 |  |
+|  | 合计 |  | 7568 | green 675 / FAIL 0 / no-evidence 174 |  |
 
 ## 证据出处
 

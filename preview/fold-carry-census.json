@@ -1,5 +1,5 @@
 {
-  "archive_ledger_rounds": 2428,
+  "archive_ledger_rounds": 2439,
   "clean": true,
   "exempted": [
     {
@@ -44,7 +44,7 @@
     }
   ],
   "left_behind": [],
-  "live_ledger_rounds": 9,
+  "live_ledger_rounds": 12,
   "nowhere": [
     {
       "class": "nowhere",
@@ -134,8 +134,8 @@
     3610,
     3625
   ],
-  "rounds": 811,
+  "rounds": 822,
   "since": 2914,
   "tool": "fold-carry-census",
-  "windows": 182
+  "windows": 184
 }

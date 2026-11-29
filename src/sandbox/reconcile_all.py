@@ -5041,8 +5041,12 @@ SUITES = [
     # face (contract, an independent digest recount, the three negative
     # controls by their exact reasons, the landed pair plus its tamper/label
     # controls, and the staleness gate that names a row whose live bytes moved).
+    # R3687: same staleness class as face-pair-receipt below - the suite records
+    # one AC-PPC/AC-PPA arm per criterion and prints 16/16, and a recount of the
+    # names it grades reads 16 (AC-PPA1..5, AC-PPC1..9, AC-PPC13, AC-PPC14), so
+    # 14 understated the row by the two AC-PPC13/14 pins.
     ("preview-pair-census",
-     os.path.join("..", "os", "test_preview_pair_census.py"), 14),
+     os.path.join("..", "os", "test_preview_pair_census.py"), 16),
     # R3500: the per-face receipt answers the census's open question one face
     # at a time - the producer renders into a scratch directory, the shipped
     # post-render channel is applied, and the result is compared with the
@@ -5085,8 +5089,14 @@ SUITES = [
     # ledger clock to the second the landed report records, re-seeds through the
     # producer's own seed_demo and runs reconcile in process; one second later
     # the three landed tx ids must NOT reproduce, so the pin is load-bearing.
+    # R3687: the row's criteria count sat five pins behind its own suite. The
+    # suite records one AC-PPR arm per criterion and prints 18/18, and an
+    # independent recount of the names it grades reads 18 (AC-PPR1..AC-PPR18),
+    # so 13 understated the row and every graded leg read
+    # "red-unit undeclared=face-pair-receipt:18!=13". Corrected to the measured
+    # pin count rather than widening the undeclared-unit law (AC-BSGB14).
     ("face-pair-receipt",
-     os.path.join("..", "os", "test_face_pair_receipt.py"), 13),
+     os.path.join("..", "os", "test_face_pair_receipt.py"), 18),
     ("os-ledger-archive",
      os.path.join("..", "os", "test_ledger_archive.py"), 16),
     # R3091: the archive's own provenance is now readable WITHOUT a child

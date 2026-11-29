@@ -59,8 +59,15 @@ REPO = os.path.dirname(BASE)
 PREVIEW = os.path.join(REPO, "preview")
 STATE = os.path.join(REPO, "src", "os", "state.json")
 LABEL = "preview-pair-census"
-JSON_OUT = os.path.join(PREVIEW, LABEL + ".json")
-HTML_OUT = os.path.join(PREVIEW, LABEL + ".html")
+# R3687: the page path is DECLARED literally, not assembled from LABEL, because
+# the landing census (tools/battery_shard_report.py's board pages,
+# export_round.BOARD_PAGES) verifies every board page by finding its own name in
+# an os.path.join line. This stem is a board page since R3683, so it owes the
+# same declaration the other four writers carry (AC-BFL2).
+JSON_OUT = os.path.join(PREVIEW, "preview-pair-census.json")
+HTML_OUT = os.path.join(PREVIEW, "preview-pair-census.html")
+
+
 
 # Measured basis (R3499 read-only pass): 63 of 102 pairs sit within 60s and 14
 # more within 600s, i.e. a producer that writes both halves does so inside one
@@ -907,10 +914,10 @@ def main(argv):
                 print("  " + p)
             return 2
         if "--write" in argv:
-            with io.open(ADMIT_OUT, "wb") as f:
-                f.write(admit_dumps(face).encode("utf-8"))
-            with io.open(ADMIT_HTML, "wb") as f:
-                f.write(admit_html_of(face).encode("utf-8"))
+            with io.open(ADMIT_OUT, "wb") as fh:
+                fh.write(admit_dumps(face).encode("utf-8"))
+            with io.open(ADMIT_HTML, "wb") as fh:
+                fh.write(admit_html_of(face).encode("utf-8"))
             refresh_face()
         print("PPC-ADMIT VERDICT PASS read_only=%s splits=%d admitted=%d "
               "if_admitted=%d controls=%d checks=%d"
@@ -940,10 +947,10 @@ def main(argv):
                  t["frozen-excused"], t["same-commit"], t["explained"]))
         return 0
 
-    with io.open(JSON_OUT, "wb") as f:
-        f.write(dumps(payload).encode("utf-8"))
-    with io.open(HTML_OUT, "wb") as f:
-        f.write(html_of(payload).encode("utf-8"))
+    with io.open(JSON_OUT, "wb") as fh:
+        fh.write(dumps(payload).encode("utf-8"))
+    with io.open(HTML_OUT, "wb") as fh:
+        fh.write(html_of(payload).encode("utf-8"))
     refresh_face()
     t = payload["totals"]
     print("PPC (%s) round=%s html=%d paired=%d no_json=%d same_run=%d same_commit=%d "

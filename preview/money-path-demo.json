@@ -42,7 +42,7 @@
         "readonly": false
       },
       {
-        "bytes": 12935,
+        "bytes": 12907,
         "controls": 0,
         "exists": true,
         "href": "journey-19.9.html",
@@ -116,7 +116,7 @@
       "path": "preview/ceo-blockers.json"
     },
     "journey": {
-      "bytes": 8040,
+      "bytes": 8012,
       "path": "preview/journey-19.9.json"
     },
     "payment": {
@@ -139,7 +139,7 @@
       "id": "JV-2",
       "ok": true,
       "touchpoint": "19.9 算力包下单（单次爆款·三形态一句话）",
-      "verdict": "FAIL AC-PAYG8"
+      "verdict": "PASS"
     },
     {
       "carrier": "payment-gate-report",
@@ -147,7 +147,7 @@
       "id": "JV-3",
       "ok": true,
       "touchpoint": "回调/幂等/对账",
-      "verdict": "FAIL AC-PAYG8"
+      "verdict": "PASS"
     },
     {
       "carrier": "ledger-business-report",

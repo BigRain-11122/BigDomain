@@ -135,7 +135,7 @@
    "stem": "payment-gate-report",
    "artifact": "preview/payment-gate-report.json",
    "bytes": 7032,
-   "mtime_utc": "2026-11-27T22:17:05Z",
+   "mtime_utc": "2026-11-28T22:32:31Z",
    "verdict": "PASS",
    "ok": true,
    "detail": "declared verdict"
@@ -181,7 +181,7 @@
     "href": "money-path-demo.html",
     "label": "这笔钱在账本里怎么走（可操作）",
     "labelled": true,
-    "bytes": 13377,
+    "bytes": 13359,
     "controls": 3,
     "readonly": false,
     "exists": true
@@ -219,7 +219,7 @@
   "last_sentence": "本机不接服务器时，这条路最远走到第 3 跳（buyer-trial.html，3 个控件）；再往后只有读数，没有可操作控件。"
  },
  "headline": "6 of 8 steps carry a declared PASS",
- "generated_utc": "2026-11-28T20:41:58Z",
+ "generated_utc": "2026-11-29T06:16:40Z",
  "sizes": {
   "html": 12907,
   "json": 8012
