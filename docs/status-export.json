@@ -1,20 +1,20 @@
 {
   "ceo_face": {
-    "board_pages_skipped": ["preview/battery-shard-report.html (270223B)", "preview/preview-pair-census.html (8611B)"],
+    "board_pages_skipped": ["preview/preview-pair-census.html (8611B)", "preview/battery-shard-report.html (270223B)"],
     "current": "2026-11-30 R3716 TICK (a debt closed first, and why these rows say R3716): append --check named DEBT rounds=R3713, so the shipped writer admitted exactly one ledger row for that earlier round (--close-round R3713) and its own law consumed one tick, 3714 -> 3715. That left the carrier's tick ahead of its newest round, and every row a window lands must name the tick it lands on, so this round's rows carry R3716; the board PIN that says R3715 is left as written and this line corrects the LABEL rather than the tick being edited by hand.",
     "do": "2026-11-25 R3456 PRODUCT: the answer-revision question now has a door - api_answer_history (live with AC-AMAW1..8 and its own suite on disk) had zero readers across tools/, preview/ and src/os, so 'which answer was rewritten, what did it say before, what does it say now and how often did it change' could only be read by calling the sandbox from a shell - while api_seller_answers and api_listing_qna publish only the CURRENT wording.",
     "last_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]",
     "latest_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]",
     "latest_artifact_abs": "C:\\Users\\sjs20\\Desktop\\FluxGroup\\domain\\BigDomain\\preview\\first-yuan-chain.html",
-    "latest_artifact_note": "newest artifact this window is EVIDENCE, not a product page: qa/round-R3712-liveclaim.log (347B, 2026-11-29, sha256 e331c718dfc6)",
-    "latest_evidence": "qa/round-R3712-liveclaim.log (347B, 2026-11-29, sha256 e331c718dfc6)",
+    "latest_artifact_note": "newest artifact this window is EVIDENCE, not a product page: qa/round-R3716-osfold.log (856B, 2026-11-30, sha256 b47fa121f330)",
+    "latest_evidence": "qa/round-R3716-osfold.log (856B, 2026-11-30, sha256 b47fa121f330)",
     "newest_pair_on_disk_is_board": true,
     "next_milestone": "[R3716] next window (<=48h): (0) **让新鲜度真的有分辨率**：本窗只能给一个总数（241/241 ≤7 天），下一层是**每族的天数进表**——族读数表加一列「距上次复测 N 天」（同样由 `live.rounds`+载体日期派生、同样由 `AC-FULL4` 的同一派生函数出数），再把页面首屏那行改成「最旧的一族已 N 天」，让「哪一族最先过时」可指认；控制仍走删一条记录与一个不可定日的轮号。 (1) **顺序律（本窗再证）**：任何重渲染 preview 面的步骤（`fold_carry_census`、`first_yuan_chain`、`deliverable_index`、battery 页落板）必须跑在**状态追加之后**、普查之前——本窗实测：追加一行就让 `fold-carry-census` 页过期并让 `AC-FCW3` 变红，故正确顺序是「state 追加 → 重推 preview 面 → 落板 → 提交 → 重推配对普查」。 (2) **tick/轮次不变式**：`--close-round` 结清旧账会消耗一个 tick，此后本轮行必须标新 tick 对应的轮号（本窗 R3715→R3716），否则 `AC-RMS4`（日志最新轮次 vs tick）会一直红。 (3) **benchmarks refresh due 2026-12-01**（`benchmarks_refreshed=2026-11-24`）：下一窗（12-01 起）以刷新轮开局。 (4) **S4U 仍未落地**（`LogonType=Interactive`），合法修法=提权会话跑 `src/os/register_loop_task.ps1`。 (5) 心跳：本窗开场 lag=0，但追加后需 `heartbeat.py --write <新 tick>`（本窗实锤：不写则心跳套件 green 1→0）。 (6) 照旧挂账：全量 battery 未跑、reconcile 证据腿仍 `qa/reconcile-all-R2739.log`、`state/qa_replacements.jsonl` broken=5、三个 `qa/crawl-*` 非本窗所写。 (7) **声明口径债不改数**：`os-logs` 四套件 `8!=20 / 6!=23 / 6!=18 / 12!=17`；裸标签 `ledger`(11) / `ledger-apimarket`(7) 永不入族。 (8) `pytest` 不是本机模块：套件一律 `python src/os/test_<name>.py` 直跑。 (9) `BSR-CHECK` 现打印 `checks=12`（R3716 又加两条臂）；旧笔记里的 `checks=8/10` (truncated)",
-    "next_milestone_due": "2026-12-02T00:23:27+08:00",
-    "updated_at": "2026-11-30T00:23:27+08:00",
+    "next_milestone_due": "2026-12-02T00:26:54+08:00",
+    "updated_at": "2026-11-30T00:26:54+08:00",
     "heartbeat": {
-      "tick": 3714,
-      "state_tick": 3714,
+      "tick": 3716,
+      "state_tick": 3716,
       "lag": 0,
       "verdict": "PASS",
       "reason": "fresh"
@@ -23,7 +23,7 @@
       "rows": 85,
       "measurable": 84,
       "unmeasurable": 1,
-      "oldest_days": 4,
+      "oldest_days": 5,
       "over7": 0,
       "dup_rows": 0,
       "distinct": 85,
@@ -35,14 +35,14 @@
       "criteria_claims": 0
     },
     "corpus": {
-      "files": 5178,
-      "bytes": 512612507,
+      "files": 5180,
+      "bytes": 512615006,
       "mb": 512.6,
-      "readable": 5178
+      "readable": 5180
     }
   },
   "current": "2026-11-30 R3716 TICK (a debt closed first, and why these rows say R3716): append --check named DEBT rounds=R3713, so the shipped writer admitted exactly one ledger row for that earlier round (--close-round R3713) and its own law consumed one tick, 3714 -> 3715. That left the carrier's tick ahead of its newest round, and every row a window lands must name the tick it lands on, so this round's rows carry R3716; the board PIN that says R3715 is left as written and this line corrects the LABEL rather than the tick being edited by hand.",
-  "claims": {"claimed": 20, "captured": 1, "contradicted": 1, "uncaptured": 18, "historic": 1, "rows": 157, "present": true, "census_ts": "2026-11-30T00:23:27+08:00"},
+  "claims": {"claimed": 20, "captured": 1, "contradicted": 1, "uncaptured": 18, "historic": 1, "rows": 157, "present": true, "census_ts": "2026-11-30T00:26:54+08:00"},
   "chain": {"present": true, "rows": 157, "broken": 5, "path": "state/qa_replacements.jsonl", "partial": 5, "declared": 1, "unexplained": 0, "adjudication": "OK", "landed_ok": 6, "landed_missing": 0, "rewritten": 0, "excused": 1},
   "depts": [
     {
@@ -72,9 +72,9 @@
     }
   ],
   "do": "2026-11-30 R3716 TICK (a debt closed first, and why these rows say R3716): append --check named DEBT rounds=R3713, so the shipped writer admitted exactly one ledger row for that earlier round (--close-round R3713) and its own law consumed one tick, 3714 -> 3715. That left the carrier's tick ahead of its newest round, and every row a window lands must name the tick it lands on, so this round's rows carry R3716; the board PIN that says R3715 is left as written and this line corrects the LABEL rather than the tick being edited by hand.",
-  "export_ts": "2026-11-30T00:23:27+08:00",
+  "export_ts": "2026-11-30T00:26:54+08:00",
   "latest_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]",
-  "latest_evidence": "qa/round-R3712-liveclaim.log (347B, 2026-11-29, sha256 e331c718dfc6)",
+  "latest_evidence": "qa/round-R3716-osfold.log (856B, 2026-11-30, sha256 b47fa121f330)",
   "next_milestone": "[R3716] next window (<=48h): (0) **让新鲜度真的有分辨率**：本窗只能给一个总数（241/241 ≤7 天），下一层是**每族的天数进表**——族读数表加一列「距上次复测 N 天」（同样由 `live.rounds`+载体日期派生、同样由 `AC-FULL4` 的同一派生函数出数），再把页面首屏那行改成「最旧的一族已 N 天」，让「哪一族最先过时」可指认；控制仍走删一条记录与一个不可定日的轮号。 (1) **顺序律（本窗再证）**：任何重渲染 preview 面的步骤（`fold_carry_census`、`first_yuan_chain`、`deliverable_index`、battery 页落板）必须跑在**状态追加之后**、普查之前——本窗实测：追加一行就让 `fold-carry-census` 页过期并让 `AC-FCW3` 变红，故正确顺序是「state 追加 → 重推 preview 面 → 落板 → 提交 → 重推配对普查」。 (2) **tick/轮次不变式**：`--close-round` 结清旧账会消耗一个 tick，此后本轮行必须标新 tick 对应的轮号（本窗 R3715→R3716），否则 `AC-RMS4`（日志最新轮次 vs tick）会一直红。 (3) **benchmarks refresh due 2026-12-01**（`benchmarks_refreshed=2026-11-24`）：下一窗（12-01 起）以刷新轮开局。 (4) **S4U 仍未落地**（`LogonType=Interactive`），合法修法=提权会话跑 `src/os/register_loop_task.ps1`。 (5) 心跳：本窗开场 lag=0，但追加后需 `heartbeat.py --write <新 tick>`（本窗实锤：不写则心跳套件 green 1→0）。 (6) 照旧挂账：全量 battery 未跑、reconcile 证据腿仍 `qa/reconcile-all-R2739.log`、`state/qa_replacements.jsonl` broken=5、三个 `qa/crawl-*` 非本窗所写。 (7) **声明口径债不改数**：`os-logs` 四套件 `8!=20 / 6!=23 / 6!=18 / 12!=17`；裸标签 `ledger`(11) / `ledger-apimarket`(7) 永不入族。 (8) `pytest` 不是本机模块：套件一律 `python src/os/test_<name>.py` 直跑。 (9) `BSR-CHECK` 现打印 `checks=12`（R3716 又加两条臂）；旧笔记里的 `checks=8/10` (truncated)",
   "outs": [
     "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]",
@@ -227,10 +227,10 @@
   },
   "self_drive": {"window": "2026-11-24..2026-11-30", "window_days": 7, "log_lines_in_window": 83, "idle_fast_mention_lines": 0, "no_pullable_mention_lines": 0, "substantive_non_idle_mention_lines": 72, "proposals_total": 11, "proposals_open": 9, "queue_main_open": 6, "queue_tech_open": 5, "queue_explore_open": 1},
   "state_bytes": 55798,
-  "next_milestone_due": "2026-12-02T00:23:27+08:00",
+  "next_milestone_due": "2026-12-02T00:26:54+08:00",
   "heartbeat": {
-    "tick": 3714,
-    "state_tick": 3714,
+    "tick": 3716,
+    "state_tick": 3716,
     "lag": 0,
     "verdict": "PASS",
     "reason": "fresh"
@@ -239,7 +239,7 @@
     "rows": 85,
     "measurable": 84,
     "unmeasurable": 1,
-    "oldest_days": 4,
+    "oldest_days": 5,
     "over7": 0,
     "dup_rows": 0,
     "distinct": 85,
@@ -251,9 +251,9 @@
     "criteria_claims": 0
   },
   "corpus": {
-    "files": 5178,
-    "bytes": 512612507,
+    "files": 5180,
+    "bytes": 512615006,
     "mb": 512.6,
-    "readable": 5178
+    "readable": 5180
   }
 }
