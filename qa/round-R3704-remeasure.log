@@ -1,0 +1,148 @@
+# os-logs rc=0
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=6 selected_criteria=383 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-logs-inventory crit=31 path=..\os\test_logs_inventory.py
+SHARD selected os-logs-toolkit crit=274 path=..\os\test_logs_toolkit.py
+SHARD selected os-logs-append crit=20 path=..\os\test_logs_append.py
+SHARD selected os-logs-append-check crit=23 path=..\os\test_logs_append_check.py
+SHARD selected os-logs-append-round-main crit=18 path=..\os\test_logs_append_round_main.py
+SHARD selected os-logs-append-round-orphan crit=17 path=..\os\test_logs_append_round_orphan.py
+SHARD row os-logs-inventory rc=0 pass=31 fail=0 detail=yes suite=PASS 31/31 crit=31 1.9s
+SHARD row os-logs-toolkit rc=0 pass=274 fail=0 detail=yes suite=PASS 274/274 crit=274 23.8s
+SHARD row os-logs-append rc=0 pass=20 fail=0 detail=yes suite=PASS 20/20 crit=20 2.8s
+SHARD row os-logs-append-check rc=0 pass=23 fail=0 detail=yes suite=PASS 23/23 crit=23 3.0s
+SHARD row os-logs-append-round-main rc=0 pass=18 fail=0 detail=yes suite=PASS 18/18 crit=18 1.3s
+SHARD row os-logs-append-round-orphan rc=0 pass=26 fail=0 detail=yes suite=PASS 26/26 crit=17 3.1s
+SHARD rc=0 scope=SHARD selected=6 executed=6 green=6 criteria=383 crit_mismatch=4 elapsed=35.9s crit_checked=6 crit_unchecked=0
+SHARD disclosure crit_mismatch=os-logs-append:8!=20,os-logs-append-check:6!=23,os-logs-append-round-main:6!=18,os-logs-append-round-orphan:12!=17
+
+# os-registry rc=0
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=13 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-registry-counter-census crit=13 path=..\os\test_registry_counter_census.py
+SHARD row os-registry-counter-census rc=0 pass=55 fail=0 detail=yes suite=PASS 55/55 crit=13 39.6s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=13 crit_mismatch=0 elapsed=39.6s crit_checked=1 crit_unchecked=0
+
+# ugc rc=0
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=30 selected_criteria=251 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected ugc-console crit=6 path=ugc\test_ugc_console.py
+SHARD selected ugc crit=37 path=ugc\test_ugc.py
+SHARD selected ugc-msgsec-face crit=6 path=ugc\test_msgsec_face.py
+SHARD selected ugc-msgsec-wire crit=5 path=ugc\test_msgsec_wire.py
+SHARD selected ugc-msgsec-gaps crit=5 path=ugc\test_msf_gaps.py
+SHARD selected ugc-sec-batch crit=22 path=ugc\test_sec_batch.py
+SHARD selected ugc-sec-batch-roll crit=7 path=ugc\test_sec_batch_roll.py
+SHARD selected ugc-sec-batch-bannerpersist crit=7 path=ugc\test_sec_batch_bannerpersist.py
+SHARD selected ugc-sec-batch-rowpersist crit=7 path=ugc\test_sec_batch_rowpersist.py
+SHARD selected ugc-pool-water crit=7 path=ugc\test_pool_water.py
+SHARD selected ugc-pool-delta crit=7 path=ugc\test_pool_delta.py
+SHARD selected ugc-ingest-waterwire crit=6 path=ugc\test_ingest_waterwire.py
+SHARD selected ugc-batch-water crit=6 path=ugc\test_batch_waterwire.py
+SHARD selected ugc-drain-water crit=6 path=ugc\test_drain_waterwire.py
+SHARD selected ugc-submit-water crit=7 path=ugc\test_submit_waterwire.py
+SHARD selected ugc-verdict-water crit=7 path=ugc\test_verdict_waterwire.py
+SHARD selected ugc-water-journal crit=7 path=ugc\test_water_journal.py
+SHARD selected ugc-water-kindtally crit=7 path=ugc\test_water_kind_tally.py
+SHARD selected ugc-water-monthlyflow crit=7 path=ugc\test_water_monthly_flow.py
+SHARD selected ugc-water-journalwin crit=7 path=ugc\test_water_journal_window.py
+SHARD selected ugc-water-journalcap crit=7 path=ugc\test_water_journal_limit.py
+SHARD selected ugc-water-celltotals crit=7 path=ugc\test_water_cell_totals.py
+SHARD selected ugc-water-journalroll crit=7 path=ugc\test_water_journal_roll.py
+SHARD selected ugc-sec-batch-rowsroll crit=7 path=ugc\test_sec_batch_rowsroll.py
+SHARD selected ugc-water-journalboardpersist crit=7 path=ugc\test_water_journal_boardpersist.py
+SHARD selected ugc-water-sisterpersist crit=12 path=ugc\test_water_journal_sisterpersist.py
+SHARD selected ugc-drain-waterpersist crit=7 path=ugc\test_drain_waterpersist.py
+SHARD selected ugc-pool-waterpersist crit=7 path=ugc\test_pool_waterpersist.py
+SHARD selected ugc-reviewdesk-persist crit=7 path=ugc\test_reviewdesk_persist.py
+SHARD selected ugc-export-persist crit=7 path=ugc\test_export_persist.py
+SHARD row ugc-console rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 1.1s
+SHARD row ugc rc=0 pass=37 fail=0 detail=yes suite=PASS 37/37 crit=37 6.4s
+SHARD row ugc-msgsec-face rc=0 pass=0 fail=0 detail=none suite=PASS 55/55 crit=6 0.4s
+SHARD row ugc-msgsec-wire rc=0 pass=5 fail=0 detail=yes suite=PASS 5/5 crit=5 9.8s
+SHARD row ugc-msgsec-gaps rc=0 pass=5 fail=0 detail=yes suite=PASS 5/5 crit=5 12.0s
+SHARD row ugc-sec-batch rc=0 pass=22 fail=0 detail=yes suite=PASS 22/22 crit=22 0.5s
+SHARD row ugc-sec-batch-roll rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.2s
+SHARD row ugc-sec-batch-bannerpersist rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.3s
+SHARD row ugc-sec-batch-rowpersist rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.2s
+SHARD row ugc-pool-water rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.4s
+SHARD row ugc-pool-delta rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.4s
+SHARD row ugc-ingest-waterwire rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 0.4s
+SHARD row ugc-batch-water rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 0.4s
+SHARD row ugc-drain-water rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 0.5s
+SHARD row ugc-submit-water rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 1.6s
+SHARD row ugc-verdict-water rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.5s
+SHARD row ugc-water-journal rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.6s
+SHARD row ugc-water-kindtally rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.2s
+SHARD row ugc-water-monthlyflow rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.2s
+SHARD row ugc-water-journalwin rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.2s
+SHARD row ugc-water-journalcap rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.2s
+SHARD row ugc-water-celltotals rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.2s
+SHARD row ugc-water-journalroll rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.2s
+SHARD row ugc-sec-batch-rowsroll rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.2s
+SHARD row ugc-water-journalboardpersist rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.2s
+SHARD row ugc-water-sisterpersist rc=0 pass=12 fail=0 detail=yes suite=PASS 12/12 crit=12 0.2s
+SHARD row ugc-drain-waterpersist rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.6s
+SHARD row ugc-pool-waterpersist rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.4s
+SHARD row ugc-reviewdesk-persist rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.6s
+SHARD row ugc-export-persist rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.7s
+SHARD rc=0 scope=SHARD selected=30 executed=30 green=30 criteria=251 crit_mismatch=0 elapsed=39.7s crit_checked=30 crit_unchecked=0
+
+# os-followup rc=0
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=8 selected_criteria=48 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-followup-retry-legs crit=6 path=..\os\test_followup_retry_legs.py
+SHARD selected os-followup-retry-history crit=6 path=..\os\test_followup_retry_history.py
+SHARD selected os-followup-history crit=6 path=..\os\test_followup_history.py
+SHARD selected os-followup-section-foreign-wire crit=6 path=..\os\test_followup_section_foreign_wire.py
+SHARD selected os-followup-guard-evidence-scope crit=6 path=..\os\test_followup_guard_evidence_scope.py
+SHARD selected os-followup-section-foreign crit=6 path=..\os\test_followup_section_foreign.py
+SHARD selected os-followup-incomplete-cause crit=6 path=..\os\test_followup_incomplete_cause.py
+SHARD selected os-followup-bare-evidence-face crit=6 path=..\os\test_followup_bare_evidence_face.py
+SHARD row os-followup-retry-legs rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 13.8s
+SHARD row os-followup-retry-history rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 27.5s
+SHARD row os-followup-history rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 1.3s
+SHARD row os-followup-section-foreign-wire rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 1.0s
+SHARD row os-followup-guard-evidence-scope rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 0.9s
+SHARD row os-followup-section-foreign rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 1.3s
+SHARD row os-followup-incomplete-cause rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 1.1s
+SHARD row os-followup-bare-evidence-face rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 0.8s
+SHARD rc=0 scope=SHARD selected=8 executed=8 green=8 criteria=48 crit_mismatch=0 elapsed=47.7s crit_checked=8 crit_unchecked=0
+
+# os-sandbox rc=0
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=2 selected_criteria=23 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-sandbox-hub crit=13 path=lobby\test_hub_page.py
+SHARD selected os-sandbox-open crit=10 path=test_open_sandbox.py
+SHARD row os-sandbox-hub rc=0 pass=13 fail=0 detail=yes suite=PASS 13/13 crit=13 15.3s
+SHARD row os-sandbox-open rc=0 pass=10 fail=0 detail=yes suite=PASS 10/10 crit=10 25.6s
+SHARD rc=0 scope=SHARD selected=2 executed=2 green=2 criteria=23 crit_mismatch=0 elapsed=40.9s crit_checked=2 crit_unchecked=0
+
+# os-probe-seam-dynamic-import-scope rc=0
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=6 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-probe-seam-dynamic-import-scope crit=6 path=..\os\test_probe_seam_dynamic_import_scope.py
+SHARD row os-probe-seam-dynamic-import-scope rc=0 pass=39 fail=0 detail=yes suite=PASS 6/6 crit=6 41.5s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=6 crit_mismatch=0 elapsed=41.5s crit_checked=1 crit_unchecked=0
+
+# os-preview rc=0
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=335 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-preview-writer-census crit=335 path=..\os\test_preview_writer_census.py
+SHARD row os-preview-writer-census rc=0 pass=0 fail=0 detail=none suite=PASS 335/335 crit=335 43.6s
+SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=335 crit_mismatch=0 elapsed=43.6s crit_checked=1 crit_unchecked=0
+
+# ledger-apimarket-report rc=0
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=9 selected_criteria=73 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected ledger-apimarket-report crit=9 path=ledger\test_apimarket_report.py
+SHARD selected ledger-apimarket-reportjson crit=10 path=ledger\test_apimarket_report_json.py
+SHARD selected ledger-apimarket-reportworkbench crit=8 path=ledger\test_apimarket_report_workbench.py
+SHARD selected ledger-apimarket-reportdossier crit=8 path=ledger\test_apimarket_report_dossier.py
+SHARD selected ledger-apimarket-reportdemand crit=8 path=ledger\test_apimarket_report_demand.py
+SHARD selected ledger-apimarket-reportduty crit=8 path=ledger\test_apimarket_report_duty.py
+SHARD selected ledger-apimarket-reportclaims crit=8 path=ledger\test_apimarket_report_claims.py
+SHARD selected ledger-apimarket-reportclaims-nesting crit=6 path=ledger\test_apimarket_report_claims_nesting.py
+SHARD selected ledger-apimarket-reportslowanswer crit=8 path=ledger\test_apimarket_report_slowanswer.py
+SHARD row ledger-apimarket-report rc=0 pass=9 fail=0 detail=yes suite=PASS 9/9 crit=9 0.7s
+SHARD row ledger-apimarket-reportjson rc=0 pass=10 fail=1 detail=yes suite=PASS 10/10 crit=10 1.4s
+SHARD row ledger-apimarket-reportworkbench rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 4.2s
+SHARD row ledger-apimarket-reportdossier rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 16.4s
+SHARD row ledger-apimarket-reportdemand rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 3.7s
+SHARD row ledger-apimarket-reportduty rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 4.9s
+SHARD row ledger-apimarket-reportclaims rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 2.9s
+SHARD row ledger-apimarket-reportclaims-nesting rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 0.2s
+SHARD row ledger-apimarket-reportslowanswer rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.3s
+SHARD rc=0 scope=SHARD selected=9 executed=9 green=9 criteria=73 crit_mismatch=0 elapsed=34.7s crit_checked=9 crit_unchecked=0

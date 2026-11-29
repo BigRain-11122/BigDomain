@@ -1,20 +1,20 @@
 {
   "ceo_face": {
-    "board_pages_skipped": ["preview/preview-pair-census.html (8611B)", "preview/face-sweep.html (8877B)", "preview/battery-shard-report.html (269722B)"],
-    "current": "2026-11-29 R3703 PRODUCT: the append door can now file the ledger row of a round whose narrative already landed - the R3697 accident that had no legal repair through this writer is now repairable by the same tool that wrote it. One file moved (src/os/logs_toolkit.py): append_plan takes close_round and admits ONE ledger row for one EARLIER round only when the shipped reader measures that round as narrative-without-ledger; E_LAP_CLOSE_TARGET, E_LAP_CLOSE_NO_DEBT and E_LAP_CLOSE_LEDGER refuse by name, and append_check prints APPEND CHECK DEBT rounds=R<n> close-with=--close-round R<n> on a debtor carrier while the clean carrier still prints exactly one line.",
+    "board_pages_skipped": [],
+    "current": "2026-11-29 R3704 CORRECTED (my own probe was wrong, and this is the row that says so): the first read-only probe compared the qa artifacts against the page by the Chinese key label instead of the match slug and printed VERIFIED 66 / LEFT 173, which would have been a face-versus-evidence defect if believed; re-running the same read by match printed keys=212 equal=211 red=1 with UNMEASURED=29, which agrees with the board, so the face was right and the probe was the defect. The lesson is on the board as R3704 judgement 1: a read-only probe needs its own control.",
     "do": "2026-11-25 R3456 PRODUCT: the answer-revision question now has a door - api_answer_history (live with AC-AMAW1..8 and its own suite on disk) had zero readers across tools/, preview/ and src/os, so 'which answer was rewritten, what did it say before, what does it say now and how often did it change' could only be read by calling the sandbox from a shell - while api_seller_answers and api_listing_qna publish only the CURRENT wording.",
-    "last_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]",
-    "latest_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]",
+    "last_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 mtime]",
+    "latest_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 mtime]",
     "latest_artifact_abs": "C:\\Users\\sjs20\\Desktop\\FluxGroup\\domain\\BigDomain\\preview\\first-yuan-chain.html",
     "latest_artifact_note": "",
-    "latest_evidence": "qa/round-R3702-remeasure.log (5572B, 2026-11-29, sha256 74b9328c3d69)",
-    "newest_pair_on_disk_is_board": true,
-    "next_milestone": "[R3703] next window (<=48h): (0) **债的写入面要一个不与出货判据对撞的立法规格**：本窗把「上一轮有叙述无账本行」降级为读面点名（写入面只加了闭债旗），理由是 AC-LRO2/3/4 三个已出货世界本身就是该形状。若要把写入面也硬化，唯一不破判据的形状是**只在同批带「新轮 dated 主行 + 新轮 tokens 行」且无闭债旗时**拒写（`E_LAP_ROUND_DEBT`），落地前须先写清它与 AC-LRO3「双行 append 仍绿」的边界（AC-LRO3 的世界有债）。**禁**为让新闸变绿改写已出货世界的种子。(1) **重测续批次**：212/241 已实测，余 **29 族**=elapsed≤120s 桶 23 族 + >120s 桶 6 族；格式同 `qa/round-R3702-remeasure.json`。(2) **声明口径债**：os-logs 四套件现读 `8!=20 / 6!=23 / 6!=18 / 12!=17`（本窗把孤儿套件从 6 判据扩到 12，申报值 17 未动——改注册表会移动 `registry_criteria` 并强制 241 族全量重测）。(3) `os-suite-closing-row-census` 已定价不入族（≥285s 未收口）。(4) 裸标签 `ledger`(11)/`ledger-apimarket`(7) 永不入族。(5) **benchmarks refresh due 2026-12-01**（`benchmarks_refreshed=2026-11-24`）：12-01 起首个窗以刷新轮开局。(6) **S4U 仍未落地**（`LogonType=Interactive`）。(7) 照旧挂账：全量 battery 未跑、reconcile 证据腿仍 `qa/reconcile-all-R2739.log`、`state/qa_replacements.jsonl` broken=5、三个 `qa/crawl-*` 非本窗所写。(8) **R3703 三条判例**：① 账本行的形状律要 **3-5 位轮号**（`R99` 既不被 classify 认作账本行、也不被读面认作末行——夹具一写就红，靠实测而非推断才发现）；② `api_reason` 短于 10 字符即 parse 失败，审计把该轮记为「有叙述无账本行」——闭债闸会因此误判债在，正法是把理由写足而不是放宽 parse；③ **新增判据不是新增文件的同义词**：把臂加进已有套件（+6 判据）不动 `registry_criteria`，因此不动整页判官成本；新增注册表行会移动全表并强制 241 族重测。",
-    "next_milestone_due": "2026-12-01T20:29:38+08:00",
-    "updated_at": "2026-11-29T20:29:38+08:00",
+    "latest_evidence": "qa/round-R3704-remeasure.log (12587B, 2026-11-29, sha256 dea6fd3440ea)",
+    "newest_pair_on_disk_is_board": false,
+    "next_milestone": "[R3704] next window (<=48h): (0) **重测续批次**：219/241 已实测（本窗 +7 族），余 **22 族**=`elapsed<=120s` 桶里尚未测的 16 族（前门卡面 100.6s、逐面配对回执面 83.6、位点扫描面 83.0、水位面 76.6、市场退款面 76.6、启动全检面 74.2、别名表达式面 68.4、配对普查面 63.7、OS 导出面 58.5、提交前闸面 52.1、大厅接线面 49.9、买家行为面 49.2、面板面 44.8、OS 导出新鲜度面 44.0、不可命名尾面 118.0、探针方言守卫尾面 295.6 视窗拆段）+ `>120s` 六族（别名属性导入链面 1461.6、大厅实时层 193.5、收口面 171.8、OS 交付面 142.9、OS 电池面 134.0——长族单独窗）；格式同 `qa/round-R3704-remeasure.json`，日志须经 `tools/qa_log.py` 原生重写。 (1) **声明口径债**：`os-logs` 四套件现读 `8!=20 / 6!=23 / 6!=18 / 12!=17`（本窗实测重读 4 处不符，与落板一致，属注册表申报口径，不改数）。 (2) `os-suite-closing-row-census` 已定价不入族（≥285s 未收口）。 (3) 裸标签 `ledger`(11)/`ledger-apimarket`(7) 永不入族。 (4) **benchmarks refresh due 2026-12-01**（`benchmarks_refreshed=2026-11-24`）：12-01 起首个窗以刷新轮开局。 (5) **S4U 仍未落地**（`LogonType=Interactive`）。 (6) 照旧挂账：全量 battery 未跑、reconcile 证据腿仍 `qa/reconcile-all-R2739.log`、`state/qa_replacements.jsonl` broken=5、三个 `qa/crawl-*` 非本窗所写。 (7) **R3704 两条判例**：① **比对键必须用 `match` 串而非中文标签**——本窗首版只读探针按 `key`（中文标签）比对 artefact 与页面，得出「已实测 66、剩 173」的错误结论，改用 `match` 后复测为 212/241、剩 29；同一份数据换个键就换个世界，只读探针也要有对照。② **「已实测」计数来自行内 `live` 记录的存在性**（渲染器 `live = [f for f in families if f.get(\"live\")]`），所以落板驱动必须把测量记录挂回行；把数字写进任何别处（例如页脚汇总）都会与重渲染脱钩。",
+    "next_milestone_due": "2026-12-01T20:44:42+08:00",
+    "updated_at": "2026-11-29T20:44:42+08:00",
     "heartbeat": {
-      "tick": 3703,
-      "state_tick": 3703,
+      "tick": 3704,
+      "state_tick": 3704,
       "lag": 0,
       "verdict": "PASS",
       "reason": "fresh"
@@ -35,15 +35,15 @@
       "criteria_claims": 0
     },
     "corpus": {
-      "files": 5169,
-      "bytes": 512559325,
+      "files": 5170,
+      "bytes": 512571912,
       "mb": 512.6,
-      "readable": 5169
+      "readable": 5170
     }
   },
-  "current": "2026-11-29 R3703 PRODUCT: the append door can now file the ledger row of a round whose narrative already landed - the R3697 accident that had no legal repair through this writer is now repairable by the same tool that wrote it. One file moved (src/os/logs_toolkit.py): append_plan takes close_round and admits ONE ledger row for one EARLIER round only when the shipped reader measures that round as narrative-without-ledger; E_LAP_CLOSE_TARGET, E_LAP_CLOSE_NO_DEBT and E_LAP_CLOSE_LEDGER refuse by name, and append_check prints APPEND CHECK DEBT rounds=R<n> close-with=--close-round R<n> on a debtor carrier while the clean carrier still prints exactly one line.",
-  "claims": {"claimed": 19, "captured": 1, "contradicted": 1, "uncaptured": 17, "historic": 1, "rows": 149, "present": true, "census_ts": "2026-11-29T20:29:38+08:00"},
-  "chain": {"present": true, "rows": 149, "broken": 5, "path": "state/qa_replacements.jsonl", "partial": 5, "declared": 1, "unexplained": 0, "adjudication": "OK", "landed_ok": 6, "landed_missing": 0, "rewritten": 0, "excused": 1},
+  "current": "2026-11-29 R3704 CORRECTED (my own probe was wrong, and this is the row that says so): the first read-only probe compared the qa artifacts against the page by the Chinese key label instead of the match slug and printed VERIFIED 66 / LEFT 173, which would have been a face-versus-evidence defect if believed; re-running the same read by match printed keys=212 equal=211 red=1 with UNMEASURED=29, which agrees with the board, so the face was right and the probe was the defect. The lesson is on the board as R3704 judgement 1: a read-only probe needs its own control.",
+  "claims": {"claimed": 19, "captured": 1, "contradicted": 1, "uncaptured": 17, "historic": 1, "rows": 150, "present": true, "census_ts": "2026-11-29T20:44:42+08:00"},
+  "chain": {"present": true, "rows": 150, "broken": 5, "path": "state/qa_replacements.jsonl", "partial": 5, "declared": 1, "unexplained": 0, "adjudication": "OK", "landed_ok": 6, "landed_missing": 0, "rewritten": 0, "excused": 1},
   "depts": [
     {
       "n": "OSLoop 自领池（L0·唯一执行面）",
@@ -71,13 +71,13 @@
       "t": "复用 docs/research/ 调研面正名扩权（X068·零新编制零新循环零新台账）；席位=宿主 OSLoop 常驻执行体兼任（一人多岗·L0 承载）；台账=docs/research/ R-件编目 12 件（README=编目面）；节律=周轮前沿扫描寄宿 OSLoop 认领步+scan_five_still 条件项；职能三件套=即 hot 即报 24h+统计面板复用 status-export/global-benchmarks（M5 直读）+P-65 应用表挂承接；首件接产=U231 块面件（R318·总规 v1.1 收口 ≤09-28 12:00）"
     }
   ],
-  "do": "2026-11-29 R3703 PRODUCT: the append door can now file the ledger row of a round whose narrative already landed - the R3697 accident that had no legal repair through this writer is now repairable by the same tool that wrote it. One file moved (src/os/logs_toolkit.py): append_plan takes close_round and admits ONE ledger row for one EARLIER round only when the shipped reader measures that round as narrative-without-ledger; E_LAP_CLOSE_TARGET, E_LAP_CLOSE_NO_DEBT and E_LAP_CLOSE_LEDGER refuse by name, and append_check prints APPEND CHECK DEBT rounds=R<n> close-with=--close-round R<n> on a debtor carrier while the clean carrier still prints exactly one line.",
-  "export_ts": "2026-11-29T20:29:38+08:00",
-  "latest_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]",
-  "latest_evidence": "qa/round-R3702-remeasure.log (5572B, 2026-11-29, sha256 74b9328c3d69)",
-  "next_milestone": "[R3703] next window (<=48h): (0) **债的写入面要一个不与出货判据对撞的立法规格**：本窗把「上一轮有叙述无账本行」降级为读面点名（写入面只加了闭债旗），理由是 AC-LRO2/3/4 三个已出货世界本身就是该形状。若要把写入面也硬化，唯一不破判据的形状是**只在同批带「新轮 dated 主行 + 新轮 tokens 行」且无闭债旗时**拒写（`E_LAP_ROUND_DEBT`），落地前须先写清它与 AC-LRO3「双行 append 仍绿」的边界（AC-LRO3 的世界有债）。**禁**为让新闸变绿改写已出货世界的种子。(1) **重测续批次**：212/241 已实测，余 **29 族**=elapsed≤120s 桶 23 族 + >120s 桶 6 族；格式同 `qa/round-R3702-remeasure.json`。(2) **声明口径债**：os-logs 四套件现读 `8!=20 / 6!=23 / 6!=18 / 12!=17`（本窗把孤儿套件从 6 判据扩到 12，申报值 17 未动——改注册表会移动 `registry_criteria` 并强制 241 族全量重测）。(3) `os-suite-closing-row-census` 已定价不入族（≥285s 未收口）。(4) 裸标签 `ledger`(11)/`ledger-apimarket`(7) 永不入族。(5) **benchmarks refresh due 2026-12-01**（`benchmarks_refreshed=2026-11-24`）：12-01 起首个窗以刷新轮开局。(6) **S4U 仍未落地**（`LogonType=Interactive`）。(7) 照旧挂账：全量 battery 未跑、reconcile 证据腿仍 `qa/reconcile-all-R2739.log`、`state/qa_replacements.jsonl` broken=5、三个 `qa/crawl-*` 非本窗所写。(8) **R3703 三条判例**：① 账本行的形状律要 **3-5 位轮号**（`R99` 既不被 classify 认作账本行、也不被读面认作末行——夹具一写就红，靠实测而非推断才发现）；② `api_reason` 短于 10 字符即 parse 失败，审计把该轮记为「有叙述无账本行」——闭债闸会因此误判债在，正法是把理由写足而不是放宽 parse；③ **新增判据不是新增文件的同义词**：把臂加进已有套件（+6 判据）不动 `registry_criteria`，因此不动整页判官成本；新增注册表行会移动全表并强制 241 族重测。",
+  "do": "2026-11-29 R3704 CORRECTED (my own probe was wrong, and this is the row that says so): the first read-only probe compared the qa artifacts against the page by the Chinese key label instead of the match slug and printed VERIFIED 66 / LEFT 173, which would have been a face-versus-evidence defect if believed; re-running the same read by match printed keys=212 equal=211 red=1 with UNMEASURED=29, which agrees with the board, so the face was right and the probe was the defect. The lesson is on the board as R3704 judgement 1: a read-only probe needs its own control.",
+  "export_ts": "2026-11-29T20:44:42+08:00",
+  "latest_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 mtime]",
+  "latest_evidence": "qa/round-R3704-remeasure.log (12587B, 2026-11-29, sha256 dea6fd3440ea)",
+  "next_milestone": "[R3704] next window (<=48h): (0) **重测续批次**：219/241 已实测（本窗 +7 族），余 **22 族**=`elapsed<=120s` 桶里尚未测的 16 族（前门卡面 100.6s、逐面配对回执面 83.6、位点扫描面 83.0、水位面 76.6、市场退款面 76.6、启动全检面 74.2、别名表达式面 68.4、配对普查面 63.7、OS 导出面 58.5、提交前闸面 52.1、大厅接线面 49.9、买家行为面 49.2、面板面 44.8、OS 导出新鲜度面 44.0、不可命名尾面 118.0、探针方言守卫尾面 295.6 视窗拆段）+ `>120s` 六族（别名属性导入链面 1461.6、大厅实时层 193.5、收口面 171.8、OS 交付面 142.9、OS 电池面 134.0——长族单独窗）；格式同 `qa/round-R3704-remeasure.json`，日志须经 `tools/qa_log.py` 原生重写。 (1) **声明口径债**：`os-logs` 四套件现读 `8!=20 / 6!=23 / 6!=18 / 12!=17`（本窗实测重读 4 处不符，与落板一致，属注册表申报口径，不改数）。 (2) `os-suite-closing-row-census` 已定价不入族（≥285s 未收口）。 (3) 裸标签 `ledger`(11)/`ledger-apimarket`(7) 永不入族。 (4) **benchmarks refresh due 2026-12-01**（`benchmarks_refreshed=2026-11-24`）：12-01 起首个窗以刷新轮开局。 (5) **S4U 仍未落地**（`LogonType=Interactive`）。 (6) 照旧挂账：全量 battery 未跑、reconcile 证据腿仍 `qa/reconcile-all-R2739.log`、`state/qa_replacements.jsonl` broken=5、三个 `qa/crawl-*` 非本窗所写。 (7) **R3704 两条判例**：① **比对键必须用 `match` 串而非中文标签**——本窗首版只读探针按 `key`（中文标签）比对 artefact 与页面，得出「已实测 66、剩 173」的错误结论，改用 `match` 后复测为 212/241、剩 29；同一份数据换个键就换个世界，只读探针也要有对照。② **「已实测」计数来自行内 `live` 记录的存在性**（渲染器 `live = [f for f in families if f.get(\"live\")]`），所以落板驱动必须把测量记录挂回行；把数字写进任何别处（例如页脚汇总）都会与重渲染脱钩。",
   "outs": [
-    "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]",
+    "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 mtime]",
     "preview/journey-19.9.html (12907B) + preview/journey-19.9.json (8012B) [2026-11-29 commit]",
     "preview/money-path-demo.html (13359B) + preview/money-path-demo.json (6141B) [2026-11-29 mtime]",
     "preview/payment-gate-report.html (7729B) + preview/payment-gate-report.json (7032B) [2026-11-29 commit]",
@@ -218,19 +218,19 @@
     "shortfall_total": 15,
     "verdict": "FLOOR-DEBT"
   },
-  "results": [["3703", "OSLoop 执行 tick"]],
+  "results": [["3704", "OSLoop 执行 tick"]],
   "results_archive": {
     "bytes": 336680,
     "count": 179,
     "path": "logs/status-export-legacy-2026-11.json",
     "sha256": "f69438b333bfdcbfdfdb15a0416cd84cae18fb5f4b7d5b1f4048e7489b62f8e7"
   },
-  "self_drive": {"window": "2026-11-23..2026-11-29", "window_days": 7, "log_lines_in_window": 58, "idle_fast_mention_lines": 0, "no_pullable_mention_lines": 0, "substantive_non_idle_mention_lines": 51, "proposals_total": 11, "proposals_open": 9, "queue_main_open": 6, "queue_tech_open": 5, "queue_explore_open": 1},
-  "state_bytes": 44088,
-  "next_milestone_due": "2026-12-01T20:29:38+08:00",
+  "self_drive": {"window": "2026-11-23..2026-11-29", "window_days": 7, "log_lines_in_window": 67, "idle_fast_mention_lines": 0, "no_pullable_mention_lines": 0, "substantive_non_idle_mention_lines": 59, "proposals_total": 11, "proposals_open": 9, "queue_main_open": 6, "queue_tech_open": 5, "queue_explore_open": 1},
+  "state_bytes": 50152,
+  "next_milestone_due": "2026-12-01T20:44:42+08:00",
   "heartbeat": {
-    "tick": 3703,
-    "state_tick": 3703,
+    "tick": 3704,
+    "state_tick": 3704,
     "lag": 0,
     "verdict": "PASS",
     "reason": "fresh"
@@ -251,9 +251,9 @@
     "criteria_claims": 0
   },
   "corpus": {
-    "files": 5169,
-    "bytes": 512559325,
+    "files": 5170,
+    "bytes": 512571912,
     "mb": 512.6,
-    "readable": 5169
+    "readable": 5170
   }
 }

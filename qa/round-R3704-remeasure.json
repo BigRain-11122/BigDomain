@@ -1,0 +1,250 @@
+{
+  "round": "R3704",
+  "families": [
+    {
+      "match": "os-logs",
+      "rc": 0,
+      "timed_out": false,
+      "wall_s": 36.1,
+      "raw_tail": [
+        "SHARD row os-logs-append-round-orphan rc=0 pass=26 fail=0 detail=yes suite=PASS 26/26 crit=17 3.1s",
+        "SHARD rc=0 scope=SHARD selected=6 executed=6 green=6 criteria=383 crit_mismatch=4 elapsed=35.9s crit_checked=6 crit_unchecked=0",
+        "SHARD disclosure crit_mismatch=os-logs-append:8!=20,os-logs-append-check:6!=23,os-logs-append-round-main:6!=18,os-logs-append-round-orphan:12!=17"
+      ],
+      "live": {
+        "rc": 0,
+        "selected": 6,
+        "executed": 6,
+        "green": 6,
+        "selected_criteria": 383,
+        "crit_mismatch": 4,
+        "elapsed_s": 35.9
+      },
+      "key": "OS 日志面",
+      "landed": {
+        "selected": 6,
+        "selected_criteria": 383,
+        "green": 6,
+        "executed": 6,
+        "crit_mismatch": 4
+      },
+      "diffs": [],
+      "equal": true
+    },
+    {
+      "match": "os-registry",
+      "rc": 0,
+      "timed_out": false,
+      "wall_s": 39.7,
+      "raw_tail": [
+        "SHARD selected os-registry-counter-census crit=13 path=..\\os\\test_registry_counter_census.py",
+        "SHARD row os-registry-counter-census rc=0 pass=55 fail=0 detail=yes suite=PASS 55/55 crit=13 39.6s",
+        "SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=13 crit_mismatch=0 elapsed=39.6s crit_checked=1 crit_unchecked=0"
+      ],
+      "live": {
+        "rc": 0,
+        "selected": 1,
+        "executed": 1,
+        "green": 1,
+        "selected_criteria": 13,
+        "crit_mismatch": 0,
+        "elapsed_s": 39.6
+      },
+      "key": "注册表普查面",
+      "landed": {
+        "selected": 1,
+        "selected_criteria": 13,
+        "green": 1,
+        "executed": 1,
+        "crit_mismatch": 0
+      },
+      "diffs": [],
+      "equal": true
+    },
+    {
+      "match": "ugc",
+      "rc": 0,
+      "timed_out": false,
+      "wall_s": 39.8,
+      "raw_tail": [
+        "SHARD row ugc-reviewdesk-persist rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.6s",
+        "SHARD row ugc-export-persist rc=0 pass=7 fail=0 detail=yes suite=PASS 7/7 crit=7 0.7s",
+        "SHARD rc=0 scope=SHARD selected=30 executed=30 green=30 criteria=251 crit_mismatch=0 elapsed=39.7s crit_checked=30 crit_unchecked=0"
+      ],
+      "live": {
+        "rc": 0,
+        "selected": 30,
+        "executed": 30,
+        "green": 30,
+        "selected_criteria": 251,
+        "crit_mismatch": 0,
+        "elapsed_s": 39.7
+      },
+      "key": "UGC 面",
+      "landed": {
+        "selected": 30,
+        "selected_criteria": 251,
+        "green": 30,
+        "executed": 30,
+        "crit_mismatch": 0
+      },
+      "diffs": [],
+      "equal": true
+    },
+    {
+      "match": "os-followup",
+      "rc": 0,
+      "timed_out": false,
+      "wall_s": 47.9,
+      "raw_tail": [
+        "SHARD row os-followup-incomplete-cause rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 1.1s",
+        "SHARD row os-followup-bare-evidence-face rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 0.8s",
+        "SHARD rc=0 scope=SHARD selected=8 executed=8 green=8 criteria=48 crit_mismatch=0 elapsed=47.7s crit_checked=8 crit_unchecked=0"
+      ],
+      "live": {
+        "rc": 0,
+        "selected": 8,
+        "executed": 8,
+        "green": 8,
+        "selected_criteria": 48,
+        "crit_mismatch": 0,
+        "elapsed_s": 47.7
+      },
+      "key": "跟进面",
+      "landed": {
+        "selected": 8,
+        "selected_criteria": 48,
+        "green": 8,
+        "executed": 8,
+        "crit_mismatch": 0
+      },
+      "diffs": [],
+      "equal": true
+    },
+    {
+      "match": "os-sandbox",
+      "rc": 0,
+      "timed_out": false,
+      "wall_s": 41.1,
+      "raw_tail": [
+        "SHARD row os-sandbox-hub rc=0 pass=13 fail=0 detail=yes suite=PASS 13/13 crit=13 15.3s",
+        "SHARD row os-sandbox-open rc=0 pass=10 fail=0 detail=yes suite=PASS 10/10 crit=10 25.6s",
+        "SHARD rc=0 scope=SHARD selected=2 executed=2 green=2 criteria=23 crit_mismatch=0 elapsed=40.9s crit_checked=2 crit_unchecked=0"
+      ],
+      "live": {
+        "rc": 0,
+        "selected": 2,
+        "executed": 2,
+        "green": 2,
+        "selected_criteria": 23,
+        "crit_mismatch": 0,
+        "elapsed_s": 40.9
+      },
+      "key": "沙箱面",
+      "landed": {
+        "selected": 2,
+        "selected_criteria": 23,
+        "green": 2,
+        "executed": 2,
+        "crit_mismatch": 0
+      },
+      "diffs": [],
+      "equal": true
+    },
+    {
+      "match": "os-probe-seam-dynamic-import-scope",
+      "rc": 0,
+      "timed_out": false,
+      "wall_s": 41.6,
+      "raw_tail": [
+        "SHARD selected os-probe-seam-dynamic-import-scope crit=6 path=..\\os\\test_probe_seam_dynamic_import_scope.py",
+        "SHARD row os-probe-seam-dynamic-import-scope rc=0 pass=39 fail=0 detail=yes suite=PASS 6/6 crit=6 41.5s",
+        "SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=6 crit_mismatch=0 elapsed=41.5s crit_checked=1 crit_unchecked=0"
+      ],
+      "live": {
+        "rc": 0,
+        "selected": 1,
+        "executed": 1,
+        "green": 1,
+        "selected_criteria": 6,
+        "crit_mismatch": 0,
+        "elapsed_s": 41.5
+      },
+      "key": "探针动态导入作用域面",
+      "landed": {
+        "selected": 1,
+        "selected_criteria": 6,
+        "green": 1,
+        "executed": 1,
+        "crit_mismatch": 0
+      },
+      "diffs": [],
+      "equal": true
+    },
+    {
+      "match": "os-preview",
+      "rc": 0,
+      "timed_out": false,
+      "wall_s": 43.8,
+      "raw_tail": [
+        "SHARD selected os-preview-writer-census crit=335 path=..\\os\\test_preview_writer_census.py",
+        "SHARD row os-preview-writer-census rc=0 pass=0 fail=0 detail=none suite=PASS 335/335 crit=335 43.6s",
+        "SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=335 crit_mismatch=0 elapsed=43.6s crit_checked=1 crit_unchecked=0"
+      ],
+      "live": {
+        "rc": 0,
+        "selected": 1,
+        "executed": 1,
+        "green": 1,
+        "selected_criteria": 335,
+        "crit_mismatch": 0,
+        "elapsed_s": 43.6
+      },
+      "key": "OS 预览面",
+      "landed": {
+        "selected": 1,
+        "selected_criteria": 335,
+        "green": 1,
+        "executed": 1,
+        "crit_mismatch": 0
+      },
+      "diffs": [],
+      "equal": true
+    },
+    {
+      "match": "ledger-apimarket-report",
+      "rc": 0,
+      "timed_out": false,
+      "wall_s": 34.8,
+      "raw_tail": [
+        "SHARD row ledger-apimarket-reportclaims-nesting rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 0.2s",
+        "SHARD row ledger-apimarket-reportslowanswer rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.3s",
+        "SHARD rc=0 scope=SHARD selected=9 executed=9 green=9 criteria=73 crit_mismatch=0 elapsed=34.7s crit_checked=9 crit_unchecked=0"
+      ],
+      "live": {
+        "rc": 0,
+        "selected": 9,
+        "executed": 9,
+        "green": 9,
+        "selected_criteria": 73,
+        "crit_mismatch": 0,
+        "elapsed_s": 34.7
+      },
+      "key": "报表工作台面",
+      "landed": {
+        "selected": 9,
+        "selected_criteria": 73,
+        "green": 9,
+        "executed": 9,
+        "crit_mismatch": 0
+      },
+      "diffs": [],
+      "equal": true
+    }
+  ],
+  "picked": 8,
+  "equal": 8,
+  "differing": 0,
+  "differing_names": [],
+  "elapsed_s": 324.8
+}
