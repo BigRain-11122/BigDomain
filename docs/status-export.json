@@ -9,9 +9,9 @@
     "latest_artifact_note": "",
     "latest_evidence": "qa/round-R3690-widen.log (579B, 2026-11-29, sha256 3a8520e41ec3)",
     "newest_pair_on_disk_is_board": true,
-    "next_milestone": "[R3690] next window (<=48h): (0) **carrier**：`state_fold_run.py --check` + `logs_toolkit append --check` 首动作（本窗读 FOLD-CLEAR 48210/78500，余 30.3K）。(1) **apimarket 墙剩 44 套件/350 判据**：继续按次一级前缀切，**先 `--match` 单族实测再申报**（R3687/R3689 教训：红族与键冲突都在上页前抓），落板用 `tmp/drive_R3690_widen.py` 同形驱动（含未申报前缀拒写律与页面 sha 不变负控）。(2) **裸件 `ledger-apimarket`（7 判据）永不入族**：它是所有 apimarket 族的前缀，按嵌套律在页上点名而不是硬塞。(3) **benchmarks refresh due 2026-12-01**（`benchmarks_refreshed=2026-11-24`）：12-01 起第一个窗以刷新轮开局（P-2026-09-24-56）。(4) **S4U 仍未落地**：`BigDomain-OSLoop` `LogonType=Interactive`；正法=提权会话跑 `src/os/register_loop_task.ps1`，读回必须是 S4U。(5) **照旧挂账**：全量 battery 未跑、reconcile 证据腿仍 `qa/reconcile-all-R2739.log`、`state/qa_replacements.jsonl` broken=5、三个 `qa/crawl-*` 非本窗所写。(6) **顺序律**：state/板面先写，环最后跑，环后 `status_export_fresh --check` 复验。",
-    "next_milestone_due": "2026-12-01T15:20:57+08:00",
-    "updated_at": "2026-11-29T15:20:57+08:00",
+    "next_milestone": "[R3690] next window (<=48h): (0) **carrier**：`state_fold_run.py --check` + `logs_toolkit append --check` 首动作（本窗读 FOLD-CLEAR 48210/78500，余 30.3K）。(1) **apimarket 墙剩 44 套件/350 判据**：继续按次一级前缀切，**先 `--match` 单族实测再申报**（R3687/R3689 教训：红族与键冲突都在上页前抓），落板用 `tmp/drive_R3690_widen.py` 同形驱动（含未申报前缀拒写律与页面 sha 不变负控）。(2) **裸件 `ledger-apimarket`（7 判据）永不入族**：它是所有 apimarket 族的前缀，按嵌套律在页上点名而不是硬塞。(3) **benchmarks refresh due 2026-12-01**（`benchmarks_refreshed=2026-11-24`）：12-01 起第一个窗以刷新轮开局（P-2026-09-24-56）。(4) **S4U 仍未落地**：`BigDomain-OSLoop` `LogonType=Interactive`；正法=提权会话跑 `src/os/register_loop_task.ps1`，读回必须是 S4U。(5) **照旧挂账**：全量 battery 未跑、reconcile 证据腿仍 `qa/reconcile-all-R2739.log`、`state/qa_replacements.jsonl` broken=5、三个 `qa/crawl-*` 非本窗所写。(6) **顺序律 + R3690 新判例**：state/板面先写，环最后跑；但**环在脏树上写出的 `latest_artifact` 括号是 `mtime`，提交后派生变 `commit`**，静止树上 `status_export_fresh --check` 因此读 `FAIL E_SXF_ARTIFACT_STALE`（本窗实测序列：环后 PASS → 提交后 FAIL → 干净树上再跑一次出厂 `python src/os/export_round.py` 落 `commit` 括号并只提交导出件 → 静止树 **PASS R3690**）。正法=**提交完再跑一次导出写出器，再提交 `docs/status-export.json`**，禁手改导出件。同源判例：`qa_log.py --from` 重编码会在 `state/qa_replacements.jsonl` 追加一行（chain rows 111→112），该行若落在环之后同样让导出面变陈——导出重派生必须排在**所有**写入之后。",
+    "next_milestone_due": "2026-12-01T15:22:04+08:00",
+    "updated_at": "2026-11-29T15:22:04+08:00",
     "heartbeat": {
       "tick": 3690,
       "state_tick": 3690,
@@ -27,7 +27,7 @@
       "over7": 0,
       "dup_rows": 0,
       "distinct": 85,
-      "collapsed": 1,
+      "collapsed": 0,
       "labels_refreshed": 0,
       "notes_stale": 0,
       "note_claims": 0,
@@ -42,7 +42,7 @@
     }
   },
   "current": "2026-11-29 R3690 PIN (written BEFORE the source edit): four prefixes were graded by the shipped --match legs before any row existed - buyer 23 suites/184 criteria in 49.0s, report 9/73 in 37.4s, category 13/104 in 7.7s, market 11/88 in 6.8s, all rc=0 with crit_mismatch=0 and crit_unchecked=0, so 56 suites/449 criteria fit one increment; the criteria were prefix legality against all 175 landed prefixes, totals re-derived by the shipped build_payload (predicted families=179 selected=738 criteria=6778 uncovered=111 cover=86.9), BSR-CHECK PASS with every row equal to a live re-selection, the 175 landed rows untouched, an undeclared prefix refused with both page shas unchanged, and the ring last.",
-  "claims": {"claimed": 20, "captured": 1, "contradicted": 1, "uncaptured": 18, "historic": 1, "rows": 112, "present": true, "census_ts": "2026-11-29T15:20:57+08:00"},
+  "claims": {"claimed": 20, "captured": 1, "contradicted": 1, "uncaptured": 18, "historic": 1, "rows": 112, "present": true, "census_ts": "2026-11-29T15:22:04+08:00"},
   "chain": {"present": true, "rows": 112, "broken": 5, "path": "state/qa_replacements.jsonl", "partial": 5, "declared": 1, "unexplained": 0, "adjudication": "OK", "landed_ok": 6, "landed_missing": 0, "rewritten": 0, "excused": 1},
   "depts": [
     {
@@ -72,10 +72,10 @@
     }
   ],
   "do": "2026-11-29 R3690 PIN (written BEFORE the source edit): four prefixes were graded by the shipped --match legs before any row existed - buyer 23 suites/184 criteria in 49.0s, report 9/73 in 37.4s, category 13/104 in 7.7s, market 11/88 in 6.8s, all rc=0 with crit_mismatch=0 and crit_unchecked=0, so 56 suites/449 criteria fit one increment; the criteria were prefix legality against all 175 landed prefixes, totals re-derived by the shipped build_payload (predicted families=179 selected=738 criteria=6778 uncovered=111 cover=86.9), BSR-CHECK PASS with every row equal to a live re-selection, the 175 landed rows untouched, an undeclared prefix refused with both page shas unchanged, and the ring last.",
-  "export_ts": "2026-11-29T15:20:57+08:00",
+  "export_ts": "2026-11-29T15:22:04+08:00",
   "latest_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]",
   "latest_evidence": "qa/round-R3690-widen.log (579B, 2026-11-29, sha256 3a8520e41ec3)",
-  "next_milestone": "[R3690] next window (<=48h): (0) **carrier**：`state_fold_run.py --check` + `logs_toolkit append --check` 首动作（本窗读 FOLD-CLEAR 48210/78500，余 30.3K）。(1) **apimarket 墙剩 44 套件/350 判据**：继续按次一级前缀切，**先 `--match` 单族实测再申报**（R3687/R3689 教训：红族与键冲突都在上页前抓），落板用 `tmp/drive_R3690_widen.py` 同形驱动（含未申报前缀拒写律与页面 sha 不变负控）。(2) **裸件 `ledger-apimarket`（7 判据）永不入族**：它是所有 apimarket 族的前缀，按嵌套律在页上点名而不是硬塞。(3) **benchmarks refresh due 2026-12-01**（`benchmarks_refreshed=2026-11-24`）：12-01 起第一个窗以刷新轮开局（P-2026-09-24-56）。(4) **S4U 仍未落地**：`BigDomain-OSLoop` `LogonType=Interactive`；正法=提权会话跑 `src/os/register_loop_task.ps1`，读回必须是 S4U。(5) **照旧挂账**：全量 battery 未跑、reconcile 证据腿仍 `qa/reconcile-all-R2739.log`、`state/qa_replacements.jsonl` broken=5、三个 `qa/crawl-*` 非本窗所写。(6) **顺序律**：state/板面先写，环最后跑，环后 `status_export_fresh --check` 复验。",
+  "next_milestone": "[R3690] next window (<=48h): (0) **carrier**：`state_fold_run.py --check` + `logs_toolkit append --check` 首动作（本窗读 FOLD-CLEAR 48210/78500，余 30.3K）。(1) **apimarket 墙剩 44 套件/350 判据**：继续按次一级前缀切，**先 `--match` 单族实测再申报**（R3687/R3689 教训：红族与键冲突都在上页前抓），落板用 `tmp/drive_R3690_widen.py` 同形驱动（含未申报前缀拒写律与页面 sha 不变负控）。(2) **裸件 `ledger-apimarket`（7 判据）永不入族**：它是所有 apimarket 族的前缀，按嵌套律在页上点名而不是硬塞。(3) **benchmarks refresh due 2026-12-01**（`benchmarks_refreshed=2026-11-24`）：12-01 起第一个窗以刷新轮开局（P-2026-09-24-56）。(4) **S4U 仍未落地**：`BigDomain-OSLoop` `LogonType=Interactive`；正法=提权会话跑 `src/os/register_loop_task.ps1`，读回必须是 S4U。(5) **照旧挂账**：全量 battery 未跑、reconcile 证据腿仍 `qa/reconcile-all-R2739.log`、`state/qa_replacements.jsonl` broken=5、三个 `qa/crawl-*` 非本窗所写。(6) **顺序律 + R3690 新判例**：state/板面先写，环最后跑；但**环在脏树上写出的 `latest_artifact` 括号是 `mtime`，提交后派生变 `commit`**，静止树上 `status_export_fresh --check` 因此读 `FAIL E_SXF_ARTIFACT_STALE`（本窗实测序列：环后 PASS → 提交后 FAIL → 干净树上再跑一次出厂 `python src/os/export_round.py` 落 `commit` 括号并只提交导出件 → 静止树 **PASS R3690**）。正法=**提交完再跑一次导出写出器，再提交 `docs/status-export.json`**，禁手改导出件。同源判例：`qa_log.py --from` 重编码会在 `state/qa_replacements.jsonl` 追加一行（chain rows 111→112），该行若落在环之后同样让导出面变陈——导出重派生必须排在**所有**写入之后。",
   "outs": [
     "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]",
     "preview/journey-19.9.html (12907B) + preview/journey-19.9.json (8012B) [2026-11-29 commit]",
@@ -227,7 +227,7 @@
   },
   "self_drive": {"window": "2026-11-23..2026-11-29", "window_days": 7, "log_lines_in_window": 64, "idle_fast_mention_lines": 0, "no_pullable_mention_lines": 0, "substantive_non_idle_mention_lines": 55, "proposals_total": 11, "proposals_open": 9, "queue_main_open": 6, "queue_tech_open": 5, "queue_explore_open": 1},
   "state_bytes": 53064,
-  "next_milestone_due": "2026-12-01T15:20:57+08:00",
+  "next_milestone_due": "2026-12-01T15:22:04+08:00",
   "heartbeat": {
     "tick": 3690,
     "state_tick": 3690,
@@ -243,7 +243,7 @@
     "over7": 0,
     "dup_rows": 0,
     "distinct": 85,
-    "collapsed": 1,
+    "collapsed": 0,
     "labels_refreshed": 0,
     "notes_stale": 0,
     "note_claims": 0,
