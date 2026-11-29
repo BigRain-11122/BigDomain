@@ -1,0 +1,19 @@
+WIDEN family 探针注册表面 rc=0 selected=1 criteria=6 2.2s
+WIDEN family 探针扇出映射面 rc=0 selected=1 criteria=6 3.1s
+WIDEN family 探针转发作用域面 rc=0 selected=1 criteria=6 10.3s
+WIDEN family 探针惰性作用域面 rc=0 selected=1 criteria=6 24.2s
+WIDEN family 探针动态导入作用域面 rc=0 selected=1 criteria=6 41.2s
+WIDEN family 探针常量绑定作用域面 rc=0 selected=1 criteria=6 0.2s
+WIDEN family 套件输出审计面 rc=0 selected=1 criteria=6 2.8s
+WIDEN landed json=288913B html=243282B verdict=PASS families=217 selected=788 criteria=7163 uncovered=61 cover=92.8 new_rows=7
+APPLIED R3691 changed=True bytes=45535 lf_only=True bom=False
+do->2026-11-29 R3691 PRODUCT: the CEO battery page now carries the WHOLE marketplace board wall - one file moved (tools/battery_shard_report.py): 31 FAMILIES rows p
+latest_artifact->preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]
+next_milestone->R3691 [R3691] next window (<=48h): (0) **carrier**：`state_fold_run.py --check` + `logs... due=2026-12-01T16:11:57+08:00
+VERDICT R3691 PASS: do, ceo_face.current and current all name R3691
+state_bytes=60721 export_bytes=45535 archive=logs/status-export-legacy-2026-11.json
+export_ts=2026-11-29T16:11:57+08:00
+chain rows=112 broken=5 path=state/qa_replacements.jsonl
+claims claimed=20 captured=1 uncaptured=18 contradicted=1 historic=1 rows=112 present=true
+claims age=2026-11-29T16:11:57+08:00 (pinned to export_ts by AC-SXF33)
+WIDEN face export=WRITTEN stamp=2026-11-29T16:11:48+08:00 latest=preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit] bytes=43485

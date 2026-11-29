@@ -1,0 +1,33 @@
+  | PASS AC-BSRB1 suites=849 criteria=7568 families=217 exp_equal=True literals=0
+  | PASS AC-BSRB2 rows=True nums=True red=True refused=True crlf_refused=True
+  | PASS AC-BSRB3 named=True no_write=True
+  | PASS AC-BSRB4 verdict=RED red=2 green=1 row_red=True fam_c=True
+  | PASS AC-BSRB5 clean=0 tampered=6 json_eq=True html_eq=True
+  | PASS AC-BSRB7 drift_named=True verdict_named=True cross=False
+  | PASS AC-BSRB6 http=0 scope_note=True uncovered=696 links=True
+  | PASS AC-BSRB8 overlap=True dup=True typed=True absent=True clean_no_family=True
+  | PASS AC-BSRB11 tot=True page=True seen0=True nonzero=True page_tamper=True tot_tamper=True
+  | PASS AC-BSRB12 detail=True bare=True full=True prefield_number=True
+  | PASS AC-BSRB6b pair_tool_registry_unchanged=True
+  | PASS AC-BSRB7b banned=0 ascii=True
+  | PASS AC-BSRB10 today=True legacy=True timeout=True real=True(ok)
+  | PASS AC-BSRB13 order=after moved=before cut=absent delegate=True refuse=True
+  | PASS AC-BSRU1 help=True bad=True trap_calls=0 page_still=True
+  | PASS AC-BSRU2 guard=70621 measure=73658 band_calls=0 known=2
+  | PASS AC-BSRU3 check=(0, {'check': 1, 'control': 0, 'measure': 0}) control=(0, {'check': 0, 'control': 1, 'measure': 0}) both=(0, {'check': 1, 'control': 0, 'measure': 0}) bare=('MEASURED', {'check': 0, 'control': 0, 'measure': 1})
+  | PASS AC-BSRW1 order=face->entry->family->family->face rc=0 first=face
+  | PASS AC-BSRW3 pre_halves=False post_halves=True landed=True
+  | PASS AC-BSRW2 rc=2 families=0 files=0 named=True
+  | PASS AC-BSEO1 seq=face->entry->family->face rc=0 announced=True
+  | PASS AC-BSEO2 calls=[('first_yuan_chain.py', []), ('deliverable_index.py', ['--write'])] note=-
+  | PASS AC-BSEO3 rc=2 families=0 files=0 named=True
+  | PASS AC-BSEO4 gate=['first_yuan_chain.py', 'deliverable_index.py'] ours=['first_yuan_chain.py', 'deliverable_index.py'] no_check=True
+  | PASS AC-BSM1 seq=face->entry->matrix->family->face rc=0 announced=True
+  | PASS AC-BSM2 calls=[('suite_matrix_reconcile.py', ['--write'])] note=-
+  | PASS AC-BSM3 rc=2 families=0 files=0 named=True
+  | PASS AC-RL1 pin=R3667 tick=R9999 rest_equal=True
+  | PASS AC-RL2 relabel_rc=0 round=R7777 fixed=True check_rc=0 refuse_rc=2 refuse_named=True untouched=True
+  | PASS AC-RL3 moved=- from=R3667 to=R7777
+  | PASS AC-RL4 rc=0 line=BSR-CHECK round=R3692 tick=R3691 snapshot_lag=yes
+  | PASS AC-BSRU4 prior_green=True prior_arms=31 declared=32 want=32
+SUITE PASS 32/32

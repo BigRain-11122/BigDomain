@@ -1,11 +1,11 @@
 <!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
-<title>BigDomain 分片电池面 R3691</title>
+<title>BigDomain 分片电池面 R3692</title>
 <style>body{font-family:system-ui,'Microsoft YaHei',sans-serif;margin:28px;max-width:1000px;line-height:1.6;color:#222}h1{font-size:22px;margin:0 0 6px}h2{font-size:16px;margin:22px 0 8px;border-bottom:1px solid #ddd;padding-bottom:4px}table{border-collapse:collapse;width:100%;font-size:13px}th,td{border:1px solid #ddd;padding:5px 7px;text-align:left}th{background:#f4f4f4}td.n{text-align:right;font-variant-numeric:tabular-nums}.pass{color:#0a6b28;font-weight:600}.red{color:#a11;font-weight:600}.note{background:#fbf7e6;border-left:4px solid #d9b74a;padding:9px 12px;margin:12px 0;font-size:13px}code{background:#f2f2f2;padding:1px 4px}</style></head><body>
-<h1>BigDomain 分片电池面 · R3691</h1>
-<div>渲染自 <code>tools/battery_shard_report.py</code>（跑 <code>tools/battery_shard.py</code> 的真实 stdout）· 2026-11-29T15:29:24</div>
-<div class="note"><b>本页是分片，不是全量电池：它只跑下列族，未覆盖的 68 套件仍是欠账。</b><br>全表册 849 套件 / 7568 判据；本页覆盖 781 套件 / 7121 判据（92.0%），未覆盖 68 套件。<br>分片不构成电池覆盖——<code>battery_shard.py</code> 自己拒绝 <code>--claim full</code>。</div>
+<h1>BigDomain 分片电池面 · R3692</h1>
+<div>渲染自 <code>tools/battery_shard_report.py</code>（跑 <code>tools/battery_shard.py</code> 的真实 stdout）· 2026-11-29T16:11:48</div>
+<div class="note"><b>本页是分片，不是全量电池：它只跑下列族，未覆盖的 61 套件仍是欠账。</b><br>全表册 849 套件 / 7568 判据；本页覆盖 788 套件 / 7163 判据（92.8%），未覆盖 61 套件。<br>分片不构成电池覆盖——<code>battery_shard.py</code> 自己拒绝 <code>--claim full</code>。</div>
 <h2>结论</h2>
-<p>VERDICT <span class="pass">PASS</span> · 绿族 210 / 210 · 族内套件 781 / 781 执行绿 · 判据 7121 · 判据数不一致 4 · 未比较判据 0（210/210 族已申报）</p>
+<p>VERDICT <span class="pass">PASS</span> · 绿族 217 / 217 · 族内套件 788 / 788 执行绿 · 判据 7163 · 判据数不一致 4 · 未比较判据 0（217/217 族已申报）</p>
 <h2>族读数</h2><table><tr><th>族</th><th>标签前缀</th><th>守护面</th><th>rc</th><th>套件</th><th>判据</th><th>未比较</th><th>绿/执行</th><th>耗时</th><th>结论</th></tr>
 <tr><td>大厅实时层</td><td><code>lobby</code></td><td>会话、房间、限流、UGC 闸、持久化</td><td class="n">0</td><td class="n">7</td><td class="n">118</td><td class="n">0</td><td class="n">7 / 7</td><td class="n">193.5s</td><td class="pass">GREEN</td></tr>
 <tr><td>OS 导出面</td><td><code>os-export</code></td><td>导出新鲜度、发布路径、一致性</td><td class="n">0</td><td class="n">23</td><td class="n">195</td><td class="n">0</td><td class="n">23 / 23</td><td class="n">58.5s</td><td class="pass">GREEN</td></tr>
@@ -217,6 +217,13 @@
 <tr><td>相似挂牌匹配面</td><td><code>ledger-apimarket-similar</code></td><td>相似挂牌匹配</td><td class="n">0</td><td class="n">1</td><td class="n">8</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">0.6s</td><td class="pass">GREEN</td></tr>
 <tr><td>供给面</td><td><code>ledger-apimarket-supply</code></td><td>开发供给</td><td class="n">0</td><td class="n">1</td><td class="n">8</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">0.6s</td><td class="pass">GREEN</td></tr>
 <tr><td>客单面</td><td><code>ledger-apimarket-ticketsize</code></td><td>客单价分布</td><td class="n">0</td><td class="n">1</td><td class="n">8</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">1.2s</td><td class="pass">GREEN</td></tr>
+<tr><td>探针注册表面</td><td><code>os-probe-seam-registry</code></td><td>探针注册表与幅面、判据数一致</td><td class="n">0</td><td class="n">1</td><td class="n">6</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">2.2s</td><td class="pass">GREEN</td></tr>
+<tr><td>探针扇出映射面</td><td><code>os-probe-seam-fanout-map</code></td><td>探针扇出关系图与调用点覆盖</td><td class="n">0</td><td class="n">1</td><td class="n">6</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">3.1s</td><td class="pass">GREEN</td></tr>
+<tr><td>探针转发作用域面</td><td><code>os-probe-seam-forwarding-scope</code></td><td>转发绑定的作用域判定</td><td class="n">0</td><td class="n">1</td><td class="n">6</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">10.3s</td><td class="pass">GREEN</td></tr>
+<tr><td>探针惰性作用域面</td><td><code>os-probe-seam-lazy-scope</code></td><td>惰性导入的作用域判定</td><td class="n">0</td><td class="n">1</td><td class="n">6</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">24.2s</td><td class="pass">GREEN</td></tr>
+<tr><td>探针动态导入作用域面</td><td><code>os-probe-seam-dynamic-import-scope</code></td><td>动态导入的作用域判定</td><td class="n">0</td><td class="n">1</td><td class="n">6</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">41.2s</td><td class="pass">GREEN</td></tr>
+<tr><td>探针常量绑定作用域面</td><td><code>os-probe-seam-constant-binding-scope</code></td><td>常量绑定的作用域判定</td><td class="n">0</td><td class="n">1</td><td class="n">6</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">0.2s</td><td class="pass">GREEN</td></tr>
+<tr><td>套件输出审计面</td><td><code>os-suite-output-audit</code></td><td>套件输出格式与审计闸</td><td class="n">0</td><td class="n">1</td><td class="n">6</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">2.8s</td><td class="pass">GREEN</td></tr>
 </table>
 <h2>逐套件行</h2>
 <h3 style="font-size:14px;margin:16px 0 6px">大厅实时层 （7 行）</h3>
@@ -1630,8 +1637,36 @@
 <table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
 <tr><td><code>ledger-apimarket-ticketsize</code></td><td class="n">0</td><td class="n">8</td><td class="n">0</td><td>PASS 8/8</td><td class="n">8</td><td class="n">1.2</td></tr>
 </table>
+<h3 style="font-size:14px;margin:16px 0 6px">探针注册表面 （1 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-probe-seam-registry</code></td><td class="n">0</td><td class="n">28</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">2.2</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">探针扇出映射面 （1 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-probe-seam-fanout-map</code></td><td class="n">0</td><td class="n">15</td><td class="n">0</td><td>PASS 15/15</td><td class="n">6</td><td class="n">3.1</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">探针转发作用域面 （1 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-probe-seam-forwarding-scope</code></td><td class="n">0</td><td class="n">32</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">10.3</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">探针惰性作用域面 （1 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-probe-seam-lazy-scope</code></td><td class="n">0</td><td class="n">35</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">24.2</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">探针动态导入作用域面 （1 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-probe-seam-dynamic-import-scope</code></td><td class="n">0</td><td class="n">39</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">41.2</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">探针常量绑定作用域面 （1 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-probe-seam-constant-binding-scope</code></td><td class="n">0</td><td class="n">34</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">0.2</td></tr>
+</table>
+<h3 style="font-size:14px;margin:16px 0 6px">套件输出审计面 （1 行）</h3>
+<table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
+<tr><td><code>os-suite-output-audit</code></td><td class="n">0</td><td class="n">6</td><td class="n">0</td><td>PASS 6/6</td><td class="n">6</td><td class="n">2.8</td></tr>
+</table>
 <h2>诚实注</h2><ul>
-<li>封面上的每个数都解析自分片器本次 stdout，源码不带这些数字的字面量；注册表大小取自本页跑的 210 族各自打印的 <code>SHARD scope=</code> 行，互不一致即拒渲染。</li>
+<li>封面上的每个数都解析自分片器本次 stdout，源码不带这些数字的字面量；注册表大小取自本页跑的 217 族各自打印的 <code>SHARD scope=</code> 行，互不一致即拒渲染。</li>
 <li>耗时逐次不同，所以 <code>--check</code> 不重跑套件；它复算的是json 逐字节重序列化、html 逐字节重渲染、各族判据数与注册表重新选择相等、汇总算术自洽、verdict=各族 rc 最大值映射。</li>
 <li>「未比较」取自每族尾行自报的 <code>crit_unchecked=</code>；该族尾行早于这个字段（R3081 之前）时页面写「未申报」，而不是实测的 0。</li>
 <li>本页不证明未被选中族的状态，也不替代全量电池；未覆盖套件数见首屏。</li>

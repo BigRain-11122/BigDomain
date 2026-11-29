@@ -1,0 +1,10 @@
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=4 selected_criteria=24 cap=600s leg_cap=200s overrides=1 exact=0 state=RUNNING
+SHARD selected os-probe-seam-forwarding-scope crit=6 path=..\os\test_probe_seam_forwarding_scope.py
+SHARD selected os-probe-seam-lazy-scope crit=6 path=..\os\test_probe_seam_lazy_scope.py
+SHARD selected os-probe-seam-dynamic-import-scope crit=6 path=..\os\test_probe_seam_dynamic_import_scope.py
+SHARD selected os-probe-seam-constant-binding-scope crit=6 path=..\os\test_probe_seam_constant_binding_scope.py
+SHARD row os-probe-seam-forwarding-scope rc=0 pass=32 fail=0 detail=yes suite=PASS 6/6 crit=6 10.7s
+SHARD row os-probe-seam-lazy-scope rc=0 pass=35 fail=0 detail=yes suite=PASS 6/6 crit=6 23.5s
+SHARD row os-probe-seam-dynamic-import-scope rc=0 pass=39 fail=0 detail=yes suite=PASS 6/6 crit=6 42.4s
+SHARD row os-probe-seam-constant-binding-scope rc=0 pass=34 fail=0 detail=yes suite=PASS 6/6 crit=6 0.2s
+SHARD rc=0 scope=SHARD selected=4 executed=4 green=4 criteria=24 crit_mismatch=0 elapsed=76.9s crit_checked=4 crit_unchecked=0

@@ -1,21 +1,21 @@
 {
   "ceo_face": {
-    "board_pages_skipped": ["preview/preview-pair-census.html (8610B)", "preview/face-sweep.html (8877B)", "preview/battery-shard-report.html (238511B)"],
-    "current": "2026-11-29 R3691 PRODUCT: the CEO battery page now carries the WHOLE marketplace board wall - one file moved (tools/battery_shard_report.py): 31 FAMILIES rows plus one comment, so the page reads families=210 selected=781 selected_criteria=7121 uncovered=68 cover=92.0 percent (json=283778B html=238511B). Before this window the wall still held 44 suites; after it the only apimarket suite left out is the bare ledger-apimarket label itself, which the prefix-nesting law forbids declaring because every row on this page would nest inside it.",
+    "board_pages_skipped": ["preview/preview-pair-census.html (8610B)", "preview/face-sweep.html (8877B)", "preview/battery-shard-report.html (243282B)"],
+    "current": "2026-11-29 R3692 PRODUCT: the CEO battery page now grades the first slice of the probe wall and the os-suite output board - one file moved (tools/battery_shard_report.py): seven FAMILIES rows plus one comment, no existing row edited, no arm deleted, no threshold widened, and the edited source scans 76302 bytes with a maximum byte value of 126.",
     "do": "2026-11-25 R3456 PRODUCT: the answer-revision question now has a door - api_answer_history (live with AC-AMAW1..8 and its own suite on disk) had zero readers across tools/, preview/ and src/os, so 'which answer was rewritten, what did it say before, what does it say now and how often did it change' could only be read by calling the sandbox from a shell - while api_seller_answers and api_listing_qna publish only the CURRENT wording.",
     "last_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]",
     "latest_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]",
     "latest_artifact_abs": "C:\\Users\\sjs20\\Desktop\\FluxGroup\\domain\\BigDomain\\preview\\first-yuan-chain.html",
-    "latest_artifact_note": "newest artifact this window is EVIDENCE, not a product page: qa/round-R3691-plan.log (11568B, 2026-11-29, sha256 7f1a7b70bd29)",
-    "latest_evidence": "qa/round-R3691-plan.log (11568B, 2026-11-29, sha256 7f1a7b70bd29)",
+    "latest_artifact_note": "newest artifact this window is EVIDENCE, not a product page: qa/round-R3692-ring.log (986B, 2026-11-29, sha256 ffd28d12c29d)",
+    "latest_evidence": "qa/round-R3692-ring.log (986B, 2026-11-29, sha256 ffd28d12c29d)",
     "newest_pair_on_disk_is_board": true,
     "next_milestone": "[R3691] next window (<=48h): (0) **carrier**：`state_fold_run.py --check` + `logs_toolkit append --check` 首动作（本窗读 53064/78500，写后约 58.8K，余约 19.7K）。(1) **apimarket 墙已收口**：页上只剩裸件 `ledger-apimarket`（7 判据）按嵌套律永不入族——不再作为待办，页上点名即可。(2) **两墙是唯一剩余质量**：`os-probe` 53 套件/318 判据、`os-suite` 13 套件/111 判据（R3647 实测 522.4s）；下窗先只读测 `os-probe` 单腿成本，再决定是否分窗切。(3) **benchmarks refresh due 2026-12-01**（`benchmarks_refreshed=2026-11-24`）：12-01 起第一个窗以刷新轮开局（P-2026-09-24-56）。(4) **S4U 仍未落地**：`BigDomain-OSLoop` `LogonType=Interactive`；正法=提权会话跑 `src/os/register_loop_task.ps1`，读回必须是 S4U。(5) **照旧挂账**：全量 battery 未跑、reconcile 证据腿仍 `qa/reconcile-all-R2739.log`、`state/qa_replacements.jsonl` broken=5、三个 `qa/crawl-*` 非本窗所写。(6) **顺序律**：state/板面先写、环最后跑；提交后再跑一次 `python src/os/export_round.py` 落 `commit` 括号并只提交导出件，禁手改导出件。(7) **R3691 两条新判例**：①`logs_toolkit append` **每次调用都把 tick 加一**——本窗先追加 8 行（tick 3691）再追加 2 行正门修复行（tick 3692），正门 `AC-EXPW1` 当场读 `FAIL current does not start with the live tick R3692`；正法=**一个窗口只 append 一次**（把修复行并入同一批），若已多升则用只读脚本改回本轮号并复跑 `append --check`+`export_round.py`（本窗即如此校正，`tmp/fix_tick_R3691.py`）——**禁再用 PS 文本写 state.json**（本窗首次用 `io.open(...,newline='')` 改写把 CRLF 抹成 LF，carrier 立刻报 (truncated)",
-    "next_milestone_due": "2026-12-01T15:47:07+08:00",
-    "updated_at": "2026-11-29T15:47:07+08:00",
+    "next_milestone_due": "2026-12-01T16:15:36+08:00",
+    "updated_at": "2026-11-29T16:15:36+08:00",
     "heartbeat": {
       "tick": 3690,
-      "state_tick": 3691,
-      "lag": 1,
+      "state_tick": 3692,
+      "lag": 2,
       "verdict": "FLAG",
       "reason": "heartbeat_row_debt"
     },
@@ -35,14 +35,14 @@
       "criteria_claims": 0
     },
     "corpus": {
-      "files": 5129,
-      "bytes": 512304816,
+      "files": 5141,
+      "bytes": 512322914,
       "mb": 512.3,
-      "readable": 5129
+      "readable": 5141
     }
   },
-  "current": "2026-11-29 R3691 PRODUCT: the CEO battery page now carries the WHOLE marketplace board wall - one file moved (tools/battery_shard_report.py): 31 FAMILIES rows plus one comment, so the page reads families=210 selected=781 selected_criteria=7121 uncovered=68 cover=92.0 percent (json=283778B html=238511B). Before this window the wall still held 44 suites; after it the only apimarket suite left out is the bare ledger-apimarket label itself, which the prefix-nesting law forbids declaring because every row on this page would nest inside it.",
-  "claims": {"claimed": 20, "captured": 1, "contradicted": 1, "uncaptured": 18, "historic": 1, "rows": 112, "present": true, "census_ts": "2026-11-29T15:47:07+08:00"},
+  "current": "2026-11-29 R3692 PRODUCT: the CEO battery page now grades the first slice of the probe wall and the os-suite output board - one file moved (tools/battery_shard_report.py): seven FAMILIES rows plus one comment, no existing row edited, no arm deleted, no threshold widened, and the edited source scans 76302 bytes with a maximum byte value of 126.",
+  "claims": {"claimed": 20, "captured": 1, "contradicted": 1, "uncaptured": 18, "historic": 1, "rows": 112, "present": true, "census_ts": "2026-11-29T16:15:36+08:00"},
   "chain": {"present": true, "rows": 112, "broken": 5, "path": "state/qa_replacements.jsonl", "partial": 5, "declared": 1, "unexplained": 0, "adjudication": "OK", "landed_ok": 6, "landed_missing": 0, "rewritten": 0, "excused": 1},
   "depts": [
     {
@@ -71,10 +71,10 @@
       "t": "复用 docs/research/ 调研面正名扩权（X068·零新编制零新循环零新台账）；席位=宿主 OSLoop 常驻执行体兼任（一人多岗·L0 承载）；台账=docs/research/ R-件编目 12 件（README=编目面）；节律=周轮前沿扫描寄宿 OSLoop 认领步+scan_five_still 条件项；职能三件套=即 hot 即报 24h+统计面板复用 status-export/global-benchmarks（M5 直读）+P-65 应用表挂承接；首件接产=U231 块面件（R318·总规 v1.1 收口 ≤09-28 12:00）"
     }
   ],
-  "do": "2026-11-29 R3691 PRODUCT: the CEO battery page now carries the WHOLE marketplace board wall - one file moved (tools/battery_shard_report.py): 31 FAMILIES rows plus one comment, so the page reads families=210 selected=781 selected_criteria=7121 uncovered=68 cover=92.0 percent (json=283778B html=238511B). Before this window the wall still held 44 suites; after it the only apimarket suite left out is the bare ledger-apimarket label itself, which the prefix-nesting law forbids declaring because every row on this page would nest inside it.",
-  "export_ts": "2026-11-29T15:47:07+08:00",
+  "do": "2026-11-29 R3692 PRODUCT: the CEO battery page now grades the first slice of the probe wall and the os-suite output board - one file moved (tools/battery_shard_report.py): seven FAMILIES rows plus one comment, no existing row edited, no arm deleted, no threshold widened, and the edited source scans 76302 bytes with a maximum byte value of 126.",
+  "export_ts": "2026-11-29T16:15:36+08:00",
   "latest_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]",
-  "latest_evidence": "qa/round-R3691-plan.log (11568B, 2026-11-29, sha256 7f1a7b70bd29)",
+  "latest_evidence": "qa/round-R3692-ring.log (986B, 2026-11-29, sha256 ffd28d12c29d)",
   "next_milestone": "[R3691] next window (<=48h): (0) **carrier**：`state_fold_run.py --check` + `logs_toolkit append --check` 首动作（本窗读 53064/78500，写后约 58.8K，余约 19.7K）。(1) **apimarket 墙已收口**：页上只剩裸件 `ledger-apimarket`（7 判据）按嵌套律永不入族——不再作为待办，页上点名即可。(2) **两墙是唯一剩余质量**：`os-probe` 53 套件/318 判据、`os-suite` 13 套件/111 判据（R3647 实测 522.4s）；下窗先只读测 `os-probe` 单腿成本，再决定是否分窗切。(3) **benchmarks refresh due 2026-12-01**（`benchmarks_refreshed=2026-11-24`）：12-01 起第一个窗以刷新轮开局（P-2026-09-24-56）。(4) **S4U 仍未落地**：`BigDomain-OSLoop` `LogonType=Interactive`；正法=提权会话跑 `src/os/register_loop_task.ps1`，读回必须是 S4U。(5) **照旧挂账**：全量 battery 未跑、reconcile 证据腿仍 `qa/reconcile-all-R2739.log`、`state/qa_replacements.jsonl` broken=5、三个 `qa/crawl-*` 非本窗所写。(6) **顺序律**：state/板面先写、环最后跑；提交后再跑一次 `python src/os/export_round.py` 落 `commit` 括号并只提交导出件，禁手改导出件。(7) **R3691 两条新判例**：①`logs_toolkit append` **每次调用都把 tick 加一**——本窗先追加 8 行（tick 3691）再追加 2 行正门修复行（tick 3692），正门 `AC-EXPW1` 当场读 `FAIL current does not start with the live tick R3692`；正法=**一个窗口只 append 一次**（把修复行并入同一批），若已多升则用只读脚本改回本轮号并复跑 `append --check`+`export_round.py`（本窗即如此校正，`tmp/fix_tick_R3691.py`）——**禁再用 PS 文本写 state.json**（本窗首次用 `io.open(...,newline='')` 改写把 CRLF 抹成 LF，carrier 立刻报 (truncated)",
   "outs": [
     "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]",
@@ -218,20 +218,20 @@
     "shortfall_total": 15,
     "verdict": "FLOOR-DEBT"
   },
-  "results": [["3691", "OSLoop 执行 tick"]],
+  "results": [["3692", "OSLoop 执行 tick"]],
   "results_archive": {
     "bytes": 336680,
     "count": 179,
     "path": "logs/status-export-legacy-2026-11.json",
     "sha256": "f69438b333bfdcbfdfdb15a0416cd84cae18fb5f4b7d5b1f4048e7489b62f8e7"
   },
-  "self_drive": {"window": "2026-11-23..2026-11-29", "window_days": 7, "log_lines_in_window": 74, "idle_fast_mention_lines": 0, "no_pullable_mention_lines": 0, "substantive_non_idle_mention_lines": 64, "proposals_total": 11, "proposals_open": 9, "queue_main_open": 6, "queue_tech_open": 5, "queue_explore_open": 1},
-  "state_bytes": 60721,
-  "next_milestone_due": "2026-12-01T15:47:07+08:00",
+  "self_drive": {"window": "2026-11-23..2026-11-29", "window_days": 7, "log_lines_in_window": 82, "idle_fast_mention_lines": 0, "no_pullable_mention_lines": 0, "substantive_non_idle_mention_lines": 71, "proposals_total": 11, "proposals_open": 9, "queue_main_open": 6, "queue_tech_open": 5, "queue_explore_open": 1},
+  "state_bytes": 65891,
+  "next_milestone_due": "2026-12-01T16:15:36+08:00",
   "heartbeat": {
     "tick": 3690,
-    "state_tick": 3691,
-    "lag": 1,
+    "state_tick": 3692,
+    "lag": 2,
     "verdict": "FLAG",
     "reason": "heartbeat_row_debt"
   },
@@ -251,9 +251,9 @@
     "criteria_claims": 0
   },
   "corpus": {
-    "files": 5129,
-    "bytes": 512304816,
+    "files": 5141,
+    "bytes": 512322914,
     "mb": 512.3,
-    "readable": 5129
+    "readable": 5141
   }
 }

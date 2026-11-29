@@ -1,0 +1,6 @@
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=1 selected_criteria=24 cap=600s leg_cap=240s overrides=1 exact=0 state=RUNNING
+SHARD selected os-suite-closing-row-census crit=24 path=..\os\test_suite_closing_row_census.py
+SHARD row os-suite-closing-row-census rc=124 pass=15 fail=0 detail=yes suite=none crit=24 240.0s timeout=yes
+SHARD rc=2 scope=SHARD selected=1 executed=1 green=0 criteria=24 crit_mismatch=0 elapsed=240.0s crit_checked=0 crit_unchecked=1
+SHARD disclosure crit_unchecked=os-suite-closing-row-census
+SHARD red os-suite-closing-row-census:rc=124

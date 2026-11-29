@@ -515,6 +515,20 @@ FAMILIES = (
     ("ledger-apimarket-similar", "\u76f8\u4f3c\u6302\u724c\u5339\u914d\u9762", "\u76f8\u4f3c\u6302\u724c\u5339\u914d"),
     ("ledger-apimarket-supply", "\u4f9b\u7ed9\u9762", "\u5f00\u53d1\u4f9b\u7ed9"),
     ("ledger-apimarket-ticketsize", "\u5ba2\u5355\u9762", "\u5ba2\u5355\u4ef7\u5206\u5e03"),
+    # R3692: the two remaining walls were measured before one row was written.
+    # The deep probe legs cost about 83s each (measured:
+    # os-probe-seam-unnameable-part-joiner-escaped-scope 83.3s for 6 criteria),
+    # so 53 probe suites do not fit a window; the shallow ones are cheap and
+    # are taken here (2.3s, 2.9s, 10.7s, 23.5s, 42.4s, 0.2s), plus the one
+    # os-suite board that ran in 3.0s. os-suite-closing-row-census was measured
+    # rc=124 under a 240s leg cap, so it stays out by cost rather than choice.
+    ("os-probe-seam-registry", "\u63a2\u9488\u6ce8\u518c\u8868\u9762", "\u63a2\u9488\u6ce8\u518c\u8868\u4e0e\u5e45\u9762\u3001\u5224\u636e\u6570\u4e00\u81f4"),
+    ("os-probe-seam-fanout-map", "\u63a2\u9488\u6247\u51fa\u6620\u5c04\u9762", "\u63a2\u9488\u6247\u51fa\u5173\u7cfb\u56fe\u4e0e\u8c03\u7528\u70b9\u8986\u76d6"),
+    ("os-probe-seam-forwarding-scope", "\u63a2\u9488\u8f6c\u53d1\u4f5c\u7528\u57df\u9762", "\u8f6c\u53d1\u7ed1\u5b9a\u7684\u4f5c\u7528\u57df\u5224\u5b9a"),
+    ("os-probe-seam-lazy-scope", "\u63a2\u9488\u60f0\u6027\u4f5c\u7528\u57df\u9762", "\u60f0\u6027\u5bfc\u5165\u7684\u4f5c\u7528\u57df\u5224\u5b9a"),
+    ("os-probe-seam-dynamic-import-scope", "\u63a2\u9488\u52a8\u6001\u5bfc\u5165\u4f5c\u7528\u57df\u9762", "\u52a8\u6001\u5bfc\u5165\u7684\u4f5c\u7528\u57df\u5224\u5b9a"),
+    ("os-probe-seam-constant-binding-scope", "\u63a2\u9488\u5e38\u91cf\u7ed1\u5b9a\u4f5c\u7528\u57df\u9762", "\u5e38\u91cf\u7ed1\u5b9a\u7684\u4f5c\u7528\u57df\u5224\u5b9a"),
+    ("os-suite-output-audit", "\u5957\u4ef6\u8f93\u51fa\u5ba1\u8ba1\u9762", "\u5957\u4ef6\u8f93\u51fa\u683c\u5f0f\u4e0e\u5ba1\u8ba1\u95f8"),
 )
 LINKS = ("index.html", "lobby-session-trace.html", "ledger-reconcile-face.html")
 

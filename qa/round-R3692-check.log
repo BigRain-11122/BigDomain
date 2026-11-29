@@ -1,0 +1,3 @@
+BSR-CHECK round=R3692 tick=R3691 snapshot_lag=yes
+BSR-CHECK name=battery-shard-report checks=8 html=243282B json=288913B bytes_html=243282 bytes_json=288913 verdict=PASS read_only=True
+BSR-CHECK VERDICT PASS

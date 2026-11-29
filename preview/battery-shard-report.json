@@ -12009,26 +12009,236 @@
           "suite": "PASS 8/8"
         }
       ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 2.2,
+      "executed": 1,
+      "green": 1,
+      "guards": "探针注册表与幅面、判据数一致",
+      "key": "探针注册表面",
+      "match": "os-probe-seam-registry",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7568,
+      "registry_suites": 849,
+      "selected": 1,
+      "selected_criteria": 6,
+      "suites": [
+        {
+          "crit": 6,
+          "detail": "yes",
+          "elapsed_s": 2.2,
+          "fail": 0,
+          "label": "os-probe-seam-registry",
+          "pass": 28,
+          "rc": 0,
+          "suite": "PASS 6/6"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 3.1,
+      "executed": 1,
+      "green": 1,
+      "guards": "探针扇出关系图与调用点覆盖",
+      "key": "探针扇出映射面",
+      "match": "os-probe-seam-fanout-map",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7568,
+      "registry_suites": 849,
+      "selected": 1,
+      "selected_criteria": 6,
+      "suites": [
+        {
+          "crit": 6,
+          "detail": "yes",
+          "elapsed_s": 3.1,
+          "fail": 0,
+          "label": "os-probe-seam-fanout-map",
+          "pass": 15,
+          "rc": 0,
+          "suite": "PASS 15/15"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 10.3,
+      "executed": 1,
+      "green": 1,
+      "guards": "转发绑定的作用域判定",
+      "key": "探针转发作用域面",
+      "match": "os-probe-seam-forwarding-scope",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7568,
+      "registry_suites": 849,
+      "selected": 1,
+      "selected_criteria": 6,
+      "suites": [
+        {
+          "crit": 6,
+          "detail": "yes",
+          "elapsed_s": 10.3,
+          "fail": 0,
+          "label": "os-probe-seam-forwarding-scope",
+          "pass": 32,
+          "rc": 0,
+          "suite": "PASS 6/6"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 24.2,
+      "executed": 1,
+      "green": 1,
+      "guards": "惰性导入的作用域判定",
+      "key": "探针惰性作用域面",
+      "match": "os-probe-seam-lazy-scope",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7568,
+      "registry_suites": 849,
+      "selected": 1,
+      "selected_criteria": 6,
+      "suites": [
+        {
+          "crit": 6,
+          "detail": "yes",
+          "elapsed_s": 24.2,
+          "fail": 0,
+          "label": "os-probe-seam-lazy-scope",
+          "pass": 35,
+          "rc": 0,
+          "suite": "PASS 6/6"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 41.2,
+      "executed": 1,
+      "green": 1,
+      "guards": "动态导入的作用域判定",
+      "key": "探针动态导入作用域面",
+      "match": "os-probe-seam-dynamic-import-scope",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7568,
+      "registry_suites": 849,
+      "selected": 1,
+      "selected_criteria": 6,
+      "suites": [
+        {
+          "crit": 6,
+          "detail": "yes",
+          "elapsed_s": 41.2,
+          "fail": 0,
+          "label": "os-probe-seam-dynamic-import-scope",
+          "pass": 39,
+          "rc": 0,
+          "suite": "PASS 6/6"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 0.2,
+      "executed": 1,
+      "green": 1,
+      "guards": "常量绑定的作用域判定",
+      "key": "探针常量绑定作用域面",
+      "match": "os-probe-seam-constant-binding-scope",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7568,
+      "registry_suites": 849,
+      "selected": 1,
+      "selected_criteria": 6,
+      "suites": [
+        {
+          "crit": 6,
+          "detail": "yes",
+          "elapsed_s": 0.2,
+          "fail": 0,
+          "label": "os-probe-seam-constant-binding-scope",
+          "pass": 34,
+          "rc": 0,
+          "suite": "PASS 6/6"
+        }
+      ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 2.8,
+      "executed": 1,
+      "green": 1,
+      "guards": "套件输出格式与审计闸",
+      "key": "套件输出审计面",
+      "match": "os-suite-output-audit",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7568,
+      "registry_suites": 849,
+      "selected": 1,
+      "selected_criteria": 6,
+      "suites": [
+        {
+          "crit": 6,
+          "detail": "yes",
+          "elapsed_s": 2.8,
+          "fail": 0,
+          "label": "os-suite-output-audit",
+          "pass": 6,
+          "rc": 0,
+          "suite": "PASS 6/6"
+        }
+      ]
     }
   ],
-  "generated_at": "2026-11-29T15:29:24",
-  "not_the_battery": "本页是分片，不是全量电池：它只跑下列族，未覆盖的 68 套件仍是欠账。",
+  "generated_at": "2026-11-29T16:11:48",
+  "not_the_battery": "本页是分片，不是全量电池：它只跑下列族，未覆盖的 61 套件仍是欠账。",
   "registry": {
     "criteria": 7568,
     "suites": 849
   },
-  "round": "R3691",
+  "round": "R3692",
   "totals": {
-    "cover_pct": 92.0,
+    "cover_pct": 92.8,
     "crit_mismatch": 4,
     "crit_unchecked": 0,
-    "crit_unchecked_seen": 210,
-    "families": 210,
-    "green_families": 210,
+    "crit_unchecked_seen": 217,
+    "families": 217,
+    "green_families": 217,
     "red_families": 0,
-    "selected": 781,
-    "selected_criteria": 7121,
-    "uncovered_suites": 68
+    "selected": 788,
+    "selected_criteria": 7163,
+    "uncovered_suites": 61
   },
   "verdict": "PASS"
 }

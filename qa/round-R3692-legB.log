@@ -1,0 +1,4 @@
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=2 selected_criteria=30 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-probe-seam-fanout-map crit=6 path=..\os\test_probe_seam_fanout_map.py
+SHARD selected os-suite-closing-row-census crit=24 path=..\os\test_suite_closing_row_census.py
+SHARD row os-probe-seam-fanout-map rc=0 pass=15 fail=0 detail=yes suite=PASS 15/15 crit=6 3.0s
