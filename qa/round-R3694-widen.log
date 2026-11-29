@@ -1,0 +1,3 @@
+WIDEN leg 不可命名尾面 rc=0 parse=ok selected=2 criteria=12 mismatch=0 unchecked=0 118.0s
+WIDEN leg 别名表达式面 rc=0 parse=ok selected=1 criteria=6 mismatch=0 unchecked=0 68.4s
+WIDEN landed json=308365B html=260880B verdict=PASS families=239 selected=821 criteria=7376 uncovered=28 cover=96.7 new_rows=2

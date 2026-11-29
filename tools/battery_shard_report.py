@@ -556,6 +556,12 @@ FAMILIES = (
     ("os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-base", "\u522b\u540d\u5c5e\u6027\u57fa\u9762", "\u522b\u540d\u5c5e\u6027\u57fa\u5224\u5b9a"),
     ("os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-predicate", "\u522b\u540d\u5c5e\u6027\u8c13\u8bcd\u9762", "\u522b\u540d\u5c5e\u6027\u8c13\u8bcd\u5224\u5b9a"),
     ("os-suite-matrix-reconcile", "\u77e9\u9635\u5bf9\u8d26\u9762", "\u6c99\u7bb1\u5957\u4ef6\u77e9\u9635\u4e0e\u6ce8\u518c\u8868\u5bf9\u8d26"),
+    # R3694: the probe tail that is still uncovered was priced leg by leg. The
+    # twenty-suite alias chain costs about 25 minutes (one leg alone measured
+    # 138.8s), so it stays out; these two prefixes are the only lawful ones
+    # left that close inside two minutes, and neither nests in a landed prefix.
+    ("os-probe-seam-unnameable-", "\u4e0d\u53ef\u547d\u540d\u5c3e\u9762", "\u6df1\u63a2\u9488\u4e0d\u53ef\u547d\u540d\u7684\u4e24\u652f\u5c3e"),
+    ("os-probe-seam-alias-expression-scope", "\u522b\u540d\u8868\u8fbe\u5f0f\u9762", "\u522b\u540d\u8868\u8fbe\u5f0f\u7684\u4f5c\u7528\u57df"),
 )
 LINKS = ("index.html", "lobby-session-trace.html", "ledger-reconcile-face.html")
 
