@@ -447,6 +447,16 @@ FAMILIES = (
     ("os-status-export", "OS \u5bfc\u51fa\u65b0\u9c9c\u5ea6\u9762", "\u5bfc\u51fa\u65b0\u9c9c\u5ea6\u5224\u51b3\u3001\u9648\u65e7\u8bc1\u636e\u70b9\u540d\u3001CEO \u95e8\u9762\u5f53\u524d\u6027"),
     ("preview-pair-census", "\u914d\u5bf9\u666e\u67e5\u9762", "\u914d\u5bf9\u666e\u67e5\u3001\u540c\u8f6e\u4e0e\u540c\u63d0\u4ea4\u3001\u5386\u53f2\u5288\u5206"),
     ("face-pair-receipt", "\u9010\u9762\u914d\u5bf9\u56de\u6267\u9762", "\u9010\u9762\u56de\u6267\u3001\u6e32\u67d3\u6bd4\u5bf9\u3001\u53d1\u5e03\u901a\u9053"),
+    # R3688: ledger-apimarket is the last wall (150 suites / 1194 criteria) and
+    # cannot fit one window, so it is split by measured sub-prefix the same way
+    # the ledger line was. These two legs were graded green standalone BEFORE
+    # their rows existed: search 4 suites / 32 criteria in 1.2s, devboard 7/50
+    # in 2.2s. They are the marketplace face a buyer actually touches - listing
+    # discovery (paging, sort, stock filter) and the developer board that shows
+    # the same market to the seller - so they are two rows, not one. Each prefix
+    # overlaps no other family prefix.
+    ("ledger-apimarket-search", "\u5546\u54c1\u68c0\u7d22\u9762", "\u68c0\u7d22\u3001\u5206\u9875\u3001\u6392\u5e8f\u3001\u5e93\u5b58\u8fc7\u6ee4"),
+    ("ledger-apimarket-devboard", "\u5f00\u53d1\u8005\u770b\u677f\u9762", "\u770b\u677f\u3001\u6708\u805a\u5408\u3001\u8fb9\u754c\u4e0e\u95e8\u63a7\u6301\u4e45\u5316"),
 )
 LINKS = ("index.html", "lobby-session-trace.html", "ledger-reconcile-face.html")
 
