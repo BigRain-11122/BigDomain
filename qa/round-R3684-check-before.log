@@ -1,0 +1,6 @@
+CHECK chain  PASS VERDICT PASS legs=2 entries=2 tx=1 reconcile_rc=0 html=5397B read_only=True
+CHECK index  PASS VERDICT PASS 23/23 fingerprint=a1c159f7f0781cdf
+CHECK sweep  PASS VERDICT PASS 21/21
+CHECK census PASS PPC-CHECK VERDICT PASS read_only=True html=108 paired=105 history_split=7 channel_receipt=6 frozen_excused=11 same_commit=5 explained=10
+CHECK export PASS VERDICT PASS tick=2026-11-29 R3683 PRODUCT: th
+VERDICT PASS checks=5/5 read_only=True

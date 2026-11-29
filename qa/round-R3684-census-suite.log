@@ -1,0 +1,17 @@
+PASS AC-PPC1 arms=[True, True, True, True] html=108 classified=108
+PASS AC-PPC2 same_gap_4h -> same-commit vs history-split
+PASS AC-PPC3 oldest=apimarket-report-refunds splits=7
+PASS AC-PPC4 landed_pair=True tamper_caught=True label_and_stamp_ignored=True html_label=True html_digit=True
+PASS AC-PPC5 self_absent=True
+PASS AC-PPC6 both=frozen-excused half=html-only moved=json-only same_run=same-run
+PASS AC-PPC8 mirrors=['face-sweep', 'index'] named_in_html=['index'] run_time_faces=['face-sweep'] no_measurement=True narrow=True detect=True reading_compared=True
+PASS AC-PPC9 mirror_without_clock=True paired_rows=104 commit_still_compared=True
+PASS AC-PPC13 stamp_rows=['face-sweep'] run_time_faces=['face-sweep'] detected=True no_measurement=True class_compared=True
+PASS AC-PPC14 clock_only_silent=True crown_loud=True naming_agrees=True html_clock_silent=True html_name_loud=True row_order_silent=True row_text_loud=True
+PASS AC-PPA1 splits=7 admitted=4 after=3
+PASS AC-PPA2 admitted=4 recount=True bound=True blocked_rows_named=True
+PASS AC-PPA3 controls=['binding-digest-moved-one-hex', 'json-claim-dropped', 'no-receipt-at-all']
+PASS AC-PPA4 landed_pair=True tamper_caught=True label_ignored=True
+PASS AC-PPA5 clean=0 stale_named=True missing_named=True
+PASS AC-PPC7 repo_untouched=True
+SUITE PASS 16/16

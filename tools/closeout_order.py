@@ -1,4 +1,4 @@
-"""Close the four-face ordering ring with one executable order.
+"""Close the five-face ordering ring with one executable order.
 
 Why this exists: R3298 measured a ring instead of a clock. Each face carries a
 back-hop block whose data-back-bytes holds the ENTRY page's byte count
@@ -138,6 +138,14 @@ STEPS = [
     ("index", "tools/deliverable_index.py", []),
     ("backhop", "tools/face_backhop.py", ["--write"]),
     ("sweep", "tools/face_sweep.py", []),
+    # R3684: the page-pair census is the FIFTH face, and it belongs between the
+    # sweep and the export for two measured reasons. It digests EVERY preview
+    # half page (its side() records each sha), so it must run after the sweep
+    # has stamped its own board. And its --write re-derives the CEO export face
+    # through refresh_face(), so it must run BEFORE the export step, which is
+    # the last writer of that document. It moves no preview page byte, so it
+    # cannot move the index byte count the back-hop channel embeds.
+    ("census", "tools/preview_pair_census.py", ["--write"]),
     ("export", "src/os/export_round.py", []),
 ]
 
@@ -172,6 +180,10 @@ EDGES = [
     ("sweep", "index", "bytes", "tools/face_sweep.py", ("preview/index.html")),
     ("sweep", "chain", "bytes", "tools/face_sweep.py", "preview/first-yuan-chain.html"),
     ("export", "sweep", "mtime", "src/os/export_round.py", "BOARD_PAGES"),
+    # R3684: the census digests every preview half page, so every writer of a
+    # preview page feeds it. The sweep is the last such writer in this order.
+    ("census", "sweep", "bytes", "tools/preview_pair_census.py",
+     'os.path.join(PREVIEW, "*.html")'),
 ]
 
 # (reader, writer, kind, landed page, prefix, width) - AC-COO10. The census day
@@ -227,11 +239,26 @@ EVIDENCE_READERS = (
 )
 EVIDENCE_LEAK = "EVIDENCE-EDGE "
 
+# AC-COO14 (R3684). The page-pair census is the ring's FIFTH face, and its
+# place in the order is a measured claim rather than a preference: it digests
+# every preview half page, so it must run after the sweep (the last preview
+# writer), and its --write re-derives the CEO export document through
+# refresh_face(), so it must run before the export step (the last writer of that
+# document). The arms read the declarations above and the producer's own source,
+# so dropping the step, moving it across either neighbour, or taking the write
+# or the export re-derivation out of the producer reddens here instead of
+# leaving the ring quietly four-faced again.
+CENSUS_FACE = "census"
+CENSUS_PRODUCER = "tools/preview_pair_census.py"
+CENSUS_LEAK = "CENSUS-FACE "
+CENSUS_WRITE_MARKS = ("JSON_OUT", "HTML_OUT", "refresh_face()", '"--write"')
+
 # The standalone check face of each artifact (read-only, prints VERDICT).
 CHECKS = [
     ("chain", "tools/first_yuan_chain.py", ["--check"]),
     ("index", "tools/deliverable_index.py", ["--check"]),
     ("sweep", "tools/face_sweep.py", ["--check"]),
+    ("census", "tools/preview_pair_census.py", ["--check"]),
     ("export", "src/os/export_round.py", ["--check"]),
 ]
 
@@ -617,6 +644,64 @@ def evidence_row():
     return all(arms.values())
 
 
+def census_view():
+    """AC-COO14 arms: the census is declared as a ring face and placed by its edges.
+
+    Every arm is derived: the step list, the check list, the edge table and the
+    producer's own source. A read that can only be a copy of the declaration is
+    refused - the placement arms compare POSITIONS inside the declared order,
+    and the producer arm reads the file, never this module's constants alone.
+    """
+    steps = [n for n, _, _ in STEPS]
+    at = steps.index(CENSUS_FACE) if CENSUS_FACE in steps else -1
+    sweep_at = steps.index("sweep") if "sweep" in steps else -1
+    export_at = steps.index("export") if "export" in steps else -1
+    check_args = [args for n, _, args in CHECKS if n == CENSUS_FACE]
+    path = os.path.join(ROOT, CENSUS_PRODUCER)
+    source = ""
+    if os.path.isfile(path):
+        with io.open(path, "r", encoding="utf-8", errors="replace") as fh:
+            source = fh.read()
+    missing_marks = [m for m in CENSUS_WRITE_MARKS if m not in source]
+    edges = [e for e in EDGES if e[0] == CENSUS_FACE]
+    edge_ok = False
+    for _reader, _writer, _kind, relpath, token in edges:
+        abs_path = os.path.join(ROOT, relpath)
+        if os.path.isfile(abs_path):
+            with io.open(abs_path, "r", encoding="utf-8", errors="replace") as fh:
+                if token in fh.read():
+                    edge_ok = True
+    leaked = []
+    for name in sorted(os.listdir(PREVIEW)):
+        if not name.endswith(".html"):
+            continue
+        with io.open(os.path.join(PREVIEW, name), "r", encoding="utf-8",
+                     errors="replace") as fh:
+            if CENSUS_LEAK in fh.read():
+                leaked.append(name)
+    arms = {
+        "in-steps": at >= 0,
+        "after-sweep": at >= 0 and sweep_at >= 0 and at > sweep_at,
+        "before-export": at >= 0 and export_at >= 0 and at < export_at,
+        "in-checks": check_args == [["--check"]],
+        "producer-writes-the-pair": bool(source) and not missing_marks,
+        "edge-declared": edge_ok,
+        "no-page-carries-it": not leaked,
+    }
+    return arms, missing_marks, len(edges)
+
+
+def census_row():
+    """Print the fifth-face declaration and grade AC-COO14. Returns True/False."""
+    arms, missing_marks, nedges = census_view()
+    print("CENSUS-FACE steps=%d checks=%d edges=%d producer=%s missing=%s"
+          % (len(STEPS), len(CHECKS), nedges, CENSUS_PRODUCER,
+             ",".join(missing_marks) or "none"))
+    print("AC-COO14 %s %s" % ("PASS" if all(arms.values()) else "FAIL",
+                              " ".join("%s=%s" % (k, v) for k, v in sorted(arms.items()))))
+    return all(arms.values())
+
+
 def cmd_plan():
     print("STEPS %d %s" % (len(STEPS), ",".join(n for n, _, _ in STEPS)))
     gone = missing_steps()
@@ -637,6 +722,7 @@ def cmd_plan():
     remedy_ok = remedy_row()
     passes_ok = day_passes_row()
     evidence_ok = evidence_row()
+    census_ok = census_row()
     bad = [r for r in edge_report() if not (r["file_present"] and r["token_found"])]
     if bad:
         print("VERDICT FAIL %d orphan-edge(s): %s"
@@ -656,6 +742,9 @@ def cmd_plan():
         return 2
     if not evidence_ok:
         print("VERDICT FAIL AC-COO13 evidence input edge")
+        return 2
+    if not census_ok:
+        print("VERDICT FAIL AC-COO14 census fifth face")
         return 2
     print("VERDICT PASS edges=%d cycles=%d" % (len(EDGES), len(cycles)))
     return 0
@@ -677,7 +766,8 @@ def cmd_dry():
     if not unchanged:
         print("VERDICT FAIL dry run changed bytes (AC-COO5)")
         return 2
-    print("VERDICT PASS dry-run checks=4/4 read_only=True")
+    print("VERDICT PASS dry-run checks=%d/%d read_only=True"
+          % (len(CHECKS), len(CHECKS)))
     return 0
 
 
@@ -697,7 +787,8 @@ def cmd_check():
                 print("REDGE %s <- %s bytes %s" % (e[0], e[1], e[3]))
         print("VERDICT FAIL red=%s read_only=True" % ",".join(red))
         return 2
-    print("VERDICT PASS checks=4/4 read_only=True")
+    print("VERDICT PASS checks=%d/%d read_only=True"
+          % (len(CHECKS), len(CHECKS)))
     return 0
 
 
@@ -728,8 +819,8 @@ def cmd_write():
             print("PASS%d CHECK %-6s %s %s" % (pass_no, name, "PASS" if ok else "FAIL", tail))
         red = [n for n, ok, _ in results if not ok]
         if not red:
-            print("VERDICT PASS passes=%d steps=%d checks=4/4 transient_steps=%d"
-                  % (pass_no, len(STEPS), len(transient)))
+            print("VERDICT PASS passes=%d steps=%d checks=%d/%d transient_steps=%d"
+                  % (pass_no, len(STEPS), len(CHECKS), len(CHECKS), len(transient)))
             return 0
         for name in red:
             for e in feeding_edges(name):
@@ -739,15 +830,15 @@ def cmd_write():
 
 
 def build_parser():
-    parser = argparse.ArgumentParser(description="Executable closeout order for the four faces.")
+    parser = argparse.ArgumentParser(description="Executable closeout order for the five faces.")
     parser.add_argument("--plan", action="store_true",
                         help="print the declared steps and edges, grade the edge table")
     parser.add_argument("--dry-run", action="store_true",
-                        help="run the four checks, write nothing")
+                        help="run the checks, write nothing")
     parser.add_argument("--check", action="store_true",
-                        help="read-only: the four faces must be green together")
+                        help="read-only: the five faces must be green together")
     parser.add_argument("--write", action="store_true",
-                        help="render in the declared order until all four checks pass")
+                        help="render in the declared order until all checks pass")
     return parser
 
 
