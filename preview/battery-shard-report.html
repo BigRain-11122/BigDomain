@@ -1,13 +1,13 @@
 <!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
-<title>BigDomain 分片电池面 R3702</title>
+<title>BigDomain 分片电池面 R3703</title>
 <style>body{font-family:system-ui,'Microsoft YaHei',sans-serif;margin:28px;max-width:1000px;line-height:1.6;color:#222}h1{font-size:22px;margin:0 0 6px}h2{font-size:16px;margin:22px 0 8px;border-bottom:1px solid #ddd;padding-bottom:4px}table{border-collapse:collapse;width:100%;font-size:13px}th,td{border:1px solid #ddd;padding:5px 7px;text-align:left}th{background:#f4f4f4}td.n{text-align:right;font-variant-numeric:tabular-nums}.pass{color:#0a6b28;font-weight:600}.red{color:#a11;font-weight:600}.note{background:#fbf7e6;border-left:4px solid #d9b74a;padding:9px 12px;margin:12px 0;font-size:13px}code{background:#f2f2f2;padding:1px 4px}</style></head><body>
-<h1>BigDomain 分片电池面 · R3702</h1>
-<div>渲染自 <code>tools/battery_shard_report.py</code>（跑 <code>tools/battery_shard.py</code> 的真实 stdout）· 2026-11-29T19:56:10</div>
+<h1>BigDomain 分片电池面 · R3703</h1>
+<div>渲染自 <code>tools/battery_shard_report.py</code>（跑 <code>tools/battery_shard.py</code> 的真实 stdout）· 2026-11-29T20:21:47</div>
 <div class="note"><b>本页是分片，不是全量电池：它只跑下列族，未覆盖的 3 套件仍是欠账。</b><br>全表册 849 套件 / 7568 判据；本页覆盖 846 套件 / 7526 判据（99.6%），未覆盖 3 套件。<br>分片不构成电池覆盖——<code>battery_shard.py</code> 自己拒绝 <code>--claim full</code>。</div>
 <h2>结论</h2>
 <p>VERDICT <span class="pass">PASS</span> · 绿族 241 / 241 · 族内套件 846 / 846 执行绿 · 判据 7526 · 判据数不一致 4 · 未比较判据 0（241/241 族已申报）</p>
 <div class="note"><b>实测复核</b>：212 / 241 族已按落地读数在后续窗口重跑比对：现测曾红已修复 <code>OS 台账面</code>（green 10->16 after the R3702 ledger-label relabel）<code>跑轮面</code>（green 6->7 after the same relabel）<code>心跳面</code>（rc=2 green=0）<code>折叠面</code>（green 2->3 after the relabel plus the fold-carry census re-derive）。未复核的族仍持落地读数。</div>
-<div class="note"><b>声明口径债</b>：1 族的申报判据数与套件实打不一致，合计多计 52 判据（页面判据总数按申报计）<ul><li><code>os-logs</code> OS 日志面：<code>os-logs-append:8!=20</code>、<code>os-logs-append-check:6!=23</code>、<code>os-logs-append-round-main:6!=18</code>、<code>os-logs-append-round-orphan:6!=17</code></li></ul></div>
+<div class="note"><b>声明口径债</b>：1 族的申报判据数与套件实打不一致，合计多计 46 判据（页面判据总数按申报计）<ul><li><code>os-logs</code> OS 日志面：<code>os-logs-append:8!=20</code>、<code>os-logs-append-check:6!=23</code>、<code>os-logs-append-round-main:6!=18</code>、<code>os-logs-append-round-orphan:12!=17</code></li></ul></div>
 <h2>族读数</h2><table><tr><th>族</th><th>标签前缀</th><th>守护面</th><th>rc</th><th>套件</th><th>判据</th><th>未比较</th><th>绿/执行</th><th>耗时</th><th>结论</th></tr>
 <tr><td>大厅实时层</td><td><code>lobby</code></td><td>会话、房间、限流、UGC 闸、持久化</td><td class="n">0</td><td class="n">7</td><td class="n">118</td><td class="n">0</td><td class="n">7 / 7</td><td class="n">193.5s</td><td class="pass">GREEN</td></tr>
 <tr><td>OS 导出面</td><td><code>os-export</code></td><td>导出新鲜度、发布路径、一致性</td><td class="n">0</td><td class="n">23</td><td class="n">195</td><td class="n">0</td><td class="n">23 / 23</td><td class="n">58.5s</td><td class="pass">GREEN</td></tr>
@@ -85,7 +85,7 @@
 <tr><td>OS 种子面</td><td><code>os-seed</code></td><td>种子生成与可复现</td><td class="n">0</td><td class="n">1</td><td class="n">5</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">14.0s</td><td class="pass">GREEN</td></tr>
 <tr><td>OS 快照面</td><td><code>os-snapshot</code></td><td>快照读写与一致性</td><td class="n">0</td><td class="n">1</td><td class="n">7</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">14.0s</td><td class="pass">GREEN</td></tr>
 <tr><td>OS 预览面</td><td><code>os-preview</code></td><td>预览写手普查与页面口径</td><td class="n">0</td><td class="n">1</td><td class="n">335</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">43.1s</td><td class="pass">GREEN</td></tr>
-<tr><td>OS 日志面</td><td><code>os-logs</code></td><td>日志清单、工具包、追加与轮次孤儿面</td><td class="n">0</td><td class="n">6</td><td class="n">383</td><td class="n">0</td><td class="n">6 / 6</td><td class="n">36.1s</td><td class="pass">GREEN</td></tr>
+<tr><td>OS 日志面</td><td><code>os-logs</code></td><td>日志清单、工具包、追加与轮次孤儿面</td><td class="n">0</td><td class="n">6</td><td class="n">383</td><td class="n">0</td><td class="n">6 / 6</td><td class="n">36.0s</td><td class="pass">GREEN</td></tr>
 <tr><td>OS 内容面</td><td><code>os-content</code></td><td>content gate console</td><td class="n">0</td><td class="n">1</td><td class="n">6</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">0.9s</td><td class="pass">GREEN</td></tr>
 <tr><td>OS 归档面</td><td><code>os-archive</code></td><td>archive provenance</td><td class="n">0</td><td class="n">1</td><td class="n">6</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">0.2s</td><td class="pass">GREEN</td></tr>
 <tr><td>OS 认领面</td><td><code>os-backlog</code></td><td>backlog fold</td><td class="n">0</td><td class="n">1</td><td class="n">6</td><td class="n">0</td><td class="n">1 / 1</td><td class="n">0.1s</td><td class="pass">GREEN</td></tr>
@@ -960,12 +960,12 @@
 </table>
 <h3 style="font-size:14px;margin:16px 0 6px">OS 日志面 （6 行）</h3>
 <table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>
-<tr><td><code>os-logs-inventory</code></td><td class="n">0</td><td class="n">31</td><td class="n">0</td><td>PASS 31/31</td><td class="n">31</td><td class="n">2.4</td></tr>
-<tr><td><code>os-logs-toolkit</code></td><td class="n">0</td><td class="n">274</td><td class="n">0</td><td>PASS 274/274</td><td class="n">274</td><td class="n">24.6</td></tr>
-<tr><td><code>os-logs-append</code></td><td class="n">0</td><td class="n">20</td><td class="n">0</td><td>PASS 20/20</td><td class="n">20</td><td class="n">2.8</td></tr>
-<tr><td><code>os-logs-append-check</code></td><td class="n">0</td><td class="n">23</td><td class="n">0</td><td>PASS 23/23</td><td class="n">23</td><td class="n">3.2</td></tr>
+<tr><td><code>os-logs-inventory</code></td><td class="n">0</td><td class="n">31</td><td class="n">0</td><td>PASS 31/31</td><td class="n">31</td><td class="n">2.0</td></tr>
+<tr><td><code>os-logs-toolkit</code></td><td class="n">0</td><td class="n">274</td><td class="n">0</td><td>PASS 274/274</td><td class="n">274</td><td class="n">23.5</td></tr>
+<tr><td><code>os-logs-append</code></td><td class="n">0</td><td class="n">20</td><td class="n">0</td><td>PASS 20/20</td><td class="n">20</td><td class="n">2.9</td></tr>
+<tr><td><code>os-logs-append-check</code></td><td class="n">0</td><td class="n">23</td><td class="n">0</td><td>PASS 23/23</td><td class="n">23</td><td class="n">3.0</td></tr>
 <tr><td><code>os-logs-append-round-main</code></td><td class="n">0</td><td class="n">18</td><td class="n">0</td><td>PASS 18/18</td><td class="n">18</td><td class="n">1.6</td></tr>
-<tr><td><code>os-logs-append-round-orphan</code></td><td class="n">0</td><td class="n">17</td><td class="n">0</td><td>PASS 17/17</td><td class="n">17</td><td class="n">1.5</td></tr>
+<tr><td><code>os-logs-append-round-orphan</code></td><td class="n">0</td><td class="n">26</td><td class="n">0</td><td>PASS 26/26</td><td class="n">17</td><td class="n">3.0</td></tr>
 </table>
 <h3 style="font-size:14px;margin:16px 0 6px">OS 内容面 （1 行）</h3>
 <table><tr><th>标签</th><th>rc</th><th>pass</th><th>fail</th><th>套件自报</th><th>判据</th><th>秒</th></tr>

@@ -1540,6 +1540,7 @@ def append_check(path):
     if margin < 0:
         raise AppendCheckError('E_LAC_GATE')
     law = round_main_verdict(log)
+    debt = round_main_reader().audit(log)['rounds_without_ledger']
     return {
         'bytes': len(raw),
         'gate': GATE,
@@ -1552,6 +1553,7 @@ def append_check(path):
         'round_main': 'OK' if law['ok'] else law['code'],
         'round': law['round'],
         'round_main_line': round_main_line(law),
+        'debt': debt,
     }
 
 
@@ -1585,7 +1587,7 @@ def round_main_line(report):
     return round_main_reader().format_round_main(report)
 
 
-def append_plan(path, lines, tick=None):
+def append_plan(path, lines, tick=None, close_round=None):
     """Read-only plan for appending log lines to a state.json carrier.
 
     The append is the surgery this loop performed by hand for nine rounds,
@@ -1609,6 +1611,20 @@ def append_plan(path, lines, tick=None):
     lands on (the post tick) AND that round must hold a narrative line in the
     post log, or the write refuses with E_LAP_ROUND_ORPHAN - which is the
     tokens-only append that advances the tick onto a round nothing anchors.
+
+    R3703: the same door could not CLOSE a previous round. A round whose
+    narrative lines landed but whose ledger row did not (R3697) had no legal
+    repair through this writer, because every ledger row had to name the post
+    tick - so the cure was by hand and the disease stayed possible. The
+    --close-round flag now admits exactly one ledger row for one EARLIER
+    round, and only when that round is measured (by the shipped reader) to
+    hold narrative lines and no ledger line of its own. Every other law
+    stands: the tick still advances once, the row must be the only row naming
+    that round, and the target may not be the new tick or a later round.
+    A carrier that still holds such a debt is NAMED by the read face
+    (append_check), not gated here, because the shipped AC-LRO2/3/4 worlds
+    are themselves that shape and a write-side refusal would contradict a
+    criterion that already landed.
     """
     with open(path, 'rb') as f:
         raw = f.read()
@@ -1635,6 +1651,15 @@ def append_plan(path, lines, tick=None):
     after_tick = before_tick + 1 if tick is None else tick
     if after_tick <= before_tick:
         raise AppendError('E_LAP_TICK')
+    close_no = None
+    if close_round not in (None, ''):
+        digits = str(close_round).lstrip('Rr')
+        if not digits.isdigit():
+            raise AppendError('E_LAP_CLOSE_TARGET %r' % (close_round,))
+        close_no = int(digits)
+        if close_no < 1 or close_no >= after_tick:
+            raise AppendError('E_LAP_CLOSE_TARGET round=%d tick=%d'
+                              % (close_no, after_tick))
     indent = ' ' * caliber
     prefix = text[:m.start()]
     body = ''.join(',' + '\r\n' + indent + json.dumps(item)
@@ -1665,15 +1690,26 @@ def append_plan(path, lines, tick=None):
         if reader.classify(item) != 'round':
             continue
         post_rounds.add(int(reader.NARRATIVE_RE.match(item).group(1)))
+    close_rows = 0
     for item in lines:
         if not reader.LEDGER_PRESENCE_RE.match(item):
             continue
         round_no = int(reader.NARRATIVE_RE.match(item).group(1))
+        if close_no is not None and round_no == close_no:
+            close_rows += 1
+            continue
         if round_no != after_tick or round_no not in post_rounds:
             raise AppendError(
                 'E_LAP_ROUND_ORPHAN round=%d tick=%d anchored=%s'
                 % (round_no, after_tick,
                    'yes' if round_no in post_rounds else 'no'))
+    if close_no is not None:
+        pre_missing = reader.audit(old.get('log') or [])
+        if close_no not in pre_missing['rounds_without_ledger']:
+            raise AppendError('E_LAP_CLOSE_NO_DEBT round=%d' % close_no)
+        if close_rows != 1:
+            raise AppendError('E_LAP_CLOSE_LEDGER round=%d rows=%d'
+                              % (close_no, close_rows))
     return {
         'path': path,
         'lines': list(lines),
@@ -1725,15 +1761,24 @@ def cmd_append(args):
         if facts['round_main'] != 'OK' or facts['round'] != facts['tick']:
             print('APPEND CHECK %s tick=%d'
                   % (facts['round_main_line'], facts['tick']))
+        if facts['debt']:
+            print('APPEND CHECK DEBT rounds=%s close-with=--close-round R%d'
+                  % (','.join('R%d' % r for r in facts['debt']),
+                     facts['debt'][0]))
         return 0
     if not re.match(r'^R\d{3,5}$', args.round or ''):
         print('error: E_LAP_ROUND %r' % (args.round,), file=sys.stderr)
+        return 2
+    close_round = getattr(args, 'close_round', None)
+    if close_round and not re.match(r'^R\d{3,5}$', close_round):
+        print('error: E_LAP_CLOSE_TARGET %r' % (close_round,),
+              file=sys.stderr)
         return 2
     if not os.path.isfile(path):
         print('error: E_LAP_NO_FILE %s' % path, file=sys.stderr)
         return 3
     try:
-        plan = append_plan(path, args.line or [], args.tick)
+        plan = append_plan(path, args.line or [], args.tick, close_round)
     except AppendError as e:
         print('APPEND REFUSED %s' % e)
         return 2
@@ -1742,6 +1787,8 @@ def cmd_append(args):
             % ('OK' if (args.execute and fits) else 'PLAN', args.round,
                plan['tick_after'], len(plan['lines']),
                plan['bytes_before'], plan['post_bytes'], GATE))
+    if close_round:
+        head += ' close=%s' % close_round
     if not fits:
         print('%s verdict=REFUSED E_LAP_GATE '
               '(fold first: python src/os/logs_toolkit.py fold --plan-only)'
@@ -2069,6 +2116,10 @@ def main(argv=None):
                     help='log line to append, kept in the order given (repeatable)')
     pa.add_argument('--tick', type=int, default=None,
                     help='new tick (default: current + 1; must exceed current)')
+    pa.add_argument('--close-round', default=None,
+                    help='R3703: admit ONE ledger row for an EARLIER round that '
+                         'holds narrative lines and no ledger line of its own '
+                         '(the tick still advances once)')
     pa.add_argument('--file', default=None,
                     help='target state file (default: src/os/state.json)')
     pa.add_argument('--execute', action='store_true',

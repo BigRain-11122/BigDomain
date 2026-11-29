@@ -193,6 +193,102 @@ def main():
            and 'tick=99' in lines3[1],
            'rc=%d lines=%s' % (c3.returncode, lines3))
 
+        # AC-LRH7..AC-LRH12 (R3703, criteria pinned in src/os/backlog.md
+        # BEFORE the writer learned --close-round): the same door could not
+        # CLOSE a round whose narrative landed without its ledger row, so the
+        # R3697 gap had no legal repair and the accident stayed possible. The
+        # flag admits one row for one earlier round; a carrier that still
+        # holds the debt is NAMED by the read face instead of gated there,
+        # because the shipped AC-LRO worlds are themselves that shape.
+        d7 = os.path.join(base, 'w7')
+        os.makedirs(d7)
+        s7 = os.path.join(d7, 'state.json')
+        write_world(s7, ['2026-11-27 R100 PRODUCT: legal',
+                         'R099 tokens: local=0 api=0'
+                         ' api_reason=fixture seed row'], 100)
+        c7 = run('append', '--check', '--file', s7)
+        lines7 = [ln for ln in out(c7).splitlines() if ln.strip()]
+        ok('AC-LRH7 an unledgered round is named by the read face',
+           c7.returncode == 0 and len(lines7) == 2
+           and lines7[1] == ('APPEND CHECK DEBT rounds=R100 '
+                             'close-with=--close-round R100'),
+           'lines=%s' % (lines7,))
+        cl = run('append', '--check')
+        live_lines = [ln for ln in out(cl).splitlines() if ln.strip()]
+        ok('AC-LRH7 the live clean carrier still prints exactly one line',
+           cl.returncode == 0 and len(live_lines) == 1
+           and 'DEBT' not in out(cl), 'lines=%d' % len(live_lines))
+
+        close_row = ('R100 tokens: local=1k api=0'
+                     ' api_reason=closing the previous round')
+        pl = run('append', '--round', 'R101', '--close-round', 'R100',
+                 '--line', close_row, '--file', s7)
+        ok('AC-LRH8 the close append plans green and names the closed round',
+           pl.returncode == 0 and 'verdict=OK' in out(pl)
+           and 'close=R100' in out(pl), 'out=%s' % out(pl)[:110])
+        ex7 = run('append', '--round', 'R101', '--close-round', 'R100',
+                  '--line', close_row, '--execute', '--file', s7)
+        doc7 = json.loads(read_bytes(s7).decode('utf-8'))
+        ok('AC-LRH8 the close lands, advances the tick once and clears the debt',
+           ex7.returncode == 0 and doc7.get('tick') == 101
+           and doc7['log'][-1].startswith('R100 tokens:')
+           and 'DEBT' not in out(run('append', '--check', '--file', s7)),
+           'rc=%d tick=%s' % (ex7.returncode, doc7.get('tick')))
+
+        d9 = os.path.join(base, 'w9')
+        os.makedirs(d9)
+        clean = os.path.join(d9, 'clean.json')
+        write_world(clean, ['2026-11-27 R100 PRODUCT: legal',
+                            'R100 tokens: local=0 api=0'
+                            ' api_reason=fixture clean row'], 100)
+        debtor = os.path.join(d9, 'debt.json')
+        write_world(debtor, ['2026-11-27 R100 PRODUCT: legal',
+                             'R099 tokens: local=0 api=0'
+                             ' api_reason=fixture seed row'], 100)
+        one = 'R100 tokens: local=0 api=0 api_reason=fixture close row'
+        r_no = out(run('append', '--round', 'R101', '--close-round', 'R100',
+                       '--line', one, '--file', clean))
+        r_zero = out(run('append', '--round', 'R101', '--close-round', 'R100',
+                         '--line', '2026-11-27 R101 PRODUCT: next',
+                         '--file', debtor))
+        r_two = out(run('append', '--round', 'R101', '--close-round', 'R100',
+                        '--line', one, '--line', one, '--file', debtor))
+        r_tgt = out(run('append', '--round', 'R101', '--close-round', 'R101',
+                        '--line', one, '--file', debtor))
+        ok('AC-LRH9 the three refusals are named, never generic',
+           'E_LAP_CLOSE_NO_DEBT round=100' in r_no
+           and 'E_LAP_CLOSE_LEDGER round=100 rows=0' in r_zero
+           and 'E_LAP_CLOSE_LEDGER round=100 rows=2' in r_two
+           and 'E_LAP_CLOSE_TARGET round=101 tick=101' in r_tgt,
+           'no_debt=%s zero=%s two=%s tgt=%s'
+           % (r_no[:44], r_zero[:44], r_two[:44], r_tgt[:44]))
+
+        before_clean = read_bytes(clean)
+        before_debt = read_bytes(debtor)
+        ex_no = run('append', '--round', 'R101', '--close-round', 'R100',
+                    '--line', one, '--execute', '--file', clean)
+        ex_zero = run('append', '--round', 'R101', '--close-round', 'R100',
+                      '--line', '2026-11-27 R101 PRODUCT: next',
+                      '--execute', '--file', debtor)
+        ok('AC-LRH10 every refusal writes nothing, on plan and on execute',
+           ex_no.returncode == 2 and ex_zero.returncode == 2
+           and read_bytes(clean) == before_clean
+           and read_bytes(debtor) == before_debt,
+           'rc=%d/%d' % (ex_no.returncode, ex_zero.returncode))
+        ok('AC-LRH11 the live carrier is untouched by the new law',
+           stamp(LIVE) == live_before, 'before=%s' % (live_before,))
+        ok('AC-LRH11 the ordinary two-row append still plans green',
+           run('append', '--round', 'R101', '--line',
+               '2026-11-27 R101 PRODUCT: fine', '--line',
+               'R101 tokens: local=0 api=0'
+               ' api_reason=fixture ordinary row',
+               '--file', clean).returncode == 0, '')
+        ok('AC-LRH12 the tool stays ASCII-only and copies no reader internals',
+           all(ord(ch) < 128 for ch in tool_src)
+           and 'LEDGER_PRESENCE_RE =' not in tool_src
+           and 'NARRATIVE_RE =' not in tool_src,
+           'bytes=%d' % len(tool_src))
+
         # AC-LRO6: hygiene and wiring.
         ok('AC-LRO6 the tool source stays pure ASCII',
            all(ord(ch) < 128 for ch in tool_src), 'bytes=%d' % len(tool_src))
@@ -211,7 +307,7 @@ def main():
                 os.rmdir(os.path.join(root, name))
         os.rmdir(base)
 
-    print('suite: %d assertions over 6 criteria' % len(CHECKS))
+    print('suite: %d assertions over 12 criteria' % len(CHECKS))
     if FAILS:
         print('SUITE FAIL %d/%d' % (len(FAILS), len(CHECKS)))
         for name in FAILS:
