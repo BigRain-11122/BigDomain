@@ -1,23 +1,23 @@
 {
   "ceo_face": {
-    "board_pages_skipped": ["preview/preview-pair-census.html (8611B)", "preview/battery-shard-report.html (276421B)"],
-    "current": "2026-11-30 R3717 PRODUCT: the CEO battery page now answers which reading goes stale first - the family table carries a per-family age column (N days derived through the same live_state and carrier-log dates the freshness count uses, an em dash where a row has no live record and a question mark where the log cannot date it) and the first-screen freshness line names the oldest family with its age. Two files moved (preview/battery-shard-report.json 342141B and .html 276421B from 270223B), zero families measured, and the totals are byte-for-byte the same arithmetic (families=241 selected=846 criteria=7526 uncovered=3 cover=99.6 crit_mismatch=4).",
+    "board_pages_skipped": ["preview/battery-shard-report.html (281931B)", "preview/preview-pair-census.html (8611B)"],
+    "current": "2026-11-30 R3718 PRODUCT: the CEO battery page now answers which family actually moved under itself instead of only how long ago it ran - the family table carries a per-family commits-since-recheck column and the first screen names the next family to re-run with its count. Two files moved (preview/battery-shard-report.json 342141 to 352986B and .html 276421 to 281931B), zero families measured, and the totals are byte for byte the same arithmetic (families=241 selected=846 criteria=7526 uncovered=3 cover=99.6 crit_mismatch=4). Ten of 241 families read nonzero today, the highest being os-export at 4, and the other 231 read zero - which is the honest answer for a tree whose suite corpus did not move.",
     "do": "2026-11-25 R3456 PRODUCT: the answer-revision question now has a door - api_answer_history (live with AC-AMAW1..8 and its own suite on disk) had zero readers across tools/, preview/ and src/os, so 'which answer was rewritten, what did it say before, what does it say now and how often did it change' could only be read by calling the sandbox from a shell - while api_seller_answers and api_listing_qna publish only the CURRENT wording.",
     "last_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]",
     "latest_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]",
     "latest_artifact_abs": "C:\\Users\\sjs20\\Desktop\\FluxGroup\\domain\\BigDomain\\preview\\first-yuan-chain.html",
-    "latest_artifact_note": "newest artifact this window is EVIDENCE, not a product page: qa/round-R3717-age.log (394B, 2026-11-30, sha256 2b38f8996561)",
-    "latest_evidence": "qa/round-R3717-age.log (394B, 2026-11-30, sha256 2b38f8996561)",
+    "latest_artifact_note": "newest artifact this window is EVIDENCE, not a product page: qa/round-R3718-drift.log (176B, 2026-11-30, sha256 e06739fd7432)",
+    "latest_evidence": "qa/round-R3718-drift.log (176B, 2026-11-30, sha256 e06739fd7432)",
     "newest_pair_on_disk_is_board": true,
-    "next_milestone": "[R3717] next window (<=48h): (0) **新鲜度已有分辨率，下一步是「按漂移排单」而不是按轮龄**：现在最旧的一族与最先过时的一族是同一回事，但真正决定「该先重测谁」的是它读的文件变了多少——下一层可给每族一个「自上次实测以来所读路径的变更数」（git diff/commit 口径，窗口与实测轮次对齐），让重测顺序从「谁最旧」变成「谁变了」；判据仍走删/改控制与「数与行派生」。 (1) **benchmarks refresh due 2026-12-01**（`benchmarks_refreshed=2026-11-24`）：下一窗（12-01 起）以刷新轮开局，源 web 直采优先，毕更新该字段+文件④更新记录行。 (2) **顺序律（本窗再证）**：state 追加会同时让 `fold-carry-census` 与心跳过期，故顺序固定为「落板 → state 追加 → 重推 preview 面（first_yuan_chain / deliverable_index / fold_carry_census）→ 导出面 → 提交 → 配对普查」；本窗实测 FCC-CHECK 与心跳在追加后各需重推一次。 (3) 心跳= `heartbeat.py --write <tick>` 后必须复读（本窗 read back lag=0）。 (4) S4U 仍未落地（`LogonType=Interactive`），合法修法=提权会话跑 `src/os/register_loop_task.ps1`。 (5) 照旧挂账：全量 battery 未跑、reconcile 证据腿仍 `qa/reconcile-all-R2739.log`、`state/qa_replacements.jsonl` broken=5、三个 `qa/crawl-*` 非本窗所写。 (6) **声明口径债不改数**：`os-logs` 四套件 `8!=20 / 6!=23 / 6!=18 / 12!=17`；裸标签 `ledger`(11) / `ledger-apimarket`(7) 永不入族。 (7) `pytest` 不是本机模块：套件一律 `python src/os/test_<name>.py` 直跑。 (8) `BSR-CHECK` 现打印 `checks=13`（本窗又加一条臂），旧笔记里的 `checks=8/10/12` 一律以现行为准。 (9) **当窗提案配额**：本窗已补 BD-PROP-029（窗 11-29~12-05 配额清）。",
-    "next_milestone_due": "2026-12-02T00:44:21+08:00",
-    "updated_at": "2026-11-30T00:44:21+08:00",
+    "next_milestone": "[R3718] next window (<=48h): (0) **benchmarks refresh due 2026-12-01**（`benchmarks_refreshed=2026-11-24`）：下一窗以刷新轮开局（源 web 直采优先，毕更新字段+文件④更新记录行）。 (1) 读集是**静态下限**：下一步可用「套件运行时真打开的文件」（审计钩子/atime 口径）补足动态面，再决定是否把列名从「提交数」改准。 (2) **ARM-E 今天不判别**：把轮次改到 2026-10-05 仍读 4，因为该读集 10 月以来无提交——判别性控制要选一个真正跨越提交窗口的日期。 (3) **PIN 必须先写板**（本窗第二次后置）。 (4) 顺序律照旧：落板 → state 追加 → 重推 preview 面（first_yuan_chain / deliverable_index / fold_carry_census）→ 导出面 → 提交 → 配对普查。 (5) 心跳= `heartbeat.py --write <tick>` 后必须复读。 (6) S4U 仍未落地（`LogonType=Interactive`）。 (7) 照旧挂账：全量 battery 未跑、reconcile 证据腿仍 `qa/reconcile-all-R2739.log`、`state/qa_replacements.jsonl` broken=5、三个 `qa/crawl-*` 非本窗所写。 (8) 声明口径债不改数：`os-logs` 四套件 `8!=20 / 6!=23 / 6!=18 / 12!=17`；裸标签 `ledger`(11)/`ledger-apimarket`(7) 永不入族。 (9) 套件一律 `python src/os/test_<name>.py` 直跑（本机无 pytest）。",
+    "next_milestone_due": "2026-12-02T00:59:39+08:00",
+    "updated_at": "2026-11-30T00:59:39+08:00",
     "heartbeat": {
       "tick": 3717,
-      "state_tick": 3717,
-      "lag": 0,
-      "verdict": "PASS",
-      "reason": "fresh"
+      "state_tick": 3718,
+      "lag": 1,
+      "verdict": "FLAG",
+      "reason": "heartbeat_row_debt"
     },
     "outs_age": {
       "rows": 85,
@@ -35,14 +35,14 @@
       "criteria_claims": 0
     },
     "corpus": {
-      "files": 5181,
-      "bytes": 512615400,
+      "files": 5182,
+      "bytes": 512615576,
       "mb": 512.6,
-      "readable": 5181
+      "readable": 5182
     }
   },
-  "current": "2026-11-30 R3717 PRODUCT: the CEO battery page now answers which reading goes stale first - the family table carries a per-family age column (N days derived through the same live_state and carrier-log dates the freshness count uses, an em dash where a row has no live record and a question mark where the log cannot date it) and the first-screen freshness line names the oldest family with its age. Two files moved (preview/battery-shard-report.json 342141B and .html 276421B from 270223B), zero families measured, and the totals are byte-for-byte the same arithmetic (families=241 selected=846 criteria=7526 uncovered=3 cover=99.6 crit_mismatch=4).",
-  "claims": {"claimed": 20, "captured": 1, "contradicted": 1, "uncaptured": 18, "historic": 1, "rows": 157, "present": true, "census_ts": "2026-11-30T00:44:21+08:00"},
+  "current": "2026-11-30 R3718 PRODUCT: the CEO battery page now answers which family actually moved under itself instead of only how long ago it ran - the family table carries a per-family commits-since-recheck column and the first screen names the next family to re-run with its count. Two files moved (preview/battery-shard-report.json 342141 to 352986B and .html 276421 to 281931B), zero families measured, and the totals are byte for byte the same arithmetic (families=241 selected=846 criteria=7526 uncovered=3 cover=99.6 crit_mismatch=4). Ten of 241 families read nonzero today, the highest being os-export at 4, and the other 231 read zero - which is the honest answer for a tree whose suite corpus did not move.",
+  "claims": {"claimed": 20, "captured": 1, "contradicted": 1, "uncaptured": 18, "historic": 1, "rows": 157, "present": true, "census_ts": "2026-11-30T00:59:39+08:00"},
   "chain": {"present": true, "rows": 157, "broken": 5, "path": "state/qa_replacements.jsonl", "partial": 5, "declared": 1, "unexplained": 0, "adjudication": "OK", "landed_ok": 6, "landed_missing": 0, "rewritten": 0, "excused": 1},
   "depts": [
     {
@@ -71,11 +71,11 @@
       "t": "复用 docs/research/ 调研面正名扩权（X068·零新编制零新循环零新台账）；席位=宿主 OSLoop 常驻执行体兼任（一人多岗·L0 承载）；台账=docs/research/ R-件编目 12 件（README=编目面）；节律=周轮前沿扫描寄宿 OSLoop 认领步+scan_five_still 条件项；职能三件套=即 hot 即报 24h+统计面板复用 status-export/global-benchmarks（M5 直读）+P-65 应用表挂承接；首件接产=U231 块面件（R318·总规 v1.1 收口 ≤09-28 12:00）"
     }
   ],
-  "do": "2026-11-30 R3717 PRODUCT: the CEO battery page now answers which reading goes stale first - the family table carries a per-family age column (N days derived through the same live_state and carrier-log dates the freshness count uses, an em dash where a row has no live record and a question mark where the log cannot date it) and the first-screen freshness line names the oldest family with its age. Two files moved (preview/battery-shard-report.json 342141B and .html 276421B from 270223B), zero families measured, and the totals are byte-for-byte the same arithmetic (families=241 selected=846 criteria=7526 uncovered=3 cover=99.6 crit_mismatch=4).",
-  "export_ts": "2026-11-30T00:44:21+08:00",
+  "do": "2026-11-30 R3718 PRODUCT: the CEO battery page now answers which family actually moved under itself instead of only how long ago it ran - the family table carries a per-family commits-since-recheck column and the first screen names the next family to re-run with its count. Two files moved (preview/battery-shard-report.json 342141 to 352986B and .html 276421 to 281931B), zero families measured, and the totals are byte for byte the same arithmetic (families=241 selected=846 criteria=7526 uncovered=3 cover=99.6 crit_mismatch=4). Ten of 241 families read nonzero today, the highest being os-export at 4, and the other 231 read zero - which is the honest answer for a tree whose suite corpus did not move.",
+  "export_ts": "2026-11-30T00:59:39+08:00",
   "latest_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]",
-  "latest_evidence": "qa/round-R3717-age.log (394B, 2026-11-30, sha256 2b38f8996561)",
-  "next_milestone": "[R3717] next window (<=48h): (0) **新鲜度已有分辨率，下一步是「按漂移排单」而不是按轮龄**：现在最旧的一族与最先过时的一族是同一回事，但真正决定「该先重测谁」的是它读的文件变了多少——下一层可给每族一个「自上次实测以来所读路径的变更数」（git diff/commit 口径，窗口与实测轮次对齐），让重测顺序从「谁最旧」变成「谁变了」；判据仍走删/改控制与「数与行派生」。 (1) **benchmarks refresh due 2026-12-01**（`benchmarks_refreshed=2026-11-24`）：下一窗（12-01 起）以刷新轮开局，源 web 直采优先，毕更新该字段+文件④更新记录行。 (2) **顺序律（本窗再证）**：state 追加会同时让 `fold-carry-census` 与心跳过期，故顺序固定为「落板 → state 追加 → 重推 preview 面（first_yuan_chain / deliverable_index / fold_carry_census）→ 导出面 → 提交 → 配对普查」；本窗实测 FCC-CHECK 与心跳在追加后各需重推一次。 (3) 心跳= `heartbeat.py --write <tick>` 后必须复读（本窗 read back lag=0）。 (4) S4U 仍未落地（`LogonType=Interactive`），合法修法=提权会话跑 `src/os/register_loop_task.ps1`。 (5) 照旧挂账：全量 battery 未跑、reconcile 证据腿仍 `qa/reconcile-all-R2739.log`、`state/qa_replacements.jsonl` broken=5、三个 `qa/crawl-*` 非本窗所写。 (6) **声明口径债不改数**：`os-logs` 四套件 `8!=20 / 6!=23 / 6!=18 / 12!=17`；裸标签 `ledger`(11) / `ledger-apimarket`(7) 永不入族。 (7) `pytest` 不是本机模块：套件一律 `python src/os/test_<name>.py` 直跑。 (8) `BSR-CHECK` 现打印 `checks=13`（本窗又加一条臂），旧笔记里的 `checks=8/10/12` 一律以现行为准。 (9) **当窗提案配额**：本窗已补 BD-PROP-029（窗 11-29~12-05 配额清）。",
+  "latest_evidence": "qa/round-R3718-drift.log (176B, 2026-11-30, sha256 e06739fd7432)",
+  "next_milestone": "[R3718] next window (<=48h): (0) **benchmarks refresh due 2026-12-01**（`benchmarks_refreshed=2026-11-24`）：下一窗以刷新轮开局（源 web 直采优先，毕更新字段+文件④更新记录行）。 (1) 读集是**静态下限**：下一步可用「套件运行时真打开的文件」（审计钩子/atime 口径）补足动态面，再决定是否把列名从「提交数」改准。 (2) **ARM-E 今天不判别**：把轮次改到 2026-10-05 仍读 4，因为该读集 10 月以来无提交——判别性控制要选一个真正跨越提交窗口的日期。 (3) **PIN 必须先写板**（本窗第二次后置）。 (4) 顺序律照旧：落板 → state 追加 → 重推 preview 面（first_yuan_chain / deliverable_index / fold_carry_census）→ 导出面 → 提交 → 配对普查。 (5) 心跳= `heartbeat.py --write <tick>` 后必须复读。 (6) S4U 仍未落地（`LogonType=Interactive`）。 (7) 照旧挂账：全量 battery 未跑、reconcile 证据腿仍 `qa/reconcile-all-R2739.log`、`state/qa_replacements.jsonl` broken=5、三个 `qa/crawl-*` 非本窗所写。 (8) 声明口径债不改数：`os-logs` 四套件 `8!=20 / 6!=23 / 6!=18 / 12!=17`；裸标签 `ledger`(11)/`ledger-apimarket`(7) 永不入族。 (9) 套件一律 `python src/os/test_<name>.py` 直跑（本机无 pytest）。",
   "outs": [
     "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]",
     "preview/journey-19.9.html (12907B) + preview/journey-19.9.json (8012B) [2026-11-29 commit]",
@@ -218,22 +218,22 @@
     "shortfall_total": 15,
     "verdict": "FLOOR-DEBT"
   },
-  "results": [["3717", "OSLoop 执行 tick"]],
+  "results": [["3718", "OSLoop 执行 tick"]],
   "results_archive": {
     "bytes": 336680,
     "count": 179,
     "path": "logs/status-export-legacy-2026-11.json",
     "sha256": "f69438b333bfdcbfdfdb15a0416cd84cae18fb5f4b7d5b1f4048e7489b62f8e7"
   },
-  "self_drive": {"window": "2026-11-24..2026-11-30", "window_days": 7, "log_lines_in_window": 91, "idle_fast_mention_lines": 0, "no_pullable_mention_lines": 0, "substantive_non_idle_mention_lines": 79, "proposals_total": 11, "proposals_open": 9, "queue_main_open": 6, "queue_tech_open": 5, "queue_explore_open": 1},
-  "state_bytes": 61085,
-  "next_milestone_due": "2026-12-02T00:44:21+08:00",
+  "self_drive": {"window": "2026-11-24..2026-11-30", "window_days": 7, "log_lines_in_window": 100, "idle_fast_mention_lines": 0, "no_pullable_mention_lines": 0, "substantive_non_idle_mention_lines": 87, "proposals_total": 11, "proposals_open": 9, "queue_main_open": 6, "queue_tech_open": 5, "queue_explore_open": 1},
+  "state_bytes": 66947,
+  "next_milestone_due": "2026-12-02T00:59:39+08:00",
   "heartbeat": {
     "tick": 3717,
-    "state_tick": 3717,
-    "lag": 0,
-    "verdict": "PASS",
-    "reason": "fresh"
+    "state_tick": 3718,
+    "lag": 1,
+    "verdict": "FLAG",
+    "reason": "heartbeat_row_debt"
   },
   "outs_age": {
     "rows": 85,
@@ -251,9 +251,9 @@
     "criteria_claims": 0
   },
   "corpus": {
-    "files": 5181,
-    "bytes": 512615400,
+    "files": 5182,
+    "bytes": 512615576,
     "mb": 512.6,
-    "readable": 5181
+    "readable": 5182
   }
 }

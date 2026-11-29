@@ -28,6 +28,7 @@ the word in Chinese rather than a measured 0, and unchecked_cell() is the
 single source both the page and check_payload use.
 """
 
+import ast
 import copy
 import io
 import json
@@ -881,6 +882,227 @@ def age_cell(fam, st):
     return "<td class=\"%s\">%d \u5929</td>" % (cls, age)
 
 
+SUITE_MATRIX = os.path.join(ROOT, "state", "suite-matrix.json")
+
+
+def suite_paths():
+    """AC-FULL7 (R3718): label -> the file that carries the suite.
+
+    The label to file map is the shard runner's OWN registry (rows of
+    label/rel/crit read from src/sandbox/reconcile_all.py), loaded through
+    `battery_shard.registry()` instead of a second copy of the table: a metric
+    that counted commits against a hand-kept map would describe a different
+    tree than the one the families run. The matrix document is the fallback,
+    because it is a rendered view of the same registry.
+    """
+    out = {}
+    rows, base = [], os.path.join(ROOT, "src", "sandbox")
+    try:
+        import importlib.util
+        spec = importlib.util.spec_from_file_location(
+            "_bs_registry_for_drift", os.path.join(HERE, "battery_shard.py"))
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+        rows, base, _cap, _overrides = mod.registry()
+    except Exception:
+        rows = []
+    for row in rows:
+        label, rel = row[0], row[1]
+        out[label] = os.path.relpath(os.path.join(base, rel),
+                                     ROOT).replace("\\", "/")
+    if out:
+        return out
+    try:
+        fh = io.open(SUITE_MATRIX, encoding="utf-8", errors="replace")
+    except IOError:
+        return out
+    with fh:
+        for line in fh:
+            cells = [c.strip() for c in line.strip().strip("|").split("|")]
+            if len(cells) == 6 and cells[2].endswith(".py") and cells[1]:
+                out[cells[1]] = "src/sandbox/" + cells[2]
+    return out
+
+
+_READS = {}
+
+
+def suite_reads():
+    """AC-FULL7 (R3718): what a suite reads, statically, from this tree.
+
+    Three sources, all static and all from files the repo already carries: the
+    suite file itself, the repo modules it imports, and repo paths that appear
+    as string literals in its source (which is how a suite names the exports,
+    ledgers and JSON faces it grades). A path built at runtime cannot be seen
+    here and is not pretended to be: the page states that limit.
+    """
+    if _READS:
+        return _READS
+    paths = suite_paths()
+    mods = {}
+    existing = set()
+    for root, _dirs, files in os.walk(ROOT):
+        if ".git" in root:
+            continue
+        for name in files:
+            rel = os.path.relpath(os.path.join(root, name),
+                                  ROOT).replace("\\", "/")
+            existing.add(rel)
+            if name.endswith(".py"):
+                mods.setdefault(name[:-3], []).append(rel)
+    for label, rel in paths.items():
+        seen = set([rel])
+        try:
+            src = io.open(os.path.join(ROOT, rel), encoding="utf-8",
+                          errors="replace").read()
+            tree = ast.parse(src)
+        except (IOError, SyntaxError, ValueError):
+            _READS[label] = seen
+            continue
+        for node in ast.walk(tree):
+            names = []
+            if isinstance(node, ast.Import):
+                names = [a.name.split(".")[-1] for a in node.names]
+            elif isinstance(node, ast.ImportFrom) and node.module:
+                names = [node.module.split(".")[-1]]
+            for nm in names:
+                seen.update(mods.get(nm, []))
+            if isinstance(node, ast.Constant) and isinstance(node.value, str) \
+                    and len(node.value) < 200:
+                cand = node.value.replace("\\", "/").lstrip("./")
+                if cand in existing:
+                    seen.add(cand)
+        _READS[label] = seen
+    return _READS
+
+
+def commits_since(since):
+    """AC-FULL7 (R3718): one git call for the whole page.
+
+    Returns [(YYYY-MM-DD, [repo paths])] for every commit dated on or after
+    `since`. Only the file names are needed, so the log is asked for names and
+    a short date; the marker byte keeps one commit's rows attached to it.
+    """
+    cmd = ["git", "-C", ROOT, "log", "--since=" + since, "--name-only",
+           "--date=short", "--pretty=format:%x01%ad"]
+    try:
+        proc = subprocess.run(cmd, stdout=subprocess.PIPE,
+                              stderr=subprocess.DEVNULL)
+    except OSError:
+        return []
+    text = proc.stdout.decode("utf-8", "replace")
+    out = []
+    cur = None
+    for line in text.replace("\r\n", "\n").split("\n"):
+        if line.startswith("\x01"):
+            cur = [line[1:].strip(), []]
+            out.append(cur)
+        elif line.strip() and cur is not None:
+            cur[1].append(line.strip())
+    return [(d, files) for d, files in out]
+
+
+def drift_counts(p):
+    """AC-FULL7 (R3718): how much changed under a family since it was measured.
+
+    Age answers "how long ago"; the next question is "what moved". A family's
+    suites are files in this tree, so the number of commits dated AFTER the
+    family's newest live round that touch one of those files is a reading of
+    that, derived from git and from the landed rows -- never typed in. A row
+    without a live record has no date to measure from and gets None; a family
+    whose labels the matrix cannot map keeps its count over the mapped ones and
+    its unmapped label count is returned for the page to state.
+    """
+    dates = round_dates()
+    reads = suite_reads()
+    per_fam = {}
+    per_fam_unmapped = {}
+    oldest = None
+    for f in p["families"]:
+        if not f.get("live"):
+            continue
+        labels = f["live"].get("rounds") or []
+        seen = [dates[r] for r in labels if r in dates]
+        if not seen:
+            continue
+        day = max(seen)
+        files = set()
+        for lbl in f["suites"]:
+            got = reads.get(lbl["label"])
+            if got:
+                files |= got
+            else:
+                per_fam_unmapped[f["match"]] = per_fam_unmapped.get(
+                    f["match"], 0) + 1
+        per_fam[f["match"]] = [files, day]
+        if oldest is None or day < oldest:
+            oldest = day
+    commits = commits_since(oldest) if oldest else []
+    fmap = {m: v[0] for m, v in per_fam.items()}
+    daymap = {m: v[1] for m, v in per_fam.items()}
+    out = {}
+    for m, files in fmap.items():
+        day = daymap[m]
+        out[m] = sum(1 for cday, cfiles in commits
+                     if cday > day and any(cf in files for cf in cfiles))
+    return {"counts": out, "unmapped": per_fam_unmapped,
+            "since": oldest, "n_commits": len(commits)}
+
+
+def annotate_drift(p):
+    """AC-FULL7 (R3718): write the reading onto the rows, one place.
+
+    The gate must stay hermetic (it never runs git), so the drift is measured
+    here, at build time, and stored per row; the gate and the page both read
+    that one field. Returns the counts it wrote so the caller can print them.
+    """
+    got = drift_counts(p)
+    for f in p["families"]:
+        if f.get("live") and f["match"] in got["counts"]:
+            f["drift"] = got["counts"][f["match"]]
+            f["drift_unmapped"] = got["unmapped"].get(f["match"], 0)
+    return got
+
+
+def drift_state(p):
+    """One source for the page cell, the sentence and the gate.
+
+    The ranking is the row with the most commits since its own measurement;
+    ties resolve by row order, the same rule the oldest-row rule uses, so the
+    named family cannot depend on dict ordering. A page whose live rows carry
+    no drift reading at all is a page that cannot answer the question, and
+    `n_scored` is what lets the gate say so instead of ignoring it.
+    """
+    live = [f for f in p["families"] if f.get("live")]
+    vals = {f["match"]: f.get("drift") for f in live}
+    top = None
+    best = None
+    for f in live:
+        d = f.get("drift")
+        if d is None:
+            continue
+        if best is None or d > best:
+            best = d
+            top = f
+    return {"values": vals, "top": top, "top_count": best,
+            "n_scored": sum(1 for v in vals.values() if v is not None)}
+
+
+def drift_cell(fam, st):
+    """AC-FULL7 (R3718): the per-row commits-since cell, one derivation.
+
+    A row with no live record has no measurement date and prints an em dash; a
+    row whose drift was never measured prints a question mark rather than a
+    zero, because "unmeasured" is not "nothing changed".
+    """
+    if not fam.get("live"):
+        return "<td class=\"n\">\u2014</td>"
+    n = st["values"].get(fam["match"])
+    if n is None:
+        return "<td class=\"n red\">?</td>"
+    return "<td class=\"%s\">%d</td>" % ("n red" if n else "n", n)
+
+
 def measure(round_label=None):
     fams = []
     for prefix, key, guards in FAMILIES:
@@ -939,6 +1161,7 @@ def render_html(p):
     # the stronger fact instead of leaving "N / M" for a reader to interpret,
     # so it says it in a block whose two counts are re-read by check_payload.
     st = live_state(p)
+    dst = drift_state(p)
     if st["n_live"]:
         bad = st["bad"]
         fixed = st["fixed"]
@@ -1009,12 +1232,28 @@ def render_html(p):
                              st["fresh_days"],
                              ("\uff1b" + "\uff1b".join(age_tail))
                              if age_tail else "", oldest_tail))
+        # AC-FULL8 (R3718): age tells the reader how long ago a family ran; it
+        # cannot tell them what moved since. The row with the most commits
+        # touching its own suite files is named here, and both values ride in
+        # data attributes so the gate re-reads them instead of the sentence.
+        drift_top = dst["top"]
+        drift_tail = ""
+        if drift_top is not None:
+            drift_tail = ("\uff1b\u4e0b\u4e00\u4ef6\u8be5\u91cd\u6d4b\u7684\u65cf "
+                          "<code>%s</code>\uff1a\u81ea\u5b83\u4e0a\u6b21\u590d\u6d4b"
+                          "\u540e\u53c8\u6709 %d \u4e2a\u63d0\u4ea4\u6539\u52a8\u4e86"
+                          "\u5b83\u7684\u5957\u4ef6\u6587\u4ef6"
+                          % (drift_top["key"], dst["top_count"]))
         a("<div class=\"note\" id=\"live-fresh\" data-recent=\"%d\" "
           "data-total=\"%d\" data-asof=\"%s\" data-fresh-days=\"%d\" "
-          "data-oldest=\"%d\" data-oldest-key=\"%s\">"
-          "%s</div>"
+          "data-oldest=\"%d\" data-oldest-key=\"%s\" "
+          "data-drift-top=\"%d\" data-drift-top-key=\"%s\">"
+          "%s%s</div>"
           % (st["n_recent"], st["n_live"], st["asof"], st["fresh_days"],
-             oldest_days, oldest_key, fresh_text))
+             oldest_days, oldest_key,
+             dst["top_count"] if dst["top_count"] is not None else -1,
+             drift_top["key"] if drift_top else "",
+             fresh_text, drift_tail))
     # R3699: the closing count above says how many declared-vs-printed
     # disagreements exist; naming them on the face is what makes the number
     # auditable rather than a footnote a reader cannot act on.
@@ -1048,17 +1287,18 @@ def render_html(p):
              "".join(items)))
     a("<h2>\u65cf\u8bfb\u6570</h2><table><tr><th>\u65cf</th><th>\u6807\u7b7e\u524d\u7f00</th><th>\u5b88\u62a4\u9762</th>"
       "<th>rc</th><th>\u5957\u4ef6</th><th>\u5224\u636e</th><th>\u672a\u6bd4\u8f83</th><th>\u7eff/\u6267\u884c</th><th>\u8017\u65f6</th>"
-      "<th>\u8ddd\u590d\u6d4b</th><th>\u7ed3\u8bba</th></tr>")
+      "<th>\u8ddd\u590d\u6d4b</th><th>\u81ea\u590d\u6d4b\u540e\u63d0\u4ea4</th><th>\u7ed3\u8bba</th></tr>")
     for f in p["families"]:
         ok = f["rc"] == 0 and f["parse"] == "ok"
         a("<tr><td>%s</td><td><code>%s</code></td><td>%s</td>"
           "<td class=\"n\">%d</td><td class=\"n\">%d</td><td class=\"n\">%d</td>"
           "<td class=\"n\">%s</td><td class=\"n\">%d / %d</td><td class=\"n\">%.1fs</td>"
-          "%s"
+          "%s%s"
           "<td class=\"%s\">%s</td></tr>"
           % (f["key"], f["match"], f["guards"], f["rc"], f["selected"],
              f["selected_criteria"], unchecked_cell(f), f["green"], f["executed"],
-             f["elapsed_s"], age_cell(f, st), "pass" if ok else "red",
+             f["elapsed_s"], age_cell(f, st), drift_cell(f, dst),
+             "pass" if ok else "red",
              "GREEN" if ok else "RED"))
     a("</table>")
     a("<h2>\u9010\u5957\u4ef6\u884c</h2>")
@@ -1086,6 +1326,14 @@ def render_html(p):
       "\u884c\uff09\u6d3e\u751f\uff0c\u968f\u7740\u6811\u8001\u53bb\u800c\u8870\u51cf\uff1b"
       "\u65e0 live \u8bb0\u5f55\u7684\u884c\u6253\u7834\u6298\u53f7\uff0c"
       "\u65e5\u5fd7\u65e0\u6cd5\u5b9a\u65e5\u7684\u884c\u6253\u95ee\u53f7\u3002</li>")
+    a("<li>\u300c\u81ea\u590d\u6d4b\u540e\u63d0\u4ea4\u300d\u5217=\u8be5\u65cf\u4e0a\u6b21\u590d\u6d4b\u65e5<b>\u4e4b\u540e</b>"
+      "\u89e6\u78b0\u5b83<b>\u9759\u6001\u8bfb\u96c6</b>\u7684\u63d0\u4ea4\u6570\uff08\u8bfb\u96c6=<code>suite_reads()</code>\uff1a"
+      "\u5957\u4ef6\u6587\u4ef6\u672c\u8eab + \u5b83 import \u7684\u672c\u4ed3\u6a21\u5757 + \u6e90\u7801\u91cc\u51fa\u73b0\u7684\u672c\u4ed3\u8def\u5f84\u5b57\u9762\u91cf\uff1b"
+      "git \u6309\u65e5\u671f\u4e0e\u6587\u4ef6\u540d\u6d3e\u751f\uff0c\u4e0d\u662f\u624b\u5199\uff09\uff1b"
+      "\u8fd0\u884c\u671f\u624d\u62fc\u51fa\u7684\u8def\u5f84\u4e0d\u5728\u8bfb\u96c6\u5185\uff0c\u6240\u4ee5\u8fd9\u4e2a\u6570\u662f\u4e0b\u9650\u3002"
+      "\u5176\u4e2d %d \u4e2a\u5957\u4ef6\u5728\u6ce8\u518c\u8868\u91cc\u6ca1\u6709\u8bfb\u96c6\uff0c"
+      "\u4e0d\u8ba1\u5165\u4efb\u4f55\u65cf\u7684\u63d0\u4ea4\u6570\u3002</li>"
+      % sum(f.get("drift_unmapped", 0) for f in p["families"]))
     a("<li>\u8017\u65f6\u9010\u6b21\u4e0d\u540c\uff0c\u6240\u4ee5 <code>--check</code> \u4e0d\u91cd\u8dd1\u5957\u4ef6\uff1b\u5b83\u590d\u7b97\u7684\u662f"
       "json \u9010\u5b57\u8282\u91cd\u5e8f\u5217\u5316\u3001html \u9010\u5b57\u8282\u91cd\u6e32\u67d3\u3001\u5404\u65cf\u5224\u636e\u6570\u4e0e\u6ce8\u518c\u8868\u91cd\u65b0\u9009\u62e9\u76f8\u7b49\u3001"
       "\u6c47\u603b\u7b97\u672f\u81ea\u6d3d\u3001verdict=\u5404\u65cf rc \u6700\u5927\u503c\u6620\u5c04\u3002</li>")
@@ -1211,7 +1459,8 @@ def check_payload(payload, html_text, json_text, reg_suites, reg_criteria, exp):
     m_fresh = re.search(r'id="live-fresh" data-recent="(\d+)" '
                         r'data-total="(\d+)" data-asof="([^"]*)" '
                         r'data-fresh-days="(\d+)" data-oldest="(-?\d+)" '
-                        r'data-oldest-key="([^"]*)"', html_text)
+                        r'data-oldest-key="([^"]*)" data-drift-top="(-?\d+)" '
+                        r'data-drift-top-key="([^"]*)"', html_text)
     if st_live["n_live"]:
         if m_fresh is None:
             fails.append("E_LIVE_FRESH")
@@ -1243,6 +1492,28 @@ def check_payload(payload, html_text, json_text, reg_suites, reg_criteria, exp):
             for f in st_live["undated"]:
                 if "<code>%s</code>" % f["key"] not in html_text:
                     fails.append("E_LIVE_UNDATED:%s" % f["key"])
+            # AC-FULL7/AC-FULL8 (R3718): the drift column and the named
+            # next-to-re-measure row are graded from the stored reading, so a
+            # page cannot print a number the rows do not carry. The unmapped
+            # count is re-derived from the matrix itself (no git needed), so a
+            # family cannot quietly drop labels it cannot map.
+            st_drift = drift_state(payload)
+            reads = suite_reads()
+            if st_drift["n_scored"] != st_live["n_live"]:
+                fails.append("E_LIVE_DRIFT_ABSENT")
+            for fam in payload["families"]:
+                if drift_cell(fam, st_drift) not in html_text:
+                    fails.append("E_LIVE_DRIFT:%s" % fam["key"])
+                want_unmapped = sum(1 for lbl in fam.get("suites") or []
+                                    if lbl["label"] not in reads)
+                if fam.get("live") and fam.get("drift_unmapped", 0) != want_unmapped:
+                    fails.append("E_LIVE_DRIFT_UNMAPPED:%s" % fam["key"])
+            want_tc = (st_drift["top_count"] if st_drift["top_count"]
+                       is not None else -1)
+            want_tkey = st_drift["top"]["key"] if st_drift["top"] else ""
+            if (int(m_fresh.group(7)), m_fresh.group(8)) != (want_tc,
+                                                             want_tkey):
+                fails.append("E_LIVE_DRIFT_TOP")
     elif m_fresh is not None:
         fails.append("E_LIVE_FRESH_OVERCLAIM")
     if ("\u672a\u6bd4\u8f83\u5224\u636e %d" % t.get("crit_unchecked", 0)) \
@@ -1396,8 +1667,45 @@ def do_relabel(label):
     return 0
 
 
+def do_drift(round_label=None):
+    """AC-FULL7 (R3718): re-measure the git-derived column, run no family.
+
+    The drift reading is the only number on the page that comes from the
+    repository rather than from a suite run, so it needs its own entry point:
+    it is re-measured here and the pair is re-landed through the SAME gate a
+    fresh landing faces, writing nothing when the gate refuses.
+    """
+    try:
+        json_text = io.open(OUT_JSON, encoding="utf-8").read()
+        payload = json.loads(json_text)
+    except (OSError, ValueError) as exc:
+        print("E_BSR_DRIFT_READ %s: %s" % (type(exc).__name__, exc))
+        return 2
+    got = annotate_drift(payload)
+    payload = build_payload(payload["families"],
+                            round_label or payload.get("round"))
+    text = dumps(payload)
+    page_html = render_html(payload)
+    reg_suites, reg_criteria, exp = expected_from_registry()
+    fails = check_payload(payload, page_html, text, reg_suites, reg_criteria,
+                          exp)
+    if fails:
+        print("E_BSR_DRIFT_CHECK %s" % ",".join(fails))
+        return 2
+    write_atomic(OUT_JSON, text)
+    write_atomic(OUT_HTML, page_html)
+    st = drift_state(payload)
+    print("BSR-DRIFT since=%s commits=%d scored=%d top=%s/%s json=%dB html=%dB"
+          % (got["since"], got["n_commits"], st["n_scored"],
+             st["top"]["key"] if st["top"] else "-",
+             st["top_count"] if st["top_count"] is not None else -1,
+             len(text.encode("utf-8")), len(page_html.encode("utf-8"))))
+    return 0
+
+
 USAGE = (
     "usage: battery_shard_report.py [--round R#### | --relabel R####]\n"
+    "       [--drift [--round R####]]\n"
     "       [--check | --control | --help]\n"
     "       (no flag)  re-derive the CEO face, measure the six shard\n"
     "                  families, write preview/battery-shard-report.json +\n"
@@ -1405,6 +1713,8 @@ USAGE = (
     "  --round R####   pin the page round instead of reading the state tick\n"
     "  --relabel R#### re-render the landed pair under that round, judged by\n"
     "                  the same gate, writing nothing if the gate refuses\n"
+    "  --drift    re-measure the per-family commits-since-recheck column from\n"
+    "             git and re-land through the same gate; measures no family\n"
     "  --check    re-read the landed pair against the live registry, write nothing\n"
     "  --control  prove the checker still refuses a mutated pair, write nothing\n"
     "  --help     print this text and exit 0\n")
@@ -1416,7 +1726,7 @@ USAGE = (
 # The flag set is therefore closed, and an unknown flag is refused here,
 # before any family runs.
 KNOWN_FLAGS = ("--check", "--control", "--help", "-h", "--round",
-               "--relabel")
+               "--relabel", "--drift")
 
 
 def main(argv):
@@ -1458,6 +1768,8 @@ def main(argv):
             return do_check()
         if "--control" in args:
             return do_control()
+        if "--drift" in args:
+            return do_drift(round_label)
         # AC-BSRW1/AC-BSRW2 (R3651): the face the families grade must be the
         # face of THIS tree. Measured at R3650: two families that grade
         # docs/status-export.json read the PREVIOUS round's face, because the
