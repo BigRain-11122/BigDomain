@@ -6,12 +6,12 @@
     "last_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]",
     "latest_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]",
     "latest_artifact_abs": "C:\\Users\\sjs20\\Desktop\\FluxGroup\\domain\\BigDomain\\preview\\first-yuan-chain.html",
-    "latest_artifact_note": "newest artifact this window is EVIDENCE, not a product page: qa/round-R3692-ring.log (986B, 2026-11-29, sha256 ffd28d12c29d)",
-    "latest_evidence": "qa/round-R3692-ring.log (986B, 2026-11-29, sha256 ffd28d12c29d)",
+    "latest_artifact_note": "newest artifact this window is EVIDENCE, not a product page: qa/round-R3692-face.log (1054B, 2026-11-29, sha256 c17cfa9f6c8d)",
+    "latest_evidence": "qa/round-R3692-face.log (1054B, 2026-11-29, sha256 c17cfa9f6c8d)",
     "newest_pair_on_disk_is_board": true,
-    "next_milestone": "[R3691] next window (<=48h): (0) **carrier**：`state_fold_run.py --check` + `logs_toolkit append --check` 首动作（本窗读 53064/78500，写后约 58.8K，余约 19.7K）。(1) **apimarket 墙已收口**：页上只剩裸件 `ledger-apimarket`（7 判据）按嵌套律永不入族——不再作为待办，页上点名即可。(2) **两墙是唯一剩余质量**：`os-probe` 53 套件/318 判据、`os-suite` 13 套件/111 判据（R3647 实测 522.4s）；下窗先只读测 `os-probe` 单腿成本，再决定是否分窗切。(3) **benchmarks refresh due 2026-12-01**（`benchmarks_refreshed=2026-11-24`）：12-01 起第一个窗以刷新轮开局（P-2026-09-24-56）。(4) **S4U 仍未落地**：`BigDomain-OSLoop` `LogonType=Interactive`；正法=提权会话跑 `src/os/register_loop_task.ps1`，读回必须是 S4U。(5) **照旧挂账**：全量 battery 未跑、reconcile 证据腿仍 `qa/reconcile-all-R2739.log`、`state/qa_replacements.jsonl` broken=5、三个 `qa/crawl-*` 非本窗所写。(6) **顺序律**：state/板面先写、环最后跑；提交后再跑一次 `python src/os/export_round.py` 落 `commit` 括号并只提交导出件，禁手改导出件。(7) **R3691 两条新判例**：①`logs_toolkit append` **每次调用都把 tick 加一**——本窗先追加 8 行（tick 3691）再追加 2 行正门修复行（tick 3692），正门 `AC-EXPW1` 当场读 `FAIL current does not start with the live tick R3692`；正法=**一个窗口只 append 一次**（把修复行并入同一批），若已多升则用只读脚本改回本轮号并复跑 `append --check`+`export_round.py`（本窗即如此校正，`tmp/fix_tick_R3691.py`）——**禁再用 PS 文本写 state.json**（本窗首次用 `io.open(...,newline='')` 改写把 CRLF 抹成 LF，carrier 立刻报 (truncated)",
-    "next_milestone_due": "2026-12-01T16:15:36+08:00",
-    "updated_at": "2026-11-29T16:15:36+08:00",
+    "next_milestone": "[R3692] next window (<=48h): (0) **carrier 首动作**：`state_fold_run.py --check` + `logs_toolkit append --check`（本窗读 65891/78500，余 12609——**下窗应先做整轮 fold 再追加**）。(1) **两墙已按腿定价**：probe 深腿 ~83s/条（53 条中已落 6 条、余 47 条 ≈ 65 分钟），浅腿 0.2-42s；`os-suite-closing-row-census`（24 判据）在 240s 腿帽下仍 rc=124，须单独后台跑或加 override。正法=**先按 `--match` 单腿计时挑浅腿逐窗落板**（本窗实测清单可直接复用），深腿与 census 留整窗后台。(2) **benchmarks refresh due 2026-12-01**（`benchmarks_refreshed=2026-11-24`）：12-01 起第一个窗以刷新轮开局（P-2026-09-24-56）。(3) **S4U 仍未落地**：`BigDomain-OSLoop` `LogonType=Interactive`；正法=提权会话跑 `src/os/register_loop_task.ps1`，读回必须是 S4U。(4) **照旧挂账**：全量 battery 未跑（214+ 行仍是各自落板时读数）、reconcile 证据腿仍 `qa/reconcile-all-R2739.log`、`state/qa_replacements.jsonl` broken=5、三个 `qa/crawl-*` 非本窗所写、裸件 `ledger` 与 `ledger-apimarket` 按嵌套律永不入族。(5) **R3692 两条新判例**：①`tools/battery_shard.py` **必须用 `python -u`**——不带 `-u` 时 stdout 块缓冲，超过 5 分钟的腿会被静默窗杀掉且零读数；②驱动复用行时必须校验 `match`→`key` 未变（本窗 `E_FAMILY_KEY_CHANGED` 守卫在册），总量一律走 `build_payload`，禁在驱动里复制算术。(6) **顺序律**：state/板面先写、环最后跑、提交后再跑 `python src/os/export_round.py` 落 `commit` 括号并只提交导出件，禁手改导出件。",
+    "next_milestone_due": "2026-12-01T16:19:34+08:00",
+    "updated_at": "2026-11-29T16:19:34+08:00",
     "heartbeat": {
       "tick": 3690,
       "state_tick": 3692,
@@ -35,15 +35,15 @@
       "criteria_claims": 0
     },
     "corpus": {
-      "files": 5141,
-      "bytes": 512322914,
+      "files": 5142,
+      "bytes": 512315533,
       "mb": 512.3,
-      "readable": 5141
+      "readable": 5142
     }
   },
   "current": "2026-11-29 R3692 PRODUCT: the CEO battery page now grades the first slice of the probe wall and the os-suite output board - one file moved (tools/battery_shard_report.py): seven FAMILIES rows plus one comment, no existing row edited, no arm deleted, no threshold widened, and the edited source scans 76302 bytes with a maximum byte value of 126.",
-  "claims": {"claimed": 20, "captured": 1, "contradicted": 1, "uncaptured": 18, "historic": 1, "rows": 112, "present": true, "census_ts": "2026-11-29T16:15:36+08:00"},
-  "chain": {"present": true, "rows": 112, "broken": 5, "path": "state/qa_replacements.jsonl", "partial": 5, "declared": 1, "unexplained": 0, "adjudication": "OK", "landed_ok": 6, "landed_missing": 0, "rewritten": 0, "excused": 1},
+  "claims": {"claimed": 20, "captured": 1, "contradicted": 1, "uncaptured": 18, "historic": 1, "rows": 126, "present": true, "census_ts": "2026-11-29T16:19:34+08:00"},
+  "chain": {"present": true, "rows": 126, "broken": 5, "path": "state/qa_replacements.jsonl", "partial": 5, "declared": 1, "unexplained": 0, "adjudication": "OK", "landed_ok": 6, "landed_missing": 0, "rewritten": 0, "excused": 1},
   "depts": [
     {
       "n": "OSLoop 自领池（L0·唯一执行面）",
@@ -72,10 +72,10 @@
     }
   ],
   "do": "2026-11-29 R3692 PRODUCT: the CEO battery page now grades the first slice of the probe wall and the os-suite output board - one file moved (tools/battery_shard_report.py): seven FAMILIES rows plus one comment, no existing row edited, no arm deleted, no threshold widened, and the edited source scans 76302 bytes with a maximum byte value of 126.",
-  "export_ts": "2026-11-29T16:15:36+08:00",
+  "export_ts": "2026-11-29T16:19:34+08:00",
   "latest_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]",
-  "latest_evidence": "qa/round-R3692-ring.log (986B, 2026-11-29, sha256 ffd28d12c29d)",
-  "next_milestone": "[R3691] next window (<=48h): (0) **carrier**：`state_fold_run.py --check` + `logs_toolkit append --check` 首动作（本窗读 53064/78500，写后约 58.8K，余约 19.7K）。(1) **apimarket 墙已收口**：页上只剩裸件 `ledger-apimarket`（7 判据）按嵌套律永不入族——不再作为待办，页上点名即可。(2) **两墙是唯一剩余质量**：`os-probe` 53 套件/318 判据、`os-suite` 13 套件/111 判据（R3647 实测 522.4s）；下窗先只读测 `os-probe` 单腿成本，再决定是否分窗切。(3) **benchmarks refresh due 2026-12-01**（`benchmarks_refreshed=2026-11-24`）：12-01 起第一个窗以刷新轮开局（P-2026-09-24-56）。(4) **S4U 仍未落地**：`BigDomain-OSLoop` `LogonType=Interactive`；正法=提权会话跑 `src/os/register_loop_task.ps1`，读回必须是 S4U。(5) **照旧挂账**：全量 battery 未跑、reconcile 证据腿仍 `qa/reconcile-all-R2739.log`、`state/qa_replacements.jsonl` broken=5、三个 `qa/crawl-*` 非本窗所写。(6) **顺序律**：state/板面先写、环最后跑；提交后再跑一次 `python src/os/export_round.py` 落 `commit` 括号并只提交导出件，禁手改导出件。(7) **R3691 两条新判例**：①`logs_toolkit append` **每次调用都把 tick 加一**——本窗先追加 8 行（tick 3691）再追加 2 行正门修复行（tick 3692），正门 `AC-EXPW1` 当场读 `FAIL current does not start with the live tick R3692`；正法=**一个窗口只 append 一次**（把修复行并入同一批），若已多升则用只读脚本改回本轮号并复跑 `append --check`+`export_round.py`（本窗即如此校正，`tmp/fix_tick_R3691.py`）——**禁再用 PS 文本写 state.json**（本窗首次用 `io.open(...,newline='')` 改写把 CRLF 抹成 LF，carrier 立刻报 (truncated)",
+  "latest_evidence": "qa/round-R3692-face.log (1054B, 2026-11-29, sha256 c17cfa9f6c8d)",
+  "next_milestone": "[R3692] next window (<=48h): (0) **carrier 首动作**：`state_fold_run.py --check` + `logs_toolkit append --check`（本窗读 65891/78500，余 12609——**下窗应先做整轮 fold 再追加**）。(1) **两墙已按腿定价**：probe 深腿 ~83s/条（53 条中已落 6 条、余 47 条 ≈ 65 分钟），浅腿 0.2-42s；`os-suite-closing-row-census`（24 判据）在 240s 腿帽下仍 rc=124，须单独后台跑或加 override。正法=**先按 `--match` 单腿计时挑浅腿逐窗落板**（本窗实测清单可直接复用），深腿与 census 留整窗后台。(2) **benchmarks refresh due 2026-12-01**（`benchmarks_refreshed=2026-11-24`）：12-01 起第一个窗以刷新轮开局（P-2026-09-24-56）。(3) **S4U 仍未落地**：`BigDomain-OSLoop` `LogonType=Interactive`；正法=提权会话跑 `src/os/register_loop_task.ps1`，读回必须是 S4U。(4) **照旧挂账**：全量 battery 未跑（214+ 行仍是各自落板时读数）、reconcile 证据腿仍 `qa/reconcile-all-R2739.log`、`state/qa_replacements.jsonl` broken=5、三个 `qa/crawl-*` 非本窗所写、裸件 `ledger` 与 `ledger-apimarket` 按嵌套律永不入族。(5) **R3692 两条新判例**：①`tools/battery_shard.py` **必须用 `python -u`**——不带 `-u` 时 stdout 块缓冲，超过 5 分钟的腿会被静默窗杀掉且零读数；②驱动复用行时必须校验 `match`→`key` 未变（本窗 `E_FAMILY_KEY_CHANGED` 守卫在册），总量一律走 `build_payload`，禁在驱动里复制算术。(6) **顺序律**：state/板面先写、环最后跑、提交后再跑 `python src/os/export_round.py` 落 `commit` 括号并只提交导出件，禁手改导出件。",
   "outs": [
     "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]",
     "preview/journey-19.9.html (12907B) + preview/journey-19.9.json (8012B) [2026-11-29 commit]",
@@ -227,7 +227,7 @@
   },
   "self_drive": {"window": "2026-11-23..2026-11-29", "window_days": 7, "log_lines_in_window": 82, "idle_fast_mention_lines": 0, "no_pullable_mention_lines": 0, "substantive_non_idle_mention_lines": 71, "proposals_total": 11, "proposals_open": 9, "queue_main_open": 6, "queue_tech_open": 5, "queue_explore_open": 1},
   "state_bytes": 65891,
-  "next_milestone_due": "2026-12-01T16:15:36+08:00",
+  "next_milestone_due": "2026-12-01T16:19:34+08:00",
   "heartbeat": {
     "tick": 3690,
     "state_tick": 3692,
@@ -251,9 +251,9 @@
     "criteria_claims": 0
   },
   "corpus": {
-    "files": 5141,
-    "bytes": 512322914,
+    "files": 5142,
+    "bytes": 512315533,
     "mb": 512.3,
-    "readable": 5141
+    "readable": 5142
   }
 }

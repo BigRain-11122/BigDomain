@@ -1,0 +1,11 @@
+APPLIED R3692 changed=True bytes=44676 lf_only=True bom=False
+do->2026-11-29 R3692 PRODUCT: the CEO battery page now grades the first slice of the probe wall and the os-suite output board - one file moved (tools/battery_shard_
+latest_artifact->preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]
+next_milestone->R3692 [R3692] next window (<=48h): (0) **carrier 首动作**：`state_fold_run.py --check` + `... due=2026-12-01T16:18:24+08:00
+VERDICT R3692 PASS: do, ceo_face.current and current all name R3692
+state_bytes=65891 export_bytes=44676 archive=logs/status-export-legacy-2026-11.json
+export_ts=2026-11-29T16:18:24+08:00
+chain rows=124 broken=5 path=state/qa_replacements.jsonl
+claims claimed=20 captured=1 uncaptured=18 contradicted=1 historic=1 rows=124 present=true
+claims age=2026-11-29T16:18:24+08:00 (pinned to export_ts by AC-SXF33)
+WROTE tick=3692 ok=True queue=CURRENT queue_bytes=43278 latest=preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]
