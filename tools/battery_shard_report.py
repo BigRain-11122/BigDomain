@@ -562,6 +562,12 @@ FAMILIES = (
     # left that close inside two minutes, and neither nests in a landed prefix.
     ("os-probe-seam-unnameable-", "\u4e0d\u53ef\u547d\u540d\u5c3e\u9762", "\u6df1\u63a2\u9488\u4e0d\u53ef\u547d\u540d\u7684\u4e24\u652f\u5c3e"),
     ("os-probe-seam-alias-expression-scope", "\u522b\u540d\u8868\u8fbe\u5f0f\u9762", "\u522b\u540d\u8868\u8fbe\u5f0f\u7684\u4f5c\u7528\u57df"),
+    # R3695: the twenty-suite alias chain is linear (every suite name is the
+    # next one's prefix), so it is one family or none at all - a partial
+    # declaration would block the ancestors above it for good. It is declared
+    # alone in its own window because the deep legs cost about 25 minutes
+    # together; the five dialect guards stay out for the next window.
+    ("os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope", "\u522b\u540d\u5c5e\u6027\u5bfc\u5165\u94fe\u9762", "\u522b\u540d\u5c5e\u6027\u5bfc\u5165\u7684\u4f5c\u7528\u57df\u94fe"),
 )
 LINKS = ("index.html", "lobby-session-trace.html", "ledger-reconcile-face.html")
 

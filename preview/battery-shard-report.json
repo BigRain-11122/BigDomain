@@ -12989,26 +12989,246 @@
           "suite": "PASS 6/6"
         }
       ]
+    },
+    {
+      "crit_mismatch": 0,
+      "crit_unchecked": 0,
+      "crit_unchecked_seen": 1,
+      "elapsed_s": 1461.6,
+      "executed": 20,
+      "green": 20,
+      "guards": "别名属性导入的作用域链",
+      "key": "别名属性导入链面",
+      "match": "os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope",
+      "parse": "ok",
+      "rc": 0,
+      "red": [],
+      "registry_criteria": 7568,
+      "registry_suites": 849,
+      "selected": 20,
+      "selected_criteria": 120,
+      "suites": [
+        {
+          "crit": 6,
+          "detail": "yes",
+          "elapsed_s": 0.4,
+          "fail": 0,
+          "label": "os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope",
+          "pass": 33,
+          "rc": 0,
+          "suite": "PASS 6/6"
+        },
+        {
+          "crit": 6,
+          "detail": "yes",
+          "elapsed_s": 0.3,
+          "fail": 0,
+          "label": "os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-from-scope",
+          "pass": 34,
+          "rc": 0,
+          "suite": "PASS 6/6"
+        },
+        {
+          "crit": 6,
+          "detail": "yes",
+          "elapsed_s": 0.3,
+          "fail": 0,
+          "label": "os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-call-target-scope",
+          "pass": 35,
+          "rc": 0,
+          "suite": "PASS 6/6"
+        },
+        {
+          "crit": 6,
+          "detail": "yes",
+          "elapsed_s": 0.3,
+          "fail": 0,
+          "label": "os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-two-level-scope",
+          "pass": 35,
+          "rc": 0,
+          "suite": "PASS 6/6"
+        },
+        {
+          "crit": 6,
+          "detail": "yes",
+          "elapsed_s": 0.4,
+          "fail": 0,
+          "label": "os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-class-base-scope",
+          "pass": 41,
+          "rc": 0,
+          "suite": "PASS 6/6"
+        },
+        {
+          "crit": 6,
+          "detail": "yes",
+          "elapsed_s": 0.6,
+          "fail": 0,
+          "label": "os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-class-source-scope",
+          "pass": 42,
+          "rc": 0,
+          "suite": "PASS 6/6"
+        },
+        {
+          "crit": 6,
+          "detail": "yes",
+          "elapsed_s": 0.5,
+          "fail": 0,
+          "label": "os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-module-alias-chain-scope",
+          "pass": 39,
+          "rc": 0,
+          "suite": "PASS 6/6"
+        },
+        {
+          "crit": 6,
+          "detail": "yes",
+          "elapsed_s": 0.6,
+          "fail": 0,
+          "label": "os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-module-alias-attribute-scope",
+          "pass": 36,
+          "rc": 0,
+          "suite": "PASS 6/6"
+        },
+        {
+          "crit": 6,
+          "detail": "yes",
+          "elapsed_s": 0.6,
+          "fail": 0,
+          "label": "os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-module-alias-attribute-alias-scope",
+          "pass": 28,
+          "rc": 0,
+          "suite": "PASS 6/6"
+        },
+        {
+          "crit": 6,
+          "detail": "yes",
+          "elapsed_s": 139.7,
+          "fail": 0,
+          "label": "os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-module-alias-attribute-alias-walrus-relative-scope",
+          "pass": 21,
+          "rc": 0,
+          "suite": "PASS 6/6"
+        },
+        {
+          "crit": 6,
+          "detail": "yes",
+          "elapsed_s": 285.6,
+          "fail": 0,
+          "label": "os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-module-alias-attribute-alias-walrus-relative-branch-scope",
+          "pass": 21,
+          "rc": 0,
+          "suite": "PASS 6/6"
+        },
+        {
+          "crit": 6,
+          "detail": "yes",
+          "elapsed_s": 165.2,
+          "fail": 0,
+          "label": "os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-module-alias-attribute-alias-walrus-relative-branch-elif-with-scope",
+          "pass": 28,
+          "rc": 0,
+          "suite": "PASS 6/6"
+        },
+        {
+          "crit": 6,
+          "detail": "yes",
+          "elapsed_s": 242.3,
+          "fail": 0,
+          "label": "os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-module-alias-attribute-alias-walrus-relative-branch-elif-with-while-match-scope",
+          "pass": 32,
+          "rc": 0,
+          "suite": "PASS 6/6"
+        },
+        {
+          "crit": 6,
+          "detail": "yes",
+          "elapsed_s": 164.3,
+          "fail": 0,
+          "label": "os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-module-alias-attribute-alias-walrus-relative-branch-elif-with-while-match-while-else-nested-scope",
+          "pass": 37,
+          "rc": 0,
+          "suite": "PASS 6/6"
+        },
+        {
+          "crit": 6,
+          "detail": "yes",
+          "elapsed_s": 168.7,
+          "fail": 0,
+          "label": "os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-module-alias-attribute-alias-walrus-relative-branch-elif-with-while-match-while-else-nested-match-ordinal-scope",
+          "pass": 67,
+          "rc": 0,
+          "suite": "PASS 6/6"
+        },
+        {
+          "crit": 6,
+          "detail": "yes",
+          "elapsed_s": 39.6,
+          "fail": 0,
+          "label": "os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-module-alias-attribute-alias-walrus-relative-branch-elif-with-while-match-while-else-nested-match-ordinal-unique-scope",
+          "pass": 75,
+          "rc": 0,
+          "suite": "PASS 6/6"
+        },
+        {
+          "crit": 6,
+          "detail": "yes",
+          "elapsed_s": 63.7,
+          "fail": 0,
+          "label": "os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-module-alias-attribute-alias-walrus-relative-branch-elif-with-while-match-while-else-nested-match-ordinal-unique-prefix-scope",
+          "pass": 32,
+          "rc": 0,
+          "suite": "PASS 6/6"
+        },
+        {
+          "crit": 6,
+          "detail": "yes",
+          "elapsed_s": 64.4,
+          "fail": 0,
+          "label": "os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-module-alias-attribute-alias-walrus-relative-branch-elif-with-while-match-while-else-nested-match-ordinal-unique-prefix-unnameable-scope",
+          "pass": 36,
+          "rc": 0,
+          "suite": "PASS 6/6"
+        },
+        {
+          "crit": 6,
+          "detail": "yes",
+          "elapsed_s": 62.2,
+          "fail": 0,
+          "label": "os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-module-alias-attribute-alias-walrus-relative-branch-elif-with-while-match-while-else-nested-match-ordinal-unique-prefix-unnameable-siblings-scope",
+          "pass": 29,
+          "rc": 0,
+          "suite": "PASS 6/6"
+        },
+        {
+          "crit": 6,
+          "detail": "yes",
+          "elapsed_s": 62.0,
+          "fail": 0,
+          "label": "os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-module-alias-attribute-alias-walrus-relative-branch-elif-with-while-match-while-else-nested-match-ordinal-unique-prefix-unnameable-siblings-escaped-scope",
+          "pass": 38,
+          "rc": 0,
+          "suite": "PASS 6/6"
+        }
+      ]
     }
   ],
-  "generated_at": "2026-11-29T17:02:42",
-  "not_the_battery": "本页是分片，不是全量电池：它只跑下列族，未覆盖的 28 套件仍是欠账。",
+  "generated_at": "2026-11-29T17:43:09",
+  "not_the_battery": "本页是分片，不是全量电池：它只跑下列族，未覆盖的 8 套件仍是欠账。",
   "registry": {
     "criteria": 7568,
     "suites": 849
   },
-  "round": "R3694",
+  "round": "R3695",
   "totals": {
-    "cover_pct": 96.7,
+    "cover_pct": 99.1,
     "crit_mismatch": 4,
     "crit_unchecked": 0,
-    "crit_unchecked_seen": 239,
-    "families": 239,
-    "green_families": 239,
+    "crit_unchecked_seen": 240,
+    "families": 240,
+    "green_families": 240,
     "red_families": 0,
-    "selected": 821,
-    "selected_criteria": 7376,
-    "uncovered_suites": 28
+    "selected": 841,
+    "selected_criteria": 7496,
+    "uncovered_suites": 8
   },
   "verdict": "PASS"
 }

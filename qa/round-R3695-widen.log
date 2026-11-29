@@ -1,0 +1,141 @@
+LEG t=0s SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=20 selected_criteria=120 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+LEG t=0s SHARD selected os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope crit=6 path=..\os\test_probe_seam_name_binding_arm_mix
+LEG t=0s SHARD selected os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-from-scope crit=6 path=..\os\test_probe_seam_name_bind
+LEG t=0s SHARD selected os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-call-target-scope crit=6 path=..\os\test_probe_seam_na
+LEG t=0s SHARD selected os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-two-level-scope crit=6 path=..\os\test_probe_seam_name
+LEG t=0s SHARD selected os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-class-base-scope crit=6 path=..\os\test_probe_seam_nam
+LEG t=0s SHARD selected os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-class-source-scope crit=6 path=..\os\test_probe_seam_n
+LEG t=0s SHARD selected os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-module-alias-chain-scope crit=6 path=..\os\test_probe_
+LEG t=0s SHARD selected os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-module-alias-attribute-scope crit=6 path=..\os\test_pr
+LEG t=0s SHARD selected os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-module-alias-attribute-alias-scope crit=6 path=..\os\t
+LEG t=0s SHARD selected os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-module-alias-attribute-alias-walrus-relative-scope cri
+LEG t=0s SHARD selected os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-module-alias-attribute-alias-walrus-relative-branch-sc
+LEG t=0s SHARD selected os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-module-alias-attribute-alias-walrus-relative-branch-el
+LEG t=0s SHARD selected os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-module-alias-attribute-alias-walrus-relative-branch-el
+LEG t=0s SHARD selected os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-module-alias-attribute-alias-walrus-relative-branch-el
+LEG t=0s SHARD selected os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-module-alias-attribute-alias-walrus-relative-branch-el
+LEG t=0s SHARD selected os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-module-alias-attribute-alias-walrus-relative-branch-el
+LEG t=0s SHARD selected os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-module-alias-attribute-alias-walrus-relative-branch-el
+LEG t=0s SHARD selected os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-module-alias-attribute-alias-walrus-relative-branch-el
+LEG t=0s SHARD selected os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-module-alias-attribute-alias-walrus-relative-branch-el
+LEG t=0s SHARD selected os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-module-alias-attribute-alias-walrus-relative-branch-el
+LEG t=0s SHARD row os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope rc=0 pass=33 fail=0 detail=yes suite=PASS 6/6 crit=6 0.4s
+LEG t=1s SHARD row os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-from-scope rc=0 pass=34 fail=0 detail=yes suite=PASS 6/6 cr
+LEG t=1s SHARD row os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-call-target-scope rc=0 pass=35 fail=0 detail=yes suite=PASS
+LEG t=1s SHARD row os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-two-level-scope rc=0 pass=35 fail=0 detail=yes suite=PASS 6
+LEG t=2s SHARD row os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-class-base-scope rc=0 pass=41 fail=0 detail=yes suite=PASS 
+LEG t=2s SHARD row os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-class-source-scope rc=0 pass=42 fail=0 detail=yes suite=PAS
+LEG t=3s SHARD row os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-module-alias-chain-scope rc=0 pass=39 fail=0 detail=yes sui
+LEG t=3s SHARD row os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-module-alias-attribute-scope rc=0 pass=36 fail=0 detail=yes
+LEG t=4s SHARD row os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-module-alias-attribute-alias-scope rc=0 pass=28 fail=0 deta
+HB t=15s lines=30
+HB t=30s lines=30
+HB t=45s lines=30
+HB t=60s lines=30
+HB t=75s lines=30
+HB t=90s lines=30
+HB t=105s lines=30
+HB t=120s lines=30
+HB t=135s lines=30
+LEG t=144s SHARD row os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-module-alias-attribute-alias-walrus-relative-scope rc=0 pas
+HB t=150s lines=31
+HB t=165s lines=31
+HB t=180s lines=31
+HB t=195s lines=31
+HB t=210s lines=31
+HB t=225s lines=31
+HB t=240s lines=31
+HB t=255s lines=31
+HB t=270s lines=31
+HB t=285s lines=31
+HB t=300s lines=31
+HB t=315s lines=31
+HB t=330s lines=31
+HB t=345s lines=31
+HB t=360s lines=31
+HB t=375s lines=31
+HB t=390s lines=31
+HB t=405s lines=31
+HB t=420s lines=31
+LEG t=429s SHARD row os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-module-alias-attribute-alias-walrus-relative-branch-scope r
+HB t=435s lines=32
+HB t=450s lines=32
+HB t=465s lines=32
+HB t=480s lines=32
+HB t=495s lines=32
+HB t=510s lines=32
+HB t=525s lines=32
+HB t=540s lines=32
+HB t=555s lines=32
+HB t=570s lines=32
+HB t=585s lines=32
+LEG t=594s SHARD row os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-module-alias-attribute-alias-walrus-relative-branch-elif-wi
+HB t=600s lines=33
+HB t=615s lines=33
+HB t=630s lines=33
+HB t=645s lines=33
+HB t=660s lines=33
+HB t=675s lines=33
+HB t=690s lines=33
+HB t=705s lines=33
+HB t=720s lines=33
+HB t=735s lines=33
+HB t=750s lines=33
+HB t=765s lines=33
+HB t=780s lines=33
+HB t=795s lines=33
+HB t=810s lines=33
+HB t=825s lines=33
+LEG t=837s SHARD row os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-module-alias-attribute-alias-walrus-relative-branch-elif-wi
+HB t=840s lines=34
+HB t=855s lines=34
+HB t=870s lines=34
+HB t=885s lines=34
+HB t=900s lines=34
+HB t=915s lines=34
+HB t=930s lines=34
+HB t=945s lines=34
+HB t=960s lines=34
+HB t=976s lines=34
+HB t=991s lines=34
+LEG t=1001s SHARD row os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-module-alias-attribute-alias-walrus-relative-branch-elif-wi
+HB t=1006s lines=35
+HB t=1021s lines=35
+HB t=1036s lines=35
+HB t=1051s lines=35
+HB t=1066s lines=35
+HB t=1081s lines=35
+HB t=1096s lines=35
+HB t=1111s lines=35
+HB t=1126s lines=35
+HB t=1141s lines=35
+HB t=1156s lines=35
+LEG t=1170s SHARD row os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-module-alias-attribute-alias-walrus-relative-branch-elif-wi
+HB t=1171s lines=36
+HB t=1186s lines=36
+HB t=1201s lines=36
+LEG t=1209s SHARD row os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-module-alias-attribute-alias-walrus-relative-branch-elif-wi
+HB t=1216s lines=37
+HB t=1231s lines=37
+HB t=1246s lines=37
+HB t=1261s lines=37
+LEG t=1273s SHARD row os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-module-alias-attribute-alias-walrus-relative-branch-elif-wi
+HB t=1276s lines=38
+HB t=1291s lines=38
+HB t=1306s lines=38
+HB t=1321s lines=38
+HB t=1336s lines=38
+LEG t=1337s SHARD row os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-module-alias-attribute-alias-walrus-relative-branch-elif-wi
+HB t=1351s lines=39
+HB t=1366s lines=39
+HB t=1381s lines=39
+HB t=1396s lines=39
+LEG t=1400s SHARD row os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-module-alias-attribute-alias-walrus-relative-branch-elif-wi
+HB t=1411s lines=40
+HB t=1426s lines=40
+HB t=1441s lines=40
+HB t=1456s lines=40
+LEG t=1462s SHARD row os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope-module-alias-attribute-alias-walrus-relative-branch-elif-wi
+LEG t=1462s SHARD rc=0 scope=SHARD selected=20 executed=20 green=20 criteria=120 crit_mismatch=0 elapsed=1461.6s crit_checked=20 crit_unchecked=0
+WIDEN leg 别名属性导入链面 rc=0 parse=ok selected=20 criteria=120 mismatch=0 unchecked=0 1461.6s
+WIDEN landed json=316093B html=267417B verdict=PASS families=240 selected=841 criteria=7496 uncovered=8 cover=99.1 new_rows=1
