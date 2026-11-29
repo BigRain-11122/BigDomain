@@ -568,6 +568,13 @@ FAMILIES = (
     # alone in its own window because the deep legs cost about 25 minutes
     # together; the five dialect guards stay out for the next window.
     ("os-probe-seam-name-binding-arm-mixed-residual-alias-attribute-import-alias-scope", "\u522b\u540d\u5c5e\u6027\u5bfc\u5165\u94fe\u9762", "\u522b\u540d\u5c5e\u6027\u5bfc\u5165\u7684\u4f5c\u7528\u57df\u94fe"),
+    # R3696: the five dialect guards are the last group the registry offers
+    # that is not the bare ledger pair or the closing-row census. R3693 could
+    # not close them inside a 180s cap (3 of 5 legs), which is the signature of
+    # a prefix that the shipped run_family() cannot measure at all; the R3695
+    # streaming driver carries it instead. The five suite names do not nest in
+    # each other, and the prefix nests in none of the 240 landed rows.
+    ("os-probe-seam-dialect-", "\u63a2\u9488\u65b9\u8a00\u5b88\u536b\u5c3e\u9762", "\u4e94\u6761\u65b9\u8a00\u5b88\u536b\u7684\u89e3\u6790\u5b88\u536b\u9762"),
 )
 LINKS = ("index.html", "lobby-session-trace.html", "ledger-reconcile-face.html")
 

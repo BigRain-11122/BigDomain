@@ -1,0 +1,33 @@
+LEG t=0s SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=5 selected_criteria=30 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+LEG t=0s SHARD selected os-probe-seam-dialect-tag-guard-scope crit=6 path=..\os\test_probe_seam_dialect_tag_guard_scope.py
+LEG t=0s SHARD selected os-probe-seam-dialect-shape-guard-scope crit=6 path=..\os\test_probe_seam_dialect_shape_guard_scope.py
+LEG t=0s SHARD selected os-probe-seam-dialect-canonical-guard-scope crit=6 path=..\os\test_probe_seam_dialect_canonical_guard_scope.py
+LEG t=0s SHARD selected os-probe-seam-dialect-escape-guard-scope crit=6 path=..\os\test_probe_seam_dialect_escape_guard_scope.py
+LEG t=0s SHARD selected os-probe-seam-dialect-marker-escape-guard-scope crit=6 path=..\os\test_probe_seam_dialect_marker_escape_guard_scope.py
+HB t=15s lines=6
+HB t=30s lines=6
+LEG t=39s SHARD row os-probe-seam-dialect-tag-guard-scope rc=0 pass=102 fail=0 detail=yes suite=PASS 6/6 crit=6 39.4s
+HB t=45s lines=7
+HB t=60s lines=7
+HB t=75s lines=7
+HB t=90s lines=7
+LEG t=92s SHARD row os-probe-seam-dialect-shape-guard-scope rc=0 pass=172 fail=0 detail=yes suite=PASS 6/6 crit=6 52.6s
+HB t=105s lines=8
+HB t=120s lines=8
+HB t=135s lines=8
+HB t=150s lines=8
+LEG t=151s SHARD row os-probe-seam-dialect-canonical-guard-scope rc=0 pass=149 fail=0 detail=yes suite=PASS 6/6 crit=6 59.2s
+HB t=165s lines=9
+HB t=180s lines=9
+HB t=195s lines=9
+HB t=210s lines=9
+LEG t=215s SHARD row os-probe-seam-dialect-escape-guard-scope rc=0 pass=131 fail=0 detail=yes suite=PASS 6/6 crit=6 63.5s
+HB t=225s lines=10
+HB t=240s lines=10
+HB t=255s lines=10
+HB t=270s lines=10
+HB t=285s lines=10
+LEG t=296s SHARD row os-probe-seam-dialect-marker-escape-guard-scope rc=0 pass=111 fail=0 detail=yes suite=PASS 6/6 crit=6 80.9s
+LEG t=296s SHARD rc=0 scope=SHARD selected=5 executed=5 green=5 criteria=30 crit_mismatch=0 elapsed=295.6s crit_checked=5 crit_unchecked=0
+WIDEN leg 探针方言守卫尾面 rc=0 parse=ok selected=5 criteria=30 mismatch=0 unchecked=0 295.6s
+WIDEN landed json=317863B html=268895B verdict=PASS families=241 selected=846 criteria=7526 uncovered=3 cover=99.6 new_rows=1
