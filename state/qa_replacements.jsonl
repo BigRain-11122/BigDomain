@@ -109,3 +109,4 @@
 {"event": "REPLACED", "name": "round-R3684-check-after.log", "new_bytes": 456, "new_sha16": "f2658be051913092", "old_bytes": 926, "old_sha16": "2b3f251876dd0932", "prev_kind": "evidence", "ts": "2026-11-29T03:33:56Z"}
 {"event": "REPLACED", "name": "round-R3684-census-suite.log", "new_bytes": 1313, "new_sha16": "6bc60355401faf67", "old_bytes": 2662, "old_sha16": "66f93359880c3144", "prev_kind": "evidence", "ts": "2026-11-29T03:33:56Z"}
 {"event": "REPLACED", "name": "round-R3684-check-final.log", "new_bytes": 456, "new_sha16": "a0b57c47b4197772", "old_bytes": 926, "old_sha16": "9d153717523f4042", "prev_kind": "evidence", "ts": "2026-11-29T03:33:56Z"}
+{"event": "REPLACED", "name": "round-R3690-widen.log", "new_bytes": 579, "new_sha16": "3a8520e41ec348c7", "old_bytes": 589, "old_sha16": "0f7477eacd2bac21", "prev_kind": "evidence", "ts": "2026-11-29T07:12:40Z"}
