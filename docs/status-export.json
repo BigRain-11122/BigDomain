@@ -3,15 +3,15 @@
     "board_pages_skipped": ["preview/preview-pair-census.html (8611B)", "preview/face-sweep.html (8877B)"],
     "current": "2026-11-29 R3702 ROOT (measured, not assumed): the live window holds three narrative lines labelled R3697 (GROUP SCAN, PRICED, REMEASURED) and then two lines labelled R3698 - a HONEST line that says in its own words that it is the tail of the census-pricing round, and the single spend line. R3698 carries no scan, no pin and no product, so the round that owned the spend was left without a ledger line and AC-LGR8 read rounds_without_ledger=[3697]. A forged ledger row is exactly what E_LAP_ROUND_ORPHAN refuses and widening AC-LGR8 would leave the round permanently unledgered, so the third path is the R2522 precedent: a mislabelled round token is a token defect.",
     "do": "2026-11-25 R3456 PRODUCT: the answer-revision question now has a door - api_answer_history (live with AC-AMAW1..8 and its own suite on disk) had zero readers across tools/, preview/ and src/os, so 'which answer was rewritten, what did it say before, what does it say now and how often did it change' could only be read by calling the sandbox from a shell - while api_seller_answers and api_listing_qna publish only the CURRENT wording.",
-    "last_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 mtime]",
-    "latest_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 mtime]",
+    "last_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]",
+    "latest_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]",
     "latest_artifact_abs": "C:\\Users\\sjs20\\Desktop\\FluxGroup\\domain\\BigDomain\\preview\\first-yuan-chain.html",
-    "latest_artifact_note": "",
-    "latest_evidence": "qa/round-R3702-control.log (248B, 2026-11-29, sha256 ab1a69e64bcd)",
+    "latest_artifact_note": "newest artifact this window is EVIDENCE, not a product page: qa/round-R3702-remeasure.log (5572B, 2026-11-29, sha256 74b9328c3d69)",
+    "latest_evidence": "qa/round-R3702-remeasure.log (5572B, 2026-11-29, sha256 74b9328c3d69)",
     "newest_pair_on_disk_is_board": true,
     "next_milestone": "[R3702] next window (<=48h): (0) **出生站闸（本窗未做，下一窗第一件）**：`logs_toolkit.append` 仍只能锚定落地 tick 的轮号，同一事故可复发。正法二选一=① append 增 `--close-round R<上一轮>`（仅当该轮有叙述无账本行、且本轮行内包含其唯一 tokens 行时放行，tick 仍递增）；② append 在开新轮前发现「live 上一轮有叙述无账本行」即拒写并点名。落地须给自己的臂（AC-LRH7 起）。 (1) **重测续批次**：212/241 已实测（本窗把 3 条红族由红转绿并已在页上点名修复），余 **29 族**=elapsed≤120s 桶 23 族 + >120s 桶 6 族，格式同 `qa/round-R3702-remeasure.json`。 (2) **52 判据多计未愈**（os-logs 四套件申报 20/23/18/17 实打 8/6/6/6）。 (3) `os-suite-closing-row-census` 已定价不入族（≥285s 未收口）。 (4) 裸标签 `ledger`(11)/`ledger-apimarket`(7) 永不入族。 (5) **benchmarks refresh due 2026-12-01**（`benchmarks_refreshed=2026-11-24`）：12-01 起首个窗以刷新轮开局。 (6) **S4U 仍未落地**（`LogonType=Interactive`）。 (7) 照旧挂账：全量 battery 未跑、reconcile 证据腿仍 `qa/reconcile-all-R2739.log`、`state/qa_replacements.jsonl` broken=5、三个 `qa/crawl-*` 非本窗所写。 (8) **R3702 三条新判例**：① 轮号守卫要数「行首令牌」而不是全文出现——后续轮会引用同一标签（本窗首版守卫被 4 次散文提及误拒，收紧后 honest=1/spend=1 通过）；② live 历史行的轮标签可用**同长度字节替换**按证据治愈（R2522 判例延伸：该行自述其真轮、目标轮确无账本行），治愈后必须**退役声明**而不是留豁免；③ 页面的 `live` 记录是**载荷数据**而非渲染器逻辑——治愈后重落的是记录，`battery_shard_report.py` 本窗零改动仍能打出「现测曾红已修复」。",
-    "next_milestone_due": "2026-12-01T20:01:33+08:00",
-    "updated_at": "2026-11-29T20:01:33+08:00",
+    "next_milestone_due": "2026-12-01T20:03:30+08:00",
+    "updated_at": "2026-11-29T20:03:30+08:00",
     "heartbeat": {
       "tick": 3702,
       "state_tick": 3702,
@@ -27,7 +27,7 @@
       "over7": 0,
       "dup_rows": 0,
       "distinct": 85,
-      "collapsed": 0,
+      "collapsed": 1,
       "labels_refreshed": 0,
       "notes_stale": 0,
       "note_claims": 0,
@@ -36,14 +36,14 @@
     },
     "corpus": {
       "files": 5169,
-      "bytes": 512559384,
+      "bytes": 512559325,
       "mb": 512.6,
       "readable": 5169
     }
   },
   "current": "2026-11-29 R3702 ROOT (measured, not assumed): the live window holds three narrative lines labelled R3697 (GROUP SCAN, PRICED, REMEASURED) and then two lines labelled R3698 - a HONEST line that says in its own words that it is the tail of the census-pricing round, and the single spend line. R3698 carries no scan, no pin and no product, so the round that owned the spend was left without a ledger line and AC-LGR8 read rounds_without_ledger=[3697]. A forged ledger row is exactly what E_LAP_ROUND_ORPHAN refuses and widening AC-LGR8 would leave the round permanently unledgered, so the third path is the R2522 precedent: a mislabelled round token is a token defect.",
-  "claims": {"claimed": 19, "captured": 1, "contradicted": 1, "uncaptured": 17, "historic": 1, "rows": 148, "present": true, "census_ts": "2026-11-29T20:01:33+08:00"},
-  "chain": {"present": true, "rows": 148, "broken": 5, "path": "state/qa_replacements.jsonl", "partial": 5, "declared": 1, "unexplained": 0, "adjudication": "OK", "landed_ok": 6, "landed_missing": 0, "rewritten": 0, "excused": 1},
+  "claims": {"claimed": 19, "captured": 1, "contradicted": 1, "uncaptured": 17, "historic": 1, "rows": 149, "present": true, "census_ts": "2026-11-29T20:03:30+08:00"},
+  "chain": {"present": true, "rows": 149, "broken": 5, "path": "state/qa_replacements.jsonl", "partial": 5, "declared": 1, "unexplained": 0, "adjudication": "OK", "landed_ok": 6, "landed_missing": 0, "rewritten": 0, "excused": 1},
   "depts": [
     {
       "n": "OSLoop 自领池（L0·唯一执行面）",
@@ -72,12 +72,12 @@
     }
   ],
   "do": "2026-11-29 R3702 ROOT (measured, not assumed): the live window holds three narrative lines labelled R3697 (GROUP SCAN, PRICED, REMEASURED) and then two lines labelled R3698 - a HONEST line that says in its own words that it is the tail of the census-pricing round, and the single spend line. R3698 carries no scan, no pin and no product, so the round that owned the spend was left without a ledger line and AC-LGR8 read rounds_without_ledger=[3697]. A forged ledger row is exactly what E_LAP_ROUND_ORPHAN refuses and widening AC-LGR8 would leave the round permanently unledgered, so the third path is the R2522 precedent: a mislabelled round token is a token defect.",
-  "export_ts": "2026-11-29T20:01:33+08:00",
-  "latest_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 mtime]",
-  "latest_evidence": "qa/round-R3702-control.log (248B, 2026-11-29, sha256 ab1a69e64bcd)",
+  "export_ts": "2026-11-29T20:03:30+08:00",
+  "latest_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]",
+  "latest_evidence": "qa/round-R3702-remeasure.log (5572B, 2026-11-29, sha256 74b9328c3d69)",
   "next_milestone": "[R3702] next window (<=48h): (0) **出生站闸（本窗未做，下一窗第一件）**：`logs_toolkit.append` 仍只能锚定落地 tick 的轮号，同一事故可复发。正法二选一=① append 增 `--close-round R<上一轮>`（仅当该轮有叙述无账本行、且本轮行内包含其唯一 tokens 行时放行，tick 仍递增）；② append 在开新轮前发现「live 上一轮有叙述无账本行」即拒写并点名。落地须给自己的臂（AC-LRH7 起）。 (1) **重测续批次**：212/241 已实测（本窗把 3 条红族由红转绿并已在页上点名修复），余 **29 族**=elapsed≤120s 桶 23 族 + >120s 桶 6 族，格式同 `qa/round-R3702-remeasure.json`。 (2) **52 判据多计未愈**（os-logs 四套件申报 20/23/18/17 实打 8/6/6/6）。 (3) `os-suite-closing-row-census` 已定价不入族（≥285s 未收口）。 (4) 裸标签 `ledger`(11)/`ledger-apimarket`(7) 永不入族。 (5) **benchmarks refresh due 2026-12-01**（`benchmarks_refreshed=2026-11-24`）：12-01 起首个窗以刷新轮开局。 (6) **S4U 仍未落地**（`LogonType=Interactive`）。 (7) 照旧挂账：全量 battery 未跑、reconcile 证据腿仍 `qa/reconcile-all-R2739.log`、`state/qa_replacements.jsonl` broken=5、三个 `qa/crawl-*` 非本窗所写。 (8) **R3702 三条新判例**：① 轮号守卫要数「行首令牌」而不是全文出现——后续轮会引用同一标签（本窗首版守卫被 4 次散文提及误拒，收紧后 honest=1/spend=1 通过）；② live 历史行的轮标签可用**同长度字节替换**按证据治愈（R2522 判例延伸：该行自述其真轮、目标轮确无账本行），治愈后必须**退役声明**而不是留豁免；③ 页面的 `live` 记录是**载荷数据**而非渲染器逻辑——治愈后重落的是记录，`battery_shard_report.py` 本窗零改动仍能打出「现测曾红已修复」。",
   "outs": [
-    "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 mtime]",
+    "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]",
     "preview/journey-19.9.html (12907B) + preview/journey-19.9.json (8012B) [2026-11-29 commit]",
     "preview/money-path-demo.html (13359B) + preview/money-path-demo.json (6141B) [2026-11-29 mtime]",
     "preview/payment-gate-report.html (7729B) + preview/payment-gate-report.json (7032B) [2026-11-29 commit]",
@@ -227,7 +227,7 @@
   },
   "self_drive": {"window": "2026-11-23..2026-11-29", "window_days": 7, "log_lines_in_window": 51, "idle_fast_mention_lines": 0, "no_pullable_mention_lines": 0, "substantive_non_idle_mention_lines": 45, "proposals_total": 11, "proposals_open": 9, "queue_main_open": 6, "queue_tech_open": 5, "queue_explore_open": 1},
   "state_bytes": 39203,
-  "next_milestone_due": "2026-12-01T20:01:33+08:00",
+  "next_milestone_due": "2026-12-01T20:03:30+08:00",
   "heartbeat": {
     "tick": 3702,
     "state_tick": 3702,
@@ -243,7 +243,7 @@
     "over7": 0,
     "dup_rows": 0,
     "distinct": 85,
-    "collapsed": 0,
+    "collapsed": 1,
     "labels_refreshed": 0,
     "notes_stale": 0,
     "note_claims": 0,
@@ -252,7 +252,7 @@
   },
   "corpus": {
     "files": 5169,
-    "bytes": 512559384,
+    "bytes": 512559325,
     "mb": 512.6,
     "readable": 5169
   }
