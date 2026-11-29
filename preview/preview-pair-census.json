@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T01:01:26+08:00",
+  "generated_at": "2026-11-30T01:39:50+08:00",
   "law": "a split is claimed only when the two halves' last commits differ; an mtime gap alone is published as a bucket, never as a split",
   "oldest_split": {
     "delta_hours": 857.3,
@@ -2044,7 +2044,7 @@
       "verdict": "same-run"
     }
   ],
-  "round": 3718,
+  "round": 3721,
   "same_run_seconds": 120,
   "self_excluded": "preview-pair-census",
   "source": "tools/preview_pair_census.py",
