@@ -1,0 +1,3 @@
+WORLD A_missing_honest dropped=1 rc=1 refused=True untouched=True live_same=True
+WORLD B_missing_spend dropped=1 rc=1 refused=True untouched=True live_same=True
+CONTROL PASS live_sha=1df163cc8ee66f9d3c391c03f12a0a0a1cd5b4d0fa6204aa2460905c0f981191

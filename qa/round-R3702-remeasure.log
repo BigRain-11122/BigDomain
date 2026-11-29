@@ -1,0 +1,63 @@
+# os-ledger
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=16 selected_criteria=149 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-ledger-page crit=6 path=ledger\test_ledger_page.py
+SHARD selected os-ledger-lines crit=8 path=..\os\test_ledger_lines.py
+SHARD selected os-ledger-archive crit=16 path=..\os\test_ledger_archive.py
+SHARD selected os-ledger-baseline crit=8 path=..\os\test_ledger_baseline.py
+SHARD selected os-ledger-fold-kind crit=6 path=..\os\test_ledger_fold_kind.py
+SHARD selected os-ledger-fold-kind-dateprefix crit=6 path=..\os\test_ledger_fold_kind_dateprefix.py
+SHARD selected os-ledger-fold-kind-inflection crit=6 path=..\os\test_ledger_fold_kind_inflection.py
+SHARD selected os-ledger-closeout crit=8 path=..\os\test_ledger_closeout.py
+SHARD selected os-ledger-line-shape-guard crit=6 path=..\os\test_ledger_line_shape_guard.py
+SHARD selected os-ledger-round-main-shape crit=9 path=..\os\test_ledger_round_main_shape.py
+SHARD selected os-ledger-tokens-prefix-repair crit=8 path=..\os\test_repair_tokens_prefix.py
+SHARD selected os-ledger-reconcile-face crit=9 path=..\os\test_ledger_reconcile_face.py
+SHARD selected os-ledger-business-report crit=8 path=..\os\test_ledger_business_report.py
+SHARD selected os-ledger-adjudication crit=3 path=..\os\test_ledger_adjudication.py
+SHARD selected os-ledger-archive-round-main crit=19 path=..\os\test_ledger_archive_round_main.py
+SHARD selected os-ledger-scope-ids crit=23 path=..\os\test_ledger_scope_ids.py
+SHARD row os-ledger-page rc=0 pass=12 fail=0 detail=yes suite=PASS 6/6 crit=6 1.5s
+SHARD row os-ledger-lines rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 1.2s
+SHARD row os-ledger-archive rc=0 pass=16 fail=0 detail=yes suite=PASS 16/16 crit=16 5.2s
+SHARD row os-ledger-baseline rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 1.5s
+SHARD row os-ledger-fold-kind rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 0.1s
+SHARD row os-ledger-fold-kind-dateprefix rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 0.3s
+SHARD row os-ledger-fold-kind-inflection rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 0.5s
+SHARD row os-ledger-closeout rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.6s
+SHARD row os-ledger-line-shape-guard rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 0.8s
+SHARD row os-ledger-round-main-shape rc=0 pass=9 fail=0 detail=yes suite=PASS 9/9 crit=9 0.6s
+SHARD row os-ledger-tokens-prefix-repair rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 0.2s
+SHARD row os-ledger-reconcile-face rc=0 pass=9 fail=0 detail=yes suite=PASS 9/9 crit=9 2.3s
+SHARD row os-ledger-business-report rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=8 1.6s
+SHARD row os-ledger-adjudication rc=0 pass=3 fail=0 detail=yes suite=PASS 3/3 crit=3 0.2s
+SHARD row os-ledger-archive-round-main rc=0 pass=19 fail=0 detail=yes suite=PASS 19/19 crit=19 0.2s
+SHARD row os-ledger-scope-ids rc=0 pass=23 fail=0 detail=yes suite=PASS 23/23 crit=23 0.3s
+SHARD rc=0 scope=SHARD selected=16 executed=16 green=16 criteria=149 crit_mismatch=0 elapsed=17.1s crit_checked=16 crit_unchecked=0
+
+# os-runner
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=7 selected_criteria=64 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-runner-suite-timeout-cap crit=6 path=..\os\test_runner_suite_timeout_cap.py
+SHARD selected os-runner-suite-timeout-headroom crit=6 path=..\os\test_runner_suite_timeout_headroom.py
+SHARD selected os-runner-suite-timeout-headroom-overrides crit=6 path=..\os\test_runner_suite_timeout_headroom_overrides.py
+SHARD selected os-runner-abort-face crit=6 path=..\os\test_runner_abort_face.py
+SHARD selected os-runner-registry-face crit=28 path=..\os\test_runner_registry_face.py
+SHARD selected os-runner-abort-history crit=6 path=..\os\test_runner_abort_history.py
+SHARD selected os-runner-arg-guard crit=6 path=..\os\test_runner_arg_guard.py
+SHARD row os-runner-suite-timeout-cap rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 4.4s
+SHARD row os-runner-suite-timeout-headroom rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 1.7s
+SHARD row os-runner-suite-timeout-headroom-overrides rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 1.3s
+SHARD row os-runner-abort-face rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 2.0s
+SHARD row os-runner-registry-face rc=0 pass=28 fail=0 detail=yes suite=PASS 28/28 crit=28 3.1s
+SHARD row os-runner-abort-history rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 1.8s
+SHARD row os-runner-arg-guard rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 0.2s
+SHARD rc=0 scope=SHARD selected=7 executed=7 green=7 criteria=64 crit_mismatch=0 elapsed=14.6s crit_checked=7 crit_unchecked=0
+
+# os-fold
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=3 selected_criteria=16 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-fold-round-block-boundary crit=6 path=..\os\test_fold_round_block_boundary.py
+SHARD selected os-fold-carry-evidence-law crit=4 path=..\os\test_fold_carry_evidence_law.py
+SHARD selected os-fold-carry-single-walk crit=6 path=..\os\test_fold_carry_census_single_walk.py
+SHARD row os-fold-round-block-boundary rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 0.1s
+SHARD row os-fold-carry-evidence-law rc=0 pass=4 fail=0 detail=yes suite=PASS 4/4 crit=4 1.4s
+SHARD row os-fold-carry-single-walk rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 2.2s
+SHARD rc=0 scope=SHARD selected=3 executed=3 green=3 criteria=16 crit_mismatch=0 elapsed=3.7s crit_checked=3 crit_unchecked=0

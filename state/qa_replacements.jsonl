@@ -145,3 +145,5 @@
 {"event": "REPLACED", "name": "round-R3699-land.log", "new_bytes": 337, "new_sha16": "cdd897725d3b81f9", "old_bytes": 680, "old_sha16": "ba1a7b94bd918e61", "prev_kind": "evidence", "ts": "2026-11-29T10:42:51Z"}
 {"event": "REPLACED", "name": "round-R3699-remeasure.log", "new_bytes": 27384, "new_sha16": "d218a1987d25871c", "old_bytes": 27541, "old_sha16": "d3b2704c04918b74", "prev_kind": "evidence", "ts": "2026-11-29T10:42:51Z"}
 {"event": "REPLACED", "name": "round-R3700-remeasure.log", "new_bytes": 70244, "new_sha16": "dfa282da7fd3a430", "old_bytes": 70756, "old_sha16": "9fe26938684b5179", "prev_kind": "evidence", "ts": "2026-11-29T11:09:54Z"}
+{"event": "REPLACED", "name": "round-R3702-control.log", "new_bytes": 248, "new_sha16": "ab1a69e64bcd7933", "old_bytes": 250, "old_sha16": "f55d4f6031499ee8", "prev_kind": "evidence", "ts": "2026-11-29T11:58:35Z"}
+{"event": "REPLACED", "name": "round-R3702-remeasure.log", "new_bytes": 5572, "new_sha16": "74b9328c3d6990d7", "old_bytes": 5631, "old_sha16": "5e01118bbf579208", "prev_kind": "evidence", "ts": "2026-11-29T12:03:08Z"}

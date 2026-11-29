@@ -1,0 +1,87 @@
+{
+  "round": "R3702",
+  "families": [
+    {
+      "key": "os-ledger",
+      "rc": 0,
+      "wall_s": 17.2,
+      "raw_tail": [
+        "SHARD row os-ledger-archive-round-main rc=0 pass=19 fail=0 detail=yes suite=PASS 19/19 crit=19 0.2s",
+        "SHARD row os-ledger-scope-ids rc=0 pass=23 fail=0 detail=yes suite=PASS 23/23 crit=23 0.3s",
+        "SHARD rc=0 scope=SHARD selected=16 executed=16 green=16 criteria=149 crit_mismatch=0 elapsed=17.1s crit_checked=16 crit_unchecked=0"
+      ],
+      "live": {
+        "rc": 0,
+        "selected": 16,
+        "executed": 16,
+        "green": 16,
+        "selected_criteria": 149,
+        "crit_mismatch": 0,
+        "elapsed_s": 17.1
+      },
+      "landed": {
+        "selected": 16,
+        "selected_criteria": 149,
+        "green": 16,
+        "executed": 16,
+        "crit_mismatch": 0
+      },
+      "equal": true
+    },
+    {
+      "key": "os-runner",
+      "rc": 0,
+      "wall_s": 14.7,
+      "raw_tail": [
+        "SHARD row os-runner-abort-history rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 1.8s",
+        "SHARD row os-runner-arg-guard rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 0.2s",
+        "SHARD rc=0 scope=SHARD selected=7 executed=7 green=7 criteria=64 crit_mismatch=0 elapsed=14.6s crit_checked=7 crit_unchecked=0"
+      ],
+      "live": {
+        "rc": 0,
+        "selected": 7,
+        "executed": 7,
+        "green": 7,
+        "selected_criteria": 64,
+        "crit_mismatch": 0,
+        "elapsed_s": 14.6
+      },
+      "landed": {
+        "selected": 7,
+        "selected_criteria": 64,
+        "green": 7,
+        "executed": 7,
+        "crit_mismatch": 0
+      },
+      "equal": true
+    },
+    {
+      "key": "os-fold",
+      "rc": 0,
+      "wall_s": 3.9,
+      "raw_tail": [
+        "SHARD row os-fold-carry-evidence-law rc=0 pass=4 fail=0 detail=yes suite=PASS 4/4 crit=4 1.4s",
+        "SHARD row os-fold-carry-single-walk rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 2.2s",
+        "SHARD rc=0 scope=SHARD selected=3 executed=3 green=3 criteria=16 crit_mismatch=0 elapsed=3.7s crit_checked=3 crit_unchecked=0"
+      ],
+      "live": {
+        "rc": 0,
+        "selected": 3,
+        "executed": 3,
+        "green": 3,
+        "selected_criteria": 16,
+        "crit_mismatch": 0,
+        "elapsed_s": 3.7
+      },
+      "landed": {
+        "selected": 3,
+        "selected_criteria": 16,
+        "green": 3,
+        "executed": 3,
+        "crit_mismatch": 0
+      },
+      "equal": true
+    }
+  ],
+  "all_equal": true
+}
