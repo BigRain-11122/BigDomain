@@ -1,0 +1,9 @@
+# os-fold rc=0
+SHARD scope=SHARD registry_suites=849 registry_criteria=7568 selected=3 selected_criteria=16 cap=600s leg_cap=0s overrides=1 exact=0 state=RUNNING
+SHARD selected os-fold-round-block-boundary crit=6 path=..\os\test_fold_round_block_boundary.py
+SHARD selected os-fold-carry-evidence-law crit=4 path=..\os\test_fold_carry_evidence_law.py
+SHARD selected os-fold-carry-single-walk crit=6 path=..\os\test_fold_carry_census_single_walk.py
+SHARD row os-fold-round-block-boundary rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 0.3s
+SHARD row os-fold-carry-evidence-law rc=0 pass=4 fail=0 detail=yes suite=PASS 4/4 crit=4 1.7s
+SHARD row os-fold-carry-single-walk rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 2.7s
+SHARD rc=0 scope=SHARD selected=3 executed=3 green=3 criteria=16 crit_mismatch=0 elapsed=4.7s crit_checked=3 crit_unchecked=0

@@ -1,0 +1,180 @@
+{
+  "round": "R3716",
+  "driver": "streaming heartbeat (5s) with a 460s cap per family",
+  "families": [
+    {
+      "match": "os-ledger",
+      "rc": 0,
+      "timed_out": false,
+      "cap_s": 460.0,
+      "wall_s": 18.8,
+      "lines": 34,
+      "worst_quiet_s": 5.4,
+      "raw_tail": [
+        "SHARD row os-ledger-archive-round-main rc=0 pass=19 fail=0 detail=yes suite=PASS 19/19 crit=19 0.2s",
+        "SHARD row os-ledger-scope-ids rc=0 pass=23 fail=0 detail=yes suite=PASS 23/23 crit=23 0.3s",
+        "SHARD rc=0 scope=SHARD selected=16 executed=16 green=16 criteria=149 crit_mismatch=0 elapsed=18.7s crit_checked=16 crit_unchecked=0"
+      ],
+      "live": {
+        "rc": 0,
+        "selected": 16,
+        "executed": 16,
+        "green": 16,
+        "selected_criteria": 149,
+        "crit_mismatch": 0,
+        "elapsed_s": 18.7
+      },
+      "key": "OS 台账面",
+      "landed": {
+        "selected": 16,
+        "selected_criteria": 149,
+        "green": 16,
+        "executed": 16,
+        "crit_mismatch": 0
+      },
+      "diffs": [],
+      "equal": true
+    },
+    {
+      "match": "os-runner",
+      "rc": 0,
+      "timed_out": false,
+      "cap_s": 460.0,
+      "wall_s": 16.0,
+      "lines": 16,
+      "worst_quiet_s": 4.3,
+      "raw_tail": [
+        "SHARD row os-runner-abort-history rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 1.9s",
+        "SHARD row os-runner-arg-guard rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 0.2s",
+        "SHARD rc=0 scope=SHARD selected=7 executed=7 green=7 criteria=64 crit_mismatch=0 elapsed=15.7s crit_checked=7 crit_unchecked=0"
+      ],
+      "live": {
+        "rc": 0,
+        "selected": 7,
+        "executed": 7,
+        "green": 7,
+        "selected_criteria": 64,
+        "crit_mismatch": 0,
+        "elapsed_s": 15.7
+      },
+      "key": "跑轮面",
+      "landed": {
+        "selected": 7,
+        "selected_criteria": 64,
+        "green": 7,
+        "executed": 7,
+        "crit_mismatch": 0
+      },
+      "diffs": [],
+      "equal": true
+    },
+    {
+      "match": "os-heartbeat",
+      "rc": 0,
+      "timed_out": false,
+      "cap_s": 460.0,
+      "wall_s": 0.8,
+      "lines": 4,
+      "worst_quiet_s": 0.5,
+      "raw_tail": [
+        "SHARD selected os-heartbeat crit=1 path=..\\os\\test_heartbeat.py",
+        "SHARD row os-heartbeat rc=0 pass=8 fail=0 detail=yes suite=PASS 8/8 crit=1 0.5s",
+        "SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=1 crit_mismatch=0 elapsed=0.5s crit_checked=1 crit_unchecked=0"
+      ],
+      "live": {
+        "rc": 0,
+        "selected": 1,
+        "executed": 1,
+        "green": 1,
+        "selected_criteria": 1,
+        "crit_mismatch": 0,
+        "elapsed_s": 0.5
+      },
+      "key": "心跳面",
+      "landed": {
+        "selected": 1,
+        "selected_criteria": 1,
+        "green": 1,
+        "executed": 1,
+        "crit_mismatch": 0
+      },
+      "diffs": [],
+      "equal": true
+    },
+    {
+      "match": "os-fold",
+      "rc": 2,
+      "timed_out": false,
+      "cap_s": 460.0,
+      "wall_s": 4.2,
+      "lines": 9,
+      "worst_quiet_s": 2.2,
+      "raw_tail": [
+        "SHARD row os-fold-carry-single-walk rc=1 pass=4 fail=2 detail=yes suite=FAIL 4/6 crit=6 2.3s",
+        "SHARD rc=2 scope=SHARD selected=3 executed=3 green=2 criteria=16 crit_mismatch=0 elapsed=4.0s crit_checked=3 crit_unchecked=0",
+        "SHARD red os-fold-carry-single-walk:rc=1"
+      ],
+      "live": {
+        "rc": 2,
+        "selected": 3,
+        "executed": 3,
+        "green": 2,
+        "selected_criteria": 16,
+        "crit_mismatch": 0,
+        "elapsed_s": 4.0
+      },
+      "key": "折叠面",
+      "landed": {
+        "selected": 3,
+        "selected_criteria": 16,
+        "green": 3,
+        "executed": 3,
+        "crit_mismatch": 0
+      },
+      "diffs": [
+        "green"
+      ],
+      "equal": false
+    },
+    {
+      "match": "preview-pair-census",
+      "rc": 0,
+      "timed_out": false,
+      "cap_s": 460.0,
+      "wall_s": 85.6,
+      "lines": 4,
+      "worst_quiet_s": 85.2,
+      "raw_tail": [
+        "SHARD selected preview-pair-census crit=16 path=..\\os\\test_preview_pair_census.py",
+        "SHARD row preview-pair-census rc=0 pass=16 fail=0 detail=yes suite=PASS 16/16 crit=16 85.3s",
+        "SHARD rc=0 scope=SHARD selected=1 executed=1 green=1 criteria=16 crit_mismatch=0 elapsed=85.3s crit_checked=1 crit_unchecked=0"
+      ],
+      "live": {
+        "rc": 0,
+        "selected": 1,
+        "executed": 1,
+        "green": 1,
+        "selected_criteria": 16,
+        "crit_mismatch": 0,
+        "elapsed_s": 85.3
+      },
+      "key": "配对普查面",
+      "landed": {
+        "selected": 1,
+        "selected_criteria": 16,
+        "green": 1,
+        "executed": 1,
+        "crit_mismatch": 0
+      },
+      "diffs": [],
+      "equal": true
+    }
+  ],
+  "picked": 5,
+  "equal": 4,
+  "differing": 1,
+  "differing_names": [
+    "os-fold"
+  ],
+  "elapsed_s": 125.4
+}

@@ -746,6 +746,59 @@ def build_payload(fams, round_label=None):
     return payload
 
 
+ROUND_DATE_RE = re.compile(r"^(\d{4}-\d{2}-\d{2})\s+(R\d{4})\b")
+FRESH_DAYS = 7
+
+
+def round_dates():
+    """AC-FULL4 (R3716): the date a round label belongs to, read from the log.
+
+    A live record carries round LABELS ("R3709"), and a label alone cannot tell
+    a reader how old the reading is. The carrier already dates every round --
+    `state.json`'s log and the month archives open each narrative row with
+    `YYYY-MM-DD R####` -- so the page derives age from that, never from a second
+    hand-typed table. First mention wins (archives are read in order), because a
+    later window may re-name an old round and that mention is not its birth.
+    """
+    pat = ROUND_DATE_RE
+    out = {}
+    texts = []
+    try:
+        with io.open(STATE, encoding="utf-8") as fh:
+            texts.extend(json.load(fh).get("log") or [])
+    except (IOError, ValueError):
+        pass
+    logs = os.path.join(ROOT, "logs")
+    try:
+        names = sorted(n for n in os.listdir(logs)
+                       if n.startswith("state-log-archive-") and
+                       n.endswith(".md"))
+    except OSError:
+        names = []
+    for name in names:
+        try:
+            with io.open(os.path.join(logs, name), encoding="utf-8",
+                         errors="replace") as fh:
+                texts.extend(fh.read().splitlines())
+        except OSError:
+            continue
+    for line in texts:
+        found = pat.match(line.strip())
+        if found and found.group(2) not in out:
+            out[found.group(2)] = found.group(1)
+    return out
+
+
+def _days_between(older, newer):
+    """Whole days from one YYYY-MM-DD to another; None if either is unusable."""
+    try:
+        a = time.strptime(older, "%Y-%m-%d")
+        b = time.strptime(newer, "%Y-%m-%d")
+    except (TypeError, ValueError):
+        return None
+    return int(round((time.mktime(b) - time.mktime(a)) / 86400.0))
+
+
 def live_state(p):
     """AC-FULL1 (R3712): how much of this page was re-run against THIS tree.
 
@@ -754,14 +807,45 @@ def live_state(p):
     `bad` are live rows that disagree and were not repaired, `fixed` are live
     rows that went red and came back. The rows themselves are returned (never
     serialized) so render_html can name what the gate counted.
+
+    AC-FULL4 (R3716): a count of live rows answers "was it re-run", not "how
+    long ago". Each row's newest round label is dated through round_dates() and
+    the age is measured against the payload's own generated_at day, so the
+    number decays as the tree ages instead of staying green forever. A row whose
+    labels carry no date at all is not silently counted as fresh or as stale: it
+    is returned in `undated` and the page must name it.
     """
     rows = p["families"]
     live = [f for f in rows if f.get("live")]
     bad = [f for f in live
            if not f["live"].get("equal") and not f["live"].get("repaired")]
     fixed = [f for f in live if f["live"].get("repaired")]
+    asof = str(p.get("generated_at") or "")[:10]
+    dates = round_dates()
+    recent = []
+    stale = []
+    undated = []
+    ages = []
+    for f in live:
+        labels = f["live"].get("rounds") or []
+        seen = [dates[r] for r in labels if r in dates]
+        if not seen:
+            undated.append(f)
+            continue
+        age = _days_between(max(seen), asof)
+        if age is None:
+            undated.append(f)
+            continue
+        ages.append(age)
+        if age <= FRESH_DAYS:
+            recent.append(f)
+        else:
+            stale.append(f)
     return {"n_live": len(live), "n_total": len(rows),
-            "bad": bad, "fixed": fixed,
+            "bad": bad, "fixed": fixed, "asof": asof,
+            "n_recent": len(recent), "n_stale": len(stale),
+            "undated": undated, "oldest_days": max(ages) if ages else None,
+            "fresh_days": FRESH_DAYS,
             "full": len(rows) > 0 and len(live) == len(rows)}
 
 
@@ -828,13 +912,13 @@ def render_html(p):
         fixed = st["fixed"]
         parts = []
         if bad:
-            parts.append("%d \u65cf\u4e0d\u4e00\u81f4 " % len(bad) + "".join(
+            parts.append("%d \u65cf\u4e0d\u4e00\u81f4\u3001" % len(bad) + "\u3001".join(
                 "<code>%s</code>\uff08%s\uff09" % (f["key"],
                                                   f["live"].get("found") or "?")
                 for f in bad))
         if fixed:
-            parts.append("%d \u65cf\u73b0\u6d4b\u66fe\u7ea2\uff0c\u5df2\u5c31\u5730\u4fee\u590d " % len(fixed)
-                         + "".join(
+            parts.append("%d \u65cf\u73b0\u6d4b\u66fe\u7ea2\uff0c\u5df2\u5c31\u5730\u4fee\u590d\u3001" % len(fixed)
+                         + "\u3001".join(
                 "<code>%s</code>\uff08%s\uff09" % (f["key"],
                                                   f["live"].get("found") or "?")
                 for f in fixed))
@@ -854,6 +938,40 @@ def render_html(p):
               % (st["n_live"], st["n_total"],
                  ("\uff1a" + "\uff1b".join(parts)) if parts
                  else "\uff0c\u5168\u90e8\u4e00\u81f4"))
+        # AC-FULL4 (R3716): "N / M re-run" says nothing about WHEN, and a page
+        # that can only answer "all of them" goes on answering it forever. The
+        # age comes from the round labels dated by the carrier's own log rows,
+        # and it is printed with the counts in data attributes so the gate can
+        # re-read them instead of trusting the sentence.
+        age_tail = []
+        if st["n_stale"]:
+            age_tail.append("%d \u65cf\u8bfb\u6570\u66f4\u65e9"
+                            "\uff08\u6700\u65e7 %s \u5929\uff09"
+                            % (st["n_stale"], st["oldest_days"]))
+        if st["undated"]:
+            age_tail.append("%d \u65cf\u65e0\u6cd5\u5b9a\u65e5"
+                            "\uff08%s\uff09"
+                            % (len(st["undated"]),
+                               "\u3001".join("<code>%s</code>" % f["key"]
+                                            for f in st["undated"])))
+        if st["n_recent"] == st["n_live"]:
+            fresh_text = ("<b>\u65b0\u9c9c\u5ea6</b>\uff1a\u5168\u90e8 %d \u65cf"
+                          "\u7684\u5b9e\u6d4b\u8bfb\u6570\u8ddd %s \u5747\u5728 %d \u5929"
+                          "\u5185\u3002"
+                          % (st["n_live"], st["asof"], st["fresh_days"]))
+        else:
+            fresh_text = ("<b>\u65b0\u9c9c\u5ea6</b>\uff1a\u5176\u4e2d %d / %d \u65cf"
+                          "\u7684\u5b9e\u6d4b\u8bfb\u6570\u8ddd %s \u4e0d\u8d85\u8fc7 "
+                          "%d \u5929%s\u3002"
+                          % (st["n_recent"], st["n_live"], st["asof"],
+                             st["fresh_days"],
+                             ("\uff1b" + "\uff1b".join(age_tail))
+                             if age_tail else ""))
+        a("<div class=\"note\" id=\"live-fresh\" data-recent=\"%d\" "
+          "data-total=\"%d\" data-asof=\"%s\" data-fresh-days=\"%d\">"
+          "%s</div>"
+          % (st["n_recent"], st["n_live"], st["asof"], st["fresh_days"],
+             fresh_text))
     # R3699: the closing count above says how many declared-vs-printed
     # disagreements exist; naming them on the face is what makes the number
     # auditable rather than a footnote a reader cannot act on.
@@ -1035,6 +1153,28 @@ def check_payload(payload, html_text, json_text, reg_suites, reg_criteria, exp):
             fails.append("E_LIVE_CLAIM_COUNT")
     elif m_full is not None:
         fails.append("E_LIVE_OVERCLAIM")
+    # AC-FULL4/AC-FULL5 (R3716): the freshness count is graded in both
+    # directions too. A row may not be counted as recent when the carrier's log
+    # dates it older than the horizon, and a row the log cannot date at all may
+    # not be quietly dropped from the sentence -- an undatable reading is a debt
+    # the reader must see, not a number that simply disappears from the total.
+    m_fresh = re.search(r'id="live-fresh" data-recent="(\d+)" '
+                        r'data-total="(\d+)" data-asof="([^"]*)" '
+                        r'data-fresh-days="(\d+)"', html_text)
+    if st_live["n_live"]:
+        if m_fresh is None:
+            fails.append("E_LIVE_FRESH")
+        else:
+            if (int(m_fresh.group(1)), int(m_fresh.group(2)),
+                    m_fresh.group(3), int(m_fresh.group(4))) != (
+                    st_live["n_recent"], st_live["n_live"], st_live["asof"],
+                    st_live["fresh_days"]):
+                fails.append("E_LIVE_FRESH_COUNT")
+            for f in st_live["undated"]:
+                if "<code>%s</code>" % f["key"] not in html_text:
+                    fails.append("E_LIVE_UNDATED:%s" % f["key"])
+    elif m_fresh is not None:
+        fails.append("E_LIVE_FRESH_OVERCLAIM")
     if ("\u672a\u6bd4\u8f83\u5224\u636e %d" % t.get("crit_unchecked", 0)) \
             not in html_text:
         fails.append("E_PAGE_UNCHECKED")
@@ -1085,7 +1225,8 @@ def do_check():
     # quotes this pair is verifiable by running the command it prints.
     # R3712: two judgements joined this gate (AC-FULL2/AC-FULL3), so the
     # announced count is 10 rather than the 8 printed for ~900 rounds.
-    print("BSR-CHECK name=battery-shard-report checks=10 html=%dB json=%dB "
+    # R3716: the freshness arm joins as two more judgements (AC-FULL4/AC-FULL5).
+    print("BSR-CHECK name=battery-shard-report checks=12 html=%dB json=%dB "
           "bytes_html=%d bytes_json=%d verdict=%s read_only=True"
           % (stats[OUT_HTML][0], stats[OUT_JSON][0],
              stats[OUT_HTML][0], stats[OUT_JSON][0], payload["verdict"]))

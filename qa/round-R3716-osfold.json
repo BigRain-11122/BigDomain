@@ -1,0 +1,44 @@
+{
+  "round": "R3716",
+  "driver": "streaming heartbeat (5s) with a 460s cap",
+  "families": [
+    {
+      "match": "os-fold",
+      "rc": 0,
+      "timed_out": false,
+      "cap_s": 460.0,
+      "wall_s": 5.0,
+      "lines": 8,
+      "worst_quiet_s": 2.7,
+      "raw_tail": [
+        "SHARD row os-fold-carry-evidence-law rc=0 pass=4 fail=0 detail=yes suite=PASS 4/4 crit=4 1.7s",
+        "SHARD row os-fold-carry-single-walk rc=0 pass=6 fail=0 detail=yes suite=PASS 6/6 crit=6 2.7s",
+        "SHARD rc=0 scope=SHARD selected=3 executed=3 green=3 criteria=16 crit_mismatch=0 elapsed=4.7s crit_checked=3 crit_unchecked=0"
+      ],
+      "live": {
+        "rc": 0,
+        "selected": 3,
+        "executed": 3,
+        "green": 3,
+        "selected_criteria": 16,
+        "crit_mismatch": 0,
+        "elapsed_s": 4.7
+      },
+      "key": "折叠面",
+      "landed": {
+        "selected": 3,
+        "selected_criteria": 16,
+        "green": 3,
+        "executed": 3,
+        "crit_mismatch": 0
+      },
+      "diffs": [],
+      "equal": true
+    }
+  ],
+  "picked": 1,
+  "equal": 1,
+  "differing": 0,
+  "differing_names": [],
+  "elapsed_s": 5.0
+}
