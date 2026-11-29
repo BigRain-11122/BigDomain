@@ -6,12 +6,12 @@
     "last_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]",
     "latest_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]",
     "latest_artifact_abs": "C:\\Users\\sjs20\\Desktop\\FluxGroup\\domain\\BigDomain\\preview\\first-yuan-chain.html",
-    "latest_artifact_note": "newest artifact this window is EVIDENCE, not a product page: qa/round-R3691-export-suite.log (46994B, 2026-11-29, sha256 f52ebf0c9af4)",
-    "latest_evidence": "qa/round-R3691-export-suite.log (46994B, 2026-11-29, sha256 f52ebf0c9af4)",
+    "latest_artifact_note": "newest artifact this window is EVIDENCE, not a product page: qa/round-R3691-plan.log (11568B, 2026-11-29, sha256 7f1a7b70bd29)",
+    "latest_evidence": "qa/round-R3691-plan.log (11568B, 2026-11-29, sha256 7f1a7b70bd29)",
     "newest_pair_on_disk_is_board": true,
     "next_milestone": "[R3691] next window (<=48h): (0) **carrier**：`state_fold_run.py --check` + `logs_toolkit append --check` 首动作（本窗读 53064/78500，写后约 58.8K，余约 19.7K）。(1) **apimarket 墙已收口**：页上只剩裸件 `ledger-apimarket`（7 判据）按嵌套律永不入族——不再作为待办，页上点名即可。(2) **两墙是唯一剩余质量**：`os-probe` 53 套件/318 判据、`os-suite` 13 套件/111 判据（R3647 实测 522.4s）；下窗先只读测 `os-probe` 单腿成本，再决定是否分窗切。(3) **benchmarks refresh due 2026-12-01**（`benchmarks_refreshed=2026-11-24`）：12-01 起第一个窗以刷新轮开局（P-2026-09-24-56）。(4) **S4U 仍未落地**：`BigDomain-OSLoop` `LogonType=Interactive`；正法=提权会话跑 `src/os/register_loop_task.ps1`，读回必须是 S4U。(5) **照旧挂账**：全量 battery 未跑、reconcile 证据腿仍 `qa/reconcile-all-R2739.log`、`state/qa_replacements.jsonl` broken=5、三个 `qa/crawl-*` 非本窗所写。(6) **顺序律**：state/板面先写、环最后跑；提交后再跑一次 `python src/os/export_round.py` 落 `commit` 括号并只提交导出件，禁手改导出件。",
-    "next_milestone_due": "2026-12-01T15:42:02+08:00",
-    "updated_at": "2026-11-29T15:42:02+08:00",
+    "next_milestone_due": "2026-12-01T15:45:28+08:00",
+    "updated_at": "2026-11-29T15:45:28+08:00",
     "heartbeat": {
       "tick": 3690,
       "state_tick": 3691,
@@ -35,14 +35,14 @@
       "criteria_claims": 0
     },
     "corpus": {
-      "files": 5128,
-      "bytes": 512395236,
-      "mb": 512.4,
-      "readable": 5128
+      "files": 5129,
+      "bytes": 512304816,
+      "mb": 512.3,
+      "readable": 5129
     }
   },
   "current": "2026-11-29 R3691 PRODUCT: the CEO battery page now carries the WHOLE marketplace board wall - one file moved (tools/battery_shard_report.py): 31 FAMILIES rows plus one comment, so the page reads families=210 selected=781 selected_criteria=7121 uncovered=68 cover=92.0 percent (json=283778B html=238511B). Before this window the wall still held 44 suites; after it the only apimarket suite left out is the bare ledger-apimarket label itself, which the prefix-nesting law forbids declaring because every row on this page would nest inside it.",
-  "claims": {"claimed": 20, "captured": 1, "contradicted": 1, "uncaptured": 18, "historic": 1, "rows": 112, "present": true, "census_ts": "2026-11-29T15:42:02+08:00"},
+  "claims": {"claimed": 20, "captured": 1, "contradicted": 1, "uncaptured": 18, "historic": 1, "rows": 112, "present": true, "census_ts": "2026-11-29T15:45:28+08:00"},
   "chain": {"present": true, "rows": 112, "broken": 5, "path": "state/qa_replacements.jsonl", "partial": 5, "declared": 1, "unexplained": 0, "adjudication": "OK", "landed_ok": 6, "landed_missing": 0, "rewritten": 0, "excused": 1},
   "depts": [
     {
@@ -72,9 +72,9 @@
     }
   ],
   "do": "2026-11-29 R3691 PRODUCT: the CEO battery page now carries the WHOLE marketplace board wall - one file moved (tools/battery_shard_report.py): 31 FAMILIES rows plus one comment, so the page reads families=210 selected=781 selected_criteria=7121 uncovered=68 cover=92.0 percent (json=283778B html=238511B). Before this window the wall still held 44 suites; after it the only apimarket suite left out is the bare ledger-apimarket label itself, which the prefix-nesting law forbids declaring because every row on this page would nest inside it.",
-  "export_ts": "2026-11-29T15:42:02+08:00",
+  "export_ts": "2026-11-29T15:45:28+08:00",
   "latest_artifact": "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]",
-  "latest_evidence": "qa/round-R3691-export-suite.log (46994B, 2026-11-29, sha256 f52ebf0c9af4)",
+  "latest_evidence": "qa/round-R3691-plan.log (11568B, 2026-11-29, sha256 7f1a7b70bd29)",
   "next_milestone": "[R3691] next window (<=48h): (0) **carrier**：`state_fold_run.py --check` + `logs_toolkit append --check` 首动作（本窗读 53064/78500，写后约 58.8K，余约 19.7K）。(1) **apimarket 墙已收口**：页上只剩裸件 `ledger-apimarket`（7 判据）按嵌套律永不入族——不再作为待办，页上点名即可。(2) **两墙是唯一剩余质量**：`os-probe` 53 套件/318 判据、`os-suite` 13 套件/111 判据（R3647 实测 522.4s）；下窗先只读测 `os-probe` 单腿成本，再决定是否分窗切。(3) **benchmarks refresh due 2026-12-01**（`benchmarks_refreshed=2026-11-24`）：12-01 起第一个窗以刷新轮开局（P-2026-09-24-56）。(4) **S4U 仍未落地**：`BigDomain-OSLoop` `LogonType=Interactive`；正法=提权会话跑 `src/os/register_loop_task.ps1`，读回必须是 S4U。(5) **照旧挂账**：全量 battery 未跑、reconcile 证据腿仍 `qa/reconcile-all-R2739.log`、`state/qa_replacements.jsonl` broken=5、三个 `qa/crawl-*` 非本窗所写。(6) **顺序律**：state/板面先写、环最后跑；提交后再跑一次 `python src/os/export_round.py` 落 `commit` 括号并只提交导出件，禁手改导出件。",
   "outs": [
     "preview/first-yuan-chain.html (5397B) + preview/first-yuan-chain.json (5180B) [2026-11-29 commit]",
@@ -227,7 +227,7 @@
   },
   "self_drive": {"window": "2026-11-23..2026-11-29", "window_days": 7, "log_lines_in_window": 74, "idle_fast_mention_lines": 0, "no_pullable_mention_lines": 0, "substantive_non_idle_mention_lines": 64, "proposals_total": 11, "proposals_open": 9, "queue_main_open": 6, "queue_tech_open": 5, "queue_explore_open": 1},
   "state_bytes": 60721,
-  "next_milestone_due": "2026-12-01T15:42:02+08:00",
+  "next_milestone_due": "2026-12-01T15:45:28+08:00",
   "heartbeat": {
     "tick": 3690,
     "state_tick": 3691,
@@ -251,9 +251,9 @@
     "criteria_claims": 0
   },
   "corpus": {
-    "files": 5128,
-    "bytes": 512395236,
-    "mb": 512.4,
-    "readable": 5128
+    "files": 5129,
+    "bytes": 512304816,
+    "mb": 512.3,
+    "readable": 5129
   }
 }
