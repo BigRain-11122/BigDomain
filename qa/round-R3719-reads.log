@@ -1,0 +1,14 @@
+CTL-R3719-PRE suites=849 closure_superset_violations=0 suites_grown=503 families_grown=142 vendored_sets=0
+  grew os-preview-writer-census 108 -> 226
+  grew frontdoor-corpus-card 4 -> 105
+  grew os-corpus-supply-chain 10 -> 105
+  grew start-all 14 -> 106
+  grew os-probe-seam-dialect-escape-guard-scope 7 -> 95
+CTL-R3719-PRE PASS
+CTL-R3719 mode=pre rc=0
+CTL-R3719-POST base_fails=none
+  arm B PASS E_READS_COUNT:大厅实时层
+  arm C PASS E_READS_TOP
+  arm D PASS <td class="n red">6<span class="sub">?</
+CTL-R3719-POST PASS
+CTL-R3719 mode=post rc=0

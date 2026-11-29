@@ -925,25 +925,63 @@ def suite_paths():
 
 
 _READS = {}
+VENDOR_DIRS = (".venv", "site-packages", "node_modules", "__pycache__")
+
+
+def _file_reads(rel, existing, mods):
+    """AC-FULL9 (R3719): the direct read set of one repo file.
+
+    The file itself, the repo modules it imports, and the repo paths it names
+    as string literals (which is how a suite names the exports, ledgers and
+    JSON faces it grades). One file only -- the caller closes over it.
+    """
+    seen = set([rel])
+    try:
+        src = io.open(os.path.join(ROOT, rel), encoding="utf-8",
+                      errors="replace").read()
+        tree = ast.parse(src)
+    except (IOError, SyntaxError, ValueError):
+        return seen
+    for node in ast.walk(tree):
+        names = []
+        if isinstance(node, ast.Import):
+            names = [a.name.split(".")[-1] for a in node.names]
+        elif isinstance(node, ast.ImportFrom) and node.module:
+            names = [node.module.split(".")[-1]]
+        for nm in names:
+            seen.update(mods.get(nm, []))
+        if isinstance(node, ast.Constant) and isinstance(node.value, str) \
+                and len(node.value) < 200:
+            cand = node.value.replace("\\", "/").lstrip("./")
+            if cand in existing:
+                seen.add(cand)
+    return seen
 
 
 def suite_reads():
-    """AC-FULL7 (R3718): what a suite reads, statically, from this tree.
+    """AC-FULL7 (R3718) + AC-FULL9 (R3719): what a suite reads, statically.
 
-    Three sources, all static and all from files the repo already carries: the
-    suite file itself, the repo modules it imports, and repo paths that appear
-    as string literals in its source (which is how a suite names the exports,
-    ledgers and JSON faces it grades). A path built at runtime cannot be seen
-    here and is not pretended to be: the page states that limit.
+    R3718 counted the suite file, the modules it imports DIRECTLY and the repo
+    paths it names. A module a suite imports imports further modules, and those
+    are read too, so that number was a lower bound by construction. R3719
+    closes over it: every repo .py file that joins the set is expanded in turn
+    until the set stops growing, so the set is the transitive read closure and
+    can only be equal to or larger than the direct one. Paths built at runtime
+    still cannot be seen here, and the page states that limit.
     """
     if _READS:
         return _READS
     paths = suite_paths()
     mods = {}
     existing = set()
-    for root, _dirs, files in os.walk(ROOT):
-        if ".git" in root:
-            continue
+    for root, dirs, files in os.walk(ROOT):
+        # R3719: imports are matched by module basename, so a vendored tree
+        # called .venv or site-packages answers to the same names as the repo's
+        # own modules ('json', 'server', 'utils') and used to be pulled into
+        # the read set. Git does not track those files, so counting them was
+        # noise; the set is repo-only from here.
+        dirs[:] = [d for d in dirs
+                   if d not in VENDOR_DIRS and d != ".git"]
         for name in files:
             rel = os.path.relpath(os.path.join(root, name),
                                   ROOT).replace("\\", "/")
@@ -951,27 +989,22 @@ def suite_reads():
             if name.endswith(".py"):
                 mods.setdefault(name[:-3], []).append(rel)
     for label, rel in paths.items():
-        seen = set([rel])
-        try:
-            src = io.open(os.path.join(ROOT, rel), encoding="utf-8",
-                          errors="replace").read()
-            tree = ast.parse(src)
-        except (IOError, SyntaxError, ValueError):
-            _READS[label] = seen
-            continue
-        for node in ast.walk(tree):
-            names = []
-            if isinstance(node, ast.Import):
-                names = [a.name.split(".")[-1] for a in node.names]
-            elif isinstance(node, ast.ImportFrom) and node.module:
-                names = [node.module.split(".")[-1]]
-            for nm in names:
-                seen.update(mods.get(nm, []))
-            if isinstance(node, ast.Constant) and isinstance(node.value, str) \
-                    and len(node.value) < 200:
-                cand = node.value.replace("\\", "/").lstrip("./")
-                if cand in existing:
-                    seen.add(cand)
+        seen = set()
+        done = set()
+        todo = [rel]
+        while todo:
+            cur = todo.pop()
+            # R3719: membership is not expansion. The first draft skipped any
+            # file already in `seen`, which is every file a previous step had
+            # just added, so no module was ever expanded and the closure came
+            # out exactly as wide as the direct set (control read 0 grown).
+            if cur in done:
+                continue
+            done.add(cur)
+            got = _file_reads(cur, existing, mods)
+            fresh = got - seen
+            seen |= got
+            todo.extend(sorted(p for p in fresh if p.endswith(".py")))
         _READS[label] = seen
     return _READS
 
@@ -1045,7 +1078,12 @@ def drift_counts(p):
         day = daymap[m]
         out[m] = sum(1 for cday, cfiles in commits
                      if cday > day and any(cf in files for cf in cfiles))
-    return {"counts": out, "unmapped": per_fam_unmapped,
+    # AC-FULL9 (R3719): the count above is only as wide as the set it was
+    # measured over, so the size of that set rides along and is printed next to
+    # the number. A family whose labels all fail to map has an empty set and
+    # must print a question mark rather than a zero.
+    reads_n = {m: len(v[0]) for m, v in per_fam.items()}
+    return {"counts": out, "reads": reads_n, "unmapped": per_fam_unmapped,
             "since": oldest, "n_commits": len(commits)}
 
 
@@ -1061,6 +1099,7 @@ def annotate_drift(p):
         if f.get("live") and f["match"] in got["counts"]:
             f["drift"] = got["counts"][f["match"]]
             f["drift_unmapped"] = got["unmapped"].get(f["match"], 0)
+            f["reads"] = got["reads"].get(f["match"], 0)
     return got
 
 
@@ -1085,22 +1124,30 @@ def drift_state(p):
             best = d
             top = f
     return {"values": vals, "top": top, "top_count": best,
+            "reads_top": (top.get("reads") if top is not None else None),
             "n_scored": sum(1 for v in vals.values() if v is not None)}
 
 
 def drift_cell(fam, st):
-    """AC-FULL7 (R3718): the per-row commits-since cell, one derivation.
+    """AC-FULL7 (R3718) + AC-FULL9 (R3719): the per-row commits-since cell.
 
     A row with no live record has no measurement date and prints an em dash; a
     row whose drift was never measured prints a question mark rather than a
-    zero, because "unmeasured" is not "nothing changed".
+    zero, because "unmeasured" is not "nothing changed". R3719 adds the width
+    of the read set the number was measured over, so a reader can tell a "0"
+    over 33 files from a "0" over 3, and a family with no mapped suite prints
+    the question mark instead of a zero.
     """
     if not fam.get("live"):
         return "<td class=\"n\">\u2014</td>"
     n = st["values"].get(fam["match"])
     if n is None:
         return "<td class=\"n red\">?</td>"
-    return "<td class=\"%s\">%d</td>" % ("n red" if n else "n", n)
+    files = fam.get("reads") or 0
+    if not files:
+        return "<td class=\"n red\">%d<span class=\"sub\">?</span></td>" % n
+    return ("<td class=\"%s\">%d<span class=\"sub\">\u00b7%d \u6587\u4ef6"
+            "</span></td>" % ("n red" if n else "n", n, files))
 
 
 def measure(round_label=None):
@@ -1130,6 +1177,7 @@ def render_html(p):
       "th,td{border:1px solid #ddd;padding:5px 7px;text-align:left}"
       "th{background:#f4f4f4}td.n{text-align:right;font-variant-numeric:tabular-nums}"
       ".pass{color:#0a6b28;font-weight:600}.red{color:#a11;font-weight:600}"
+      ".sub{color:#888;font-size:11px;margin-left:2px;font-weight:400}"
       ".note{background:#fbf7e6;border-left:4px solid #d9b74a;padding:9px 12px;"
       "margin:12px 0;font-size:13px}code{background:#f2f2f2;padding:1px 4px}"
       "</style></head><body>")
@@ -1242,16 +1290,20 @@ def render_html(p):
             drift_tail = ("\uff1b\u4e0b\u4e00\u4ef6\u8be5\u91cd\u6d4b\u7684\u65cf "
                           "<code>%s</code>\uff1a\u81ea\u5b83\u4e0a\u6b21\u590d\u6d4b"
                           "\u540e\u53c8\u6709 %d \u4e2a\u63d0\u4ea4\u6539\u52a8\u4e86"
-                          "\u5b83\u7684\u5957\u4ef6\u6587\u4ef6"
-                          % (drift_top["key"], dst["top_count"]))
+                          "\u5b83\u8bfb\u7684 %d \u4e2a\u6587\u4ef6"
+                          % (drift_top["key"], dst["top_count"],
+                             dst.get("reads_top") or 0))
         a("<div class=\"note\" id=\"live-fresh\" data-recent=\"%d\" "
           "data-total=\"%d\" data-asof=\"%s\" data-fresh-days=\"%d\" "
           "data-oldest=\"%d\" data-oldest-key=\"%s\" "
-          "data-drift-top=\"%d\" data-drift-top-key=\"%s\">"
+          "data-drift-top=\"%d\" data-drift-top-key=\"%s\" "
+          "data-reads-top=\"%d\" data-reads-top-key=\"%s\">"
           "%s%s</div>"
           % (st["n_recent"], st["n_live"], st["asof"], st["fresh_days"],
              oldest_days, oldest_key,
              dst["top_count"] if dst["top_count"] is not None else -1,
+             drift_top["key"] if drift_top else "",
+             dst["reads_top"] if dst["reads_top"] is not None else -1,
              drift_top["key"] if drift_top else "",
              fresh_text, drift_tail))
     # R3699: the closing count above says how many declared-vs-printed
@@ -1287,7 +1339,7 @@ def render_html(p):
              "".join(items)))
     a("<h2>\u65cf\u8bfb\u6570</h2><table><tr><th>\u65cf</th><th>\u6807\u7b7e\u524d\u7f00</th><th>\u5b88\u62a4\u9762</th>"
       "<th>rc</th><th>\u5957\u4ef6</th><th>\u5224\u636e</th><th>\u672a\u6bd4\u8f83</th><th>\u7eff/\u6267\u884c</th><th>\u8017\u65f6</th>"
-      "<th>\u8ddd\u590d\u6d4b</th><th>\u81ea\u590d\u6d4b\u540e\u63d0\u4ea4</th><th>\u7ed3\u8bba</th></tr>")
+      "<th>\u8ddd\u590d\u6d4b</th><th>\u81ea\u590d\u6d4b\u540e\u63d0\u4ea4 / \u8bfb\u96c6</th><th>\u7ed3\u8bba</th></tr>")
     for f in p["families"]:
         ok = f["rc"] == 0 and f["parse"] == "ok"
         a("<tr><td>%s</td><td><code>%s</code></td><td>%s</td>"
@@ -1328,9 +1380,13 @@ def render_html(p):
       "\u65e5\u5fd7\u65e0\u6cd5\u5b9a\u65e5\u7684\u884c\u6253\u95ee\u53f7\u3002</li>")
     a("<li>\u300c\u81ea\u590d\u6d4b\u540e\u63d0\u4ea4\u300d\u5217=\u8be5\u65cf\u4e0a\u6b21\u590d\u6d4b\u65e5<b>\u4e4b\u540e</b>"
       "\u89e6\u78b0\u5b83<b>\u9759\u6001\u8bfb\u96c6</b>\u7684\u63d0\u4ea4\u6570\uff08\u8bfb\u96c6=<code>suite_reads()</code>\uff1a"
-      "\u5957\u4ef6\u6587\u4ef6\u672c\u8eab + \u5b83 import \u7684\u672c\u4ed3\u6a21\u5757 + \u6e90\u7801\u91cc\u51fa\u73b0\u7684\u672c\u4ed3\u8def\u5f84\u5b57\u9762\u91cf\uff1b"
+      "\u5957\u4ef6\u6587\u4ef6\u672c\u8eab + \u5b83 import \u7684\u672c\u4ed3\u6a21\u5757\u3001"
+      "<b>\u5305\u62ec\u8fd9\u4e9b\u6a21\u5757\u518d import \u7684\uff08\u4f20\u9012\u95ed\u5305\u76f4\u5230\u4e0d\u518d\u589e\u957f\uff09</b>"
+      "+ \u6e90\u7801\u91cc\u51fa\u73b0\u7684\u672c\u4ed3\u8def\u5f84\u5b57\u9762\u91cf\uff1b"
       "git \u6309\u65e5\u671f\u4e0e\u6587\u4ef6\u540d\u6d3e\u751f\uff0c\u4e0d\u662f\u624b\u5199\uff09\uff1b"
-      "\u8fd0\u884c\u671f\u624d\u62fc\u51fa\u7684\u8def\u5f84\u4e0d\u5728\u8bfb\u96c6\u5185\uff0c\u6240\u4ee5\u8fd9\u4e2a\u6570\u662f\u4e0b\u9650\u3002"
+      "\u5355\u5143\u683c\u5c3e\u90e8\u7684\u300c\u00b7N \u6587\u4ef6\u300d\u662f\u8fd9\u4e2a\u5e76\u96c6\u7684\u5927\u5c0f\uff0c"
+      "\u4e00\u4e2a\u5b57\u6807\u4e5f\u662f\u4ece\u8fd9\u4e9b\u6587\u4ef6\u4e0a\u770b\u6765\u7684\uff1b"
+      "\u8fd0\u884c\u671f\u624d\u62fc\u51fa\u7684\u8def\u5f84\u4ecd\u4e0d\u5728\u8bfb\u96c6\u5185\uff0c\u6240\u4ee5\u8fd9\u4e2a\u6570\u4ecd\u662f\u4e0b\u9650\u3002"
       "\u5176\u4e2d %d \u4e2a\u5957\u4ef6\u5728\u6ce8\u518c\u8868\u91cc\u6ca1\u6709\u8bfb\u96c6\uff0c"
       "\u4e0d\u8ba1\u5165\u4efb\u4f55\u65cf\u7684\u63d0\u4ea4\u6570\u3002</li>"
       % sum(f.get("drift_unmapped", 0) for f in p["families"]))
@@ -1460,7 +1516,8 @@ def check_payload(payload, html_text, json_text, reg_suites, reg_criteria, exp):
                         r'data-total="(\d+)" data-asof="([^"]*)" '
                         r'data-fresh-days="(\d+)" data-oldest="(-?\d+)" '
                         r'data-oldest-key="([^"]*)" data-drift-top="(-?\d+)" '
-                        r'data-drift-top-key="([^"]*)"', html_text)
+                        r'data-drift-top-key="([^"]*)" data-reads-top="(-?\d+)" '
+                        r'data-reads-top-key="([^"]*)"', html_text)
     if st_live["n_live"]:
         if m_fresh is None:
             fails.append("E_LIVE_FRESH")
@@ -1514,6 +1571,29 @@ def check_payload(payload, html_text, json_text, reg_suites, reg_criteria, exp):
             if (int(m_fresh.group(7)), m_fresh.group(8)) != (want_tc,
                                                              want_tkey):
                 fails.append("E_LIVE_DRIFT_TOP")
+            # AC-FULL9 (R3719): the drift count is only as wide as the read
+            # set it was measured over, so the width is graded too. The stored
+            # size must equal the closure derived here from suite_reads(); a
+            # family with nothing mapped must print the question mark rather
+            # than a zero; and the named next-to-re-measure row must carry its
+            # own width in the block so the sentence cannot drift from it.
+            for fam in payload["families"]:
+                if not fam.get("live"):
+                    continue
+                want_set = set()
+                for lbl in fam.get("suites") or []:
+                    got = reads.get(lbl["label"])
+                    if got:
+                        want_set |= got
+                if fam.get("reads", 0) != len(want_set):
+                    fails.append("E_READS_COUNT:%s" % fam["key"])
+                if not want_set and "?" not in drift_cell(fam, st_drift):
+                    fails.append("E_READS_PHANTOM:%s" % fam["key"])
+            want_rt = (st_drift["reads_top"]
+                       if st_drift["reads_top"] is not None else -1)
+            if (int(m_fresh.group(9)), m_fresh.group(10)) != (want_rt,
+                                                              want_tkey):
+                fails.append("E_READS_TOP")
     elif m_fresh is not None:
         fails.append("E_LIVE_FRESH_OVERCLAIM")
     if ("\u672a\u6bd4\u8f83\u5224\u636e %d" % t.get("crit_unchecked", 0)) \
@@ -1570,7 +1650,8 @@ def do_check():
     # R3717: the per-row age column and the named oldest row join as one more
     # (AC-FULL6), so the count is 13 and every rise is named here rather than
     # left for a reader to diff.
-    print("BSR-CHECK name=battery-shard-report checks=13 html=%dB json=%dB "
+    # R3719: the read-set width joins as one more (AC-FULL9), so the count is 14.
+    print("BSR-CHECK name=battery-shard-report checks=14 html=%dB json=%dB "
           "bytes_html=%d bytes_json=%d verdict=%s read_only=True"
           % (stats[OUT_HTML][0], stats[OUT_JSON][0],
              stats[OUT_HTML][0], stats[OUT_JSON][0], payload["verdict"]))
